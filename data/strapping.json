@@ -9416,20 +9416,6 @@
           ]
         },
         {
-          "tank": "CH 18",
-          "charts": [
-            {
-              "label": "Innage chart \u00b7 LOW ROOF \u00b7 strapped 2016",
-              "files": 7,
-              "table": "Innage",
-              "roof": "LOW ROOF",
-              "strapped": "2016",
-              "id": "c744",
-              "by": "Saybolt LP"
-            }
-          ]
-        },
-        {
           "tank": "CH 18 h",
           "charts": [
             {
@@ -9439,19 +9425,6 @@
               "roof": "LOW ROOF",
               "strapped": "2016",
               "id": "c745"
-            }
-          ]
-        },
-        {
-          "tank": "CH 19",
-          "charts": [
-            {
-              "label": "Innage chart \u00b7 LOW ROOF",
-              "files": 6,
-              "table": "Innage",
-              "roof": "LOW ROOF",
-              "id": "c746",
-              "by": "Saybolt LP"
             }
           ]
         },
@@ -9468,18 +9441,6 @@
           ]
         },
         {
-          "tank": "CH 41",
-          "charts": [
-            {
-              "label": "Innage chart \u00b7 strapped 2016",
-              "files": 1,
-              "table": "Innage",
-              "strapped": "2016",
-              "id": "c748"
-            }
-          ]
-        },
-        {
           "tank": "CH-18",
           "charts": [
             {
@@ -9489,6 +9450,15 @@
               "roof": "LOW ROOF",
               "strapped": "2016",
               "id": "c749"
+            },
+            {
+              "label": "Innage chart \u00b7 LOW ROOF \u00b7 strapped 2016",
+              "files": 7,
+              "table": "Innage",
+              "roof": "LOW ROOF",
+              "strapped": "2016",
+              "id": "c744",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -9502,6 +9472,14 @@
               "roof": "HIGH ROOF",
               "strapped": "2016",
               "id": "c750"
+            },
+            {
+              "label": "Innage chart \u00b7 LOW ROOF",
+              "files": 6,
+              "table": "Innage",
+              "roof": "LOW ROOF",
+              "id": "c746",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -9536,6 +9514,13 @@
               "gaugeHt": "43'-3 7/8\"",
               "strapped": "2016",
               "id": "c753"
+            },
+            {
+              "label": "Innage chart \u00b7 strapped 2016",
+              "files": 1,
+              "table": "Innage",
+              "strapped": "2016",
+              "id": "c748"
             }
           ]
         },
