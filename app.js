@@ -514,10 +514,16 @@
     }).join('');
     grid.querySelectorAll('.voice-btn').forEach(function (b) { attachVoice(b); });
     grid.querySelectorAll('.bg-gauge').forEach(function (inp) {
-      inp.addEventListener('change', function () {
-        var v = Interp.parseGauge(inp.value.trim());
+      var bgNorm = function () {
+        var raw = inp.value.trim();
+        if (!raw) return;
+        var v = Interp.parseGauge(raw);
+        if (v === null) v = bgSpokenGauge(raw);
         if (v !== null) inp.value = bgFmtGauge(v);
-      });
+      };
+      var bgT = null;
+      inp.addEventListener('input', function () { clearTimeout(bgT); bgT = setTimeout(bgNorm, 900); });
+      inp.addEventListener('change', bgNorm);
     });
   }
   /* --- spoken-gauge transcript: "one port three feet three inches and a half" --- */
@@ -541,18 +547,34 @@
     else if (/\bthree\s+quarters?\b/.test(s)) { frac = 0.75; s = s.replace(/\bthree\s+quarters?\b/, ' '); }
     else if (/\bquarter\b/.test(s)) { frac = 0.25; s = s.replace(/\bquarter\b/, ' '); }
     else if (/\bhalf\b/.test(s)) { frac = 0.5; s = s.replace(/\bhalf\b/, ' '); }
+    var dfrac = null;
+    var dfm = s.match(/(\d+)\s*\/\s*(\d+)/);
+    if (dfm) { dfrac = parseInt(dfm[1], 10) / parseInt(dfm[2], 10); s = s.replace(dfm[0], ' '); }
     var feet = null, inches = null;
     var fMatch = s.match(/(zero|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|\d+)\s*(?:feet|foot|ft)\b/);
     if (fMatch) { feet = bgNum(fMatch[1]); s = s.replace(fMatch[0], ' '); }
     var iMatch = s.match(/(zero|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|\d+)\s*(?:inches|inch|in)\b/);
     if (iMatch) { inches = bgNum(iMatch[1]); s = s.replace(iMatch[0], ' '); }
     if (feet === null || inches === null) {
-      var nums = [];
-      s.replace(/\b(zero|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|\d+)\b/g, function (m) { nums.push(bgNum(m)); return m; });
+      var rawNums = [];
+      s.replace(/\b(zero|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|oh|\d+)\b/g, function (m) { rawNums.push(m); return m; });
+      var nums = rawNums.map(function (t) { return t === 'oh' ? 0 : bgNum(t); });
+      /* One bare digit token: inspectors say "three ten" and speech recognition
+         writes "310" — split it as feet + inches (39 = 3-9, 1206 = 12-6). */
+      if (feet === null && inches === null && rawNums.length === 1 && /^\d{2,4}$/.test(rawNums[0])) {
+        var tok = rawNums[0], f2 = null, i2 = null;
+        if (tok.length === 2) { f2 = +tok[0]; i2 = +tok[1]; }
+        else if (tok.length === 3 && +tok.slice(1) <= 11) { f2 = +tok[0]; i2 = +tok.slice(1); }
+        else if (tok.length === 4 && +tok.slice(2) <= 11) { f2 = +tok.slice(0, 2); i2 = +tok.slice(2); }
+        if (f2 !== null) { feet = f2; inches = i2; nums = []; }
+      }
       if (feet === null && nums.length) feet = nums.shift();
       if (inches === null && nums.length) inches = nums.shift();
+      /* A third spoken number is eighths: "three oh five" = 3-0 5/8. */
+      if (nums.length && frac === 0 && nums[0] >= 1 && nums[0] <= 7) frac = nums[0] / 8;
     }
     if (feet === null && inches === null) return null;
+    if (dfrac !== null && frac === 0) frac = dfrac;
     return (feet || 0) * 12 + (inches || 0) + frac;
   }
   function bgParseTranscript(text) {
@@ -627,7 +649,9 @@
     var fRaw = document.getElementById('bgDraftF').value.trim();
     var aRaw = document.getElementById('bgDraftA').value.trim();
     var fIn = fRaw ? Interp.parseGauge(fRaw) : null;
+    if (fIn === null && fRaw) fIn = bgSpokenGauge(fRaw);
     var aIn = aRaw ? Interp.parseGauge(aRaw) : null;
+    if (aIn === null && aRaw) aIn = bgSpokenGauge(aRaw);
     if ((fRaw && fIn === null) || (aRaw && aIn === null)) {
       nd.textContent = 'Could not read a draft. Use feet-inches, e.g. 3-0.'; nd.hidden = false; return;
     }
@@ -639,6 +663,8 @@
       if (!raw) return;
       var tk = barge.tanks[tName];
       var g = Interp.parseGauge(raw);
+      if (g === null) g = bgSpokenGauge(raw);
+      if (g !== null && input) input.value = bgFmtGauge(g);
       if (g === null) { problems.push(bgTankLabel(tName) + ': could not read "' + raw + '"'); return; }
       var block = '<div class="work-block"><div class="work-head">' + esc(bgTankLabel(tName)) + '</div>';
       var ull = g;
@@ -823,7 +849,7 @@
       });
   }
 
-  var workMode = 'rh';
+  var workMode = 'info';
   function setWorkMode(mode) {
     workMode = mode;
     document.querySelectorAll('#workModes .seg-btn').forEach(function (b) {
