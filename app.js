@@ -9,7 +9,8 @@
   var TITLES = {
     strapping: 'Strapping Charts', inforef: 'Barge Info and Reference', vessel: 'Vessel Calculations', work: 'Work Toolbox',
     bargecalc: 'Reinauer Barge Calculations', vef: 'VEF', guides: 'Guides & Checklists',
-    instruments: 'Instruments'
+    instruments: 'Instruments', draftmarks: 'Draft Marks', fieldbook: 'Field Book',
+    apichapters: 'API Chapters', vocab: 'Vocabulary'
   };
   var DOCK = ['strapping', 'inforef', 'bargecalc', 'instruments'];
   var HOME = 'strapping';
@@ -323,11 +324,30 @@
     }
     return h + '</div>';
   }
+  function nxCopyText(txt, btn) {
+    var done = function () { if (btn) { var old = btn.textContent; btn.textContent = 'Copied'; setTimeout(function () { btn.textContent = old; }, 1500); } };
+    var fallback = function () {
+      var ta = document.createElement('textarea');
+      ta.value = txt; document.body.appendChild(ta); ta.select();
+      try { document.execCommand('copy'); done(); } catch (e) {}
+      document.body.removeChild(ta);
+    };
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(txt).then(done, fallback);
+    else fallback();
+  }
   function bigFigure(label, v, unit, cls) {
     return '<div class="tov' + (cls ? ' ' + cls : '') + '">' + esc(label) + ': ' +
       fmtBig(v, unit) + ' ' + esc(unit || '') + '</div>';
   }
 
+  var stCopyBtn = document.getElementById('stCopyBtn');
+  if (stCopyBtn) stCopyBtn.addEventListener('click', function () {
+    var figs = document.querySelectorAll('#stResult .tov');
+    var lines = [];
+    figs.forEach(function (f) { lines.push(f.textContent); });
+    if (lines.length) nxCopyText(lines.join('\n'), stCopyBtn);
+    else { var old = stCopyBtn.textContent; stCopyBtn.textContent = 'No figures yet'; setTimeout(function () { stCopyBtn.textContent = old; }, 1500); }
+  });
   document.getElementById('stCalc').addEventListener('click', function () {
     var res = document.getElementById('stResult');
     var nd = document.getElementById('stNoData');
@@ -714,6 +734,7 @@
     }
     var type = document.getElementById('bgType').value;
     var html = '', total = 0, counted = 0, problems = [], extended = 0;
+    var copyRows = [];
     bgTankList(barge).forEach(function (tName) {
       var input = document.getElementById('bgG-' + tName);
       var raw = input ? input.value.trim() : '';
@@ -743,6 +764,7 @@
         ' · Correction ' + bgFmtCorr(c.corr) + ' · TOV ' +
         r.volume.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 }) + ' bbl</div></div>';
       html += block;
+      copyRows.push([bgTankLabel(tName), bgFmtGauge(g), bgFmtGauge(corrected), bgFmtCorr(c.corr), r.volume.toFixed(2)].join('\t'));
       total += r.volume; counted++;
       if (r.extrapolated) extended++;
     });
@@ -755,8 +777,13 @@
     }
     if (counted) html += bigFigure('Total TOV', total, 'barrels');
     if (extended) html += '<div class="calc-note">' + extended + (extended > 1 ? ' tanks' : ' tank') + ' past the book\'s printed range — extended on the end rate.</div>';
+    if (counted) html += '<button class="btn" id="bgCopyBtn" type="button">Copy for Excel</button>';
     res.innerHTML = html;
     res.hidden = false;
+    var bb = document.getElementById('bgCopyBtn');
+    if (bb) bb.addEventListener('click', function () {
+      nxCopyText(copyRows.concat(['Total TOV\t\t\t\t' + total.toFixed(2)]).join('\n'), bb);
+    });
   }
 
   /* ---------- VEF (data/vef.json — AIMS East Coast Barge roster) ----------
@@ -844,7 +871,7 @@
           if (v) parts.push(labels[i] + ': ' + v);
         }
         html += '<div class="work-block"><div class="work-head">' + esc(name) + '</div>' +
-          '<div class="work-line">' + esc(parts.join(' · ')) + '</div></div>';
+          parts.map(function (pt) { return '<div class="work-line">' + esc(pt) + '</div>'; }).join('') + '</div>';
       });
     });
     box.innerHTML = shown ? html : '<p class="muted small">No barges match.</p>';
@@ -862,7 +889,7 @@
       if (sn) sn.innerHTML = (GUIDES.sheetNotes || []).map(function (n) {
         return '<div class="work-block"><div class="work-head">' + esc(n.title) + '</div>' +
           (n.text ? '<div class="work-line">' + esc(n.text) + '</div>' : '') +
-          (n.items ? n.items.map(function (i) { return '<div class="work-line">' + esc(i) + '</div>'; }).join('') : '') + '</div>';
+          (n.items ? '<ul class="plain-list">' + n.items.map(function (i) { return '<li>' + esc(i) + '</li>'; }).join('') + '</ul>' : '') + '</div>';
       }).join('');
       var ref = document.getElementById('gdRefTables');
       ref.innerHTML = (GUIDES.reference || []).map(function (t) {
@@ -870,7 +897,7 @@
           var parts = [];
           for (var i = 1; i < t.head.length; i++) if (r[i]) parts.push(t.head[i] + ': ' + r[i]);
           return '<div class="work-block"><div class="work-head">' + esc(r[0]) + '</div>' +
-            '<div class="work-line">' + esc(parts.join(' · ')) + '</div></div>';
+            parts.map(function (pt) { return '<div class="work-line">' + esc(pt) + '</div>'; }).join('') + '</div>';
         }).join('');
         return '<div class="card"><h3>' + esc(t.title) + '</h3>' + rows + '</div>';
       }).join('');
@@ -1099,6 +1126,23 @@
       }).join('');
       return html + '</div>';
     }).join('');
+    var cs = document.getElementById('wkContactSearch');
+    if (cs && !cs.dataset.wired) {
+      cs.dataset.wired = '1';
+      cs.addEventListener('input', function () {
+        var q = cs.value.trim().toUpperCase();
+        document.querySelectorAll('#wkContacts .card').forEach(function (card) {
+          var any = false;
+          card.querySelectorAll('.contact-entry').forEach(function (e) {
+            var nm = e.querySelector('.contact-name');
+            var hit = !q || (nm && nm.textContent.toUpperCase().indexOf(q) !== -1);
+            e.style.display = hit ? '' : 'none';
+            if (hit) any = true;
+          });
+          card.style.display = any ? '' : 'none';
+        });
+      });
+    }
   }
 
   function initWork() {
@@ -1330,7 +1374,7 @@
     loadWork().then(function () {
       (WORK.methodNotes || []).forEach(function (n, i) {
         var el = document.getElementById('insNote' + i);
-        if (el) el.textContent = n;
+        if (el) el.innerHTML = (Array.isArray(n) ? n : [n]).map(function (l) { return esc(l); }).join('<br>');
       });
     });
   }
@@ -1414,31 +1458,7 @@
       box.hidden = false;
     });
   }
-  function nxWireBlend() {
-    var holder = document.getElementById('nxBlendRows');
-    if (!holder) return;
-    var html = '';
-    for (var i = 1; i <= 5; i++) {
-      html += '<div class="nx-blend-row"><span class="nx-blend-n">Tank ' + i + '</span>' +
-        '<input id="nxBlV' + i + '" type="text" inputmode="decimal" placeholder="Volume (bbl)" autocomplete="off">' +
-        '<input id="nxBlA' + i + '" type="text" inputmode="decimal" placeholder="API" autocomplete="off">' +
-        '<input id="nxBlT' + i + '" type="text" inputmode="decimal" placeholder="Temp °F" autocomplete="off"></div>';
-    }
-    holder.innerHTML = html;
-    document.getElementById('nxBlendGo').addEventListener('click', function () {
-      var tv = 0, sa = 0, st = 0, used = 0;
-      for (var i = 1; i <= 5; i++) {
-        var v = nxNum('nxBlV' + i), a = nxNum('nxBlA' + i), t = nxNum('nxBlT' + i);
-        if (v !== null && v > 0) { tv += v; used++; if (a !== null) sa += v * a; if (t !== null) st += v * t; }
-      }
-      var box = document.getElementById('nxBlendResult');
-      if (!used || !tv) { box.hidden = true; return; }
-      box.innerHTML = 'Total volume: <strong>' + nxFmt(tv, 1) + ' bbl</strong> (' + used + ' tank' + (used > 1 ? 's' : '') + ')<br>' +
-        'Average API: <strong>' + (sa ? (sa / tv).toFixed(2) : '—') + '</strong><br>' +
-        'Average temperature: <strong>' + (st ? (st / tv).toFixed(1) + ' °F' : '—') + '</strong>';
-      box.hidden = false;
-    });
-  }
+
 
   var NX_DOCS = [
     { title: 'Before — loading / discharge', items: ['“Load Port Paperwork”', 'Bill of Lading', 'Load Port Ullage Report (inspector and vessel copy)', 'Clean Certificate (if empty)', 'Load Plan (if loading)', 'Stowage Plan', 'Last 3 Cargo', 'VEF', 'MMC/UTI Valid Calibration', 'Ship’s Particulars', 'Ship’s Top/Bottom Lines', 'Gauge Height Report', 'Bunker Report', 'Ballast Report', 'Ullage Report', 'Slop Tanks & ROT Report', 'Notice Of Readiness'] },
@@ -1493,7 +1513,14 @@
       r[1].forEach(function (v) { html += '<td class="' + (v === 'OK' ? 'nx-ok' : 'nx-call') + '">' + v + '</td>'; });
       html += '</tr>';
     });
-    el.innerHTML = html + '</tbody></table>';
+    el.innerHTML = '<div class="table-scroll">' + html + '</tbody></table></div>' +
+      '<button class="btn" id="nxNomCopy" type="button">Copy for Excel</button>';
+    var nb = document.getElementById('nxNomCopy');
+    if (nb) nb.addEventListener('click', function () {
+      var lines = [['Previous cargo'].concat(NX_NOM_COLS).join('\t')];
+      NX_NOM_ROWS.forEach(function (r) { lines.push([r[0]].concat(r[1]).join('\t')); });
+      nxCopyText(lines.join('\n'), nb);
+    });
   }
 
   function nxRenderTags() {
@@ -1506,13 +1533,20 @@
           html += '<tr><td>' + r.name + '</td><td>' + r.ship + '</td><td>' + r.cls + '</td><td>' + r.un + '</td><td>' + r.pg + '</td>' +
             '<td class="tagcell" style="background:' + r.hex + ';color:' + (r.dark ? '#1a1a1a' : '#ffffff') + '">' + r.tag + '</td><td>' + (r.bottle || '') + '</td><td>' + (r.api || '') + '</td></tr>';
         });
-        t.innerHTML = html + '</tbody></table>';
+        t.innerHTML = '<div class="table-scroll">' + html + '</tbody></table></div>' +
+          '<button class="btn" id="nxTagsCopy" type="button">Copy for Excel</button>';
+        var tb = document.getElementById('nxTagsCopy');
+        if (tb) tb.addEventListener('click', function () {
+          var lines = [['Product', 'Proper shipping name', 'Class', 'UN', 'PG', 'Tag', 'Bottle', 'Typ API'].join('\t')];
+          data.rows.forEach(function (r) { lines.push([r.name, r.ship, r.cls, r.un, r.pg, r.tag, r.bottle || '', r.api || ''].join('\t')); });
+          nxCopyText(lines.join('\n'), tb);
+        });
       }
     }).catch(function () {});
   }
 
   function initNx() {
-    nxWireApi(); nxWireTemp(); nxWireBunker(); nxWireTonnage(); nxWireBlend();
+    nxWireApi(); nxWireTemp(); nxWireBunker(); nxWireTonnage();
     nxWireDocs();
     nxRenderNom(document.getElementById('nxNomMatrixInfo'));
     nxRenderTags();
@@ -1549,6 +1583,18 @@
         });
       });
       holder.innerHTML = html;
+      var dms = document.getElementById('dmSearch');
+      if (dms) dms.addEventListener('input', function () {
+        var q = dms.value.trim().toUpperCase();
+        holder.querySelectorAll('.nx-doc-btn').forEach(function (b) {
+          b.style.display = (!q || b.textContent.toUpperCase().indexOf(q) !== -1) ? '' : 'none';
+        });
+        holder.querySelectorAll('.nx-doc-h').forEach(function (h) {
+          var n = h.nextElementSibling, any = false;
+          while (n && !n.classList.contains('nx-doc-h')) { if (n.classList.contains('nx-doc-btn') && n.style.display !== 'none') any = true; n = n.nextElementSibling; }
+          h.style.display = any ? '' : 'none';
+        });
+      });
       holder.addEventListener('click', function (ev) {
         var b = ev.target.closest('[data-dm]');
         if (!b) return;
@@ -1613,7 +1659,27 @@
   function initVocab() {
     if (vocInit) return; vocInit = true;
     fetch('data/vocab.json').then(function (r) { return r.json(); }).then(function (v) {
-      document.getElementById('vocabBody').textContent = (v.lines || []).join('\n');
+      var raw = (v.lines || []).slice(3);
+      var blocks = [], cur = null;
+      raw.forEach(function (l0) {
+        var l = l0.replace(/\u00a0/g, ' ').trim();
+        if (!l) return;
+        if (l.indexOf('Definition:') === 0) { if (cur) cur.def = (cur.def ? cur.def + ' ' : '') + l.slice(11).trim(); return; }
+        if (cur && !cur.def && l.length > 60) { cur.def = l; return; }
+        cur = { term: l, def: '' }; blocks.push(cur);
+      });
+      var vb = document.getElementById('vocabBody');
+      vb.innerHTML = blocks.map(function (b) {
+        return '<div class="vocab-block">' + (b.term ? '<div class="vocab-term">' + esc(b.term) + '</div>' : '') +
+          (b.def ? '<div>' + esc(b.def) + '</div>' : '') + '</div>';
+      }).join('');
+      var vs = document.getElementById('vocabSearch');
+      if (vs) vs.addEventListener('input', function () {
+        var q = vs.value.trim().toUpperCase();
+        vb.querySelectorAll('.vocab-block').forEach(function (b) {
+          b.style.display = (!q || b.textContent.toUpperCase().indexOf(q) !== -1) ? '' : 'none';
+        });
+      });
     }).catch(function () {});
   }
   var dmNav = document.querySelector('[data-nav="draftmarks"]');

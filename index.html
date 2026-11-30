@@ -37,7 +37,7 @@
         <button class="nav-item" data-nav="vocab">Vocabulary</button>
       </div>
     </nav>
-    <div class="side-foot">Built by Tomasz Nadolski · version it-v5 · data lives on this device</div>
+    <div class="side-foot">Built by Tomasz Nadolski · data lives on this device</div>
   </aside>
 
   <main id="main">
@@ -87,7 +87,7 @@
       </div>
       <div class="card">
         <h3>TOV Calculator</h3>
-        <p class="muted small">Calculates from the chart picked above, off the chart's own transcribed table. Enter the gauge the way you read it (feet-inches, e.g. 12-6 1/2). The critical zone is identified automatically from the chart — there is nothing to select.</p>
+        <p class="muted small">Calculates from the chart picked above — off the chart's own transcribed table.<br>Enter the gauge the way you read it (feet-inches, e.g. 12-6 1/2).<br>The critical zone is identified automatically from the chart — nothing to select.</p>
         <label class="field">
           <span>Gauge (product)</span>
           <div class="input-row">
@@ -104,6 +104,7 @@
         </label>
         <button class="primary-btn" id="stCalc" type="button">Calculate TOV</button>
         <div id="stResult" class="result" hidden></div>
+        <button class="btn" id="stCopyBtn" type="button">Copy figures</button>
         <div id="stNoData" class="notice" hidden></div>
       </div>
       <div class="card">
@@ -136,7 +137,7 @@
 
       <div class="card">
         <p class="muted small">Works offline after the first load. iPhone: open in Safari → Share → Add to Home Screen.</p>
-        <p class="muted small">Inspector's Toolbox · version it-v4 · No login and no keys — everything is in the app, and updates arrive on their own the next time you open it with a connection.</p>
+        <p class="muted small">Inspector's Toolbox · No login and no keys — everything is in the app, and updates arrive on their own the next time you open it with a connection.</p>
       </div>
     </section>
 
@@ -144,7 +145,7 @@
     <section class="page" id="page-vessel" hidden>
       <div class="card">
         <h2>Vessel Calculations</h2>
-        <p class="muted small">A vessel's table lives on the vessel — this app has no chart for it. Enter the gauge, take a photo of the vessel's strapping chart, and the app writes the request text for you. Send the photo and the text to an AI chat — Muse, ChatGPT, Gemini, whichever you use — and the interpolation is worked from the chart: photo plus gauge in, number out. No AI chat? The Documents checklist below is the paper half of the job.</p>
+        <p class="muted small">A vessel's table lives on the vessel — this app has no chart for it.<br>Enter the gauge.<br>Take a photo of the vessel's strapping chart.<br>The app writes the request text for you.<br>Send the photo and the text to an AI chat — Muse, ChatGPT, Gemini, whichever you use.<br>The interpolation is worked from the chart: photo plus gauge in, number out.<br>No AI chat? The Documents checklist below is the paper half of the job.</p>
         <label class="field">
           <span>System</span>
           <select id="vcSystem">
@@ -226,7 +227,7 @@
     <section class="page" id="page-bargecalc" hidden>
       <div class="card">
         <h2>Reinauer Barge Calculations</h2>
-        <p class="muted small">TOV from the barge's own ullage book, for every tank at once. Pick the barge, enter the two drafts, then enter each tank's gauge — typed, by voice per tank, or dictate the whole run in one go. The app applies the book's printed trim correction (where the book has one) and interpolates each corrected gauge.</p>
+        <p class="muted small">TOV from the barge's own ullage book — every tank at once.<br>Pick the barge.<br>Enter the two drafts.<br>Enter each tank's gauge — typed, by voice per tank, or dictate the whole run in one go.<br>The app applies the book's printed trim correction (where the book has one).<br>Each corrected gauge is interpolated.</p>
         <label class="field">
           <span>Barge</span>
           <select id="bgBarge"></select>
@@ -264,14 +265,14 @@
         <button class="secondary-btn" id="bgClear" type="button" style="margin-top:10px">Clear all</button>
       </div>
       <div class="card">
-        <p class="muted small">Drafts set the trim: the difference between aft and forward drafts, down by the deeper end. Where the book prints a trim-correction table, the correction is added to the observed ullage exactly as the book's own worked example shows. Where the book prints none, the gauge is used as read. Tables are transcribed as printed — the blank range at the top of each tank is blank in the book itself.</p>
+        <p class="muted small">Drafts set the trim: the difference between aft and forward drafts, down by the deeper end.<br>Where the book prints a trim-correction table, the correction is added to the observed ullage — exactly as the book's own worked example shows.<br>Where the book prints none, the gauge is used as read.<br>Tables are transcribed as printed — the blank range at the top of each tank is blank in the book itself.</p>
       </div>
     </section>
     <!-- VEF -->
     <section class="page" id="page-vef" hidden>
       <div class="card">
         <h2>VEF — Vessel Experience Factor</h2>
-        <p class="muted small">From the AIMS East Coast Barge VEF roster. Pick the barge and the operation — the VEF shown is the one for that side, with the date AIMS last updated it.</p>
+        <p class="muted small">From the AIMS East Coast Barge VEF roster.<br>Pick the barge and the operation — the VEF shown is for that side, with the date AIMS last updated it.</p>
         <label class="field">
           <span>Search barge</span>
           <div class="input-row">
@@ -319,7 +320,7 @@
           <select id="wkRhSet"></select>
         </label>
         <div id="wkInfoResult"></div>
-        <h4>Reference and Observed Heights</h4>
+        <h3>Reference and Observed Heights</h3>
         <p class="muted small" id="wkRhNote">Loading…</p>
         <div id="wkRhResult"></div>
       </div>
@@ -350,13 +351,20 @@
           <h3>Contacts</h3>
           <p class="muted small" id="wkContactsNote">From the Inspector's Toolbox file — dispatch roster update pending.</p>
         </div>
+        <label class="field">
+          <span>Search</span>
+          <div class="input-row">
+            <input id="wkContactSearch" type="text" placeholder="Type a name to filter contacts…" autocomplete="off">
+            <button class="voice-btn" data-voice="wkContactSearch" type="button">Voice</button>
+          </div>
+        </label>
         <div id="wkContacts"></div>
       </div>
 
             <div class="hub-panel" id="wpanel-tags" hidden>
         <div class="card">
           <h3>Sample tags — color chart</h3>
-          <p class="muted small">Merged from the Sample Transportation sheet and the back-of-COC card (AmSpec NYH). The tag color is the color of the tag to use for that product. Bottle type and typical API come from the COC card where it lists them.</p>
+          <p class="muted small">From the Sample Transportation sheet and the back-of-COC card (AmSpec NYH).<br>Tag color = the color of the tag to use for that product.<br>Bottle type and typical API come from the COC card where it lists them.</p>
           <div id="nxTagsTable"></div>
           <p class="muted small">Methanol: the transportation sheet shows a <strong>manilla</strong> tag; the COC card shows white — check the tag rack for the job.</p>
         </div>
@@ -371,15 +379,15 @@
             <option value="volume">Volume</option>
             <option value="weight">Weight ↔ volume</option>
             <option value="caustic">Caustic soda (NaOH)</option>
-            <option value="api">API ⇄ Density @ 15°C</option>
-            <option value="temp">Temperature °F ⇄ °C</option>
+            <option value="api">API ↔ Density @ 15°C</option>
+            <option value="temp">Temperature °F ↔ °C</option>
             <option value="bunker">Bunker fuel</option>
             <option value="tonnage">Tonnage</option>
           </select>
         </label>
       </div>
-      <div class="card" data-conv="volume"
-          <h3>Volume converter</h3>
+      <div class="card" data-conv="volume">
+          <h3>Volume</h3>
           <label class="field">
             <span>Value</span>
             <div class="input-row">
@@ -409,7 +417,7 @@
           <div id="cvVolResult" class="result" hidden></div>
         </div>
 
-        <div class="card" data-conv="weight" hidden
+        <div class="card" data-conv="weight" hidden>
           <h3>Weight ↔ volume</h3>
           <label class="field">
             <span>Method</span>
@@ -444,7 +452,7 @@
           <div id="cvWResult" class="result" hidden></div>
         </div>
 
-        <div class="card" data-conv="caustic" hidden
+        <div class="card" data-conv="caustic" hidden>
           <h3>Caustic soda (NaOH)</h3>
           <label class="field">
             <span>Value</span>
@@ -464,8 +472,8 @@
           <button class="primary-btn" id="cvCGo" type="button">Convert</button>
           <div id="cvCResult" class="result" hidden></div>
         </div>
-        <div class="card" data-conv="api" hidden
-          <h3>API ⇄ Density @ 15°C</h3>
+        <div class="card" data-conv="api" hidden>
+          <h3>API ↔ Density @ 15°C</h3>
           <p class="muted small">The API to DENSITY sheet method. Type in either box.</p>
           <label class="field">
             <span>API gravity @ 60°F</span>
@@ -484,8 +492,8 @@
           <div id="nxApiResult" class="result" hidden></div>
         </div>
 
-        <div class="card" data-conv="temp" hidden
-          <h3>Temperature °F ⇄ °C</h3>
+        <div class="card" data-conv="temp" hidden>
+          <h3>Temperature °F ↔ °C</h3>
           <label class="field">
             <span>Fahrenheit</span>
             <div class="input-row">
@@ -502,8 +510,8 @@
           </label>
         </div>
 
-        <div class="card" data-conv="bunker" hidden
-          <h3>Bunker fuel conversion</h3>
+        <div class="card" data-conv="bunker" hidden>
+          <h3>Bunker fuel</h3>
           <p class="muted small">From the Bunker Fuel Conversion Tool — with the buoyancy (in-air) correction.</p>
           <label class="field">
             <span>API gravity @ 60°F</span>
@@ -531,8 +539,8 @@
           <div id="nxBkResult" class="result" hidden></div>
         </div>
 
-        <div class="card" data-conv="tonnage" hidden
-          <h3>Tonnage conversion</h3>
+        <div class="card" data-conv="tonnage" hidden>
+          <h3>Tonnage</h3>
           <p class="muted small">Barrels @ 60°F + API → weights. Same method as the bunker tool (Tables 8/11 style factors); the full Tonnage Conversions VS workbook stays the reference for official figures.</p>
           <label class="field">
             <span>API gravity @ 60°F</span>
@@ -570,7 +578,7 @@
     <section class="page" id="page-instruments" hidden>
       <div class="card hero">
         <h2>Instruments</h2>
-        <p class="muted">The gauging units you will meet on barges and ships — what they look like, and how to mark them in your paperwork. Descriptions from the Inspector's Toolbox workbook; photos bundled in the app so they work offline.</p>
+        <p class="muted">The gauging units you will meet on barges and ships.<br>What they look like, and how to mark them in your paperwork.<br>Photos are bundled in the app — they work offline.</p>
       </div>
       <div class="card">
         <h3>MMC</h3>
@@ -632,7 +640,14 @@
     <section class="page" id="page-draftmarks" hidden>
       <div class="card">
         <h2>Draft Marks</h2>
-        <p class="muted small">AmSpec monthly lessons and tests. Open a lesson to read it — scroll and pinch to zoom in the viewer — then check the test questions &amp; answers underneath.</p>
+        <p class="muted small">AmSpec monthly lessons and tests.<br>Open a lesson to read it — scroll and pinch to zoom in the viewer.<br>Test questions &amp; answers are underneath each lesson.</p>
+        <label class="field">
+          <span>Search</span>
+          <div class="input-row">
+            <input id="dmSearch" type="text" placeholder="Type to filter lessons…" autocomplete="off">
+            <button class="voice-btn" data-voice="dmSearch" type="button">Voice</button>
+          </div>
+        </label>
         <div id="dmList" class="nx-doc-list"></div>
       </div>
       <div class="card" id="dmViewerCard" hidden>
@@ -681,6 +696,13 @@
       <div class="card">
         <h2>Vocabulary</h2>
         <p class="muted small" id="vocabSub">From the Terminology lesson (T.O.V., G.O.V., G.S.V., N.S.V., T.C.V. …).</p>
+        <label class="field">
+          <span>Search</span>
+          <div class="input-row">
+            <input id="vocabSearch" type="text" placeholder="Type to filter terms…" autocomplete="off">
+            <button class="voice-btn" data-voice="vocabSearch" type="button">Voice</button>
+          </div>
+        </label>
         <div id="vocabBody" class="nx-qa"></div>
       </div>
     </section>
