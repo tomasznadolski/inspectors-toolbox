@@ -1,0 +1,518 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Inspector's Toolbox</title>
+<meta name="description" content="Inspector's Toolbox — strapping charts, vessel calculations, work toolbox. Works offline after the first load.">
+<meta name="theme-color" content="#0a0f16">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-512.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Inspector's Toolbox">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="app">
+  <aside id="sidebar">
+    <div class="brand">
+      <div class="brand-mark">INSPECTOR'S TOOLBOX</div>
+      <div class="brand-sub">NY/NJ HARBOR</div>
+    </div>
+    <nav class="side-nav" aria-label="Sections">
+      <div class="nav-group">
+        <div class="nav-group-title">Work</div>
+        <button class="nav-item" data-nav="strapping">Strapping Charts</button>
+        <button class="nav-item" data-nav="vessel">Vessel Calculations</button>
+        <button class="nav-item" data-nav="bargecalc">Barge Calculations</button>
+        <button class="nav-item" data-nav="work">Work Toolbox</button>
+        <button class="nav-item" data-nav="instruments">Instruments</button>
+        <button class="nav-item" data-nav="guides">Guides &amp; Checklists</button>
+      </div>
+    </nav>
+    <div class="side-foot">Built by Tomasz Nadolski · version it-v5 · data lives on this device</div>
+  </aside>
+
+  <main id="main">
+    <header id="topbar">
+      <button id="backBtn" class="back-btn" aria-label="Back">&#8592; Back</button>
+      <h1 id="pageTitle">Strapping Charts</h1>
+    </header>
+
+
+
+    <!-- STRAPPING CHARTS + CALCULATOR -->
+    <section class="page" id="page-strapping">
+      <div class="hero">
+        <img class="hero-img" src="img/banner.jpg" alt="">
+        <div class="hero-overlay">
+          <div class="hero-title">INSPECTOR'S TOOLBOX</div>
+          <div class="hero-sub">Strapping &middot; Gauging &middot; Calculations &mdash; NY/NJ Harbor</div>
+          <div class="hero-credit">Built by Tomasz Nadolski &middot; Marine Inspector &amp; Field Supervisor</div>
+        </div>
+      </div>
+      <div class="grid">
+        <div class="card stat">
+          <div class="stat-label">Strapping library</div>
+          <div class="stat-value" id="libStat">—</div>
+          <div class="muted small" id="libStatSub">Loading chart index…</div>
+        </div>
+      </div>
+      <div class="card">
+        <h2>Strapping Charts</h2>
+        <p class="muted small">Every choice is a dropdown. The tank list only shows the picked terminal's tanks; the chart list only shows that tank's distinct charts.</p>
+        <label class="field">
+          <span>Terminal</span>
+          <select id="stTerminal"></select>
+        </label>
+        <label class="field">
+          <span>Tank</span>
+          <select id="stTank" disabled></select>
+        </label>
+        <label class="field">
+          <span>Chart</span>
+          <select id="stChart" disabled></select>
+        </label>
+      </div>
+      <div class="card" id="stDetail" hidden>
+        <h3 id="stDetailTitle">Chart</h3>
+        <dl class="detail-list" id="stDetailList"></dl>
+      </div>
+      <div class="card">
+        <h3>TOV Calculator</h3>
+        <p class="muted small">Calculates from the chart picked above, off the chart's own transcribed table. Enter the gauge the way you read it (feet-inches, e.g. 12-6 1/2). The critical zone is identified automatically from the chart — there is nothing to select.</p>
+        <label class="field">
+          <span>Gauge (product)</span>
+          <div class="input-row">
+            <input id="stGauge" type="text" placeholder="e.g. 12-6 1/2" autocomplete="off">
+            <button class="voice-btn" data-voice="stGauge" type="button">Voice</button>
+          </div>
+        </label>
+        <label class="field">
+          <span>Water cut gauge (optional)</span>
+          <div class="input-row">
+            <input id="stWater" type="text" placeholder="e.g. 0-3 1/4" autocomplete="off">
+            <button class="voice-btn" data-voice="stWater" type="button">Voice</button>
+          </div>
+        </label>
+        <button class="primary-btn" id="stCalc" type="button">Calculate TOV</button>
+        <div id="stResult" class="result" hidden></div>
+        <div id="stNoData" class="notice" hidden></div>
+      </div>
+      <div class="card">
+        <p class="muted small">Works offline after the first load. iPhone: open in Safari → Share → Add to Home Screen.</p>
+        <p class="muted small">Inspector's Toolbox · version it-v4 · No login and no keys — everything is in the app, and updates arrive on their own the next time you open it with a connection.</p>
+      </div>
+    </section>
+
+    <!-- VESSEL CALCULATIONS -->
+    <section class="page" id="page-vessel" hidden>
+      <div class="card">
+        <h2>Vessel Calculations</h2>
+        <p class="muted small">Vessel tables are per-vessel — there is no in-app table to calculate from, and no result is faked here. Take a photo of the vessel's strapping chart, fill in the figures, prepare the request, then send the photo together with the prepared text to whoever runs the interpolation — the number is worked from the chart photo plus these figures.</p>
+        <label class="field">
+          <span>System</span>
+          <select id="vcSystem">
+            <option value="vessel">Vessel — meters &amp; cubic meters</option>
+            <option value="barge">Barge — feet &amp; barrels</option>
+          </select>
+        </label>
+        <label class="field">
+          <span>Strapping chart photo</span>
+          <input id="vcPhoto" type="file" accept="image/*">
+        </label>
+        <img id="vcPhotoPreview" class="photo-preview" alt="Strapping chart photo preview" hidden>
+        <p class="muted small">The photo stays on this device — it is a preview only. Send the actual photo together with the prepared text below.</p>
+        <label class="field">
+          <span id="vcGaugeLabel">Sounding / gauge (m)</span>
+          <div class="input-row">
+            <input id="vcGauge" type="text" autocomplete="off">
+            <button class="voice-btn" data-voice="vcGauge" type="button">Voice</button>
+          </div>
+        </label>
+        <label class="field">
+          <span id="vcWaterLabel">Free water</span>
+          <div class="input-row">
+            <input id="vcWater" type="text" autocomplete="off">
+            <button class="voice-btn" data-voice="vcWater" type="button">Voice</button>
+          </div>
+        </label>
+        <label class="field">
+          <span id="vcTrimLabel">Trim</span>
+          <div class="input-row">
+            <input id="vcTrim" type="text" autocomplete="off">
+            <button class="voice-btn" data-voice="vcTrim" type="button">Voice</button>
+          </div>
+        </label>
+        <label class="field">
+          <span id="vcListLabel">List</span>
+          <div class="input-row">
+            <input id="vcList" type="text" autocomplete="off">
+            <button class="voice-btn" data-voice="vcList" type="button">Voice</button>
+          </div>
+        </label>
+        <label class="field">
+          <span id="vcTempLabel">Temperature</span>
+          <div class="input-row">
+            <input id="vcTemp" type="text" autocomplete="off">
+            <button class="voice-btn" data-voice="vcTemp" type="button">Voice</button>
+          </div>
+        </label>
+        <label class="field">
+          <span id="vcDensityLabel">Density / API</span>
+          <div class="input-row">
+            <input id="vcDensity" type="text" autocomplete="off">
+            <button class="voice-btn" data-voice="vcDensity" type="button">Voice</button>
+          </div>
+        </label>
+        <button class="primary-btn" id="vcPrepare" type="button">Prepare request</button>
+        <label class="field">
+          <span>Prepared request — copy and send with the photo</span>
+          <textarea id="vcOutput" rows="9" readonly></textarea>
+        </label>
+        <button class="secondary-btn" id="vcCopy" type="button">Copy request</button>
+        <div id="vcCopyNote" class="muted small" style="margin-top:8px"></div>
+      </div>
+    </section>
+
+    <!-- BARGE CALCULATIONS -->
+    <section class="page" id="page-bargecalc" hidden>
+      <div class="card">
+        <h2>Barge Calculations</h2>
+        <p class="muted small">TOV from the barge's own ullage book. Pick the barge and tank, enter the gauge and the drafts — the app applies the book's printed trim correction (when the book has one) and interpolates the corrected gauge. Every choice is a dropdown; gauges are entered the way you read them (feet-inches, e.g. 7-10 1/2).</p>
+        <label class="field">
+          <span>Barge</span>
+          <select id="bgBarge"></select>
+        </label>
+        <label class="field">
+          <span>Tank</span>
+          <select id="bgTank" disabled></select>
+        </label>
+      </div>
+      <div class="card" id="bgDetail" hidden>
+        <h3 id="bgDetailTitle">Tank</h3>
+        <dl class="detail-list" id="bgDetailList"></dl>
+      </div>
+      <div class="card">
+        <h3>Gauge &amp; Drafts</h3>
+        <label class="field">
+          <span>Gauge type</span>
+          <select id="bgType">
+            <option value="ullage" selected>Ullage</option>
+            <option value="innage">Innage (converted by the book gauge height)</option>
+          </select>
+        </label>
+        <label class="field">
+          <span>Gauge</span>
+          <div class="input-row">
+            <input id="bgGauge" type="text" placeholder="e.g. 7-10 1/2" autocomplete="off">
+            <button class="voice-btn" data-voice="bgGauge" type="button">Voice</button>
+          </div>
+        </label>
+        <label class="field">
+          <span>Forward draft</span>
+          <div class="input-row">
+            <input id="bgDraftF" type="text" placeholder="e.g. 3-0" autocomplete="off">
+            <button class="voice-btn" data-voice="bgDraftF" type="button">Voice</button>
+          </div>
+        </label>
+        <label class="field">
+          <span>Aft draft</span>
+          <div class="input-row">
+            <input id="bgDraftA" type="text" placeholder="e.g. 6-0" autocomplete="off">
+            <button class="voice-btn" data-voice="bgDraftA" type="button">Voice</button>
+          </div>
+        </label>
+        <button class="primary-btn" id="bgCalc" type="button">Calculate TOV</button>
+        <div id="bgResult" class="result" hidden></div>
+        <div id="bgNoData" class="notice" hidden></div>
+      </div>
+      <div class="card">
+        <p class="muted small">Drafts set the trim: the difference between aft and forward drafts, down by the deeper end. Where the book prints a trim-correction table, the correction is added to the observed ullage exactly as the book's own worked example shows. Where the book prints none, the gauge is used as read. Tables are transcribed as printed — the blank range at the top of each tank is blank in the book itself.</p>
+      </div>
+    </section>
+
+    <!-- WORK TOOLBOX -->
+    <section class="page" id="page-work" hidden>
+      <div class="card hero">
+        <h2>Work Toolbox</h2>
+        <p class="muted">From the Inspector's Toolbox workbook (rev4) — transcribed as-is. Display only.</p>
+        <div class="segmented" id="workModes">
+          <button class="seg-btn" data-wmode="rh" type="button">Reference Heights</button>
+          <button class="seg-btn" data-wmode="info" type="button">Barge Info</button>
+          <button class="seg-btn" data-wmode="contacts" type="button">Contacts</button>
+          <button class="seg-btn" data-wmode="convert" type="button">Converters</button>
+        </div>
+      </div>
+
+      <div class="hub-panel" id="wpanel-rh">
+        <div class="card">
+          <h3>Reference gauge heights</h3>
+          <p class="muted small" id="wkRhNote">Loading…</p>
+          <label class="field">
+            <span>Barge</span>
+            <select id="wkRhBarge"></select>
+          </label>
+          <label class="field" id="wkRhSetField" hidden>
+            <span>Height set</span>
+            <select id="wkRhSet"></select>
+          </label>
+          <div id="wkRhResult"></div>
+        </div>
+        <div class="card">
+          <h3>Notes from the sheet</h3>
+          <ul class="plain-list" id="wkRhNotes"></ul>
+        </div>
+      </div>
+
+      <div class="hub-panel" id="wpanel-info" hidden>
+        <div class="card">
+          <h3>Barge information</h3>
+          <label class="field">
+            <span>Search</span>
+            <div class="input-row">
+              <input id="wkInfoSearch" type="text" placeholder="Type a barge name to filter the list…" autocomplete="off">
+              <button class="voice-btn" data-voice="wkInfoSearch" type="button">Voice</button>
+            </div>
+          </label>
+          <label class="field">
+            <span>Barge</span>
+            <select id="wkInfoBarge"></select>
+          </label>
+          <div id="wkInfoResult"></div>
+        </div>
+      </div>
+
+      <div class="hub-panel" id="wpanel-contacts" hidden>
+        <div class="card">
+          <h3>Contacts</h3>
+          <p class="muted small" id="wkContactsNote">From the Inspector's Toolbox file — dispatch roster update pending.</p>
+        </div>
+        <div id="wkContacts"></div>
+      </div>
+
+      <div class="hub-panel" id="wpanel-convert" hidden>
+        <div class="card">
+          <h3>Volume converter</h3>
+          <label class="field">
+            <span>Value</span>
+            <div class="input-row">
+              <input id="cvVolVal" type="text" inputmode="decimal" autocomplete="off">
+              <button class="voice-btn" data-voice="cvVolVal" type="button">Voice</button>
+            </div>
+          </label>
+          <label class="field">
+            <span>From</span>
+            <select id="cvVolFrom">
+              <option value="gal">US gallons</option>
+              <option value="bbl">Barrels</option>
+              <option value="l">Liters</option>
+              <option value="m3">Cubic meters</option>
+            </select>
+          </label>
+          <label class="field">
+            <span>To</span>
+            <select id="cvVolTo">
+              <option value="gal">US gallons</option>
+              <option value="bbl" selected>Barrels</option>
+              <option value="l">Liters</option>
+              <option value="m3">Cubic meters</option>
+            </select>
+          </label>
+          <button class="primary-btn" id="cvVolGo" type="button">Convert</button>
+          <div id="cvVolResult" class="result" hidden></div>
+        </div>
+
+        <div class="card">
+          <h3>Weight ↔ volume</h3>
+          <label class="field">
+            <span>Method</span>
+            <select id="cvWMode">
+              <option value="density15">Density @ 15°C — API to DENSITY sheet</option>
+              <option value="mtair">Metric tons in air — MT (Air) sheet</option>
+            </select>
+          </label>
+          <label class="field">
+            <span>API gravity @ 60°F</span>
+            <div class="input-row">
+              <input id="cvWApi" type="text" inputmode="decimal" autocomplete="off" placeholder="e.g. 36.6">
+              <button class="voice-btn" data-voice="cvWApi" type="button">Voice</button>
+            </div>
+          </label>
+          <label class="field">
+            <span>Value</span>
+            <div class="input-row">
+              <input id="cvWVal" type="text" inputmode="decimal" autocomplete="off">
+              <button class="voice-btn" data-voice="cvWVal" type="button">Voice</button>
+            </div>
+          </label>
+          <label class="field">
+            <span>From</span>
+            <select id="cvWFrom"></select>
+          </label>
+          <label class="field">
+            <span>To</span>
+            <select id="cvWTo"></select>
+          </label>
+          <button class="primary-btn" id="cvWGo" type="button">Convert</button>
+          <div id="cvWResult" class="result" hidden></div>
+        </div>
+
+        <div class="card">
+          <h3>Caustic soda (NaOH)</h3>
+          <label class="field">
+            <span>Value</span>
+            <div class="input-row">
+              <input id="cvCVal" type="text" inputmode="decimal" autocomplete="off">
+              <button class="voice-btn" data-voice="cvCVal" type="button">Voice</button>
+            </div>
+          </label>
+          <label class="field">
+            <span>From</span>
+            <select id="cvCFrom">
+              <option value="dst">100% Dry Short Tons of NaOH</option>
+              <option value="gal">Gallons of Solution</option>
+              <option value="bbl">Barrels of Solution</option>
+            </select>
+          </label>
+          <button class="primary-btn" id="cvCGo" type="button">Convert</button>
+          <div id="cvCResult" class="result" hidden></div>
+        </div>
+
+        <div class="card">
+          <h3>Ullage ↔ innage</h3>
+          <p class="muted small">From the Convert Ullage to Innage sheet: the other reading is the gauge height minus the reading you took.</p>
+          <label class="field">
+            <span>Reference / gauge height (feet-inches)</span>
+            <div class="input-row">
+              <input id="cvURef" type="text" autocomplete="off" placeholder="e.g. 61-2">
+              <button class="voice-btn" data-voice="cvURef" type="button">Voice</button>
+            </div>
+          </label>
+          <label class="field">
+            <span>Reading (feet-inches)</span>
+            <div class="input-row">
+              <input id="cvUVal" type="text" autocomplete="off" placeholder="e.g. 13-6">
+              <button class="voice-btn" data-voice="cvUVal" type="button">Voice</button>
+            </div>
+          </label>
+          <label class="field">
+            <span>Reading is</span>
+            <select id="cvUDir">
+              <option value="ullage">Ullage → give me the innage</option>
+              <option value="innage">Innage → give me the ullage</option>
+            </select>
+          </label>
+          <button class="primary-btn" id="cvUGo" type="button">Convert</button>
+          <div id="cvUResult" class="result" hidden></div>
+        </div>
+      </div>
+    </section>
+
+
+
+
+
+
+
+
+
+
+    <!-- INSTRUMENTS -->
+    <section class="page" id="page-instruments" hidden>
+      <div class="card hero">
+        <h2>Instruments</h2>
+        <p class="muted">The gauging units you will meet on barges and ships — what they look like, and how to mark them in your paperwork. Descriptions from the Inspector's Toolbox workbook; photos bundled in the app so they work offline.</p>
+      </div>
+      <div class="card">
+        <h3>MMC</h3>
+        <img class="inst-photo" src="img/mmc.jpg" alt="MMC Flexi-Dip UTI closed tank gauging unit — yellow rectangular housing">
+        <p id="insNote0"></p>
+      </div>
+      <div class="card">
+        <h3>HERMetic</h3>
+        <img class="inst-photo" src="img/hermetic.jpg" alt="HERMetic UTImeter — blue round gas-tight unit with its probe">
+        <p id="insNote1"></p>
+      </div>
+      <div class="card">
+        <h3>TankTech</h3>
+        <img class="inst-photo" src="img/tanktech.jpg" alt="TankTech T2000 UTI unit — black round housing with its probe">
+        <p id="insNote2"></p>
+      </div>
+      <div class="card">
+        <h3>UTI — what the letters mean</h3>
+        <p id="insNote3"></p>
+      </div>
+    </section>
+
+    <!-- GUIDES & CHECKLISTS -->
+    <section class="page" id="page-guides" hidden>
+      <div class="card hero">
+        <h2>Guides &amp; Checklists</h2>
+        <p class="muted">Minimum guidelines, cheat sheets and checklists by role — from the trainee documents. Display only.</p>
+        <div class="segmented" id="guideModes">
+          <button class="seg-btn" data-gmode="barge" type="button">Barge Inspectors</button>
+          <button class="seg-btn" data-gmode="ship" type="button">Ship Inspectors</button>
+          <button class="seg-btn" data-gmode="sampler" type="button">Samplers</button>
+        </div>
+      </div>
+      <div class="hub-panel" id="gpanel-barge"></div>
+      <div class="hub-panel" id="gpanel-ship" hidden></div>
+      <div class="hub-panel" id="gpanel-sampler" hidden></div>
+      <div class="hub-panel" id="gpanel-extra">
+        <div class="card">
+          <h3>Barge verification — gauge &amp; sample method by barge</h3>
+          <label class="field">
+            <span>Search</span>
+            <div class="input-row">
+              <input id="gdVerSearch" type="text" placeholder="Type a barge name to filter…" autocomplete="off">
+              <button class="voice-btn" data-voice="gdVerSearch" type="button">Voice</button>
+            </div>
+          </label>
+          <div id="gdVerList"></div>
+        </div>
+        <div id="gdRefTables"></div>
+      </div>
+    </section>
+  </main>
+</div>
+
+<nav id="dock" aria-label="Main">
+  <button class="dock-item" data-nav="strapping">Strapping</button>
+  <button class="dock-item" data-nav="vessel">Vessel Calc</button>
+  <button class="dock-item" data-nav="work">Work Toolbox</button>
+  <button class="dock-item" data-nav="instruments">Instruments</button>
+</nav>
+
+<script src="js/interp.js"></script>
+<script src="app.js"></script>
+<script>
+/* Offline layer: register the service worker (see sw.js). Best-effort —
+   any failure is silent and never affects the app. */
+if ('serviceWorker' in navigator) {
+  /* Auto-update: when a NEW service worker takes control of a page that
+     already had one, reload once so the new version lands on this same
+     open — nobody has to do anything. Guards (in-memory + sessionStorage)
+     make a reload loop impossible. */
+  var hadController = !!navigator.serviceWorker.controller;
+  var reloadGuard = false;
+  navigator.serviceWorker.addEventListener('controllerchange', function () {
+    if (!hadController || reloadGuard) return; // first install: nothing to update from
+    reloadGuard = true;
+    try {
+      if (sessionStorage.getItem('it-reloaded')) return;
+      sessionStorage.setItem('it-reloaded', '1');
+    } catch (e) { /* storage unavailable — the in-memory guard still applies */ }
+    window.location.reload();
+  });
+  window.addEventListener('load', function () {
+    try {
+      var reg = navigator.serviceWorker.register('sw.js');
+      if (reg && reg.catch) reg.catch(function () { /* offline layer unavailable */ });
+    } catch (e) { /* offline layer unavailable */ }
+  });
+}
+</script>
+</body>
+</html>
