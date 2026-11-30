@@ -333,7 +333,7 @@
       var g = Interp.parseGauge(document.getElementById('stGauge').value);
       if (g === null) { nd.textContent = 'Could not read that gauge. Use feet-inches, e.g. 12-6 1/2.'; nd.hidden = false; return; }
       var r = Interp.interpolate(tbl.points, g);
-      if (!r) { nd.textContent = 'That gauge is outside this chart\'s table range — no extrapolation.'; nd.hidden = false; return; }
+      if (!r) { nd.textContent = 'That gauge could not be worked from this chart\'s table.'; nd.hidden = false; return; }
       var wRaw = document.getElementById('stWater').value.trim();
       var w = null;
       if (wRaw) {
@@ -345,6 +345,7 @@
       if (inZone) html += '<div class="crit-flag">IN CRITICAL ZONE</div>';
       html += breakdownHTML('TOV', g, r, unit);
       html += bigFigure('TOV', r.volume, unit);
+      if (r.extrapolated) html += '<div class="calc-note">Gauge runs past the chart\'s printed rows — extended on the chart\'s own end rate.</div>';
       // The two figures are shown separately and are NEVER combined into a
       // single total — the owner's downstream system takes them separately
       // (his ruling, Nov 27, 2026: a netted TOV is useless to him).
@@ -352,16 +353,42 @@
         html += '<div class="work-block"><div class="work-head">Water TOV</div>' +
           '<div class="work-line">' + (w === null ? 'No water cut entered' : 'Water gauge 0\'0" — no water') + '</div></div>';
         html += bigFigure('Water TOV', 0, unit);
-      } else if (w > g) {
-        html += '<div class="calc-note">Water cut is higher than the total gauge — check the entries.</div>';
       } else {
-        var wr = Interp.interpolate(tbl.points, w);
-        if (!wr) {
-          html += '<div class="calc-note">Water gauge ' + esc(fmtGauge(w)) +
-            ' is outside this chart\'s table range — no extrapolation.</div>';
+        // Chart direction from the table itself: volume falling as the gauge
+        // rises means an ullage chart; rising means an innage chart.
+        var sPts = tbl.points.slice().sort(function (a, b) { return a[0] - b[0]; });
+        var isUllage = sPts[sPts.length - 1][1] < sPts[0][1];
+        var wr = null, wGauge = w, wNote = '', wWarned = false;
+        if (!isUllage) {
+          if (w > g) {
+            html += '<div class="calc-note">Water cut is higher than the total gauge — check the entries.</div>';
+            wWarned = true;
+          } else {
+            wr = Interp.interpolate(tbl.points, w);
+          }
+        } else if (w > g) {
+          // Ullage chart, water entered as the interface ullage itself.
+          wr = Interp.interpolate(tbl.points, w);
         } else {
-          html += breakdownHTML('Water TOV', w, wr, unit);
+          // Ullage chart, water entered as a depth: run the chart's bottom
+          // rate out to zero volume to find the datum, then read the volume
+          // at the interface ullage (datum minus the water depth).
+          var nP = sPts.length, lastP = sPts[nP - 1], prevP = sPts[nP - 2];
+          var rate = (prevP[1] - lastP[1]) / (lastP[0] - prevP[0]);
+          if (rate > 0) {
+            wGauge = lastP[0] + lastP[1] / rate - w;
+            wr = Interp.interpolate(tbl.points, wGauge);
+            wNote = 'Water cut ' + esc(fmtGauge(w)) + ' taken as a depth — on this ullage chart the interface reads ' +
+              esc(fmtGauge(wGauge)) + '.';
+          }
+        }
+        if (wr) {
+          html += breakdownHTML('Water TOV', wGauge, wr, unit);
           html += bigFigure('Water TOV', wr.volume, unit);
+          if (wNote) html += '<div class="calc-note">' + wNote + '</div>';
+          if (wr.extrapolated) html += '<div class="calc-note">Water figure runs past the chart\'s printed rows — extended on the chart\'s own end rate.</div>';
+        } else if (!wWarned) {
+          html += '<div class="calc-note">That water cut could not be worked from this chart\'s table.</div>';
         }
       }
       if (inZone) {
@@ -430,7 +457,7 @@
       vcPhotoTaken
         ? 'Photo: taken — send it together with this text.'
         : 'Photo: NOT attached yet — take a photo of the strapping chart and send it together with this text.',
-      'Interpolate the volume for the gauge above from the strapping chart in the photo. Show the two bracketing chart rows and the interpolated result.'
+      'Interpolate the volume for the gauge above from the strapping chart in the photo. Show the two bracketing chart rows and the interpolated result. A gauge almost never lands exactly on a printed row — always interpolate between the bracketing rows, to sixteenths of an inch or to millimeters as the gauge requires. If the gauge falls just outside the printed rows, extend the nearest step\'s rate and say that you did.'
     ];
     document.getElementById('vcOutput').value = lines.join('\n');
     document.getElementById('vcCopyNote').textContent = 'Request text is below — copy it, then paste it into your AI chat together with the chart photo.';
@@ -671,7 +698,7 @@
       nd.textContent = 'Could not read a draft. Use feet-inches, e.g. 3-0.'; nd.hidden = false; return;
     }
     var type = document.getElementById('bgType').value;
-    var html = '', total = 0, counted = 0, problems = [];
+    var html = '', total = 0, counted = 0, problems = [], extended = 0;
     bgTankList(barge).forEach(function (tName) {
       var input = document.getElementById('bgG-' + tName);
       var raw = input ? input.value.trim() : '';
@@ -702,6 +729,7 @@
         r.volume.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 }) + ' bbl</div></div>';
       html += block;
       total += r.volume; counted++;
+      if (r.extrapolated) extended++;
     });
     if (!counted && !problems.length) {
       nd.textContent = 'Enter at least one tank gauge first.'; nd.hidden = false; return;
@@ -711,6 +739,7 @@
         problems.map(function (p) { return '<div class="work-line">' + esc(p) + '</div>'; }).join('') + '</div>';
     }
     if (counted) html += bigFigure('Total TOV', total, 'barrels');
+    if (extended) html += '<div class="calc-note">' + extended + (extended > 1 ? ' tanks' : ' tank') + ' past the book\'s printed range — extended on the end rate.</div>';
     res.innerHTML = html;
     res.hidden = false;
   }
