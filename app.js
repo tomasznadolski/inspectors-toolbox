@@ -61,7 +61,6 @@
   });
   document.getElementById('backBtn').addEventListener('click', function () {
     goBack();
-    history.pushState({ cc: current }, '');
   });
   document.querySelectorAll('[data-nav]').forEach(function (b) {
     b.addEventListener('click', function () { navigate(b.getAttribute('data-nav')); });
@@ -711,7 +710,7 @@
   function renderVerList(filter) {
     var box = document.getElementById('gdVerList');
     if (!GUIDES) { box.innerHTML = ''; return; }
-    var labels = ['Gauge method', 'Sample method', 'Product', 'Empty draft', 'Notes', 'Max bbls'];
+    var labels = ['Product', 'Empty draft', 'Notes', 'Max bbls'];
     var html = '', shown = 0;
     (GUIDES.verification || []).forEach(function (comp) {
       (comp.rows || []).forEach(function (row) {
@@ -738,6 +737,11 @@
         if (panel) panel.innerHTML = role.sections.map(gdSectionCard).join('');
       });
       renderVerList('');
+      var sn = document.getElementById('gdSheetNotes');
+      if (sn) sn.innerHTML = (GUIDES.sheetNotes || []).map(function (n) {
+        return '<div class="work-block"><div class="work-head">' + esc(n.title) + '</div>' +
+          '<div class="work-line">' + esc(n.text) + '</div></div>';
+      }).join('');
       var ref = document.getElementById('gdRefTables');
       ref.innerHTML = (GUIDES.reference || []).map(function (t) {
         var rows = t.rows.map(function (r) {
@@ -971,7 +975,9 @@
     loadWork().then(function () {
       document.getElementById('wkRhNote').textContent = WORK.rhNote || '';
       document.getElementById('wkRhNotes').innerHTML =
-        (WORK.rhNotes || []).map(function (n) { return '<li>' + esc(n) + '</li>'; }).join('');
+        (WORK.sheetNotes && WORK.sheetNotes.length)
+          ? WORK.sheetNotes.map(function (n) { return '<li><strong>' + esc(n.title) + '</strong> — ' + esc(n.text) + '</li>'; }).join('')
+          : (WORK.rhNotes || []).map(function (n) { return '<li>' + esc(n) + '</li>'; }).join('');
       fillSelect(document.getElementById('wkRhBarge'),
         (WORK.refHeights || []).map(function (e) { return { value: e.name, label: e.name }; }),
         'Pick a barge…');
