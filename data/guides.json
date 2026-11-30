@@ -225,7 +225,8 @@
           "title": "Stop gauge (chemical work)",
           "lines": [
             "Used on chemical work to find the gauge at which the shore tank reaches the desired delivered quantity.",
-            "Enter the desired amount for delivery and the product's API and temperature — the sheet works the VCF (Table B / D-1555 products such as benzene) and the tank shell and roof corrections.",
+            "Enter the desired amount for delivery, plus the product's API and temperature.",
+            "The sheet works the VCF (Table B / D-1555 products such as benzene) and the tank shell and roof corrections.",
             "Take the OPENING TOV from your opening gauge, work the desired GSV through the VCF to the closing TOV.",
             "Look the closing TOV up on the tank's strapping chart — that gauge is your stop gauge.",
             "Product VCF constants for benzene, cumene, cyclohexane, ethylbenzene, styrene, toluene and the xylenes are on the Stop Gauge sheet in the trainee folder."
@@ -325,9 +326,14 @@
             "Use two water paste. (10 seconds settle/gasoline)",
             "Gauge until you acquire two same gauge readings.",
             "Record your ambient temperature.",
-            "When taking temperature, call out your calculated levels and use proven method of measure to acquire temperatures at exact levels. (divide product level by 6, and establish distance of 1/6, 3/6 and 5/6. Known by most inspectors as middle of upper 1/3, middle of middle 1/3 and middle of lower 1/3). You can use the back of your Field Book to verify your levels!",
+            "When taking temperature, call out your calculated levels.",
+            "Use the proven method for exact levels: divide the product level by 6 — take at 1/6, 3/6 and 5/6 (middle of the upper, middle and lower thirds).",
+            "You can use the back of your Field Book to verify your levels.",
+            "Use the proven method for exact levels: divide the product level by 6 — take at 1/6, 3/6 and 5/6 (middle of the upper, middle and lower thirds).",
+            "You can use the back of your Field Book to verify your levels.",
             "Record each temperature after waiting 30 second when obtaining temperature in motion and temperature did not change by more the 0.2F.",
-            "After gauging and temperature taking, if you want to put that gear away make sure to close the hatch first and then proceed to unground the equipment."
+            "After gauging and temperature taking, close the hatch first.",
+            "Then unground the equipment and put the gear away."
           ]
         },
         {
@@ -335,7 +341,11 @@
           "lines": [
             "Setup your sampling work place and open the hatch.",
             "Proceed to fill your slop bottle for flushing of bottles for possible particles.",
-            "Fill all sample bottles 10-15% with product from slop bottle, cap each bottle with their own cap, thoroughly shake the bottles and pour all the contents out and back into the slop bottle.",
+            "Fill all sample bottles 10-15% with product from the slop bottle.",
+            "Cap each bottle with its own cap.",
+            "Shake thoroughly and pour everything back into the slop bottle.",
+            "Cap each bottle with its own cap.",
+            "Shake thoroughly and pour everything back into the slop bottle.",
             "Keep all bottles capped while not in use.",
             "After all bottles were flushed once, proceed with taking your samples.",
             "Use 5 foot measured rope to demonstrate how you acquire proper levels, just like you did when obtaining temperatures.",
@@ -344,11 +354,15 @@
             "Flip the bottle upside down and observe if there is any leakage.",
             "Put the sample in the sample bag (cap facing up).",
             "Repeat steps 6 to 10 for all remaining samples.",
-            "When taking your running samples, lower the restricted bottle at a uniform rate and raise it at a uniform rate. Make sure not to delay the raising of the bottle once it reaches the bottom. Depositing the rope into the bucket should not pause the uniform rate of raising the bottle.",
-            "If running sample is slightly below or above the 70-80% levels, discard the product back into the tank and keep retaking the sample until finished running sample is within 70-80%.",
+            "Lower the restricted bottle at a uniform rate.",
+            "Raise it at a uniform rate — do not delay once it reaches the bottom.",
+            "Keep the rate uniform while depositing the rope into the bucket.",
+            "If the running sample is slightly below or above the 70-80% levels, discard it back into the tank.",
+            "Retake until the finished running sample is within 70-80%.",
             "Once you complete sampling, close the hatch.",
             "At this time complete all your tags for “time” of sampling and tag all the samples.",
-            "Clean up your work area, secure the bucket with lid and sample bag and proceed to get off the tank. (Maintain 3 points of contact to the best of your ability)",
+            "Clean up your work area.",
+            "Secure the bucket with lid and sample bag, then get off the tank — maintain 3 points of contact.",
             "Deposit your samples safely into your vehicle, cover them immediately with ice and secure the sample bag.",
             "Complete your COC, field book and workbook before departing the terminal."
           ]
@@ -1976,7 +1990,10 @@
     },
     {
       "title": "Large DBL barges",
-      "text": "Sample by closed system even if the chief gives permission to open the hatches — from an open hatch the cage will not go all the way down due to the ladder."
+      "text": "Sample by closed system — even if the chief allows open hatches.",
+      "items": [
+        "From an open hatch the cage will not reach bottom (ladder)."
+      ]
     },
     {
       "title": "RTC 103",
@@ -1994,7 +2011,7 @@
     },
     {
       "title": "Rose Cay Marine / RCM renames",
-      "text": "Many Bouchard barges are now running under Rose Cay Marine (\"RCM\"). Renames applied in this toolbox, grouped by the current name:",
+      "text": "Bouchard barges now run under Rose Cay Marine (RCM). Renames, by current name:",
       "items": [
         "Double Skin 550 — was RCM 250, B 250",
         "RCM 252 — was B 252",
