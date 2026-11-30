@@ -19755,5 +19755,31 @@
   "concentration": 0.4986,
   "densityLbPerGal": 12.75,
   "factorsNote": "Factors from the Caustic Soda sheet: solution concentration 0.4986 NaOH by weight; solution density 12.75 lbs/gallon. Gallons of solution = (DST \u00d7 2000) / 0.4986 / 12.75; barrels = gallons / 42."
- }
+ },
+ "sheetNotes": [
+  {
+   "title": "Closed system sampling only",
+   "text": "These barges are sampled by closed system only: GM-6506, Crowley 650-1 (basically a ship), Houston, DR. Robert J. Beall, A-87, Fight ALS, and the DBL barges."
+  },
+  {
+   "title": "GM-6506",
+   "text": "Barge UTI is broken \u2014 must bring AmSpec equipment."
+  },
+  {
+   "title": "Large DBL barges",
+   "text": "Sample by closed system even if the chief gives permission to open the hatches \u2014 from an open hatch the cage will not go all the way down due to the ladder."
+  },
+  {
+   "title": "RTC 103",
+   "text": "Gauge with our MMC with the \"B\" attachment. If that is not possible, verify the barge's MMC and make a gauge correction. Refer to email."
+  },
+  {
+   "title": "Dispatch & launch",
+   "text": "DS Dispatch \u2014 410 735 8240 \u00b7 RTC Dispatch \u2014 1 718 816 8167 \u00b7 DBL Dispatch \u2014 713 435 1330 \u00b7 Miller Launch \u2014 1 718 727 7303."
+  },
+  {
+   "title": "Rose Cay Marine / RCM renames",
+   "text": "Many Bouchard barges are now running under Rose Cay Marine (\"RCM\"). Renames applied in this toolbox: RCM 250 and B 250 are now Double Skin 550; B 252 is now RCM 252; B 284 and UMS 284 are now Marc N; TB 222 is now HMS 2606; ATB 852 is now Fight Multiple Myeloma; John Joseph is now James Joseph."
+  }
+ ]
 }

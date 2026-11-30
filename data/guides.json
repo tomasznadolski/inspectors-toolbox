@@ -400,8 +400,6 @@
    "rows": [
     [
      "A-87",
-     "MMC",
-     "CLOSED SYSTEM",
      "CLEAN",
      "13-0 / 15-6",
      "",
@@ -409,8 +407,6 @@
     ],
     [
      "B 220",
-     "MMC",
-     "OPEN HATCH",
      "CLEAN",
      "11-0 / 16-0",
      "CORRECTIONS",
@@ -418,8 +414,6 @@
     ],
     [
      "B 250",
-     "MMC",
-     "OPEN HATCH",
      "CLEAN",
      "8-0 / 10-0",
      "",
@@ -427,8 +421,6 @@
     ],
     [
      "B 260",
-     "MMC",
-     "OPEN HATCH",
      "CLEAN",
      "3-0 / 3-6",
      "",
@@ -436,8 +428,6 @@
     ],
     [
      "BALICO 100",
-     "HANDLINE",
-     "OPEN HATCH",
      "CLEAN",
      "2-0 / 2-0",
      "",
@@ -445,8 +435,6 @@
     ],
     [
      "BOSTON 25",
-     "HERMETIC",
-     "OPEN HATCH",
      "CLEAN",
      "2-0 / 2-4",
      "",
@@ -454,8 +442,6 @@
     ],
     [
      "CHABRIA SEA",
-     "HANDLINE",
-     "OPEN HATCH",
      "6 OIL",
      "2-0 / 3-0",
      "",
@@ -463,8 +449,6 @@
     ],
     [
      "CHESAPEAKE",
-     "HANDLINE",
-     "OPEN HATCH",
      "ASPHALT / 6 OIL",
      "4-0 / 6-6",
      "",
@@ -472,8 +456,6 @@
     ],
     [
      "CHRESTENSEN SEA",
-     "HANDLINE",
-     "OPEN HATCH",
      "6 OIL",
      "2-0 / 3-0",
      "3 CARGO",
@@ -481,8 +463,6 @@
     ],
     [
      "Crowley 650-1",
-     "MMC",
-     "CLOSED SYSTEM",
      "CHEMICAL",
      "",
      "PARTIAL CARGOS",
@@ -490,8 +470,6 @@
     ],
     [
      "DBL 101",
-     "MMC",
-     "CLOSED SYSTEM ?",
      "CLEAN",
      "9-0 / 10-0",
      "CORRECTIONS",
@@ -499,8 +477,6 @@
     ],
     [
      "DBL 102",
-     "HERMETIC",
-     "?",
      "CLEAN",
      "9-6 / 11-0",
      "CORRECTIONS",
@@ -508,8 +484,6 @@
     ],
     [
      "DBL 103",
-     "MMC",
-     "?",
      "CLEAN",
      "7-0 / 8-0",
      "CORRECTIONS",
@@ -517,8 +491,6 @@
     ],
     [
      "DBL 104",
-     "HERMETIC ?",
-     "CLOSED SYSTEM",
      "CLEAN",
      "10-0 / 11-0",
      "CORRECTIONS",
@@ -526,8 +498,6 @@
     ],
     [
      "DBL 140",
-     "MMC",
-     "?",
      "CLEAN",
      "10-6 / 11-8",
      "CORRECTIONS",
@@ -535,8 +505,6 @@
     ],
     [
      "DBL 25",
-     "MMC",
-     "OPEN HATCH",
      "CLEAN",
      "2-6 / 2-6",
      "MMC CONNECTION TS-C2",
@@ -544,8 +512,6 @@
     ],
     [
      "DBL 82",
-     "MMC",
-     "?",
      "CLEAN",
      "10-0 / 11-0",
      "CORRECTIONS",
@@ -553,8 +519,6 @@
     ],
     [
      "DR.ROBERT J. BEALL",
-     "HERMETIC",
-     "OPEN HATCH",
      "CLEAN",
      "",
      "CORRECTIONS",
@@ -562,8 +526,6 @@
     ],
     [
      "DS 141",
-     "MMC",
-     "OPEN HATCH",
      "6 OIL",
      "",
      "CORRECTIONS",
@@ -571,8 +533,6 @@
     ],
     [
      "DS 143",
-     "MMC",
-     "OPEN HATCH",
      "6 OIL",
      "13-0 / 15-0",
      "",
@@ -580,8 +540,6 @@
     ],
     [
      "DS 27",
-     "HANDLINE",
-     "OPEN HATCH",
      "6 OIL",
      "2-0 / 3-0",
      "3 CARGO",
@@ -589,8 +547,6 @@
     ],
     [
      "DS 29",
-     "HANDLINE",
-     "OPEN HATCH",
      "6 OIL",
      "2-0 / 3-0",
      "2 CARGO",
@@ -598,8 +554,6 @@
     ],
     [
      "DS 301",
-     "HANDLINE",
-     "OPEN HATCH",
      "CLEAN",
      "2-0 / 3-0",
      "",
@@ -607,8 +561,6 @@
     ],
     [
      "DS 302",
-     "MMC",
-     "OPEN HATCH",
      "CLEAN",
      "2-6 / 3-0",
      "",
@@ -616,8 +568,6 @@
     ],
     [
      "DS 304",
-     "HANDLINE",
-     "OPEN HATCH",
      "6 OIL",
      "2-6 / 3-0",
      "2 CARGO / BUNKER",
@@ -625,8 +575,6 @@
     ],
     [
      "DS 305",
-     "HANDLINE",
-     "OPEN HATCH",
      "6 OIL",
      "2-6 / 3-0",
      "2 CARGO",
@@ -634,8 +582,6 @@
     ],
     [
      "DS 307",
-     "MMC",
-     "OPEN HATCH",
      "CLEAN",
      "2-6 / 3-6",
      "",
@@ -643,8 +589,6 @@
     ],
     [
      "DS 309",
-     "HANDLINE",
-     "OPEN HATCH",
      "6 OIL",
      "2-0 / 4-0",
      "2 CARGO / BUNKER",
@@ -652,8 +596,6 @@
     ],
     [
      "DS 315",
-     "HANDLINE",
-     "OPEN HATCH",
      "6 OIL",
      "3-0 / 3-6",
      "",
@@ -661,8 +603,6 @@
     ],
     [
      "DS 33",
-     "HANDLINE",
-     "OPEN HATCH",
      "CLEAN",
      "2-6 / 2-6",
      "",
@@ -670,8 +610,6 @@
     ],
     [
      "DS 36",
-     "HANDLINE",
-     "OPEN HATCH",
      "6 OIL",
      "2-3 / 2-9",
      "2 CARGO / BUNKER",
@@ -679,8 +617,6 @@
     ],
     [
      "DS 38",
-     "MMC",
-     "OPEN HATCH",
      "CLEAN",
      "2-3 / 2-6",
      "",
@@ -688,8 +624,6 @@
     ],
     [
      "DS 39",
-     "HANDLINE",
-     "OPEN HATCH",
      "6 OIL",
      "2-0 / 3-0",
      "",
@@ -697,8 +631,6 @@
     ],
     [
      "DS 40",
-     "HANDLINE",
-     "OPEN HATCH",
      "CLEAN",
      "2-6 / 3-6",
      "",
@@ -706,8 +638,6 @@
     ],
     [
      "DS 43",
-     "HERMETIC",
-     "OPEN HATCH",
      "CLEAN",
      "2-6 / 3-6",
      "CORRECTIONS",
@@ -715,8 +645,6 @@
     ],
     [
      "DS 50",
-     "MMC",
-     "OPEN HATCH",
      "CLEAN",
      "3-6 / 4-0",
      "",
@@ -724,8 +652,6 @@
     ],
     [
      "DS 502",
-     "MMC",
-     "OPEN HATCH",
      "CLEAN",
      "",
      "",
@@ -733,8 +659,6 @@
     ],
     [
      "DS 503",
-     "HANDLINE",
-     "OPEN HATCH",
      "6 OIL",
      "4-0 / 5-0",
      "2 CARGO",
@@ -742,8 +666,6 @@
     ],
     [
      "DS 504",
-     "MMC",
-     "OPEN HATCH",
      "CLEAN",
      "2-9 / 4-4",
      "",
@@ -751,8 +673,6 @@
     ],
     [
      "DS 505",
-     "MMC",
-     "OPEN HATCH",
      "CLEAN",
      "3-0 / 4-0",
      "",
@@ -760,8 +680,6 @@
     ],
     [
      "DS 506",
-     "MMC",
-     "OPEN HATCH",
      "CLEAN",
      "2-6 / 4-0",
      "",
@@ -769,8 +687,6 @@
     ],
     [
      "DS 507",
-     "HANDLINE",
-     "OPEN HATCH",
      "6 OIL",
      "3-0 / 4-0",
      "2 CARGO",
@@ -778,8 +694,6 @@
     ],
     [
      "DS 508",
-     "MMC",
-     "OPEN HATCH",
      "CLEAN",
      "3-0 / 4-0",
      "",
@@ -787,8 +701,6 @@
     ],
     [
      "DS 51",
-     "MMC",
-     "OPEN HATCH",
      "6 OIL",
      "",
      "",
@@ -796,8 +708,6 @@
     ],
     [
      "DS 52",
-     "MMC",
-     "OPEN HATCH",
      "CLEAN",
      "2-6 / 4-0",
      "",
@@ -805,8 +715,6 @@
     ],
     [
      "DS 53",
-     "HANDLINE",
-     "OPEN HATCH",
      "6 OIL",
      "2-6 / 4-0",
      "2 CARGO ?",
@@ -814,8 +722,6 @@
     ],
     [
      "DS 54",
-     "MMC",
-     "OPEN HATCH",
      "CLEAN",
      "3-0 / 4-0",
      "",
@@ -823,8 +729,6 @@
     ],
     [
      "DS 55",
-     "MMC",
-     "OPEN HATCH",
      "CLEAN",
      "3-10 / 4-10",
      "",
@@ -832,8 +736,6 @@
     ],
     [
      "DS 56",
-     "MMC",
-     "OPEN HATCH",
      "CLEAN",
      "2-9 / 4-0",
      "",
@@ -841,8 +743,6 @@
     ],
     [
      "DS 57",
-     "HANDLINE",
-     "OPEN HATCH",
      "6 OIL",
      "3-0 / 4-0",
      "",
@@ -850,8 +750,6 @@
     ],
     [
      "DS 58",
-     "MMC",
-     "OPEN HATCH",
      "CLEAN",
      "3-0 / 4-0",
      "",
@@ -859,8 +757,6 @@
     ],
     [
      "DS 59",
-     "HANDLINE",
-     "OPEN HATCH",
      "6 OIL",
      "3-0 / 4-0",
      "",
@@ -868,8 +764,6 @@
     ],
     [
      "DS 601",
-     "MMC",
-     "OPEN HATCH",
      "CLEAN",
      "2-6 / 2-6",
      "CORRECTIONS",
@@ -877,8 +771,6 @@
     ],
     [
      "EDWIN A POLING",
-     "MMC",
-     "OPEN HATCH",
      "CLEAN",
      "2-3 / 2-9",
      "CORRECTIONS",
@@ -886,8 +778,6 @@
     ],
     [
      "EVA LEIGH CUTLER",
-     "MMC",
-     "OPEN HATCH",
      "CLEAN",
      "3-0 / 4-0",
      "CORRECTIONS",
@@ -895,8 +785,6 @@
     ],
     [
      "FIGHT ALS",
-     "HERMETIC",
-     "OPEN HATCH",
      "CLEAN",
      "6-6 / 8-0",
      "CORRECTIONS",
@@ -904,8 +792,6 @@
     ],
     [
      "GCS 230",
-     "HANDLINE",
-     "OPEN HATCH",
      "6 OIL",
      "",
      "CORRECTIONS",
@@ -913,8 +799,6 @@
     ],
     [
      "GEORGIA",
-     "HANDLINE",
-     "OPEN HATCH",
      "6 OIL",
      "12-3 / 15-6",
      "2 CARGO",
@@ -922,8 +806,6 @@
     ],
     [
      "GM 11103",
-     "HERMETIC",
-     "OPEN HATCH",
      "CLEAN",
      "10-0 / 14-0",
      "CORRECTIONS",
@@ -931,8 +813,6 @@
     ],
     [
      "GM 11105",
-     "HERMETIC",
-     "OPEN HATCH",
      "CLEAN",
      "10-3 / 14-6",
      "CORRECTIONS",
@@ -940,8 +820,6 @@
     ],
     [
      "GM 6506",
-     "HERMETIC",
-     "CLOSED SYSTEM",
      "CLEAN",
      "6-0 / 7-0",
      "CORRECTIONS",
@@ -949,8 +827,6 @@
     ],
     [
      "GM 6508",
-     "HERMETIC",
-     "OPEN HATCH",
      "CLEAN",
      "6-3 / 6-9",
      "CORRECTIONS",
@@ -958,8 +834,6 @@
     ],
     [
      "HMS 2605",
-     "HERMETIC",
-     "OPEN HATCH",
      "6 OIL",
      "2-0 / 2-0",
      "",
@@ -967,8 +841,6 @@
     ],
     [
      "HMS 2606",
-     "HERMETIC",
-     "OPEN HATCH",
      "CLEAN",
      "2-0 / 2-0",
      "",
@@ -976,8 +848,6 @@
     ],
     [
      "HMS 2607",
-     "HERMETIC",
-     "OPEN HATCH",
      "RESIDUAL OIL",
      "2-0 / 2-0",
      "",
@@ -985,8 +855,6 @@
     ],
     [
      "HOUSTON",
-     "MMC",
-     "OPEN HATCH",
      "CLEAN",
      "12-6 / 15-6",
      "",
@@ -994,8 +862,6 @@
     ],
     [
      "JAMES JOSEPH",
-     "HANDLINE",
-     "OPEN HATCH",
      "CLEAN",
      "2-0 / 2-0",
      "",
@@ -1003,8 +869,6 @@
     ],
     [
      "JOHN BLANCHE",
-     "HANDLINE",
-     "OPEN HATCH",
      "CLEAN",
      "2-6 / 1-6",
      "CORRECTIONS",
@@ -1012,8 +876,6 @@
     ],
     [
      "LONG ISLAND",
-     "HANDLINE",
-     "OPEN HATCH",
      "6 OIL",
      "3-0 / 4-0",
      "",
@@ -1021,8 +883,6 @@
     ],
     [
      "MARC N",
-     "MMC",
-     "OPEN HATCH",
      "CLEAN",
      "5-0 / 10-0",
      "",
@@ -1030,8 +890,6 @@
     ],
     [
      "NEW ENGLAND 29",
-     "HERMETIC",
-     "OPEN HATCH",
      "CLEAN",
      "2-6 / 2-6",
      "",
@@ -1039,8 +897,6 @@
     ],
     [
      "NEW YORK 30",
-     "MMC",
-     "OPEN HATCH",
      "CLEAN",
      "2-0 / 3-0",
      "",
@@ -1048,8 +904,6 @@
     ],
     [
      "NOELLE CUTLER",
-     "MMC",
-     "OPEN HATCH",
      "CLEAN",
      "2-3 / 2-6",
      "CORRECTIONS",
@@ -1057,8 +911,6 @@
     ],
     [
      "PATRICIA E POLING",
-     "MMC",
-     "OPEN HATCH",
      "CLEAN",
      "2-6 / 2-6",
      "",
@@ -1066,8 +918,6 @@
     ],
     [
      "PATRIOT",
-     "HANDLINE",
-     "OPEN HATCH",
      "CLEAN",
      "1-0 / 1-6",
      "",
@@ -1075,8 +925,6 @@
     ],
     [
      "PENN 92",
-     "HANDLINE",
-     "OPEN HATCH",
      "ASPHALT",
      "12-6 / 15-6",
      "",
@@ -1084,8 +932,6 @@
     ],
     [
      "PETROCHEM PRODUCER",
-     "HERMETIC",
-     "CLOSED SYSTEM",
      "CLEAN",
      "13-0 / 17-0",
      "",
@@ -1093,8 +939,6 @@
     ],
     [
      "PETROCHEM SUPPLIER",
-     "HERMETIC",
-     "CLOSED SYSTEM",
      "CLEAN",
      "",
      "",
@@ -1102,8 +946,6 @@
     ],
     [
      "PETROCHEM TRADER",
-     "HERMETIC",
-     "CLOSED SYSTEM",
      "CLEAN",
      "",
      "CORRECTIONS",
@@ -1111,8 +953,6 @@
     ],
     [
      "PHILADELPHIA",
-     "HANDLINE",
-     "OPEN HATCH",
      "6 OIL",
      "13-0 / 16-0",
      "",
@@ -1120,8 +960,6 @@
     ],
     [
      "RCM 250",
-     "MMC",
-     "OPEN HATCH",
      "CLEAN",
      "7-0 / 9-0",
      "",
@@ -1129,8 +967,6 @@
     ],
     [
      "RCM 252",
-     "MMC",
-     "OPEN HATCH",
      "CLEAN",
      "7-0 / 9-0",
      "",
@@ -1138,8 +974,6 @@
     ],
     [
      "RCM 262",
-     "MMC",
-     "OPEN HATCH",
      "CLEAN",
      "3-6 / 4-6",
      "4S cant lower eqiopment past 20ft or it will get stuck",
@@ -1147,8 +981,6 @@
     ],
     [
      "RICHARDSON SEA",
-     "HANDLINE",
-     "OPEN HATCH",
      "6 OIL",
      "2-0 / 3-0",
      "3 CARGO",
@@ -1156,8 +988,6 @@
     ],
     [
      "RTC 100",
-     "MMC",
-     "OPEN HATCH",
      "CLEAN",
      "10-0 / 11-0",
      "CORRECTIONS",
@@ -1165,8 +995,6 @@
     ],
     [
      "RTC 102",
-     "MMC",
-     "OPEN HATCH",
      "CLEAN",
      "6-6 / 8-6",
      "CORRECTIONS",
@@ -1174,8 +1002,6 @@
     ],
     [
      "RTC 103",
-     "MMC",
-     "OPEN HATCH",
      "CLEAN",
      "10-0 / 11-6",
      "CORRECTIONS",
@@ -1183,8 +1009,6 @@
     ],
     [
      "RTC 104",
-     "MMC",
-     "OPEN HATCH",
      "CLEAN",
      "11-0 / 12-0",
      "CORRECTIONS",
@@ -1192,8 +1016,6 @@
     ],
     [
      "RTC 106",
-     "MMC",
-     "OPEN HATCH",
      "CLEAN",
      "7-0 / 9-6",
      "CORRECTIONS",
@@ -1201,8 +1023,6 @@
     ],
     [
      "RTC 107",
-     "MMC",
-     "OPEN HATCH",
      "CLEAN",
      "9-0 / 10-3",
      "CORRECTIONS",
@@ -1210,8 +1030,6 @@
     ],
     [
      "RTC 108",
-     "MMC",
-     "OPEN HATCH",
      "CLEAN",
      "8-0 / 9-0",
      "CORRECTIONS",
@@ -1219,8 +1037,6 @@
     ],
     [
      "RTC 109",
-     "MMC",
-     "OPEN HATCH",
      "CLEAN",
      "9-0 / 11-6",
      "CORRECTIONS",
@@ -1228,8 +1044,6 @@
     ],
     [
      "RTC 135",
-     "MMC",
-     "OPEN HATCH",
      "CLEAN",
      "",
      "CORRECTIONS",
@@ -1237,8 +1051,6 @@
     ],
     [
      "RTC 145",
-     "MMC",
-     "OPEN HATCH",
      "CLEAN",
      "13-6 / 16-6",
      "CORRECTIONS",
@@ -1246,8 +1058,6 @@
     ],
     [
      "RTC 150",
-     "MMC",
-     "OPEN HATCH",
      "CLEAN",
      "13-3 / 16-6",
      "CORRECTIONS",
@@ -1255,8 +1065,6 @@
     ],
     [
      "RTC 165",
-     "MMC",
-     "OPEN HATCH",
      "CLEAN",
      "14-6 / 15-6",
      "CORRECTIONS",
@@ -1264,8 +1072,6 @@
     ],
     [
      "RTC 26",
-     "HERMETIC",
-     "OPEN HATCH",
      "CLEAN",
      "2-1 / 2-3",
      "",
@@ -1273,8 +1079,6 @@
     ],
     [
      "RTC 28",
-     "BERGEN SYS",
-     "OPEN HATCH",
      "CLEAN",
      "2-6 / 2-6",
      "",
@@ -1282,8 +1086,6 @@
     ],
     [
      "RTC 42",
-     "MMC",
-     "OPEN HATCH",
      "CLEAN",
      "9-6 / 10-0",
      "CORRECTIONS",
@@ -1291,8 +1093,6 @@
     ],
     [
      "RTC 60",
-     "MMC",
-     "OPEN HATCH",
      "CLEAN",
      "7-0 / 10-0",
      "CORRECTIONS",
@@ -1300,8 +1100,6 @@
     ],
     [
      "RTC 61",
-     "MMC",
-     "OPEN HATCH",
      "CLEAN",
      "9-0 / 10-0",
      "",
@@ -1309,8 +1107,6 @@
     ],
     [
      "RTC 80",
-     "MMC",
-     "OPEN HATCH",
      "CLEAN",
      "8-0 / 10-0",
      "CORRECTIONS",
@@ -1318,8 +1114,6 @@
     ],
     [
      "RTC 81",
-     "MMC",
-     "OPEN HATCH",
      "CLEAN",
      "10-6 / 11-0",
      "CORRECTIONS",
@@ -1327,8 +1121,6 @@
     ],
     [
      "RTC 82",
-     "MMC",
-     "OPEN HATCH",
      "CLEAN",
      "10-0 / 11-0",
      "CORRECTIONS",
@@ -1336,8 +1128,6 @@
     ],
     [
      "RTC 83",
-     "MMC",
-     "OPEN HATCH",
      "CLEAN",
      "9-6 / 11-0",
      "CORRECTIONS",
@@ -1345,8 +1135,6 @@
     ],
     [
      "RTC 84",
-     "MMC",
-     "OPEN HATCH",
      "CLEAN",
      "11-0 / 12-0",
      "",
@@ -1354,8 +1142,6 @@
     ],
     [
      "RTC 86",
-     "MMC",
-     "OPEN HATCH",
      "CLEAN",
      "9-6 / 11-0",
      "CORRECTIONS",
@@ -1363,8 +1149,6 @@
     ],
     [
      "STODDARD SEA",
-     "HANDLINE",
-     "OPEN HATCH",
      "6 OIL",
      "2-0 / 3-0",
      "2 CARGO / BUNKER",
@@ -1372,8 +1156,6 @@
     ],
     [
      "TENNESSEE",
-     "HERMETIC",
-     "OPEN HATCH",
      "6 OIL",
      "",
      "CORRECTIONS",
@@ -1381,8 +1163,6 @@
     ],
     [
      "TMI 17",
-     "MMC",
-     "OPEN HATCH",
      "CLEAN",
      "5-6 / 10-0",
      "CORRECTIONS",
@@ -1390,8 +1170,6 @@
     ],
     [
      "UMS 284",
-     "MMC",
-     "OPEN HATCH",
      "CLEAN",
      "5-0 / 10-0",
      "",
@@ -2176,6 +1954,32 @@
      "200.0 ft. x 36.0 ft. x 12.0 ft."
     ]
    ]
+  }
+ ],
+ "sheetNotes": [
+  {
+   "title": "Closed system sampling only",
+   "text": "These barges are sampled by closed system only: GM-6506, Crowley 650-1 (basically a ship), Houston, DR. Robert J. Beall, A-87, Fight ALS, and the DBL barges."
+  },
+  {
+   "title": "GM-6506",
+   "text": "Barge UTI is broken \u2014 must bring AmSpec equipment."
+  },
+  {
+   "title": "Large DBL barges",
+   "text": "Sample by closed system even if the chief gives permission to open the hatches \u2014 from an open hatch the cage will not go all the way down due to the ladder."
+  },
+  {
+   "title": "RTC 103",
+   "text": "Gauge with our MMC with the \"B\" attachment. If that is not possible, verify the barge's MMC and make a gauge correction. Refer to email."
+  },
+  {
+   "title": "Dispatch & launch",
+   "text": "DS Dispatch \u2014 410 735 8240 \u00b7 RTC Dispatch \u2014 1 718 816 8167 \u00b7 DBL Dispatch \u2014 713 435 1330 \u00b7 Miller Launch \u2014 1 718 727 7303."
+  },
+  {
+   "title": "Rose Cay Marine / RCM renames",
+   "text": "Many Bouchard barges are now running under Rose Cay Marine (\"RCM\"). Renames applied in this toolbox: RCM 250 and B 250 are now Double Skin 550; B 252 is now RCM 252; B 284 and UMS 284 are now Marc N; TB 222 is now HMS 2606; ATB 852 is now Fight Multiple Myeloma; John Joseph is now James Joseph."
   }
  ]
 }
