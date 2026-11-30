@@ -18,7 +18,7 @@
  */
 'use strict';
 
-var VERSION = 'it-v13';
+var VERSION = 'it-v14';
 var CACHE = VERSION;
 
 var PRECACHE = [
@@ -36,6 +36,8 @@ var PRECACHE = [
   'data/work.json',
   'img/banner.jpg',
   'img/mmc.jpg',
+  'img/mmc-black.jpg',
+  'img/mmc-green.jpg',
   'img/hermetic.jpg',
   'img/tanktech.jpg',
   'manifest.webmanifest',
