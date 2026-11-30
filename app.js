@@ -938,31 +938,66 @@
     var setSel = document.getElementById('wkRhSet');
     var choice = setSel.value || '0';
     var sets = wkRhEntry.sets || [];
-    var idxs = choice === 'all' ? sets.map(function (_, i) { return i; }) : [Number(choice) || 0];
     var html = '';
     if (wkRhEntry.method) {
       html += '<div class="work-block"><div class="work-head">Gauging method (Barge INFO sheet)</div>' +
         '<div class="work-line">' + esc(wkRhEntry.method) + '</div></div>';
     }
-    var refSet = null, obsSet = null;
-    sets.forEach(function (s) { if (s.observed) { if (!obsSet) obsSet = s; } else if (!refSet) refSet = s; });
-    var pairChoice = choice === 'all' || (refSet && Number(choice) === sets.indexOf(refSet));
-    if (refSet && obsSet && pairChoice) {
-      var refMap = {}, obsMap = {}, order = [];
+    var refSets = sets.filter(function (s) { return !s.observed; });
+    var obsSets = sets.filter(function (s) { return s.observed; });
+    // Every barge presents the same way (owner's rule, Nov 30, 2026): a table
+    // with the reference height and the observed height side by side. Which
+    // reference sets show: the picked one, the first when an observed set was
+    // picked, or all of them on 'all'.
+    var show = [];
+    if (choice === 'all') show = refSets;
+    else {
+      var chosen = sets[Number(choice) || 0];
+      if (chosen && !chosen.observed) show = [chosen];
+      else if (refSets.length) show = [refSets[0]];
+    }
+    var wireList = [];
+    show.forEach(function (refSet, blockIdx) {
+      // Observed values for this set: its own observedRows first, else the
+      // entry's single observed set. No observed on file renders no column of
+      // dashes — the table shows reference only, with a plain line saying so.
+      var obsMap = {};
+      var src = null;
+      if (Array.isArray(refSet.observedRows)) src = refSet.observedRows;
+      else if (obsSets.length === 1) src = obsSets[0].rows;
+      if (src) src.forEach(function (r) { if (r[1]) obsMap[r[0]] = r[1]; });
+      var refMap = {}, order = [];
       refSet.rows.forEach(function (r) { refMap[r[0]] = r[1]; order.push(r[0]); });
-      obsSet.rows.forEach(function (r) { obsMap[r[0]] = r[1]; if (order.indexOf(r[0]) < 0) order.push(r[0]); });
-      html += '<div class="work-block"><div class="work-head">Reference &amp; Observed Heights</div>' +
-        (obsSet.note ? '<div class="work-line">' + esc(obsSet.note) + '</div>' : '') +
-        '<table class="rh-table"><thead><tr><th>Tank</th><th>Reference Height</th><th>Observed Height</th></tr></thead><tbody>' +
-        order.map(function (t) {
-          return '<tr><td>' + esc(t) + '</td><td>' + esc(refMap[t] || '') + '</td><td>' + esc(obsMap[t] || '') + '</td></tr>';
-        }).join('') + '</tbody></table>' +
-        '<div class="rh-copy"><button type="button" class="btn" id="wkRhCopyBoth">Copy for Excel</button>' +
-        '<button type="button" class="btn" id="wkRhCopyObs">Copy observed only</button></div></div>';
-      box.innerHTML = html;
+      Object.keys(obsMap).forEach(function (t) { if (order.indexOf(t) < 0) order.push(t); });
+      var hasObs = order.some(function (t) { return !!obsMap[t]; });
+      var head = refSets.length > 1 ? esc(refSet.label) : 'Reference &amp; Observed Heights';
+      html += '<div class="work-block"><div class="work-head">' + head + '</div>';
+      if (refSet.note) html += '<div class="work-line">' + esc(refSet.note) + '</div>';
+      if (!Array.isArray(refSet.observedRows) && obsSets.length === 1 && obsSets[0].note) {
+        html += '<div class="work-line">' + esc(obsSets[0].note) + '</div>';
+      }
+      if (hasObs) {
+        html += '<table class="rh-table"><thead><tr><th>Tank</th><th>Reference Height</th><th>Observed Height</th></tr></thead><tbody>' +
+          order.map(function (t) {
+            return '<tr><td>' + esc(t) + '</td><td>' + esc(refMap[t] || '') + '</td><td>' + esc(obsMap[t] || '') + '</td></tr>';
+          }).join('') + '</tbody></table>' +
+          '<div class="rh-copy"><button type="button" class="btn" id="wkRhCopyBoth' + blockIdx + '">Copy for Excel</button>' +
+          '<button type="button" class="btn" id="wkRhCopyObs' + blockIdx + '">Copy observed only</button></div>';
+        wireList.push({ n: blockIdx, order: order, refMap: refMap, obsMap: obsMap });
+      } else {
+        html += '<table class="rh-table"><thead><tr><th>Tank</th><th>Reference Height</th></tr></thead><tbody>' +
+          order.map(function (t) {
+            return '<tr><td>' + esc(t) + '</td><td>' + esc(refMap[t] || '') + '</td></tr>';
+          }).join('') + '</tbody></table>' +
+          '<div class="work-line">No recorded observed heights as of yet.</div>';
+      }
+      html += '</div>';
+    });
+    box.innerHTML = html;
+    wireList.forEach(function (w) {
       var mkTsv = function (withRef) {
-        return order.map(function (t) {
-          return withRef ? t + '\t' + (refMap[t] || '') + '\t' + (obsMap[t] || '') : t + '\t' + (obsMap[t] || '');
+        return w.order.map(function (t) {
+          return withRef ? t + '\t' + (w.refMap[t] || '') + '\t' + (w.obsMap[t] || '') : t + '\t' + (w.obsMap[t] || '');
         }).join('\n');
       };
       var wireCopy = function (id, withRef) {
@@ -981,43 +1016,11 @@
           else fallback();
         });
       };
-      wireCopy('wkRhCopyBoth', true);
-      wireCopy('wkRhCopyObs', false);
-      return;
-    }
-    idxs.forEach(function (i) {
-      var s = sets[i];
-      if (!s) return;
-      if (sets.length > 1) {
-        html += '<div class="work-block"><div class="work-head">' + esc(s.label) +
-          (s.observed ? ' — observed heights, as marked in the workbook' : '') + '</div></div>';
-      }
-      // Observed heights sit beside the reference height in the same row:
-      // taken from this set's own observedRows (filled later from the job
-      // workbooks) or, where the workbook carries a separate observed set
-      // for the barge (e.g. DS 43), from that set's rows. Nothing on file
-      // yet renders as an em dash — no number is ever invented here.
-      var obsMap = null;
-      if (!s.observed) {
-        var src = null;
-        if (Array.isArray(s.observedRows)) src = s.observedRows;
-        else {
-          var sib = sets.filter(function (x) { return x.observed; })[0];
-          if (sib) src = sib.rows;
-        }
-        if (src) {
-          obsMap = {};
-          src.forEach(function (r) { obsMap[r[0]] = r[1]; });
-        }
-      }
-      html += '<dl class="detail-list">' + s.rows.map(function (r) {
-        if (s.observed) return '<dt>' + esc(compLabel(r[0])) + '</dt><dd>' + esc(r[1]) + '</dd>';
-        var o = obsMap && obsMap[r[0]] ? obsMap[r[0]] : '—';
-        return '<dt>' + esc(compLabel(r[0])) + '</dt><dd>Ref ' + esc(r[1]) + ' &middot; Obs ' + esc(o) + '</dd>';
-      }).join('') + '</dl>';
+      wireCopy('wkRhCopyBoth' + w.n, true);
+      wireCopy('wkRhCopyObs' + w.n, false);
     });
-    box.innerHTML = html;
   }
+
   /* --- Barge Info panel --- */
   var wkInfoCard = null;
   var wkRefName = null;
