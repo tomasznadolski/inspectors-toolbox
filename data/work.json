@@ -5597,6 +5597,53 @@
        "32-5"
       ]
      ]
+    },
+    {
+     "label": "Observed gauge",
+     "observed": true,
+     "rows": [
+      [
+       "1P",
+       "32-5 1/2"
+      ],
+      [
+       "1S",
+       "32-5 1/2"
+      ],
+      [
+       "2P",
+       "32-5 1/2"
+      ],
+      [
+       "2S",
+       "32-6 1/4"
+      ],
+      [
+       "3P",
+       "32-5"
+      ],
+      [
+       "3S",
+       "32-5 1/8"
+      ],
+      [
+       "4P",
+       "32-7 3/4"
+      ],
+      [
+       "4S",
+       "32-8"
+      ],
+      [
+       "5P",
+       "32-5 1/8"
+      ],
+      [
+       "5S",
+       "32-5"
+      ]
+     ],
+     "note": "Additional observed values from the Barge Reference & Observed Gauge file (Nov 2026)."
     }
    ],
    "method": "HANDLINE"
