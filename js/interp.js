@@ -44,12 +44,24 @@
   }
 
   // points: array of [gaugeInches, volume] sorted ascending by gauge.
-  // Returns { volume, low, high } where low/high are the bracketing points used,
-  // or null when the gauge is outside the table range (no extrapolation).
+  // Returns { volume, low, high } where low/high are the bracketing points used.
+  // A gauge between rows is interpolated. A gauge past either end is extended
+  // on the table's own end rate (flagged via .extrapolated) — the owner's rule
+  // (Nov 30, 2026): real gauges rarely land on a printed row and a shallow
+  // water cut below the first row is still real water; never refuse the figure.
   function interpolate(points, gaugeInches) {
     if (!points || points.length < 2 || gaugeInches === null) return null;
     var pts = points.slice().sort(function (a, b) { return a[0] - b[0]; });
-    if (gaugeInches < pts[0][0] || gaugeInches > pts[pts.length - 1][0]) return null;
+    if (gaugeInches < pts[0][0]) {
+      var a0 = pts[0], a1 = pts[1];
+      var f0 = (gaugeInches - a0[0]) / (a1[0] - a0[0]);
+      return { volume: Math.max(0, a0[1] + f0 * (a1[1] - a0[1])), low: a0, high: a1, extrapolated: 'low' };
+    }
+    if (gaugeInches > pts[pts.length - 1][0]) {
+      var b0 = pts[pts.length - 2], b1 = pts[pts.length - 1];
+      var f1 = (gaugeInches - b0[0]) / (b1[0] - b0[0]);
+      return { volume: Math.max(0, b0[1] + f1 * (b1[1] - b0[1])), low: b0, high: b1, extrapolated: 'high' };
+    }
     for (var i = 0; i < pts.length; i++) {
       if (pts[i][0] === gaugeInches) return { volume: pts[i][1], low: pts[i], high: pts[i] };
       if (pts[i][0] > gaugeInches) {
