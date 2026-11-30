@@ -1,0 +1,2181 @@
+{
+ "roles": [
+  {
+   "id": "barge",
+   "title": "Barge Inspectors",
+   "sections": [
+    {
+     "title": "Start of job \u2014 minimum guidelines",
+     "lines": [
+      "Read orders in email and make sure to understand them before doing anything else",
+      "Call your training supervisor with any questions",
+      "Make sure you know where you are going and give yourself more time if this is a new location for you",
+      "Make sure you have all gear and PPE needed for the job (refer to Trainee Gear Checklist and Job Orders)",
+      "Pick up needed gear from the office (for example: Jet Bucket or Close System Sampler)",
+      "Sign in at the terminal as soon as you enter",
+      "Call or meet the terminal operator to announce your arrival and verify your orders and confirm that shore tank is ready and safe to climb",
+      "Locate shore tank strapping charts and record all necessary information",
+      "Do temperature comparison between PET and STD",
+      "Prepare Fieldbook, Tags and COC",
+      "When arrived to the tank, put on all necessary PPE",
+      "Minimum kit for a barge or vessel sampling operation:",
+      "Sufficient amount of sample bags for all samples",
+      "Bucket with lid",
+      "Appropriate color bottles",
+      "Spare bottles for flashing and/or breakage",
+      "Product designated sample cage and rope of designated closed system sampler",
+      "Sufficient amount of rags",
+      "Fieldbook and pen",
+      "Thick rubber gloves",
+      "REMEMBER: Hand over all your gear before embarking or disembarking barge or vessel",
+      "Ask chief of the vessel or barge tankerman for permission to start sampling operation and obtain vessel ullage report",
+      "Prepared tags for tagging of samples as soon as sampling is finished"
+     ]
+    },
+    {
+     "title": "Key meeting with the terminal (verify orders)",
+     "lines": [
+      "Request LD (to Terminal and Barge)",
+      "Line quantity? Product in Line?",
+      "Check Draft"
+     ]
+    },
+    {
+     "title": "Key meeting \u2014 on the barge",
+     "lines": [
+      "Arrival and All Fast times, send first update",
+      "Verify orders (quantity, load plan)",
+      "Used all compartments/load evenly/product OBQ",
+      "Last 3 Cargo? Is it compatible? Send info to coordinator.",
+      "How many hoses and size will be connected?",
+      "Request Drop of Lines?",
+      "History of Water?",
+      "Method of cleaning if cleaned? Certificate?",
+      "Equipment used for gauging",
+      "Gauge point?",
+      "Sampling, open hatch or close system?",
+      "Provide shore APIs and Temps?",
+      "Provide contact # for 2 hr notice?",
+      "Which compartments will be used for LD."
+     ]
+    },
+    {
+     "title": "Inspect the barge from the point of gauging",
+     "lines": [
+      "Check for water",
+      "Verify Observe Heights (this will verify if you gauge from correct gauge point or use correct equipment, UTI attachment)",
+      "Do visual inspection of sumps when possible"
+     ]
+    },
+    {
+     "title": "Discrepancy during calculations \u2014 step by step",
+     "lines": [
+      "Are all workbook settings correct (temp, bbls, API)?",
+      "Is correct VEF used?",
+      "Are all decimal points and commas in right places?",
+      "Is all inspection data entered correctly?",
+      "Ask Chief if your gauges match his stop gauges, if not recheck those tanks.",
+      "Was Line Displacement difference considered?",
+      "Ask terminal if tank was active or if they made any other moves with designated tanks.",
+      "Ask terminal what they show as delivered or received (gross and net). Terminal might have updated strapping chart."
+     ]
+    },
+    {
+     "title": "Text and call the coordinator when",
+     "lines": [
+      "Last cargo different then designated cargo",
+      "Barge or terminal have different orders",
+      "If any samples can\u2019t be obtained",
+      "If Shore tank found (on open or close) in Critical Zone or 6\u201d of CZ, or Active, Empty, Bottom Zone",
+      "If nominated quantity not met by +/-150bbla or shore to barge difference .20% or greater"
+     ]
+    },
+    {
+     "title": "Print documents",
+     "lines": [
+      "3 x Ullage Report (for Amspec, Terminal, Barge)",
+      "3 x OBQ/ROB Report (for Amspec, Terminal, Barge)",
+      "3 x Line Verification (for Amspec, Terminal, Barge)",
+      "1 x Shore Report (for Terminal)",
+      "1 x Generic Calculation (for Terminal)"
+     ]
+    },
+    {
+     "title": "Gear checklist \u2014 personal attire and PPE",
+     "lines": [
+      "TWIC card",
+      "FRC coveralls",
+      "Steel toe boots",
+      "Hardhat",
+      "Safety glasses",
+      "H2S monitor",
+      "Head light",
+      "Inflatable Life Jacket",
+      "Thick rubber gloves (Blue), plus one spare",
+      "Cotton glove inserts, plus two spares",
+      "Well fitted rain gear",
+      "Warming layers (during colder seasons)",
+      "Extra sucks and undershirts (suggestion)"
+     ]
+    },
+    {
+     "title": "Gear checklist \u2014 gear",
+     "lines": [
+      "Gas Bucket with stainless steel sample cage",
+      "Diesel Bucket with stainless steel sample cage",
+      "6 Oil Bucket with stainless steel sample cage",
+      "2 Sample transportation bags prepped for ice (top insert cut out)",
+      "2 different water paste, plus one spare",
+      "1 gauge paste, plus one spare",
+      "Clean rope for each bucket, plus one spare",
+      "Rags for each bucket, plus plenty spare",
+      "1 Box of Amber Bottles",
+      "1 Box of Clear Bottles",
+      "Sample tags for each product",
+      "COC, sufficient supply for a week",
+      "Field workbook, sufficient supply for a week",
+      "Black or blue Pens and permanent marker",
+      "Spare batteries (AAA)"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ship",
+   "title": "Ship Inspectors",
+   "sections": [
+    {
+     "title": "Start of job \u2014 minimum guidelines",
+     "lines": [
+      "Read orders in email and make sure to understand them before doing anything else",
+      "Call your training supervisor with any questions",
+      "Make sure you know where you are going and give yourself more time if this is a new location for you",
+      "Make sure you have all gear and PPE needed for the job (refer to Trainee Gear Checklist and Job Orders)",
+      "Pick up needed gear from the office (for example: Jet Bucket or Close System Sampler)",
+      "Sign in at the terminal as soon as you enter",
+      "Call or meet the terminal operator to announce your arrival and verify your orders and confirm that shore tank is ready and safe to climb",
+      "Locate shore tank strapping charts and record all necessary information",
+      "Do temperature comparison between PET and STD",
+      "Prepare Fieldbook, Tags and COC",
+      "When arrived to the tank, put on all necessary PPE",
+      "Minimum kit for a barge or vessel sampling operation:",
+      "Sufficient amount of sample bags for all samples",
+      "Bucket with lid",
+      "Appropriate color bottles",
+      "Spare bottles for flashing and/or breakage",
+      "Product designated sample cage and rope of designated closed system sampler",
+      "Sufficient amount of rags",
+      "Fieldbook and pen",
+      "Thick rubber gloves",
+      "REMEMBER: Hand over all your gear before embarking or disembarking barge or vessel",
+      "Ask chief of the vessel or barge tankerman for permission to start sampling operation and obtain vessel ullage report",
+      "Prepared tags for tagging of samples as soon as sampling is finished"
+     ]
+    },
+    {
+     "title": "Documents for the surveyor \u2014 before loading / discharge",
+     "lines": [
+      "\u201cLoad Port Paperwork\u201d",
+      "Bill of Lading",
+      "Load Port Ullage Report",
+      "Clean Certificate (if empty)",
+      "Load Plan (if loading)",
+      "Stowage Plan",
+      "Last 3 Cargo",
+      "VEF",
+      "MMC/UTI Valid Calibration",
+      "Ship\u2019s Particulars",
+      "Ship\u2019s Top/Bottom Lines",
+      "Gauge Height Report",
+      "Bunker Report",
+      "Ballast Report",
+      "Ullage Report",
+      "Slop Tanks & ROT Report",
+      "Notice Of Readiness"
+     ]
+    },
+    {
+     "title": "Documents for the surveyor \u2014 after loading / discharge",
+     "lines": [
+      "Ullage Report (inspector and vessel copy)",
+      "Slop Tanks & ROT Report",
+      "Bunker Report",
+      "Statement of Facts",
+      "Pumping Log",
+      "Letters of Protest",
+      "Ballast Report",
+      "AmSpec Cell"
+     ]
+    },
+    {
+     "title": "Bunker surveys \u2014 documents",
+     "lines": [
+      "BEFORE: Last 3 Bunker Delivery Notes (per grade)",
+      "BEFORE: Last 3 Sludge Certificates",
+      "BEFORE: Engine Log Book pictures (previous day, arrival, departure)",
+      "BEFORE: Load Plan",
+      "BEFORE: Average Fuel Consumption (at sea; port; anchor)",
+      "BEFORE: Last port of call (date and time of departure)",
+      "AFTER: Sign Bunker Report",
+      "AFTER: Copy of BDN",
+      "AFTER: Sign Time Log"
+     ]
+    },
+    {
+     "title": "Stop gauge (chemical work)",
+     "lines": [
+      "Used on chemical work to find the gauge at which the shore tank reaches the desired delivered quantity.",
+      "Enter the desired amount for delivery and the product's API and temperature \u2014 the sheet works the VCF (Table B / D-1555 products such as benzene) and the tank shell and roof corrections.",
+      "Take the OPENING TOV from your opening gauge, work the desired GSV through the VCF to the closing TOV.",
+      "Look the closing TOV up on the tank's strapping chart \u2014 that gauge is your stop gauge.",
+      "Product VCF constants for benzene, cumene, cyclohexane, ethylbenzene, styrene, toluene and the xylenes are on the Stop Gauge sheet in the trainee folder."
+     ]
+    },
+    {
+     "title": "Gear checklist \u2014 personal attire and PPE",
+     "lines": [
+      "TWIC card",
+      "FRC coveralls",
+      "Steel toe boots",
+      "Hardhat",
+      "Safety glasses",
+      "H2S monitor",
+      "Head light",
+      "Inflatable Life Jacket",
+      "Thick rubber gloves (Blue), plus one spare",
+      "Cotton glove inserts, plus two spares",
+      "Well fitted rain gear",
+      "Warming layers (during colder seasons)",
+      "Extra sucks and undershirts (suggestion)"
+     ]
+    },
+    {
+     "title": "Gear checklist \u2014 gear",
+     "lines": [
+      "Gas Bucket with stainless steel sample cage",
+      "Diesel Bucket with stainless steel sample cage",
+      "6 Oil Bucket with stainless steel sample cage",
+      "2 Sample transportation bags prepped for ice (top insert cut out)",
+      "2 different water paste, plus one spare",
+      "1 gauge paste, plus one spare",
+      "Clean rope for each bucket, plus one spare",
+      "Rags for each bucket, plus plenty spare",
+      "1 Box of Amber Bottles",
+      "1 Box of Clear Bottles",
+      "Sample tags for each product",
+      "COC, sufficient supply for a week",
+      "Field workbook, sufficient supply for a week",
+      "Black or blue Pens and permanent marker",
+      "Spare batteries (AAA)"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sampler",
+   "title": "Samplers",
+   "sections": [
+    {
+     "title": "Start of job \u2014 minimum guidelines",
+     "lines": [
+      "Read orders in email and make sure to understand them before doing anything else",
+      "Call your training supervisor with any questions",
+      "Make sure you know where you are going and give yourself more time if this is a new location for you",
+      "Make sure you have all gear and PPE needed for the job (refer to Trainee Gear Checklist and Job Orders)",
+      "Pick up needed gear from the office (for example: Jet Bucket or Close System Sampler)",
+      "Sign in at the terminal as soon as you enter",
+      "Call or meet the terminal operator to announce your arrival and verify your orders and confirm that shore tank is ready and safe to climb",
+      "Locate shore tank strapping charts and record all necessary information",
+      "Do temperature comparison between PET and STD",
+      "Prepare Fieldbook, Tags and COC",
+      "When arrived to the tank, put on all necessary PPE",
+      "Minimum kit for a shore tank sampling and gauging operation:",
+      "Bucket with lid",
+      "Appropriate color bottles",
+      "Spare bottle for flashing and/or breakage",
+      "Product designated sample cage and rope",
+      "Sufficient amount of rags",
+      "2 water pastes and gauge paste",
+      "Gauge and temperature instruments provided by training supervisor",
+      "Fieldbook and pen",
+      "Thick rubber gloves",
+      "Prepared tags for tagging of samples as soon as sampling is finished"
+     ]
+    },
+    {
+     "title": "Guideline \u2014 before gauging and sampling",
+     "lines": [
+      "Before going to the tank, have sample tags and COC and Field book prepared.",
+      "Field book should only be filled out for PPE/Safety section.",
+      "Mark your bottle caps for levels.",
+      "When all above points are completed approach the tank.",
+      "As you approach the tank, observe your surrounding and suction levels and record your findings (Job Safety Analysis).",
+      "Locate and record all side gauges and side temps.",
+      "Ground yourself before you start climbing. (Maintain 3 points of contact to the best of your ability)"
+     ]
+    },
+    {
+     "title": "Guideline \u2014 gauging operation",
+     "lines": [
+      "When on top of the tank, set up your work area and secure with rags.",
+      "Ground your probe and tape before opening the gauge and sampling hatch.",
+      "Verify slotting and perforation of the standpipe and make note.",
+      "Proceed with gauging, free water and temperature inspection first.",
+      "Make sure to place your thermoprobe in a well shaded area for accurate ambient temperature.",
+      "Use two water paste. (10 seconds settle/gasoline)",
+      "Gauge until you acquire two same gauge readings.",
+      "Record your ambient temperature.",
+      "When taking temperature, call out your calculated levels and use proven method of measure to acquire temperatures at exact levels. (divide product level by 6, and establish distance of 1/6, 3/6 and 5/6. Known by most inspectors as middle of upper 1/3, middle of middle 1/3 and middle of lower 1/3). You can use the back of your Field Book to verify your levels!",
+      "Record each temperature after waiting 30 second when obtaining temperature in motion and temperature did not change by more the 0.2F.",
+      "After gauging and temperature taking, if you want to put that gear away make sure to close the hatch first and then proceed to unground the equipment."
+     ]
+    },
+    {
+     "title": "Guideline \u2014 sampling operation",
+     "lines": [
+      "Setup your sampling work place and open the hatch.",
+      "Proceed to fill your slop bottle for flushing of bottles for possible particles.",
+      "Fill all sample bottles 10-15% with product from slop bottle, cap each bottle with their own cap, thoroughly shake the bottles and pour all the contents out and back into the slop bottle.",
+      "Keep all bottles capped while not in use.",
+      "After all bottles were flushed once, proceed with taking your samples.",
+      "Use 5 foot measured rope to demonstrate how you acquire proper levels, just like you did when obtaining temperatures.",
+      "After filling your upper spot sample, bring out the bottle and deposit the rope straight into the bucket.",
+      "Pour out product to the 70-80% level by comparing it to the markings on your sampler, and cap it tight immediately.",
+      "Flip the bottle upside down and observe if there is any leakage.",
+      "Put the sample in the sample bag (cap facing up).",
+      "Repeat steps 6 to 10 for all remaining samples.",
+      "When taking your running samples, lower the restricted bottle at a uniform rate and raise it at a uniform rate. Make sure not to delay the raising of the bottle once it reaches the bottom. Depositing the rope into the bucket should not pause the uniform rate of raising the bottle.",
+      "If running sample is slightly below or above the 70-80% levels, discard the product back into the tank and keep retaking the sample until finished running sample is within 70-80%.",
+      "Once you complete sampling, close the hatch.",
+      "At this time complete all your tags for \u201ctime\u201d of sampling and tag all the samples.",
+      "Clean up your work area, secure the bucket with lid and sample bag and proceed to get off the tank. (Maintain 3 points of contact to the best of your ability)",
+      "Deposit your samples safely into your vehicle, cover them immediately with ice and secure the sample bag.",
+      "Complete your COC, field book and workbook before departing the terminal."
+     ]
+    },
+    {
+     "title": "Gear checklist \u2014 personal attire and PPE",
+     "lines": [
+      "TWIC card",
+      "FRC coveralls",
+      "Steel toe boots",
+      "Hardhat",
+      "Safety glasses",
+      "H2S monitor",
+      "Head light",
+      "Inflatable Life Jacket",
+      "Thick rubber gloves (Blue), plus one spare",
+      "Cotton glove inserts, plus two spares",
+      "Well fitted rain gear",
+      "Warming layers (during colder seasons)",
+      "Extra sucks and undershirts (suggestion)"
+     ]
+    },
+    {
+     "title": "Gear checklist \u2014 gear",
+     "lines": [
+      "Gas Bucket with stainless steel sample cage",
+      "Diesel Bucket with stainless steel sample cage",
+      "6 Oil Bucket with stainless steel sample cage",
+      "2 Sample transportation bags prepped for ice (top insert cut out)",
+      "2 different water paste, plus one spare",
+      "1 gauge paste, plus one spare",
+      "Clean rope for each bucket, plus one spare",
+      "Rags for each bucket, plus plenty spare",
+      "1 Box of Amber Bottles",
+      "1 Box of Clear Bottles",
+      "Sample tags for each product",
+      "COC, sufficient supply for a week",
+      "Field workbook, sufficient supply for a week",
+      "Black or blue Pens and permanent marker",
+      "Spare batteries (AAA)"
+     ]
+    }
+   ]
+  }
+ ],
+ "verification": [
+  {
+   "company": "Barge INFO",
+   "rows": [
+    [
+     "A-87",
+     "MMC",
+     "CLOSED SYSTEM",
+     "CLEAN",
+     "13-0 / 15-6",
+     "",
+     "80000"
+    ],
+    [
+     "B 220",
+     "MMC",
+     "OPEN HATCH",
+     "CLEAN",
+     "11-0 / 16-0",
+     "CORRECTIONS",
+     "110000"
+    ],
+    [
+     "B 250",
+     "MMC",
+     "OPEN HATCH",
+     "CLEAN",
+     "8-0 / 10-0",
+     "",
+     "55000"
+    ],
+    [
+     "B 260",
+     "MMC",
+     "OPEN HATCH",
+     "CLEAN",
+     "3-0 / 3-6",
+     "",
+     "60000"
+    ],
+    [
+     "BALICO 100",
+     "HANDLINE",
+     "OPEN HATCH",
+     "CLEAN",
+     "2-0 / 2-0",
+     "",
+     "10000"
+    ],
+    [
+     "BOSTON 25",
+     "HERMETIC",
+     "OPEN HATCH",
+     "CLEAN",
+     "2-0 / 2-4",
+     "",
+     "25000"
+    ],
+    [
+     "CHABRIA SEA",
+     "HANDLINE",
+     "OPEN HATCH",
+     "6 OIL",
+     "2-0 / 3-0",
+     "",
+     "?"
+    ],
+    [
+     "CHESAPEAKE",
+     "HANDLINE",
+     "OPEN HATCH",
+     "ASPHALT / 6 OIL",
+     "4-0 / 6-6",
+     "",
+     "?"
+    ],
+    [
+     "CHRESTENSEN SEA",
+     "HANDLINE",
+     "OPEN HATCH",
+     "6 OIL",
+     "2-0 / 3-0",
+     "3 CARGO",
+     "30000"
+    ],
+    [
+     "Crowley 650-1",
+     "MMC",
+     "CLOSED SYSTEM",
+     "CHEMICAL",
+     "",
+     "PARTIAL CARGOS",
+     "?"
+    ],
+    [
+     "DBL 101",
+     "MMC",
+     "CLOSED SYSTEM ?",
+     "CLEAN",
+     "9-0 / 10-0",
+     "CORRECTIONS",
+     "100000"
+    ],
+    [
+     "DBL 102",
+     "HERMETIC",
+     "?",
+     "CLEAN",
+     "9-6 / 11-0",
+     "CORRECTIONS",
+     "100000"
+    ],
+    [
+     "DBL 103",
+     "MMC",
+     "?",
+     "CLEAN",
+     "7-0 / 8-0",
+     "CORRECTIONS",
+     "100000"
+    ],
+    [
+     "DBL 104",
+     "HERMETIC ?",
+     "CLOSED SYSTEM",
+     "CLEAN",
+     "10-0 / 11-0",
+     "CORRECTIONS",
+     "100000"
+    ],
+    [
+     "DBL 140",
+     "MMC",
+     "?",
+     "CLEAN",
+     "10-6 / 11-8",
+     "CORRECTIONS",
+     "140000"
+    ],
+    [
+     "DBL 25",
+     "MMC",
+     "OPEN HATCH",
+     "CLEAN",
+     "2-6 / 2-6",
+     "MMC CONNECTION TS-C2",
+     "28527"
+    ],
+    [
+     "DBL 82",
+     "MMC",
+     "?",
+     "CLEAN",
+     "10-0 / 11-0",
+     "CORRECTIONS",
+     "80000"
+    ],
+    [
+     "DR.ROBERT J. BEALL",
+     "HERMETIC",
+     "OPEN HATCH",
+     "CLEAN",
+     "",
+     "CORRECTIONS",
+     "80000"
+    ],
+    [
+     "DS 141",
+     "MMC",
+     "OPEN HATCH",
+     "6 OIL",
+     "",
+     "CORRECTIONS",
+     ""
+    ],
+    [
+     "DS 143",
+     "MMC",
+     "OPEN HATCH",
+     "6 OIL",
+     "13-0 / 15-0",
+     "",
+     "135000"
+    ],
+    [
+     "DS 27",
+     "HANDLINE",
+     "OPEN HATCH",
+     "6 OIL",
+     "2-0 / 3-0",
+     "3 CARGO",
+     "33208"
+    ],
+    [
+     "DS 29",
+     "HANDLINE",
+     "OPEN HATCH",
+     "6 OIL",
+     "2-0 / 3-0",
+     "2 CARGO",
+     "33253"
+    ],
+    [
+     "DS 301",
+     "HANDLINE",
+     "OPEN HATCH",
+     "CLEAN",
+     "2-0 / 3-0",
+     "",
+     "30000"
+    ],
+    [
+     "DS 302",
+     "MMC",
+     "OPEN HATCH",
+     "CLEAN",
+     "2-6 / 3-0",
+     "",
+     "30493"
+    ],
+    [
+     "DS 304",
+     "HANDLINE",
+     "OPEN HATCH",
+     "6 OIL",
+     "2-6 / 3-0",
+     "2 CARGO / BUNKER",
+     "30489"
+    ],
+    [
+     "DS 305",
+     "HANDLINE",
+     "OPEN HATCH",
+     "6 OIL",
+     "2-6 / 3-0",
+     "2 CARGO",
+     "34841"
+    ],
+    [
+     "DS 307",
+     "MMC",
+     "OPEN HATCH",
+     "CLEAN",
+     "2-6 / 3-6",
+     "",
+     "34774"
+    ],
+    [
+     "DS 309",
+     "HANDLINE",
+     "OPEN HATCH",
+     "6 OIL",
+     "2-0 / 4-0",
+     "2 CARGO / BUNKER",
+     "34776"
+    ],
+    [
+     "DS 315",
+     "HANDLINE",
+     "OPEN HATCH",
+     "6 OIL",
+     "3-0 / 3-6",
+     "",
+     "34746"
+    ],
+    [
+     "DS 33",
+     "HANDLINE",
+     "OPEN HATCH",
+     "CLEAN",
+     "2-6 / 2-6",
+     "",
+     "30000"
+    ],
+    [
+     "DS 36",
+     "HANDLINE",
+     "OPEN HATCH",
+     "6 OIL",
+     "2-3 / 2-9",
+     "2 CARGO / BUNKER",
+     "30456"
+    ],
+    [
+     "DS 38",
+     "MMC",
+     "OPEN HATCH",
+     "CLEAN",
+     "2-3 / 2-6",
+     "",
+     "30420"
+    ],
+    [
+     "DS 39",
+     "HANDLINE",
+     "OPEN HATCH",
+     "6 OIL",
+     "2-0 / 3-0",
+     "",
+     "30502"
+    ],
+    [
+     "DS 40",
+     "HANDLINE",
+     "OPEN HATCH",
+     "CLEAN",
+     "2-6 / 3-6",
+     "",
+     "38882"
+    ],
+    [
+     "DS 43",
+     "HERMETIC",
+     "OPEN HATCH",
+     "CLEAN",
+     "2-6 / 3-6",
+     "CORRECTIONS",
+     "38898"
+    ],
+    [
+     "DS 50",
+     "MMC",
+     "OPEN HATCH",
+     "CLEAN",
+     "3-6 / 4-0",
+     "",
+     "56165"
+    ],
+    [
+     "DS 502",
+     "MMC",
+     "OPEN HATCH",
+     "CLEAN",
+     "",
+     "",
+     "56216"
+    ],
+    [
+     "DS 503",
+     "HANDLINE",
+     "OPEN HATCH",
+     "6 OIL",
+     "4-0 / 5-0",
+     "2 CARGO",
+     "56251"
+    ],
+    [
+     "DS 504",
+     "MMC",
+     "OPEN HATCH",
+     "CLEAN",
+     "2-9 / 4-4",
+     "",
+     "56214"
+    ],
+    [
+     "DS 505",
+     "MMC",
+     "OPEN HATCH",
+     "CLEAN",
+     "3-0 / 4-0",
+     "",
+     "56297"
+    ],
+    [
+     "DS 506",
+     "MMC",
+     "OPEN HATCH",
+     "CLEAN",
+     "2-6 / 4-0",
+     "",
+     "56553"
+    ],
+    [
+     "DS 507",
+     "HANDLINE",
+     "OPEN HATCH",
+     "6 OIL",
+     "3-0 / 4-0",
+     "2 CARGO",
+     "54600"
+    ],
+    [
+     "DS 508",
+     "MMC",
+     "OPEN HATCH",
+     "CLEAN",
+     "3-0 / 4-0",
+     "",
+     "56214"
+    ],
+    [
+     "DS 51",
+     "MMC",
+     "OPEN HATCH",
+     "6 OIL",
+     "",
+     "",
+     "56263"
+    ],
+    [
+     "DS 52",
+     "MMC",
+     "OPEN HATCH",
+     "CLEAN",
+     "2-6 / 4-0",
+     "",
+     "56469"
+    ],
+    [
+     "DS 53",
+     "HANDLINE",
+     "OPEN HATCH",
+     "6 OIL",
+     "2-6 / 4-0",
+     "2 CARGO ?",
+     "56299"
+    ],
+    [
+     "DS 54",
+     "MMC",
+     "OPEN HATCH",
+     "CLEAN",
+     "3-0 / 4-0",
+     "",
+     "54832"
+    ],
+    [
+     "DS 55",
+     "MMC",
+     "OPEN HATCH",
+     "CLEAN",
+     "3-10 / 4-10",
+     "",
+     "56177"
+    ],
+    [
+     "DS 56",
+     "MMC",
+     "OPEN HATCH",
+     "CLEAN",
+     "2-9 / 4-0",
+     "",
+     "56317"
+    ],
+    [
+     "DS 57",
+     "HANDLINE",
+     "OPEN HATCH",
+     "6 OIL",
+     "3-0 / 4-0",
+     "",
+     "56234"
+    ],
+    [
+     "DS 58",
+     "MMC",
+     "OPEN HATCH",
+     "CLEAN",
+     "3-0 / 4-0",
+     "",
+     "50000"
+    ],
+    [
+     "DS 59",
+     "HANDLINE",
+     "OPEN HATCH",
+     "6 OIL",
+     "3-0 / 4-0",
+     "",
+     "56268"
+    ],
+    [
+     "DS 601",
+     "MMC",
+     "OPEN HATCH",
+     "CLEAN",
+     "2-6 / 2-6",
+     "CORRECTIONS",
+     "55942"
+    ],
+    [
+     "EDWIN A POLING",
+     "MMC",
+     "OPEN HATCH",
+     "CLEAN",
+     "2-3 / 2-9",
+     "CORRECTIONS",
+     "30000"
+    ],
+    [
+     "EVA LEIGH CUTLER",
+     "MMC",
+     "OPEN HATCH",
+     "CLEAN",
+     "3-0 / 4-0",
+     "CORRECTIONS",
+     "80000"
+    ],
+    [
+     "FIGHT ALS",
+     "HERMETIC",
+     "OPEN HATCH",
+     "CLEAN",
+     "6-6 / 8-0",
+     "CORRECTIONS",
+     "75000"
+    ],
+    [
+     "GCS 230",
+     "HANDLINE",
+     "OPEN HATCH",
+     "6 OIL",
+     "",
+     "CORRECTIONS",
+     "23000"
+    ],
+    [
+     "GEORGIA",
+     "HANDLINE",
+     "OPEN HATCH",
+     "6 OIL",
+     "12-3 / 15-6",
+     "2 CARGO",
+     "100000"
+    ],
+    [
+     "GM 11103",
+     "HERMETIC",
+     "OPEN HATCH",
+     "CLEAN",
+     "10-0 / 14-0",
+     "CORRECTIONS",
+     "100000"
+    ],
+    [
+     "GM 11105",
+     "HERMETIC",
+     "OPEN HATCH",
+     "CLEAN",
+     "10-3 / 14-6",
+     "CORRECTIONS",
+     "100000"
+    ],
+    [
+     "GM 6506",
+     "HERMETIC",
+     "CLOSED SYSTEM",
+     "CLEAN",
+     "6-0 / 7-0",
+     "CORRECTIONS",
+     "60000"
+    ],
+    [
+     "GM 6508",
+     "HERMETIC",
+     "OPEN HATCH",
+     "CLEAN",
+     "6-3 / 6-9",
+     "CORRECTIONS",
+     "65000"
+    ],
+    [
+     "HMS 2605",
+     "HERMETIC",
+     "OPEN HATCH",
+     "6 OIL",
+     "2-0 / 2-0",
+     "",
+     "26000"
+    ],
+    [
+     "HMS 2606",
+     "HERMETIC",
+     "OPEN HATCH",
+     "CLEAN",
+     "2-0 / 2-0",
+     "",
+     "26000"
+    ],
+    [
+     "HMS 2607",
+     "HERMETIC",
+     "OPEN HATCH",
+     "RESIDUAL OIL",
+     "2-0 / 2-0",
+     "",
+     "26000"
+    ],
+    [
+     "HOUSTON",
+     "MMC",
+     "OPEN HATCH",
+     "CLEAN",
+     "12-6 / 15-6",
+     "",
+     "?"
+    ],
+    [
+     "JAMES JOSEPH",
+     "HANDLINE",
+     "OPEN HATCH",
+     "CLEAN",
+     "2-0 / 2-0",
+     "",
+     "10000"
+    ],
+    [
+     "JOHN BLANCHE",
+     "HANDLINE",
+     "OPEN HATCH",
+     "CLEAN",
+     "2-6 / 1-6",
+     "CORRECTIONS",
+     "10000"
+    ],
+    [
+     "LONG ISLAND",
+     "HANDLINE",
+     "OPEN HATCH",
+     "6 OIL",
+     "3-0 / 4-0",
+     "",
+     "60000"
+    ],
+    [
+     "MARC N",
+     "MMC",
+     "OPEN HATCH",
+     "CLEAN",
+     "5-0 / 10-0",
+     "",
+     "80000"
+    ],
+    [
+     "NEW ENGLAND 29",
+     "HERMETIC",
+     "OPEN HATCH",
+     "CLEAN",
+     "2-6 / 2-6",
+     "",
+     "27000"
+    ],
+    [
+     "NEW YORK 30",
+     "MMC",
+     "OPEN HATCH",
+     "CLEAN",
+     "2-0 / 3-0",
+     "",
+     "30000"
+    ],
+    [
+     "NOELLE CUTLER",
+     "MMC",
+     "OPEN HATCH",
+     "CLEAN",
+     "2-3 / 2-6",
+     "CORRECTIONS",
+     "30000"
+    ],
+    [
+     "PATRICIA E POLING",
+     "MMC",
+     "OPEN HATCH",
+     "CLEAN",
+     "2-6 / 2-6",
+     "",
+     "15000"
+    ],
+    [
+     "PATRIOT",
+     "HANDLINE",
+     "OPEN HATCH",
+     "CLEAN",
+     "1-0 / 1-6",
+     "",
+     "7000"
+    ],
+    [
+     "PENN 92",
+     "HANDLINE",
+     "OPEN HATCH",
+     "ASPHALT",
+     "12-6 / 15-6",
+     "",
+     "90000"
+    ],
+    [
+     "PETROCHEM PRODUCER",
+     "HERMETIC",
+     "CLOSED SYSTEM",
+     "CLEAN",
+     "13-0 / 17-0",
+     "",
+     "150000"
+    ],
+    [
+     "PETROCHEM SUPPLIER",
+     "HERMETIC",
+     "CLOSED SYSTEM",
+     "CLEAN",
+     "",
+     "",
+     "?"
+    ],
+    [
+     "PETROCHEM TRADER",
+     "HERMETIC",
+     "CLOSED SYSTEM",
+     "CLEAN",
+     "",
+     "CORRECTIONS",
+     "150000"
+    ],
+    [
+     "PHILADELPHIA",
+     "HANDLINE",
+     "OPEN HATCH",
+     "6 OIL",
+     "13-0 / 16-0",
+     "",
+     "110000"
+    ],
+    [
+     "RCM 250",
+     "MMC",
+     "OPEN HATCH",
+     "CLEAN",
+     "7-0 / 9-0",
+     "",
+     "50000"
+    ],
+    [
+     "RCM 252",
+     "MMC",
+     "OPEN HATCH",
+     "CLEAN",
+     "7-0 / 9-0",
+     "",
+     "60000"
+    ],
+    [
+     "RCM 262",
+     "MMC",
+     "OPEN HATCH",
+     "CLEAN",
+     "3-6 / 4-6",
+     "4S cant lower eqiopment past 20ft or it will get stuck",
+     "62000"
+    ],
+    [
+     "RICHARDSON SEA",
+     "HANDLINE",
+     "OPEN HATCH",
+     "6 OIL",
+     "2-0 / 3-0",
+     "3 CARGO",
+     "20000"
+    ],
+    [
+     "RTC 100",
+     "MMC",
+     "OPEN HATCH",
+     "CLEAN",
+     "10-0 / 11-0",
+     "CORRECTIONS",
+     "108085"
+    ],
+    [
+     "RTC 102",
+     "MMC",
+     "OPEN HATCH",
+     "CLEAN",
+     "6-6 / 8-6",
+     "CORRECTIONS",
+     "108085"
+    ],
+    [
+     "RTC 103",
+     "MMC",
+     "OPEN HATCH",
+     "CLEAN",
+     "10-0 / 11-6",
+     "CORRECTIONS",
+     "107989"
+    ],
+    [
+     "RTC 104",
+     "MMC",
+     "OPEN HATCH",
+     "CLEAN",
+     "11-0 / 12-0",
+     "CORRECTIONS",
+     "107989"
+    ],
+    [
+     "RTC 106",
+     "MMC",
+     "OPEN HATCH",
+     "CLEAN",
+     "7-0 / 9-6",
+     "CORRECTIONS",
+     "107989"
+    ],
+    [
+     "RTC 107",
+     "MMC",
+     "OPEN HATCH",
+     "CLEAN",
+     "9-0 / 10-3",
+     "CORRECTIONS",
+     "107989"
+    ],
+    [
+     "RTC 108",
+     "MMC",
+     "OPEN HATCH",
+     "CLEAN",
+     "8-0 / 9-0",
+     "CORRECTIONS",
+     "107989"
+    ],
+    [
+     "RTC 109",
+     "MMC",
+     "OPEN HATCH",
+     "CLEAN",
+     "9-0 / 11-6",
+     "CORRECTIONS",
+     "107989"
+    ],
+    [
+     "RTC 135",
+     "MMC",
+     "OPEN HATCH",
+     "CLEAN",
+     "",
+     "CORRECTIONS",
+     "142372"
+    ],
+    [
+     "RTC 145",
+     "MMC",
+     "OPEN HATCH",
+     "CLEAN",
+     "13-6 / 16-6",
+     "CORRECTIONS",
+     "150842"
+    ],
+    [
+     "RTC 150",
+     "MMC",
+     "OPEN HATCH",
+     "CLEAN",
+     "13-3 / 16-6",
+     "CORRECTIONS",
+     "150842"
+    ],
+    [
+     "RTC 165",
+     "MMC",
+     "OPEN HATCH",
+     "CLEAN",
+     "14-6 / 15-6",
+     "CORRECTIONS",
+     "161893"
+    ],
+    [
+     "RTC 26",
+     "HERMETIC",
+     "OPEN HATCH",
+     "CLEAN",
+     "2-1 / 2-3",
+     "",
+     "28642"
+    ],
+    [
+     "RTC 28",
+     "BERGEN SYS",
+     "OPEN HATCH",
+     "CLEAN",
+     "2-6 / 2-6",
+     "",
+     "28642"
+    ],
+    [
+     "RTC 42",
+     "MMC",
+     "OPEN HATCH",
+     "CLEAN",
+     "9-6 / 10-0",
+     "CORRECTIONS",
+     "45940"
+    ],
+    [
+     "RTC 60",
+     "MMC",
+     "OPEN HATCH",
+     "CLEAN",
+     "7-0 / 10-0",
+     "CORRECTIONS",
+     "64102"
+    ],
+    [
+     "RTC 61",
+     "MMC",
+     "OPEN HATCH",
+     "CLEAN",
+     "9-0 / 10-0",
+     "",
+     "64102"
+    ],
+    [
+     "RTC 80",
+     "MMC",
+     "OPEN HATCH",
+     "CLEAN",
+     "8-0 / 10-0",
+     "CORRECTIONS",
+     "85891"
+    ],
+    [
+     "RTC 81",
+     "MMC",
+     "OPEN HATCH",
+     "CLEAN",
+     "10-6 / 11-0",
+     "CORRECTIONS",
+     "85891"
+    ],
+    [
+     "RTC 82",
+     "MMC",
+     "OPEN HATCH",
+     "CLEAN",
+     "10-0 / 11-0",
+     "CORRECTIONS",
+     "85891"
+    ],
+    [
+     "RTC 83",
+     "MMC",
+     "OPEN HATCH",
+     "CLEAN",
+     "9-6 / 11-0",
+     "CORRECTIONS",
+     "85891"
+    ],
+    [
+     "RTC 84",
+     "MMC",
+     "OPEN HATCH",
+     "CLEAN",
+     "11-0 / 12-0",
+     "",
+     "85891"
+    ],
+    [
+     "RTC 86",
+     "MMC",
+     "OPEN HATCH",
+     "CLEAN",
+     "9-6 / 11-0",
+     "CORRECTIONS",
+     "85891"
+    ],
+    [
+     "STODDARD SEA",
+     "HANDLINE",
+     "OPEN HATCH",
+     "6 OIL",
+     "2-0 / 3-0",
+     "2 CARGO / BUNKER",
+     "30000"
+    ],
+    [
+     "TENNESSEE",
+     "HERMETIC",
+     "OPEN HATCH",
+     "6 OIL",
+     "",
+     "CORRECTIONS",
+     "75000"
+    ],
+    [
+     "TMI 17",
+     "MMC",
+     "OPEN HATCH",
+     "CLEAN",
+     "5-6 / 10-0",
+     "CORRECTIONS",
+     "85000"
+    ],
+    [
+     "UMS 284",
+     "MMC",
+     "OPEN HATCH",
+     "CLEAN",
+     "5-0 / 10-0",
+     "",
+     "85000"
+    ]
+   ]
+  },
+  {
+   "company": "Reinauer",
+   "rows": []
+  },
+  {
+   "company": "Vane Brothers",
+   "rows": []
+  }
+ ],
+ "reference": [
+  {
+   "title": "Reinauer barges \u2014 vessel reference",
+   "head": [
+    "Vessel",
+    "Official #",
+    "Capacity @100% (gal)",
+    "Length \u00d7 Beam",
+    "Loaded draft",
+    "BCM",
+    "SCM",
+    "Vapor recovery",
+    "Routes"
+   ],
+   "rows": [
+    [
+     "RTC 165",
+     "1273527",
+     "161893",
+     "520' 6\" X 73' 8\"",
+     "26' 4\"",
+     "260",
+     "260",
+     "Yes",
+     "Oceans"
+    ],
+    [
+     "RTC 145",
+     "1120514",
+     "150842",
+     "477' 0\" X 72' 6\"",
+     "30' 0\"",
+     "225",
+     "252",
+     "Yes",
+     "Oceans"
+    ],
+    [
+     "RTC 150",
+     "1139735",
+     "150842",
+     "477' 0\" X 72' 6\"",
+     "30' 0\"",
+     "225",
+     "252",
+     "Yes",
+     "Oceans"
+    ],
+    [
+     "RTC 135",
+     "1089422",
+     "142372",
+     "460' 0\" X 72' 6\"",
+     "28' 6\"",
+     "220",
+     "220",
+     "Yes",
+     "Oceans"
+    ],
+    [
+     "RTC 100",
+     "1170443",
+     "108085",
+     "409' 3\" X 74' 0\"",
+     "21' 8\"",
+     "218",
+     "191",
+     "Yes",
+     "Oceans"
+    ],
+    [
+     "RTC 102",
+     "1214663",
+     "108085",
+     "413' 2\" X 74' 0\"",
+     "22' 3\"",
+     "219",
+     "194",
+     "Yes",
+     "Oceans"
+    ],
+    [
+     "RTC 103",
+     "1214893",
+     "107989",
+     "413' 2\" X 74' 0\"",
+     "22' 3\"",
+     "219",
+     "194",
+     "Yes",
+     "Oceans"
+    ],
+    [
+     "RTC 104",
+     "1234439",
+     "107989",
+     "413' 2\" X 74' 0\"",
+     "22' 3\"",
+     "219",
+     "194",
+     "Yes",
+     "Oceans"
+    ],
+    [
+     "RTC 106",
+     "1244835",
+     "107989",
+     "413' 2\" X 74' 0\"",
+     "22' 3\"",
+     "219",
+     "194",
+     "Yes",
+     "Oceans"
+    ],
+    [
+     "RTC 107",
+     "1252825",
+     "107989",
+     "413' 2\" X 74' 0\"",
+     "22' 3\"",
+     "219",
+     "194",
+     "Yes",
+     "Oceans"
+    ],
+    [
+     "RTC 108",
+     "1258783",
+     "107989",
+     "413' 2\" X 74' 0\"",
+     "22' 3\"",
+     "219",
+     "194",
+     "Yes",
+     "Oceans"
+    ],
+    [
+     "RTC 109",
+     "1268425",
+     "107989",
+     "413' 2\" X 74' 0\"",
+     "22' 3\"",
+     "219",
+     "194",
+     "Yes",
+     "Oceans"
+    ],
+    [
+     "RTC 80",
+     "1196517",
+     "85891",
+     "347' 0\" X 74' 0\"",
+     "22' 4\"",
+     "173",
+     "174",
+     "Yes",
+     "Oceans"
+    ],
+    [
+     "RTC 81",
+     "1200042",
+     "85891",
+     "347' 0\" X 74' 0\"",
+     "22' 4\"",
+     "173",
+     "174",
+     "Yes",
+     "Oceans"
+    ],
+    [
+     "RTC 82",
+     "1205655",
+     "85891",
+     "347' 0\" X 74' 0\"",
+     "22' 4\"",
+     "173",
+     "174",
+     "Yes",
+     "Oceans"
+    ],
+    [
+     "RTC 83",
+     "1209445",
+     "85891",
+     "347' 0\" X 74' 0\"",
+     "22' 4\"",
+     "173",
+     "174",
+     "Yes",
+     "Oceans"
+    ],
+    [
+     "RTC 84",
+     "1223055",
+     "85891",
+     "347' 0\" X 74' 0\"",
+     "22' 4\"",
+     "173",
+     "174",
+     "Yes",
+     "Oceans"
+    ],
+    [
+     "RTC 85",
+     "1224930",
+     "85891",
+     "347' 0\" X 74' 0\"",
+     "21' 4\"",
+     "173",
+     "174",
+     "Yes",
+     "Oceans"
+    ],
+    [
+     "RTC 60",
+     "1226399",
+     "64102",
+     "311' 0\" X 68' 0\"",
+     "20' 3\"",
+     "154",
+     "157",
+     "Yes",
+     "Oceans"
+    ],
+    [
+     "RTC 61",
+     "1228916",
+     "64102",
+     "311' 0\" X 68' 0\"",
+     "20' 3\"",
+     "154",
+     "157",
+     "Yes",
+     "Oceans"
+    ],
+    [
+     "RTC 62",
+     "1231310",
+     "64102",
+     "311' 3\" X 68' 0\"",
+     "20' 3\"",
+     "154",
+     "157",
+     "Yes",
+     "Oceans"
+    ],
+    [
+     "RTC 42",
+     "1240837",
+     "45940",
+     "300' 0\" X 60' 0\"",
+     "20' 0\"",
+     "149",
+     "151",
+     "Yes",
+     "Oceans"
+    ],
+    [
+     "RTC 26",
+     "1200667",
+     "28642",
+     "297' 5\" X 54' 0\"",
+     "10' 6\"",
+     "172",
+     "126",
+     "Yes",
+     "L.B.S."
+    ],
+    [
+     "RTC 28",
+     "1212792",
+     "28642",
+     "297' 5\" X 54' 0\"",
+     "10' 6\"",
+     "172",
+     "126",
+     "Yes",
+     "L.B.S."
+    ]
+   ]
+  },
+  {
+   "title": "Vane Brothers barges \u2014 vessel reference",
+   "head": [
+    "Name",
+    "Built",
+    "Builder",
+    "100% capacity (bbl)",
+    "Dimensions (L \u00d7 W \u00d7 D)"
+   ],
+   "rows": [
+    [
+     "B-30",
+     "2005",
+     "Corn Island (Grandview, IN)",
+     "30490",
+     "274.0 ft. x 60.0 ft. x 14.0 ft."
+    ],
+    [
+     "B-31",
+     "2006",
+     "Corn Island (Grandview, IN)",
+     "30352",
+     "274.0 ft. x 60.0 ft. x 14.0 ft."
+    ],
+    [
+     "B-32",
+     "2009",
+     "St. Johns Ship Building (Palatka, FL)",
+     "30634",
+     "274.0 ft. x 60.0 ft. x 16.5 ft."
+    ],
+    [
+     "B-33",
+     "2010",
+     "St. Johns Ship Building (Palatka, FL)",
+     "30563",
+     "274.0 ft. x 60.0 ft. x 16.5 ft."
+    ],
+    [
+     "DBL-25",
+     "2008",
+     "Bollinger (Amelia, LA)",
+     "28527",
+     "297.5 ft. x 54.0 ft. x 13.0 ft."
+    ],
+    [
+     "Double Skin 202",
+     "2000",
+     "Trinity (Madisonville, LA)",
+     "29671",
+     "297.5 ft. x 54.0 ft. x 12.0 ft."
+    ],
+    [
+     "Double Skin 204",
+     "2011",
+     "Conrad (Morgan City, LA)",
+     "30010",
+     "297.5 ft. x 54.0 ft. x 12.0 ft."
+    ],
+    [
+     "Double Skin 206",
+     "2011",
+     "Conrad (Morgan City, LA)",
+     "30004",
+     "297.5 ft. x 54.0 ft. x 12.0 ft."
+    ],
+    [
+     "Double Skin 208",
+     "2011",
+     "Conrad (Morgan City, LA)",
+     "30031",
+     "297.5 ft. x 54.0 ft. x 12.0 ft."
+    ],
+    [
+     "Double Skin 210",
+     "2012",
+     "Conrad Shipyard (Orange, TX)",
+     "30530",
+     "297.5 ft. x 54.0 ft. x 13.0 ft."
+    ],
+    [
+     "Double Skin 212",
+     "2012",
+     "Conrad Shipyard (Orange, TX)",
+     "30517",
+     "297.5 ft. x 54.0 ft. x 13.0 ft."
+    ],
+    [
+     "Double Skin 214",
+     "2012",
+     "Conrad (Morgan City, LA)",
+     "30610",
+     "297.5 ft. x 54.0 ft. x 13.0 ft."
+    ],
+    [
+     "Double Skin 216",
+     "2012",
+     "Conrad (Morgan City, LA)",
+     "30609",
+     "297.5 ft. x 54.0 ft. x 13.0 ft."
+    ],
+    [
+     "Double Skin 218",
+     "2012",
+     "Conrad Shipyard (Orange, TX)",
+     "30522",
+     "297.5 ft. x 54.0 ft. x 13.0 ft."
+    ],
+    [
+     "Double Skin 27",
+     "1999",
+     "Baltimore Marine Industries (Baltimore, MD)",
+     "33208",
+     "249.5 ft. x 64.0 ft. x 16.0 ft."
+    ],
+    [
+     "Double Skin 29",
+     "1999",
+     "Baltimore Marine Industries (Baltimore, MD)",
+     "33253",
+     "249.5 ft. x 64.0 ft. x 16.0 ft."
+    ],
+    [
+     "Double Skin 30",
+     "2006",
+     "Trinity (Ashland City, TN)",
+     "30440",
+     "308.0 ft. x 54.0 ft. x 16.0 ft."
+    ],
+    [
+     "Double Skin 302",
+     "2007",
+     "Trinity (Ashland City, TN)",
+     "30493",
+     "308.0 ft. x 54.0 ft. x 16.0 ft."
+    ],
+    [
+     "Double Skin 304",
+     "2007",
+     "Trinity (Ashland City, TN)",
+     "30489",
+     "308.0 ft. x 54.0 ft. x 16.0 ft."
+    ],
+    [
+     "Double Skin 306",
+     "2007",
+     "Trinity (Ashland City, TN)",
+     "30479",
+     "308.0 ft. x 54.0 ft. x 16.0 ft."
+    ],
+    [
+     "Double Skin 32",
+     "2006",
+     "Trinity (Ashland City, TN)",
+     "30489",
+     "308.0 ft. x 54.0 ft. x 16.0 ft."
+    ],
+    [
+     "Double Skin 34",
+     "2005",
+     "Trinity (Ashland City, TN)",
+     "30479",
+     "297.5 ft. x 54.0 ft. x 16.0 ft."
+    ],
+    [
+     "Double Skin 35",
+     "1999",
+     "Baltimore Marine Industries (Baltimore, MD)",
+     "33250",
+     "249.5 ft. x 64.0 ft. x 16.0 ft."
+    ],
+    [
+     "Double Skin 36",
+     "2005",
+     "Trinity (Ashland City, TN)",
+     "30456",
+     "297.5 ft. x 54.0 ft. x 16.0 ft."
+    ],
+    [
+     "Double Skin 38",
+     "2006",
+     "Trinity (Ashland City, TN)",
+     "30420",
+     "297.5 ft. x 54.0 ft. x 16.0 ft."
+    ],
+    [
+     "Double Skin 39",
+     "2007",
+     "Trinity (Ashland City, TN)",
+     "30502",
+     "297.5 ft. x 54.0 ft. x 16.0 ft."
+    ],
+    [
+     "Double Skin 303",
+     "2010",
+     "Conrad Shipyard (Orange, TX)",
+     "34800",
+     "277.4 ft. x 62.0 ft. x 18.5 ft."
+    ],
+    [
+     "Double Skin 305",
+     "2014",
+     "Conrad Shipyard (Orange, TX)",
+     "34841",
+     "287.0 ft. x 62.0 ft. x 18.5 ft."
+    ],
+    [
+     "Double Skin 307",
+     "2014",
+     "Conrad Shipyard (Orange, TX)",
+     "34774",
+     "287.0 ft. x 62.0 ft. x 18.5 ft."
+    ],
+    [
+     "Double Skin 309",
+     "2015",
+     "Conrad Shipyard (Orange, TX)",
+     "34776",
+     "287.0 ft. x 62.0 ft. x 18.5 ft."
+    ],
+    [
+     "Double Skin 311",
+     "2015",
+     "Conrad Shipyard (Orange, TX)",
+     "34768",
+     "287.0 ft. x 62.0 ft. x 18.5 ft."
+    ],
+    [
+     "Double Skin 313",
+     "2015",
+     "Conrad Shipyard (Orange, TX)",
+     "34851",
+     "287.0 ft. x 62.0 ft. x 18.5 ft."
+    ],
+    [
+     "Double Skin 315",
+     "2016",
+     "Conrad Shipyard (Orange, TX)",
+     "34746",
+     "287.0 ft. x 62.0 ft. x 18.5 ft."
+    ],
+    [
+     "Double Skin 317",
+     "2016",
+     "Conrad Shipyard (Orange, TX)",
+     "35000",
+     "287.0 ft. x 62.0 ft. x 18.5 ft."
+    ],
+    [
+     "Double Skin 40",
+     "2005",
+     "Bollinger (Amelia, LA)",
+     "38882",
+     "285.5 ft. x 64.0 ft. x 21.0 ft."
+    ],
+    [
+     "Double Skin 41",
+     "2008",
+     "Bollinger (Amelia, LA)",
+     "38868",
+     "285.5 ft. x 64.0 ft. x 21.0 ft."
+    ],
+    [
+     "Double Skin 43",
+     "2009",
+     "Bollinger (Amelia, LA)",
+     "38898",
+     "285.5 ft. x 64.0 ft. x 21.0 ft."
+    ],
+    [
+     "Double Skin 50",
+     "2008",
+     "Jeffboat (Jeffersonville, IN)",
+     "56165",
+     "348.0 ft. x 62.0 ft. x 24.5 ft."
+    ],
+    [
+     "Double Skin 501",
+     "2014",
+     "Jeffboat (Jeffersonville, IN)",
+     "56263",
+     "362.5 ft. x 62.0 ft. x 24.4 ft."
+    ],
+    [
+     "Double Skin 502",
+     "2008",
+     "Jeffboat (Jeffersonville, IN)",
+     "56216",
+     "348.0 ft. x 62.0 ft. x 24.4 ft."
+    ],
+    [
+     "Double Skin 503",
+     "2015",
+     "Jeffboat (Jeffersonville, IN)",
+     "56251",
+     "362.5 ft. x 62.0 ft. x 24.5 ft."
+    ],
+    [
+     "Double Skin 504",
+     "2009",
+     "Jeffboat (Jeffersonville, IN)",
+     "56214",
+     "362.5 ft. x 62.0 ft. x 24.5 ft."
+    ],
+    [
+     "Double Skin 505",
+     "2015",
+     "Jeffboat (Jeffersonville, IN)",
+     "56297",
+     "362.5 ft. x 62.0 ft. x 24.5 ft."
+    ],
+    [
+     "Double Skin 506",
+     "2009",
+     "Jeffboat (Jeffersonville, IN)",
+     "56553",
+     "362.5 ft. x 62.0 ft. x 24.5 ft."
+    ],
+    [
+     "Double Skin 507",
+     "2015",
+     "Jeffboat (Jeffersonville, IN)",
+     "54600",
+     "362.5 ft. x 62.0 ft. x 24.5 ft."
+    ],
+    [
+     "Double Skin 508",
+     "2010",
+     "Jeffboat (Jeffersonville, IN)",
+     "56214",
+     "362.5 ft. x 62.0 ft. x 24.5 ft."
+    ],
+    [
+     "Double Skin 509A",
+     "2015",
+     "Conrad Deepwater South (Amelia, LA)",
+     "55414",
+     "361.0 ft. x 62.0 ft. x 24.5 ft."
+    ],
+    [
+     "Double Skin 51",
+     "2002",
+     "Jeffboat (Jeffersonville, IN)",
+     "56263",
+     "362.5 ft. x 62.0 ft. x 24.0 ft."
+    ],
+    [
+     "Double Skin 510A",
+     "2017",
+     "Conrad Deepwater South (Amelia, LA)",
+     "55900",
+     "361.0 ft. x 62.0 ft. x 24.5 ft."
+    ],
+    [
+     "Double Skin 52",
+     "2003",
+     "Jeffboat (Jeffersonville, IN)",
+     "56469",
+     "362.5 ft. x 62.0 ft. x 24.0 ft."
+    ],
+    [
+     "Double Skin 53",
+     "2006",
+     "Jeffboat (Jeffersonville, IN)",
+     "56299",
+     "348.0 ft. x 62.0 ft. x 24.5 ft."
+    ],
+    [
+     "Double Skin 54",
+     "2005",
+     "Jeffboat (Jeffersonville, IN)",
+     "54832",
+     "362.5 ft. x 62.0 ft. x 24.5 ft."
+    ],
+    [
+     "Double Skin 55",
+     "2004",
+     "Jeffboat (Jeffersonville, IN)",
+     "56177",
+     "362.5 ft. x 62.0 ft. x 24.5 ft."
+    ],
+    [
+     "Double Skin 56",
+     "2006",
+     "Jeffboat (Jeffersonville, IN)",
+     "56317",
+     "362.5 ft. x 62.0 ft. x 24.5 ft."
+    ],
+    [
+     "Double Skin 57",
+     "2004",
+     "Jeffboat (Jeffersonville, IN)",
+     "56234",
+     "362.5 ft. x 62.0 ft. x 24.0 ft."
+    ],
+    [
+     "Double Skin 59",
+     "2005",
+     "Jeffboat (Jeffersonville, IN)",
+     "56268",
+     "362.5 ft. x 62.0 ft. x 24.5 ft."
+    ],
+    [
+     "Double Skin 601",
+     "2016",
+     "Conrad Deepwater South (Amelia, LA)",
+     "55942",
+     "361.0 ft. x 62.0 ft. x 24.5 ft."
+    ],
+    [
+     "Double Skin 602",
+     "2016",
+     "Conrad Deepwater South (Amelia, LA)",
+     "55942",
+     "361.0 ft. x 62.0 ft. x 24.5 ft."
+    ],
+    [
+     "B-200",
+     "2005",
+     "Corn Island (Grandview, IN)",
+     "20545",
+     "274.0 ft. x 50.0 ft. x 14.0 ft."
+    ],
+    [
+     "B-201",
+     "2008",
+     "St. Johns Ship Building (Palatka, FL)",
+     "20438",
+     "274.0 ft. x 50.0 ft. x 14.0 ft."
+    ],
+    [
+     "B-202",
+     "2006",
+     "Corn Island (Grandview, IN)",
+     "20532",
+     "274.0 ft. x 50.0 ft. x 14.0 ft."
+    ],
+    [
+     "Double Skin 12",
+     "1992",
+     "Trinity (Caruthersville, MO)",
+     "11006",
+     "200.0 ft. x 35.0 ft. x 12.0 ft."
+    ],
+    [
+     "Double Skin 19",
+     "1998",
+     "Galveston Ship (Galveston, TX)",
+     "18742",
+     "297.5 ft. x 50.0 ft. x 12.0 ft."
+    ],
+    [
+     "Double Skin 8",
+     "1995",
+     "Alabama Shipyard (Mobil, AL)",
+     "10312",
+     "174.6 ft. x 46.7 ft. x 12.7 ft."
+    ],
+    [
+     "JNB-22",
+     "2009",
+     "Trinity (Ashland City, TN)",
+     "21900",
+     "250.0 ft. x 54.0 ft. x 12.0 ft."
+    ],
+    [
+     "RA-59",
+     "1979",
+     "Tacoma Boatbuilding (Tacoma, WA)",
+     "1800",
+     "101.8 ft. x 26.0 ft. x 8.3 ft."
+    ],
+    [
+     "SS-1102",
+     "1997",
+     "Sun State Marine (Green Cove Springs, FL)",
+     "12065",
+     "200.0 ft. x 36.0 ft. x 12.0 ft."
+    ],
+    [
+     "SS-1103",
+     "1998",
+     "Sun State Marine (Green Cove Springs, FL)",
+     "12112",
+     "200.0 ft. x 36.0 ft. x 12.0 ft."
+    ]
+   ]
+  }
+ ]
+}
