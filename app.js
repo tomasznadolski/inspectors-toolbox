@@ -972,13 +972,14 @@
       refSet.rows.forEach(function (r) { refMap[r[0]] = r[1]; order.push(r[0]); });
       Object.keys(obsMap).forEach(function (t) { if (order.indexOf(t) < 0) order.push(t); });
       var hasObs = order.some(function (t) { return !!obsMap[t]; });
+      var fullObs = refSet.rows.length > 0 && refSet.rows.every(function (r) { return !!obsMap[r[0]]; });
       var head = refSets.length > 1 ? esc(refSet.label) : 'Reference &amp; Observed Heights';
       html += '<div class="work-block"><div class="work-head">' + head + '</div>';
       if (refSet.note) html += '<div class="work-line">' + esc(refSet.note) + '</div>';
       if (!Array.isArray(refSet.observedRows) && obsSets.length === 1 && obsSets[0].note) {
         html += '<div class="work-line">' + esc(obsSets[0].note) + '</div>';
       }
-      if (hasObs) {
+      if (fullObs) {
         html += '<table class="rh-table"><thead><tr><th>Tank</th><th>Reference Height</th><th>Observed Height</th></tr></thead><tbody>' +
           order.map(function (t) {
             return '<tr><td>' + esc(t) + '</td><td>' + esc(refMap[t] || '') + '</td><td>' + esc(obsMap[t] || '') + '</td></tr>';
@@ -991,7 +992,8 @@
           order.map(function (t) {
             return '<tr><td>' + esc(t) + '</td><td>' + esc(refMap[t] || '') + '</td></tr>';
           }).join('') + '</tbody></table>' +
-          '<div class="work-line">No recorded observed heights as of yet.</div>';
+          '<div class="work-line"><strong>Data not available</strong> — the full observed heights for this barge are not on file yet.</div>' +
+          '<div class="work-line">If you have documents or information for this barge, send them to Tomasz Nadolski and they will be uploaded right away. If you spot an error, report it to Tomasz and it will be fixed.</div>';
       }
       html += '</div>';
     });
