@@ -212,19 +212,19 @@
     if (!stSel) { box.hidden = true; return; }
     var ch = stSel.chart;
     document.getElementById('stDetailTitle').textContent =
-      stSel.terminal.name + ' — Tank ' + stSel.tank.tank;
-    var rows = [['Chart', ch.label], ['Table type', ch.table || '—']];
+      stSel.terminal.name + ' Tank ' + stSel.tank.tank;
+    var rows = [['Table type', ch.table || '—']];
     if (ch.roof) rows.push(['Roof', ch.roof]);
     if (ch.api) rows.push(['API gravity', ch.api]);
     if (ch.product) rows.push(['Product', ch.product]);
     if (ch.gaugeHt) rows.push(['Gauge height', ch.gaugeHt]);
     if (ch.strapped) rows.push(['Strapped', ch.strapped]);
-    rows.push(['Files on record', String(ch.files)]);
     var tbl = TABLES && TABLES.tables ? TABLES.tables[ch.id] : null;
-    rows.push(['Interpolation table', tbl ? 'On file — calculator live' : 'Not transcribed yet (lookup only)']);
-    if (tbl && tbl.critZone) {
-      rows.push(['Critical zone', tbl.critZone[0] + ' in – ' + tbl.critZone[1] + ' in (flagged automatically)']);
+    if (tbl && tbl.critZones && tbl.critZones.length) {
+      rows.push(['Critical zone', tbl.critZones.map(function (z) { return bgFmtGauge(z[0]) + ' to ' + bgFmtGauge(z[1]); }).join(' · ')]);
+      if (tbl.critCorr) rows.push(['Critical zone correction', tbl.critCorr]);
     }
+    rows.push(['Interpolation table', tbl ? 'On file — calculator live' : 'Not present']);
     document.getElementById('stDetailList').innerHTML = rows.map(function (r) {
       return '<dt>' + esc(r[0]) + '</dt><dd>' + esc(r[1]) + '</dd>';
     }).join('');
@@ -353,7 +353,9 @@
         w = Interp.parseGauge(wRaw);
         if (w === null) { nd.textContent = 'Could not read that water cut. Use feet-inches, e.g. 0-3 1/4.'; nd.hidden = false; return; }
       }
-      var inZone = !!(tbl.critZone && g >= tbl.critZone[0] && g <= tbl.critZone[1]);
+      var zoneHit = null;
+      (tbl.critZones || []).forEach(function (z) { if (g >= z[0] && g <= z[1]) zoneHit = z; });
+      var inZone = !!zoneHit;
       var html = '';
       if (inZone) html += '<div class="crit-flag">IN CRITICAL ZONE</div>';
       html += breakdownHTML('TOV', g, r, unit);
@@ -405,8 +407,8 @@
         }
       }
       if (inZone) {
-        html += '<div>The gauge falls inside this chart\'s critical zone (' + tbl.critZone[0] + ' in – ' +
-          tbl.critZone[1] + ' in) — treat this TOV with the usual critical-zone caution.</div>';
+        html += '<div>The gauge falls inside this chart\'s critical zone (' + bgFmtGauge(zoneHit[0]) + ' to ' +
+          bgFmtGauge(zoneHit[1]) + ') — treat this TOV with the usual critical-zone caution.</div>';
       }
       res.innerHTML = html;
       res.hidden = false;
