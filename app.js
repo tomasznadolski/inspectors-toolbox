@@ -80,6 +80,18 @@
     } catch (e) { return fallback; }
   }
   function saveJSON(k, v) { lsSet(k, JSON.stringify(v)); }
+  function natCmp(a, b) {
+    var ax = String(a).split(/(\d+)/), bx = String(b).split(/(\d+)/);
+    for (var i = 0; i < Math.max(ax.length, bx.length); i++) {
+      if (ax[i] === undefined) return -1;
+      if (bx[i] === undefined) return 1;
+      var an = /^\d+$/.test(ax[i]) ? parseInt(ax[i], 10) : ax[i].toLowerCase();
+      var bn = /^\d+$/.test(bx[i]) ? parseInt(bx[i], 10) : bx[i].toLowerCase();
+      if (an < bn) return -1;
+      if (an > bn) return 1;
+    }
+    return 0;
+  }
   function esc(s) {
     return String(s === null || s === undefined ? '' : s)
       .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
@@ -663,7 +675,7 @@
     if (bgInit) return;
     bgInit = true;
     loadBarges().then(function () {
-      var names = Object.keys(BARGES.barges || {}).sort();
+      var names = Object.keys(BARGES.barges || {}).sort(natCmp);
       fillSelect(document.getElementById('bgBarge'),
         names.map(function (n) { return { value: n, label: n }; }), 'Pick a barge…');
     });
