@@ -8,6 +8,7 @@
 
   var TITLES = {
     strapping: 'Strapping Charts', vessel: 'Vessel Calculations', work: 'Work Toolbox',
+    bargecalc: 'Barge Calculations', vef: 'VEF', guides: 'Guides & Checklists',
     instruments: 'Instruments'
   };
   var DOCK = ['strapping', 'vessel', 'work', 'instruments'];
@@ -35,6 +36,8 @@
     document.getElementById('main').scrollTop = 0;
     window.scrollTo(0, 0);
     if (page === 'work') initWork();
+    if (page === 'bargecalc') initBargeCalc();
+    if (page === 'vef') initVef();
     if (page === 'instruments') initInstruments();
   }
 
@@ -420,11 +423,14 @@
   });
 
   /* ---------- barge calculations (data/barges.json — RTC ullage books) ----------
-     Flow per the books' own worked example (RTC 135 book, p.1): trim = |aft - fwd|
-     drafts, down by the deeper end; the printed trim correction for that tank is
-     ADDED to the observed ullage; the corrected ullage is interpolated in the
-     tank's ullage table for the TOV. Books without a printed correction table
-     for the tank: the gauge is used as read. */
+     Multi-tank flow (owner's spec, Nov 29 2026): pick the barge, enter the two
+     drafts once, then enter EVERY tank's gauge — typed, per-tank voice, or one
+     long dictated transcript ("one port three feet three inches and a half,
+     one starboard ...") that fills the whole grid at once. Per the books' own
+     worked example (RTC 135, p.1): trim = |aft − fwd|, down by the deeper end;
+     the printed trim correction is ADDED to the observed ullage; the corrected
+     ullage is interpolated in the tank's table for the TOV. Books without a
+     printed correction table for a tank: the gauge is used as read. */
   var BARGES = null;
   var bgInit = false;
   function loadBarges() {
@@ -441,36 +447,132 @@
       return a.slice(-1) < b.slice(-1) ? -1 : 1;
     });
   }
-  function renderBgDetail() {
-    var box = document.getElementById('bgDetail');
+  function bgCorrection(barge, tName, fIn, aIn) {
+    /* Returns { corr, applied, lines[] } — corr in inches, added to the ullage. */
+    var out = { corr: 0, applied: false, lines: [] };
+    if (fIn === null || aIn === null) return out;
+    var trimIn = Math.abs(aIn - fIn);
+    var dir = aIn > fIn ? 'stern' : (fIn > aIn ? 'bow' : null);
+    out.lines.push('Forward ' + fmtGauge(fIn) + ' · Aft ' + fmtGauge(aIn) + ' → trim ' +
+      fmtGauge(trimIn) + (dir ? ' down by the ' + dir : ' — even keel'));
+    if (!dir) { out.lines.push('No trim — no correction.'); return out; }
+    var tc = barge.trimCorrections && barge.trimCorrections[tName];
+    if (!tc) {
+      out.lines.push('This book prints no trim-correction table for tank ' + tName + ' — gauge used as read.');
+      return out;
+    }
+    var arr = tc[dir]; // index 0..5 = trim 1..6 ft
+    var trimFt = trimIn / 12, clamped = false;
+    if (trimFt > 6) { trimFt = 6; clamped = true; }
+    var lo = Math.floor(trimFt), hi = Math.ceil(trimFt);
+    var cLo = lo === 0 ? 0 : arr[lo - 1];
+    var cHi = hi === 0 ? 0 : arr[hi - 1];
+    out.corr = hi === lo ? cLo : cLo + (trimFt - lo) * (cHi - cLo);
+    out.applied = true;
+    out.lines.push('Correction from the printed table (' + dir + '): ' +
+      (lo >= 1 ? fmtInchesVal(arr[lo - 1]) + '″ at ' + lo + ' ft' : '0″ at 0 ft') +
+      (hi !== lo ? ' · ' + fmtInchesVal(arr[hi - 1]) + '″ at ' + hi + ' ft' : '') +
+      ' → ' + (out.corr >= 0 ? '+' : '−') + fmtInchesVal(Math.abs(out.corr)) + '″' +
+      (clamped ? ' (table ends at 6 ft — 6 ft value used)' : ''));
+    return out;
+  }
+  function bgRenderTanks() {
+    var grid = document.getElementById('bgTanks');
+    var bName = document.getElementById('bgBarge').value;
+    var barge = BARGES && BARGES.barges ? BARGES.barges[bName] : null;
     document.getElementById('bgResult').hidden = true;
     document.getElementById('bgNoData').hidden = true;
-    var bName = document.getElementById('bgBarge').value;
-    var tName = document.getElementById('bgTank').value;
-    var barge = BARGES && BARGES.barges ? BARGES.barges[bName] : null;
-    var tk = barge && tName ? barge.tanks[tName] : null;
-    if (!tk) { box.hidden = true; return; }
-    document.getElementById('bgDetailTitle').textContent = bName + ' — Tank ' + tName;
-    var rows = [['Book gauge height', tk.gaugeHeight || '—'],
-      ['Table points', String(tk.points.length)],
-      ['Table range (ullage)', fmtGauge(tk.points[0][0]) + ' – ' + fmtGauge(tk.points[tk.points.length - 1][0])]];
-    var tc = barge.trimCorrections && barge.trimCorrections[tName];
-    rows.push(['Trim correction', tc ? 'Printed table on file — 1 to 6 ft, down by bow / stern' : 'No printed table for this tank — gauge used as read']);
-    loadWork().then(function () {
-      var e = (WORK.refHeights || []).filter(function (x) { return x.name === bName; })[0];
-      if (e) {
-        var ref = e.sets.filter(function (s) { return !s.observed; })[0];
-        var obs = e.sets.filter(function (s) { return s.observed; })[0];
-        var rv = ref ? (ref.rows.filter(function (r) { return r[0] === tName; })[0] || [])[1] : null;
-        var ov = obs ? (obs.rows.filter(function (r) { return r[0] === tName; })[0] || [])[1] : null;
-        if (rv) rows.push(['Workbook reference height', rv]);
-        if (ov) rows.push(['Observed height (job workbooks)', ov]);
-      }
-      document.getElementById('bgDetailList').innerHTML = rows.map(function (r) {
-        return '<dt>' + esc(r[0]) + '</dt><dd>' + esc(r[1]) + '</dd>';
-      }).join('');
-      box.hidden = false;
-    });
+    if (!barge) { grid.innerHTML = ''; return; }
+    grid.innerHTML = bgTankList(barge).map(function (t) {
+      return '<div class="bg-row"><span class="bg-tank-name">Tank ' + esc(t) + '</span>' +
+        '<input class="bg-gauge" id="bgG-' + esc(t) + '" data-tank="' + esc(t) + '" type="text" placeholder="e.g. 7-10 1/2" autocomplete="off">' +
+        '<button class="voice-btn" data-voice="bgG-' + esc(t) + '" type="button">Voice</button></div>';
+    }).join('');
+    grid.querySelectorAll('.voice-btn').forEach(function (b) { attachVoice(b); });
+  }
+  /* --- spoken-gauge transcript: "one port three feet three inches and a half" --- */
+  var BG_NUMW = { zero: 0, one: 1, two: 2, three: 3, four: 4, five: 5, six: 6, seven: 7, eight: 8, nine: 9, ten: 10, eleven: 11, twelve: 12 };
+  function bgNum(tok) {
+    if (/^\d+$/.test(tok)) return parseInt(tok, 10);
+    return Object.prototype.hasOwnProperty.call(BG_NUMW, tok) ? BG_NUMW[tok] : null;
+  }
+  function bgSpokenGauge(seg) {
+    /* One tank's spoken gauge segment → inches, or null. */
+    var s = ' ' + seg.toLowerCase().replace(/,/g, ' ') + ' ';
+    var direct = s.match(/(\d+)\s*(?:-|')\s*(\d+)(?:\s+(\d+)\s*\/\s*(\d+))?/);
+    if (direct && /\d/.test(s)) {
+      var dv = parseInt(direct[1], 10) * 12 + parseInt(direct[2], 10) +
+        (direct[3] ? parseInt(direct[3], 10) / parseInt(direct[4], 10) : 0);
+      if (dv > 0) return dv;
+    }
+    var frac = 0;
+    var fm = s.match(/(zero|one|two|three|four|five|six|seven|\d+)\s+(eighths?|sixteenths?)/);
+    if (fm) { frac = bgNum(fm[1]) / (fm[2].indexOf('eight') === 0 ? 8 : 16); s = s.replace(fm[0], ' '); }
+    else if (/\bthree\s+quarters?\b/.test(s)) { frac = 0.75; s = s.replace(/\bthree\s+quarters?\b/, ' '); }
+    else if (/\bquarter\b/.test(s)) { frac = 0.25; s = s.replace(/\bquarter\b/, ' '); }
+    else if (/\bhalf\b/.test(s)) { frac = 0.5; s = s.replace(/\bhalf\b/, ' '); }
+    var feet = null, inches = null;
+    var fMatch = s.match(/(zero|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|\d+)\s*(?:feet|foot|ft)\b/);
+    if (fMatch) { feet = bgNum(fMatch[1]); s = s.replace(fMatch[0], ' '); }
+    var iMatch = s.match(/(zero|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|\d+)\s*(?:inches|inch|in)\b/);
+    if (iMatch) { inches = bgNum(iMatch[1]); s = s.replace(iMatch[0], ' '); }
+    if (feet === null || inches === null) {
+      var nums = [];
+      s.replace(/\b(zero|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|\d+)\b/g, function (m) { nums.push(bgNum(m)); return m; });
+      if (feet === null && nums.length) feet = nums.shift();
+      if (inches === null && nums.length) inches = nums.shift();
+    }
+    if (feet === null && inches === null) return null;
+    return (feet || 0) * 12 + (inches || 0) + frac;
+  }
+  function bgParseTranscript(text) {
+    /* Full dictated run → { tankName: inches }. Labels: "one port", "1S", ... */
+    var lower = ' ' + String(text).toLowerCase() + ' ';
+    var marks = [];
+    var re = /\b(zero|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|\d+)\s*(port|starboard|stbd|center|centre)\b/g;
+    var m;
+    while ((m = re.exec(lower)) !== null) {
+      var side = m[2] === 'port' ? 'P' : (m[2] === 'center' || m[2] === 'centre') ? 'C' : 'S';
+      marks.push({ idx: m.index, end: m.index + m[0].length, tank: bgNum(m[1]) + side });
+    }
+    var re2 = /\b(\d)\s*([psc])\b/g;
+    while ((m = re2.exec(lower)) !== null) {
+      marks.push({ idx: m.index, end: m.index + m[0].length, tank: m[1] + m[2].toUpperCase() });
+    }
+    marks.sort(function (a, b) { return a.idx - b.idx; });
+    var out = {};
+    for (var i = 0; i < marks.length; i++) {
+      var segEnd = i + 1 < marks.length ? marks[i + 1].idx : lower.length;
+      var inches = bgSpokenGauge(lower.slice(marks[i].end, segEnd));
+      if (inches !== null) out[marks[i].tank] = inches;
+    }
+    return out;
+  }
+  function bgDictateAll() {
+    var note = document.getElementById('bgDictateNote');
+    var SR2 = window.SpeechRecognition || window.webkitSpeechRecognition;
+    if (!SR2) { note.textContent = 'Voice is not available in this browser — type the gauges instead.'; return; }
+    var rec = new SR2();
+    rec.lang = 'en-US'; rec.interimResults = false; rec.continuous = true;
+    note.textContent = 'Listening… dictate every tank in one go ("one port three feet three inches and a half, one starboard …"). Tap again to stop.';
+    var btn = document.getElementById('bgDictate');
+    var running = true;
+    btn.textContent = 'Stop listening';
+    rec.onresult = function (ev) {
+      var text = '';
+      for (var i = 0; i < ev.results.length; i++) text += ev.results[i][0].transcript + ' ';
+      var parsed = bgParseTranscript(text);
+      var filled = [];
+      Object.keys(parsed).forEach(function (t) {
+        var input = document.getElementById('bgG-' + t);
+        if (input) { input.value = fmtGauge(parsed[t]); filled.push(t); }
+      });
+      if (filled.length) note.textContent = 'Filled: ' + filled.join(', ') + '. Still listening — tap Stop when done.';
+    };
+    rec.onend = function () { running = false; btn.textContent = 'Dictate all gauges'; };
+    rec.onerror = function () { running = false; btn.textContent = 'Dictate all gauges'; };
+    btn.onclick = function () { if (running) { rec.stop(); } else { bgDictateAll(); } };
+    try { rec.start(); } catch (e) { note.textContent = 'Could not start voice capture.'; }
   }
   function initBargeCalc() {
     if (bgInit) return;
@@ -480,93 +582,118 @@
       fillSelect(document.getElementById('bgBarge'),
         names.map(function (n) { return { value: n, label: n }; }), 'Pick a barge…');
     });
+    document.getElementById('bgBarge').addEventListener('change', bgRenderTanks);
+    document.getElementById('bgDictate').addEventListener('click', bgDictateAll);
+    document.getElementById('bgCalc').addEventListener('click', bgCalculateAll);
   }
-  document.querySelector('[data-nav="bargecalc"]').addEventListener('click', initBargeCalc);
-  document.getElementById('bgBarge').addEventListener('change', function () {
-    var barge = BARGES && BARGES.barges ? BARGES.barges[this.value] : null;
-    fillSelect(document.getElementById('bgTank'),
-      bgTankList(barge).map(function (t) { return { value: t, label: 'Tank ' + t }; }), 'Pick a tank…');
-    renderBgDetail();
-  });
-  document.getElementById('bgTank').addEventListener('change', renderBgDetail);
-  document.getElementById('bgCalc').addEventListener('click', function () {
+  function bgCalculateAll() {
     initBargeCalc();
     var res = document.getElementById('bgResult');
     var nd = document.getElementById('bgNoData');
     res.hidden = true; nd.hidden = true;
     var bName = document.getElementById('bgBarge').value;
-    var tName = document.getElementById('bgTank').value;
     var barge = BARGES && BARGES.barges ? BARGES.barges[bName] : null;
-    var tk = barge && tName ? barge.tanks[tName] : null;
-    if (!tk) { nd.textContent = 'Pick a barge and tank first.'; nd.hidden = false; return; }
-    var g = Interp.parseGauge(document.getElementById('bgGauge').value);
-    if (g === null) { nd.textContent = 'Could not read that gauge. Use feet-inches, e.g. 7-10 1/2.'; nd.hidden = false; return; }
-    var ghIn = Interp.parseGauge((tk.gaugeHeight || '').replace(/'-/g, '-'));
-    var html = '';
-    var ull = g;
-    if (document.getElementById('bgType').value === 'innage') {
-      if (ghIn === null) { nd.textContent = 'This tank has no book gauge height on file — innage cannot be converted.'; nd.hidden = false; return; }
-      ull = ghIn - g;
-      html += '<div class="work-block"><div class="work-head">Innage → ullage</div>' +
-        '<div class="work-line">Book gauge height ' + esc(fmtGauge(ghIn)) + ' − innage ' + esc(fmtGauge(g)) +
-        ' = ullage ' + esc(fmtGauge(ull)) + '</div></div>';
-    } else {
-      html += '<div class="work-block"><div class="work-head">Observed ullage</div>' +
-        '<div class="work-line">' + esc(fmtGauge(ull)) + '</div></div>';
-    }
+    if (!barge) { nd.textContent = 'Pick a barge first.'; nd.hidden = false; return; }
     var fRaw = document.getElementById('bgDraftF').value.trim();
     var aRaw = document.getElementById('bgDraftA').value.trim();
-    var corr = 0, corrApplied = false;
-    if (fRaw || aRaw) {
-      var f = Interp.parseGauge(fRaw), a = Interp.parseGauge(aRaw);
-      if (f === null || a === null) { nd.textContent = 'Could not read a draft. Use feet-inches, e.g. 3-0.'; nd.hidden = false; return; }
-      var trimIn = Math.abs(a - f);
-      var dir = a > f ? 'stern' : (f > a ? 'bow' : null);
-      var tc2 = barge.trimCorrections && barge.trimCorrections[tName];
-      html += '<div class="work-block"><div class="work-head">Trim</div>' +
-        '<div class="work-line">Forward ' + esc(fmtGauge(f)) + ' · Aft ' + esc(fmtGauge(a)) + ' → trim ' +
-        esc(fmtGauge(trimIn)) + (dir ? ' down by the ' + dir : ' — even keel') + '</div>';
-      if (!dir) {
-        html += '<div class="work-line">No trim — no correction.</div>';
-      } else if (!tc2) {
-        html += '<div class="work-line">This book prints no trim-correction table for tank ' + esc(tName) +
-          ' — gauge used as read.</div>';
+    var fIn = fRaw ? Interp.parseGauge(fRaw) : null;
+    var aIn = aRaw ? Interp.parseGauge(aRaw) : null;
+    if ((fRaw && fIn === null) || (aRaw && aIn === null)) {
+      nd.textContent = 'Could not read a draft. Use feet-inches, e.g. 3-0.'; nd.hidden = false; return;
+    }
+    var type = document.getElementById('bgType').value;
+    var html = '', total = 0, counted = 0, problems = [];
+    bgTankList(barge).forEach(function (tName) {
+      var input = document.getElementById('bgG-' + tName);
+      var raw = input ? input.value.trim() : '';
+      if (!raw) return;
+      var tk = barge.tanks[tName];
+      var g = Interp.parseGauge(raw);
+      if (g === null) { problems.push(tName + ': could not read "' + raw + '"'); return; }
+      var block = '<div class="work-block"><div class="work-head">Tank ' + esc(tName) + '</div>';
+      var ull = g;
+      if (type === 'innage') {
+        var ghIn = Interp.parseGauge((tk.gaugeHeight || '').replace(/'-/g, '-'));
+        if (ghIn === null) { problems.push(tName + ': no book gauge height — innage cannot be converted'); return; }
+        ull = ghIn - g;
+        block += '<div class="work-line">Book gauge height ' + esc(fmtGauge(ghIn)) + ' − innage ' +
+          esc(fmtGauge(g)) + ' = ullage ' + esc(fmtGauge(ull)) + '</div>';
       } else {
-        var arr = tc2[dir]; // index 0..5 = trim 1..6 ft
-        var trimFt = trimIn / 12;
-        var clamped = false;
-        if (trimFt > 6) { trimFt = 6; clamped = true; }
-        var lo = Math.floor(trimFt), hi = Math.ceil(trimFt);
-        var cLo = lo === 0 ? 0 : arr[lo - 1];
-        var cHi = hi === 0 ? 0 : arr[hi - 1];
-        corr = hi === lo ? cLo : cLo + (trimFt - lo) * (cHi - cLo);
-        corrApplied = true;
-        html += '<div class="work-line">Correction from the printed table (' + dir + '): ' +
-          (lo >= 1 ? fmtInchesVal(arr[lo - 1]) + '″ at ' + lo + ' ft' : '0″ at 0 ft') +
-          (hi !== lo ? ' · ' + fmtInchesVal(arr[hi - 1]) + '″ at ' + hi + ' ft' : '') +
-          ' → ' + (corr >= 0 ? '+' : '−') + fmtInchesVal(Math.abs(corr)) + '″' +
-          (clamped ? ' (table ends at 6 ft — 6 ft value used)' : '') + '</div>';
+        block += '<div class="work-line">Observed ullage ' + esc(fmtGauge(ull)) + '</div>';
       }
-      html += '</div>';
+      var c = bgCorrection(barge, tName, fIn, aIn);
+      c.lines.forEach(function (ln) { block += '<div class="work-line">' + esc(ln) + '</div>'; });
+      var corrected = ull + c.corr;
+      if (c.applied) {
+        block += '<div class="work-line">Corrected ullage: ' + esc(fmtGauge(ull)) + ' ' +
+          (c.corr >= 0 ? '+' : '−') + ' ' + fmtInchesVal(Math.abs(c.corr)) + '″ = ' + esc(fmtGauge(corrected)) + '</div>';
+      }
+      var r = Interp.interpolate(tk.points, corrected);
+      if (!r) {
+        block += '<div class="work-line">Corrected ullage ' + esc(fmtGauge(corrected)) +
+          ' is outside this tank\'s printed table range (' + esc(fmtGauge(tk.points[0][0])) + ' – ' +
+          esc(fmtGauge(tk.points[tk.points.length - 1][0])) + ') — no extrapolation.</div></div>';
+        html += block; problems.push(tName + ': outside the printed table range');
+        return;
+      }
+      block += '<div class="work-line">TOV ' + r.volume.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 }) + ' bbl</div></div>';
+      html += block;
+      total += r.volume; counted++;
+    });
+    if (!counted && !problems.length) {
+      nd.textContent = 'Enter at least one tank gauge first.'; nd.hidden = false; return;
     }
-    var corrected = ull + corr;
-    if (corrApplied) {
-      html += '<div class="work-block"><div class="work-head">Corrected ullage</div>' +
-        '<div class="work-line">' + esc(fmtGauge(ull)) + ' ' + (corr >= 0 ? '+' : '−') + ' ' +
-        fmtInchesVal(Math.abs(corr)) + '″ = ' + esc(fmtGauge(corrected)) + '</div></div>';
+    if (problems.length) {
+      html += '<div class="work-block"><div class="work-head">Check entries</div>' +
+        problems.map(function (p) { return '<div class="work-line">' + esc(p) + '</div>'; }).join('') + '</div>';
     }
-    var r = Interp.interpolate(tk.points, corrected);
-    if (!r) {
-      nd.innerHTML = 'Corrected ullage ' + esc(fmtGauge(corrected)) + ' is outside this tank\'s printed table range (' +
-        esc(fmtGauge(tk.points[0][0])) + ' – ' + esc(fmtGauge(tk.points[tk.points.length - 1][0])) +
-        ') — no extrapolation. The blank range at the top of the tank is blank in the book itself.';
-      nd.hidden = false; return;
-    }
-    html += breakdownHTML('TOV', corrected, r, 'barrels');
-    html += bigFigure('TOV', r.volume, 'barrels');
+    if (counted) html += bigFigure('Total TOV — ' + counted + ' tank' + (counted === 1 ? '' : 's'), total, 'barrels');
     res.innerHTML = html;
     res.hidden = false;
-  });
+  }
+
+  /* ---------- VEF (data/vef.json — AIMS East Coast Barge roster) ----------
+     Owner forwards the monthly AIMS VEF email; Mika updates vef.json from it.
+     The page shows the barge's VEF for loading or discharge, that side's own
+     "last updated" date from AIMS, and the roster edition — so anyone can see
+     at a glance whether the data is current. */
+  var VEF = null;
+  var vefInit = false;
+  function loadVef() {
+    if (VEF) return Promise.resolve(VEF);
+    return fetch('data/vef.json').then(function (r) { return r.json(); })
+      .then(function (j) { VEF = j; return j; })
+      .catch(function () { VEF = { barges: [], edition: '' }; return VEF; });
+  }
+  function initVef() {
+    if (vefInit) return;
+    vefInit = true;
+    loadVef().then(function () {
+      fillSelect(document.getElementById('vefBarge'),
+        (VEF.barges || []).map(function (b) { return { value: b.name, label: b.name }; }), 'Pick a barge…');
+      document.getElementById('vefEdition').textContent =
+        'Roster data: ' + (VEF.edition || '—') + ' · Source: ' + (VEF.source || 'AIMS VEF') +
+        '. If this edition is not the current month, the new AIMS email has not been put in yet.';
+      renderVef();
+    });
+    document.getElementById('vefBarge').addEventListener('change', renderVef);
+    document.getElementById('vefOp').addEventListener('change', renderVef);
+  }
+  function renderVef() {
+    var box = document.getElementById('vefResult');
+    var name = document.getElementById('vefBarge').value;
+    var op = document.getElementById('vefOp').value;
+    var b = (VEF && VEF.barges || []).filter(function (x) { return x.name === name; })[0];
+    if (!b) { box.hidden = true; return; }
+    var vef = op === 'load' ? b.loadVef : b.dischargeVef;
+    var upd = op === 'load' ? b.loadUpdated : b.dischargeUpdated;
+    box.innerHTML = '<div class="work-block"><div class="work-head">' + esc(b.name) + ' — ' +
+      (op === 'load' ? 'Loading' : 'Discharge') + '</div>' +
+      '<div class="vef-big">' + esc(vef) + '</div>' +
+      '<div class="work-line">VEF last updated by AIMS: ' + (upd ? esc(upd) : 'no qualifying trips on record') + '</div>' +
+      '<div class="work-line">Roster edition: ' + esc(VEF.edition || '—') + '</div></div>';
+    box.hidden = false;
+  }
 
   /* ---------- guides & checklists (data/guides.json — trainee documents) ---------- */
   var GUIDES = null;
@@ -668,7 +795,7 @@
   document.querySelectorAll('#workModes .seg-btn').forEach(function (b) {
     b.addEventListener('click', function () { setWorkMode(b.getAttribute('data-wmode')); });
   });
-  setWorkMode('rh');
+  setWorkMode('convert');
 
   function compLabel(lab) {
     var m = /^(\d+)([PSC])$/.exec(lab || '');
@@ -850,6 +977,7 @@
         'Pick a barge…');
       fillInfoSelect('');
       renderContacts();
+      cvPopulate();
     });
   }
   document.getElementById('wkRhBarge').addEventListener('change', onRhBarge);
@@ -989,6 +1117,59 @@
       'Gauge height ' + fmtGauge(ref) + ' − ' + taken + ' ' + fmtGauge(val) + ' = ' + given + ' ' + fmtGauge(out),
       fmtGauge(out) + ' ' + given));
   });
+
+
+  /* ---------- ullage <-> innage converter (top of Converters) ----------
+     Uses the tank's reference height from the Work Toolbox data; the
+     reference-height field stays editable for any tank not on file. */
+  var cvWired = false;
+  function cvPopulate() {
+    var sel = document.getElementById('cvBarge');
+    if (!sel || sel.options.length) return;
+    fillSelect(sel, (WORK.refHeights || []).map(function (e) { return { value: e.name, label: e.name }; }), 'Pick a barge…');
+    if (!cvWired) {
+      cvWired = true;
+      document.getElementById('cvBarge').addEventListener('change', cvTanks);
+      document.getElementById('cvTank').addEventListener('change', cvRefFill);
+      document.getElementById('cvUllage').addEventListener('input', function () { cvConvert('ullage'); });
+      document.getElementById('cvInnage').addEventListener('input', function () { cvConvert('innage'); });
+      document.getElementById('cvRef').addEventListener('input', function () { cvConvert('ullage'); });
+    }
+  }
+  function cvEntry() {
+    var name = document.getElementById('cvBarge').value;
+    return (WORK.refHeights || []).filter(function (e) { return e.name === name; })[0] || null;
+  }
+  function cvTanks() {
+    var e = cvEntry();
+    var tanks = [];
+    if (e) {
+      var ref = e.sets.filter(function (s) { return !s.observed; })[0];
+      if (ref) tanks = ref.rows.map(function (r) { return r[0]; });
+    }
+    fillSelect(document.getElementById('cvTank'), tanks.map(function (t) { return { value: t, label: 'Tank ' + t }; }), 'Pick a tank…');
+    document.getElementById('cvRef').value = '';
+  }
+  function cvRefFill() {
+    var e = cvEntry();
+    var t = document.getElementById('cvTank').value;
+    if (!e || !t) return;
+    var ref = e.sets.filter(function (s) { return !s.observed; })[0];
+    var row = ref ? ref.rows.filter(function (r) { return r[0] === t; })[0] : null;
+    if (row) { document.getElementById('cvRef').value = row[1]; cvConvert('ullage'); }
+  }
+  function cvConvert(from) {
+    var box = document.getElementById('cvUiResult');
+    var refIn = Interp.parseGauge(document.getElementById('cvRef').value.replace(/'-/g, '-'));
+    var src = Interp.parseGauge(document.getElementById(from === 'ullage' ? 'cvUllage' : 'cvInnage').value);
+    if (refIn === null || src === null) { box.hidden = true; return; }
+    var other = refIn - src;
+    document.getElementById(from === 'ullage' ? 'cvInnage' : 'cvUllage').value = fmtGauge(other);
+    box.innerHTML = '<div class="work-line">Reference height ' + esc(fmtGauge(refIn)) + ' − ' +
+      (from === 'ullage' ? 'ullage ' : 'innage ') + esc(fmtGauge(src)) + ' = ' +
+      (from === 'ullage' ? 'innage ' : 'ullage ') + '<strong>' + esc(fmtGauge(other)) + '</strong></div>';
+    box.hidden = false;
+  }
 
   /* ---------- instruments (descriptions from data/work.json methodNotes) ---------- */
   var instInitDone = false;

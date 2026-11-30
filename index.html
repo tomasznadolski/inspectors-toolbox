@@ -24,9 +24,10 @@
       <div class="nav-group">
         <div class="nav-group-title">Work</div>
         <button class="nav-item" data-nav="strapping">Strapping Charts</button>
-        <button class="nav-item" data-nav="vessel">Vessel Calculations</button>
-        <button class="nav-item" data-nav="bargecalc">Barge Calculations</button>
         <button class="nav-item" data-nav="work">Work Toolbox</button>
+        <button class="nav-item" data-nav="bargecalc">Barge Calculations</button>
+        <button class="nav-item" data-nav="vef">VEF</button>
+        <button class="nav-item" data-nav="vessel">Vessel Calculations</button>
         <button class="nav-item" data-nav="instruments">Instruments</button>
         <button class="nav-item" data-nav="guides">Guides &amp; Checklists</button>
       </div>
@@ -44,12 +45,12 @@
 
     <!-- STRAPPING CHARTS + CALCULATOR -->
     <section class="page" id="page-strapping">
-      <div class="hero">
-        <img class="hero-img" src="img/banner.jpg" alt="">
-        <div class="hero-overlay">
-          <div class="hero-title">INSPECTOR'S TOOLBOX</div>
-          <div class="hero-sub">Strapping &middot; Gauging &middot; Calculations &mdash; NY/NJ Harbor</div>
-          <div class="hero-credit">Built by Tomasz Nadolski &middot; Marine Inspector &amp; Field Supervisor</div>
+      <div class="front">
+        <img class="front-img" src="img/banner.jpg" alt="">
+        <div class="front-overlay">
+          <div class="front-title">INSPECTOR'S TOOLBOX</div>
+          <div class="front-sub">Strapping &middot; Gauging &middot; Calculations &mdash; NY/NJ Harbor</div>
+          <div class="front-credit">Built by Tomasz Nadolski</div>
         </div>
       </div>
       <div class="grid">
@@ -180,35 +181,17 @@
     <section class="page" id="page-bargecalc" hidden>
       <div class="card">
         <h2>Barge Calculations</h2>
-        <p class="muted small">TOV from the barge's own ullage book. Pick the barge and tank, enter the gauge and the drafts — the app applies the book's printed trim correction (when the book has one) and interpolates the corrected gauge. Every choice is a dropdown; gauges are entered the way you read them (feet-inches, e.g. 7-10 1/2).</p>
+        <p class="muted small">TOV from the barge's own ullage book, for every tank at once. Pick the barge, enter the two drafts, then enter each tank's gauge — typed, by voice per tank, or dictate the whole run in one go. The app applies the book's printed trim correction (where the book has one) and interpolates each corrected gauge.</p>
         <label class="field">
           <span>Barge</span>
           <select id="bgBarge"></select>
         </label>
         <label class="field">
-          <span>Tank</span>
-          <select id="bgTank" disabled></select>
-        </label>
-      </div>
-      <div class="card" id="bgDetail" hidden>
-        <h3 id="bgDetailTitle">Tank</h3>
-        <dl class="detail-list" id="bgDetailList"></dl>
-      </div>
-      <div class="card">
-        <h3>Gauge &amp; Drafts</h3>
-        <label class="field">
-          <span>Gauge type</span>
+          <span>Gauges are</span>
           <select id="bgType">
-            <option value="ullage" selected>Ullage</option>
-            <option value="innage">Innage (converted by the book gauge height)</option>
+            <option value="ullage" selected>Ullages</option>
+            <option value="innage">Innages (converted by each tank's book gauge height)</option>
           </select>
-        </label>
-        <label class="field">
-          <span>Gauge</span>
-          <div class="input-row">
-            <input id="bgGauge" type="text" placeholder="e.g. 7-10 1/2" autocomplete="off">
-            <button class="voice-btn" data-voice="bgGauge" type="button">Voice</button>
-          </div>
         </label>
         <label class="field">
           <span>Forward draft</span>
@@ -224,14 +207,41 @@
             <button class="voice-btn" data-voice="bgDraftA" type="button">Voice</button>
           </div>
         </label>
-        <button class="primary-btn" id="bgCalc" type="button">Calculate TOV</button>
-        <div id="bgResult" class="result" hidden></div>
+        <button class="secondary-btn" id="bgDictate" type="button">Dictate all gauges</button>
+        <div id="bgDictateNote" class="muted small" style="margin-top:8px"></div>
+      </div>
+      <div class="card">
+        <h3>Tank gauges</h3>
+        <div id="bgTanks"></div>
+        <button class="primary-btn" id="bgCalc" type="button" style="margin-top:12px">Calculate TOVs</button>
         <div id="bgNoData" class="notice" hidden></div>
+        <div id="bgResult" class="result" hidden></div>
       </div>
       <div class="card">
         <p class="muted small">Drafts set the trim: the difference between aft and forward drafts, down by the deeper end. Where the book prints a trim-correction table, the correction is added to the observed ullage exactly as the book's own worked example shows. Where the book prints none, the gauge is used as read. Tables are transcribed as printed — the blank range at the top of each tank is blank in the book itself.</p>
       </div>
     </section>
+    <!-- VEF -->
+    <section class="page" id="page-vef" hidden>
+      <div class="card">
+        <h2>VEF — Vessel Experience Factor</h2>
+        <p class="muted small">From the AIMS East Coast Barge VEF roster. Pick the barge and the operation — the VEF shown is the one for that side, with the date AIMS last updated it.</p>
+        <label class="field">
+          <span>Barge</span>
+          <select id="vefBarge"></select>
+        </label>
+        <label class="field">
+          <span>Operation</span>
+          <select id="vefOp">
+            <option value="load">Loading</option>
+            <option value="discharge">Discharge</option>
+          </select>
+        </label>
+        <div id="vefResult" class="result" hidden></div>
+        <p class="muted small" id="vefEdition" style="margin-top:10px"></p>
+      </div>
+    </section>
+
 
     <!-- WORK TOOLBOX -->
     <section class="page" id="page-work" hidden>
@@ -239,10 +249,10 @@
         <h2>Work Toolbox</h2>
         <p class="muted">From the Inspector's Toolbox workbook (rev4) — transcribed as-is. Display only.</p>
         <div class="segmented" id="workModes">
-          <button class="seg-btn" data-wmode="rh" type="button">Reference Heights</button>
-          <button class="seg-btn" data-wmode="info" type="button">Barge Info</button>
-          <button class="seg-btn" data-wmode="contacts" type="button">Contacts</button>
           <button class="seg-btn" data-wmode="convert" type="button">Converters</button>
+          <button class="seg-btn" data-wmode="contacts" type="button">Contacts</button>
+          <button class="seg-btn" data-wmode="info" type="button">Barge Info</button>
+          <button class="seg-btn" data-wmode="rh" type="button">Reference Heights</button>
         </div>
       </div>
 
@@ -293,6 +303,37 @@
       </div>
 
       <div class="hub-panel" id="wpanel-convert" hidden>
+        <div class="card">
+          <h3>Ullage ↔ Innage</h3>
+          <p class="muted small">Pick the barge and tank — the reference height fills in from the toolbox (you can also type any reference height). Enter either gauge and the other is calculated.</p>
+          <label class="field">
+            <span>Barge</span>
+            <select id="cvBarge"></select>
+          </label>
+          <label class="field">
+            <span>Tank</span>
+            <select id="cvTank"></select>
+          </label>
+          <label class="field">
+            <span>Reference height</span>
+            <input id="cvRef" type="text" placeholder="e.g. 32-7 5/8" autocomplete="off">
+          </label>
+          <label class="field">
+            <span>Ullage</span>
+            <div class="input-row">
+              <input id="cvUllage" type="text" placeholder="e.g. 7-10 1/2" autocomplete="off">
+              <button class="voice-btn" data-voice="cvUllage" type="button">Voice</button>
+            </div>
+          </label>
+          <label class="field">
+            <span>Innage</span>
+            <div class="input-row">
+              <input id="cvInnage" type="text" placeholder="e.g. 24-9 1/8" autocomplete="off">
+              <button class="voice-btn" data-voice="cvInnage" type="button">Voice</button>
+            </div>
+          </label>
+          <div id="cvUiResult" class="result" hidden></div>
+        </div>
         <div class="card">
           <h3>Volume converter</h3>
           <label class="field">
