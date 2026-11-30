@@ -8,7 +8,7 @@
 
   var TITLES = {
     strapping: 'Strapping Charts', vessel: 'Vessel Calculations', work: 'Work Toolbox',
-    bargecalc: 'Barge Calculations', vef: 'VEF', guides: 'Guides & Checklists',
+    bargecalc: 'Reinauer Barge Calculations', vef: 'VEF', guides: 'Guides & Checklists',
     instruments: 'Instruments'
   };
   var DOCK = ['strapping', 'vessel', 'work', 'instruments'];
@@ -241,6 +241,31 @@
       return (whole > 0 ? String(whole) : '') + FRAC_GLYPHS[e];
     }
     return String(Math.round(v * 100) / 100);
+  }
+  /* Barge Calc house format (owner's spec, Nov 30 2026): feet-dash-inches
+     with a written fraction — 3-9 1/4. No feet/inches words, no ' or " marks,
+     no glyphs. Corrections render as a signed inch fraction: +3/8. */
+  var BG_FRACS = ['', '1/8', '1/4', '3/8', '1/2', '5/8', '3/4', '7/8'];
+  function bgFmtGauge(totalIn) {
+    var e8 = Math.round(totalIn * 8);
+    var feet = Math.floor(e8 / 96);
+    var rem = e8 - feet * 96;
+    var whole = Math.floor(rem / 8);
+    var f = BG_FRACS[rem - whole * 8];
+    return feet + '-' + whole + (f ? ' ' + f : '');
+  }
+  function bgFmtCorr(inches) {
+    var e8 = Math.round(inches * 8);
+    if (e8 === 0) return '0';
+    var a = Math.abs(e8);
+    var whole = Math.floor(a / 8);
+    var f = BG_FRACS[a - whole * 8];
+    return (e8 > 0 ? '+' : '-') + (whole ? String(whole) : '') + (f ? (whole ? ' ' : '') + f : '');
+  }
+  function bgTankLabel(t) {
+    var m = String(t).match(/^(\d+)([PSC])$/);
+    if (!m) return String(t);
+    return m[1] + (m[2] === 'P' ? ' Port' : m[2] === 'S' ? ' Starboard' : ' Center');
   }
   function fmtGauge(totalIn) {
     var t = Math.round(totalIn * 10000) / 10000;
@@ -483,11 +508,17 @@
     document.getElementById('bgNoData').hidden = true;
     if (!barge) { grid.innerHTML = ''; return; }
     grid.innerHTML = bgTankList(barge).map(function (t) {
-      return '<div class="bg-row"><span class="bg-tank-name">Tank ' + esc(t) + '</span>' +
+      return '<div class="bg-row"><span class="bg-tank-name">' + esc(bgTankLabel(t)) + '</span>' +
         '<input class="bg-gauge" id="bgG-' + esc(t) + '" data-tank="' + esc(t) + '" type="text" placeholder="e.g. 7-10 1/2" autocomplete="off">' +
         '<button class="voice-btn" data-voice="bgG-' + esc(t) + '" type="button">Voice</button></div>';
     }).join('');
     grid.querySelectorAll('.voice-btn').forEach(function (b) { attachVoice(b); });
+    grid.querySelectorAll('.bg-gauge').forEach(function (inp) {
+      inp.addEventListener('change', function () {
+        var v = Interp.parseGauge(inp.value.trim());
+        if (v !== null) inp.value = bgFmtGauge(v);
+      });
+    });
   }
   /* --- spoken-gauge transcript: "one port three feet three inches and a half" --- */
   var BG_NUMW = { zero: 0, one: 1, two: 2, three: 3, four: 4, five: 5, six: 6, seven: 7, eight: 8, nine: 9, ten: 10, eleven: 11, twelve: 12 };
@@ -497,7 +528,7 @@
   }
   function bgSpokenGauge(seg) {
     /* One tank's spoken gauge segment → inches, or null. */
-    var s = ' ' + seg.toLowerCase().replace(/,/g, ' ') + ' ';
+    var s = ' ' + seg.toLowerCase().replace(/,/g, ' ').replace(/\beven\b/g, ' ') + ' ';
     var direct = s.match(/(\d+)\s*(?:-|')\s*(\d+)(?:\s+(\d+)\s*\/\s*(\d+))?/);
     if (direct && /\d/.test(s)) {
       var dv = parseInt(direct[1], 10) * 12 + parseInt(direct[2], 10) +
@@ -553,7 +584,7 @@
     if (!SR2) { note.textContent = 'Voice is not available in this browser — type the gauges instead.'; return; }
     var rec = new SR2();
     rec.lang = 'en-US'; rec.interimResults = false; rec.continuous = true;
-    note.textContent = 'Listening… dictate every tank in one go ("one port three feet three inches and a half, one starboard …"). Tap again to stop.';
+    note.textContent = 'Listening… dictate every tank in one go ("one port three eight and a half, one starboard …"). Tap again to stop.';
     var btn = document.getElementById('bgDictate');
     var running = true;
     btn.textContent = 'Stop listening';
@@ -564,7 +595,7 @@
       var filled = [];
       Object.keys(parsed).forEach(function (t) {
         var input = document.getElementById('bgG-' + t);
-        if (input) { input.value = fmtGauge(parsed[t]); filled.push(t); }
+        if (input) { input.value = bgFmtGauge(parsed[t]); filled.push(t); }
       });
       if (filled.length) note.textContent = 'Filled: ' + filled.join(', ') + '. Still listening — tap Stop when done.';
     };
@@ -608,34 +639,26 @@
       if (!raw) return;
       var tk = barge.tanks[tName];
       var g = Interp.parseGauge(raw);
-      if (g === null) { problems.push(tName + ': could not read "' + raw + '"'); return; }
-      var block = '<div class="work-block"><div class="work-head">Tank ' + esc(tName) + '</div>';
+      if (g === null) { problems.push(bgTankLabel(tName) + ': could not read "' + raw + '"'); return; }
+      var block = '<div class="work-block"><div class="work-head">' + esc(bgTankLabel(tName)) + '</div>';
       var ull = g;
       if (type === 'innage') {
         var ghIn = Interp.parseGauge((tk.gaugeHeight || '').replace(/'-/g, '-'));
-        if (ghIn === null) { problems.push(tName + ': no book gauge height — innage cannot be converted'); return; }
+        if (ghIn === null) { problems.push(bgTankLabel(tName) + ': no book gauge height'); return; }
         ull = ghIn - g;
-        block += '<div class="work-line">Book gauge height ' + esc(fmtGauge(ghIn)) + ' − innage ' +
-          esc(fmtGauge(g)) + ' = ullage ' + esc(fmtGauge(ull)) + '</div>';
-      } else {
-        block += '<div class="work-line">Observed ullage ' + esc(fmtGauge(ull)) + '</div>';
       }
       var c = bgCorrection(barge, tName, fIn, aIn);
-      c.lines.forEach(function (ln) { block += '<div class="work-line">' + esc(ln) + '</div>'; });
       var corrected = ull + c.corr;
-      if (c.applied) {
-        block += '<div class="work-line">Corrected ullage: ' + esc(fmtGauge(ull)) + ' ' +
-          (c.corr >= 0 ? '+' : '−') + ' ' + fmtInchesVal(Math.abs(c.corr)) + '″ = ' + esc(fmtGauge(corrected)) + '</div>';
-      }
       var r = Interp.interpolate(tk.points, corrected);
       if (!r) {
-        block += '<div class="work-line">Corrected ullage ' + esc(fmtGauge(corrected)) +
-          ' is outside this tank\'s printed table range (' + esc(fmtGauge(tk.points[0][0])) + ' – ' +
-          esc(fmtGauge(tk.points[tk.points.length - 1][0])) + ') — no extrapolation.</div></div>';
-        html += block; problems.push(tName + ': outside the printed table range');
+        block += '<div class="work-line">Outside the printed table range (' + bgFmtGauge(tk.points[0][0]) + ' – ' +
+          bgFmtGauge(tk.points[tk.points.length - 1][0]) + ')</div></div>';
+        html += block; problems.push(bgTankLabel(tName) + ': outside the printed table range');
         return;
       }
-      block += '<div class="work-line">TOV ' + r.volume.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 }) + ' bbl</div></div>';
+      block += '<div class="work-line">Initial ' + bgFmtGauge(g) + ' · Corrected ' + bgFmtGauge(corrected) +
+        ' · Correction ' + bgFmtCorr(c.corr) + ' · TOV ' +
+        r.volume.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 }) + ' bbl</div></div>';
       html += block;
       total += r.volume; counted++;
     });
@@ -646,7 +669,7 @@
       html += '<div class="work-block"><div class="work-head">Check entries</div>' +
         problems.map(function (p) { return '<div class="work-line">' + esc(p) + '</div>'; }).join('') + '</div>';
     }
-    if (counted) html += bigFigure('Total TOV — ' + counted + ' tank' + (counted === 1 ? '' : 's'), total, 'barrels');
+    if (counted) html += bigFigure('Total TOV', total, 'barrels');
     res.innerHTML = html;
     res.hidden = false;
   }
@@ -1376,7 +1399,6 @@
   function initNx() {
     nxWireApi(); nxWireTemp(); nxWireBunker(); nxWireTonnage(); nxWireBlend();
     nxWireDocs();
-    nxRenderNom(document.getElementById('nxNomMatrix'));
     nxRenderNom(document.getElementById('nxNomMatrixInfo'));
     nxRenderTags();
   }
