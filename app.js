@@ -992,23 +992,27 @@
           order.map(function (t) {
             return '<tr><td>' + esc(t) + '</td><td>' + esc(refMap[t] || '') + '</td></tr>';
           }).join('') + '</tbody></table>' +
+          '<div class="rh-copy"><button type="button" class="btn" id="wkRhCopyRef' + blockIdx + '">Copy for Excel</button></div>' +
           '<div class="work-line"><strong>Data not available</strong> — the full observed heights for this barge are not on file yet.</div>' +
           '<div class="work-line">If you have documents or information for this barge, send them to Tomasz Nadolski and they will be uploaded right away. If you spot an error, report it to Tomasz and it will be fixed.</div>';
+        wireList.push({ n: blockIdx, order: order, refMap: refMap, obsMap: obsMap, refOnly: true });
       }
       html += '</div>';
     });
     box.innerHTML = html;
     wireList.forEach(function (w) {
-      var mkTsv = function (withRef) {
+      var mkTsv = function (mode) {
         return w.order.map(function (t) {
-          return withRef ? t + '\t' + (w.refMap[t] || '') + '\t' + (w.obsMap[t] || '') : t + '\t' + (w.obsMap[t] || '');
+          if (mode === 'both') return t + '\t' + (w.refMap[t] || '') + '\t' + (w.obsMap[t] || '');
+          if (mode === 'ref') return t + '\t' + (w.refMap[t] || '');
+          return t + '\t' + (w.obsMap[t] || '');
         }).join('\n');
       };
-      var wireCopy = function (id, withRef) {
+      var wireCopy = function (id, mode) {
         var b = document.getElementById(id);
         if (!b) return;
         b.addEventListener('click', function () {
-          var txt = mkTsv(withRef);
+          var txt = mkTsv(mode);
           var done = function () { var old = b.textContent; b.textContent = 'Copied'; setTimeout(function () { b.textContent = old; }, 1500); };
           var fallback = function () {
             var ta = document.createElement('textarea');
@@ -1020,8 +1024,8 @@
           else fallback();
         });
       };
-      wireCopy('wkRhCopyBoth' + w.n, true);
-      wireCopy('wkRhCopyObs' + w.n, false);
+      if (w.refOnly) wireCopy('wkRhCopyRef' + w.n, 'ref');
+      else { wireCopy('wkRhCopyBoth' + w.n, 'both'); wireCopy('wkRhCopyObs' + w.n, 'obs'); }
     });
   }
 
