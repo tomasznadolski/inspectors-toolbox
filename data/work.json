@@ -12619,6 +12619,18 @@
       [
        "Max capacity (bbls)",
        "110000"
+      ],
+      [
+       "Tanks",
+       "8W"
+      ],
+      [
+       "Company",
+       "Bouchard"
+      ],
+      [
+       "Office phone",
+       "631-390-4900"
       ]
      ]
     }
@@ -15180,6 +15192,14 @@
       [
        "Max capacity (bbls)",
        "100000"
+      ],
+      [
+       "Company",
+       "Moran"
+      ],
+      [
+       "Office phone",
+       "203 442-2836"
       ]
      ]
     }
@@ -16796,6 +16816,18 @@
       [
        "Max capacity (bbls)",
        "142372"
+      ],
+      [
+       "Tanks",
+       "5W - MMC"
+      ],
+      [
+       "Company",
+       "Reinauer"
+      ],
+      [
+       "Office phone",
+       "800-782-8847 EXT. 401"
       ]
      ]
     }
@@ -17826,6 +17858,18 @@
       [
        "Source",
        "Job workbooks mined Nov 2026"
+      ],
+      [
+       "Max capacity (bbls)",
+       "40000"
+      ],
+      [
+       "Company",
+       "Moran"
+      ],
+      [
+       "Office phone",
+       "203 442-2836"
       ]
      ]
     }
@@ -17853,6 +17897,18 @@
       [
        "Source",
        "Job workbooks mined Nov 2026"
+      ],
+      [
+       "Tanks",
+       "5W - MMC"
+      ],
+      [
+       "Company",
+       "Moran"
+      ],
+      [
+       "Office phone",
+       "203 442-2836"
       ]
      ]
     }
