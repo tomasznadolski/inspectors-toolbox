@@ -10,9 +10,9 @@
     strapping: 'Strapping Charts', inforef: 'Barge Info and Reference', vessel: 'Vessel Calculations', work: 'Work Toolbox',
     bargecalc: 'Reinauer Barge Calculations', vef: 'VEF', guides: 'Guides & Checklists',
     instruments: 'Instruments', draftmarks: 'Draft Marks', fieldbook: 'Field Book',
-    apichapters: 'API Chapters', vocab: 'Vocabulary'
+    apichapters: 'API Chapters', vocab: 'Vocabulary', more: 'More'
   };
-  var DOCK = ['strapping', 'inforef', 'bargecalc', 'instruments'];
+  var DOCK = ['strapping', 'inforef', 'bargecalc', 'instruments', 'more'];
   var HOME = 'strapping';
 
   /* ---------- navigation (folder semantics, per the owner) ----------
