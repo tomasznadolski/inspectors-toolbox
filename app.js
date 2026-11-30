@@ -527,7 +527,7 @@
     });
   }
   /* --- spoken-gauge transcript: "one port three feet three inches and a half" --- */
-  var BG_NUMW = { zero: 0, one: 1, two: 2, three: 3, four: 4, five: 5, six: 6, seven: 7, eight: 8, nine: 9, ten: 10, eleven: 11, twelve: 12 };
+  var BG_NUMW = { zero: 0, one: 1, two: 2, three: 3, four: 4, five: 5, six: 6, seven: 7, eight: 8, nine: 9, ten: 10, eleven: 11, twelve: 12, twenty: 20, thirty: 30, forty: 40, fifty: 50 };
   function bgNum(tok) {
     if (/^\d+$/.test(tok)) return parseInt(tok, 10);
     return Object.prototype.hasOwnProperty.call(BG_NUMW, tok) ? BG_NUMW[tok] : null;
@@ -535,6 +535,7 @@
   function bgSpokenGauge(seg) {
     /* One tank's spoken gauge segment → inches, or null. */
     var s = ' ' + seg.toLowerCase().replace(/,/g, ' ').replace(/\beven\b/g, ' ') + ' ';
+    s = s.replace(/\b(twenty|thirty|forty|fifty)[\s-]+(one|two|three|four|five|six|seven|eight|nine)\b/g, function (m, t, u) { return String(BG_NUMW[t] + BG_NUMW[u]); });
     var direct = s.match(/(\d+)\s*(?:-|')\s*(\d+)(?:\s+(\d+)\s*\/\s*(\d+))?/);
     if (direct && /\d/.test(s)) {
       var dv = parseInt(direct[1], 10) * 12 + parseInt(direct[2], 10) +
@@ -557,7 +558,7 @@
     if (iMatch) { inches = bgNum(iMatch[1]); s = s.replace(iMatch[0], ' '); }
     if (feet === null || inches === null) {
       var rawNums = [];
-      s.replace(/\b(zero|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|oh|\d+)\b/g, function (m) { rawNums.push(m); return m; });
+      s.replace(/\b(zero|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|twenty|thirty|forty|fifty|oh|\d+)\b/g, function (m) { rawNums.push(m); return m; });
       var nums = rawNums.map(function (t) { return t === 'oh' ? 0 : bgNum(t); });
       /* One bare digit token: inspectors say "three ten" and speech recognition
          writes "310" — split it as feet + inches (39 = 3-9, 1206 = 12-6). */
@@ -575,7 +576,8 @@
     }
     if (feet === null && inches === null) return null;
     if (dfrac !== null && frac === 0) frac = dfrac;
-    return (feet || 0) * 12 + (inches || 0) + frac;
+    var total = (feet || 0) * 12 + (inches || 0) + frac;
+    return total > 600 ? null : total;
   }
   function bgParseTranscript(text) {
     /* Full dictated run → { tankName: inches }. Labels: "one port", "1S", ... */
