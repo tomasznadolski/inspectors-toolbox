@@ -1491,8 +1491,8 @@
   }
 
   function nxRenderTags() {
-    var t = document.getElementById('nxTagsTable'), m = document.getElementById('nxTagsMinimums');
-    if (!t && !m) return;
+    var t = document.getElementById('nxTagsTable');
+    if (!t) return;
     fetch('data/tags.json').then(function (r) { return r.json(); }).then(function (data) {
       if (t) {
         var html = '<table class="nx-tagtable"><thead><tr><th>Product</th><th>Proper shipping name</th><th>Class</th><th>UN</th><th>PG</th><th>Tag</th><th>Bottle</th><th>Typ API</th></tr></thead><tbody>';
@@ -1501,13 +1501,6 @@
             '<td class="tagcell" style="background:' + r.hex + ';color:' + (r.dark ? '#1a1a1a' : '#ffffff') + '">' + r.tag + '</td><td>' + (r.bottle || '') + '</td><td>' + (r.api || '') + '</td></tr>';
         });
         t.innerHTML = html + '</tbody></table>';
-      }
-      if (m) {
-        var mh = '<h4 class="nx-doc-h">Shore tank sampling &amp; gauging</h4><ul class="plain-list">';
-        data.minimums.shore.forEach(function (x) { mh += '<li>' + x + '</li>'; });
-        mh += '</ul><h4 class="nx-doc-h">Barge or vessel sampling</h4><ul class="plain-list">';
-        data.minimums.bargeVessel.forEach(function (x) { mh += '<li>' + x + '</li>'; });
-        m.innerHTML = mh + '</ul>';
       }
     }).catch(function () {});
   }
