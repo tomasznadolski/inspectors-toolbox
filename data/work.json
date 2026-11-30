@@ -436,7 +436,7 @@
       ],
       [
        "3S",
-       "27-4 1/8"
+       "27-1"
       ],
       [
        "4P",
@@ -455,7 +455,7 @@
        "27-3 9/16"
       ]
      ],
-     "note": "Observed heights mined from job workbooks \u2014 baseline era (Nov 2025\u2013May 2026), jobs Tomasz opened or closed."
+     "note": "Observed heights mined from job workbooks \u2014 baseline era (Nov 2025\u2013May 2026), jobs Tomasz opened or closed. Tank 3S is an anomaly tank (bottom pipe near the manifold): job workbooks and the colleague file both read 27-1 there \u2014 a low 3S reading is real, not an error."
     }
    ],
    "method": "MMC"
@@ -1728,7 +1728,7 @@
    "family": "RTC",
    "sets": [
     {
-     "label": "Set 1",
+     "label": "Reference heights \u2014 lower gauging point",
      "observed": false,
      "observedRows": null,
      "rows": [
@@ -1775,9 +1775,50 @@
      ]
     },
     {
-     "label": "Set 2",
+     "label": "Reference heights \u2014 standpipe point",
      "observed": false,
-     "observedRows": null,
+     "observedRows": [
+      [
+       "1P",
+       "33-2"
+      ],
+      [
+       "1S",
+       "33-2 1/8"
+      ],
+      [
+       "2P",
+       "33-7 5/8"
+      ],
+      [
+       "2S",
+       "33-7 5/8"
+      ],
+      [
+       "3P",
+       "33-11 1/4"
+      ],
+      [
+       "3S",
+       "33-10 1/2"
+      ],
+      [
+       "4P",
+       "33-3 3/4"
+      ],
+      [
+       "4S",
+       "33-3 3/8"
+      ],
+      [
+       "5P",
+       "33-7 1/2"
+      ],
+      [
+       "5S",
+       "33-7 3/4"
+      ]
+     ],
      "rows": [
       [
        "1P",
@@ -1819,7 +1860,8 @@
        "5S",
        "33-6 1/4"
       ]
-     ]
+     ],
+     "note": "The ~2 ft gap between the two sets is the gauging-point difference (standpipe). Observed values shown with this set are from the Barge Reference & Observed Gauge file (Nov 2026), whose references match this set."
     }
    ],
    "method": "MMC"
