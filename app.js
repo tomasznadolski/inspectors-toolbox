@@ -1207,5 +1207,286 @@
     document.getElementById('libStatSub').textContent = 'Chart index failed to load.';
   });
 
+  // ================= NX ADDITIONS (Nov 29 late round) =================
+  function nxNum(id) { var el = document.getElementById(id); if (!el) return null; var v = parseFloat((el.value || '').replace(',', '.')); return isFinite(v) ? v : null; }
+  function nxFmt(n, dp) { return n.toLocaleString('en-US', { minimumFractionDigits: dp, maximumFractionDigits: dp }); }
+  function nxDensityFromApi(api) { return 141.5 / (131.5 + api) - ((100 - api) / 100) * 0.0007; }
+  function nxApiFromDensity(d) { var lo = -10, hi = 160, i, mid; for (i = 0; i < 80; i++) { mid = (lo + hi) / 2; if (nxDensityFromApi(mid) > d) lo = mid; else hi = mid; } return (lo + hi) / 2; }
+  function nxSg(api) { return 141.5 / (api + 131.5); }
+  function nxBuoyCF(api) { var sg = nxSg(api); return (1 - (1.225 / (sg * 999.016))) / (1 - (1.225 / 8000)); }
+  function nxGalToMt(gal, api) { var sg = nxSg(api); return ((gal / 0.264172 * sg * 0.999016) / 1000) * nxBuoyCF(api); }
+  function nxMtToGal(mt, api) { var sg = nxSg(api); return ((mt / nxBuoyCF(api)) * 1000) / (sg * 0.999016) * 0.264172; }
+
+  function nxApiShow(api, den) {
+    var box = document.getElementById('nxApiResult');
+    if (!box) return;
+    if (api === null || den === null) { box.hidden = true; return; }
+    var mtbbl = den * 0.1589873;
+    box.innerHTML = 'Density @ 15°C: <strong>' + den.toFixed(4) + '</strong><br>' +
+      'MT / bbl: <strong>' + mtbbl.toFixed(5) + '</strong> · bbl / MT: <strong>' + nxFmt(1 / mtbbl, 3) + '</strong><br>' +
+      'm³ / bbl: <strong>0.15899</strong> · bbl / m³: <strong>6.2898</strong>';
+    box.hidden = false;
+  }
+  function nxWireApi() {
+    var a = document.getElementById('nxApiIn'), d = document.getElementById('nxDenIn');
+    if (!a || !d) return;
+    a.addEventListener('input', function () { var api = nxNum('nxApiIn'); if (api === null) { nxApiShow(null, null); return; } var den = nxDensityFromApi(api); d.value = den.toFixed(4); nxApiShow(api, den); });
+    d.addEventListener('input', function () { var den = nxNum('nxDenIn'); if (den === null || den <= 0) { nxApiShow(null, null); return; } var api = nxApiFromDensity(den); a.value = api.toFixed(2); nxApiShow(api, den); });
+  }
+  function nxWireTemp() {
+    var f = document.getElementById('nxFIn'), c = document.getElementById('nxCIn');
+    if (!f || !c) return;
+    f.addEventListener('input', function () { var v = nxNum('nxFIn'); c.value = (v === null) ? '' : ((v - 32) / 1.8).toFixed(1); });
+    c.addEventListener('input', function () { var v = nxNum('nxCIn'); f.value = (v === null) ? '' : (v * 1.8 + 32).toFixed(1); });
+  }
+  function nxWireBunker() {
+    var go = document.getElementById('nxBkGo');
+    if (!go) return;
+    go.addEventListener('click', function () {
+      var api = nxNum('nxBkApi'), val = nxNum('nxBkVal'), unit = document.getElementById('nxBkUnit').value;
+      var box = document.getElementById('nxBkResult');
+      if (api === null || val === null) { box.hidden = true; return; }
+      var gal = (unit === 'gal') ? val : (unit === 'bbl') ? val * 42 : nxMtToGal(val, api);
+      var mt = nxGalToMt(gal, api);
+      box.innerHTML = 'Gallons: <strong>' + nxFmt(gal, 1) + '</strong><br>Barrels: <strong>' + nxFmt(gal / 42, 3) + '</strong><br>Metric Tons (in air): <strong>' + nxFmt(mt, 3) + '</strong>';
+      box.hidden = false;
+    });
+  }
+  function nxWireTonnage() {
+    var go = document.getElementById('nxTnGo');
+    if (!go) return;
+    go.addEventListener('click', function () {
+      var api = nxNum('nxTnApi'), bbl = nxNum('nxTnBbl');
+      var box = document.getElementById('nxTnResult');
+      if (api === null || bbl === null) { box.hidden = true; return; }
+      var gal = bbl * 42;
+      var mtAir = nxGalToMt(gal, api);
+      var mtVac = mtAir / nxBuoyCF(api);
+      box.innerHTML = 'Gallons @ 60°F: <strong>' + nxFmt(gal, 0) + '</strong><br>' +
+        'Metric Tons (air): <strong>' + nxFmt(mtAir, 3) + '</strong> · Metric Tons (vac): <strong>' + nxFmt(mtVac, 3) + '</strong><br>' +
+        'Long Tons (air): <strong>' + nxFmt(mtAir / 1.0160469, 3) + '</strong> · Short Tons (air): <strong>' + nxFmt(mtAir / 0.90718474, 3) + '</strong><br>' +
+        'Pounds (air): <strong>' + nxFmt(mtAir * 2204.6226, 0) + '</strong> · Cubic meters: <strong>' + nxFmt(bbl * 0.1589873, 3) + '</strong>';
+      box.hidden = false;
+    });
+  }
+  function nxWireBlend() {
+    var holder = document.getElementById('nxBlendRows');
+    if (!holder) return;
+    var html = '';
+    for (var i = 1; i <= 5; i++) {
+      html += '<div class="nx-blend-row"><span class="nx-blend-n">Tank ' + i + '</span>' +
+        '<input id="nxBlV' + i + '" type="text" inputmode="decimal" placeholder="Volume (bbl)" autocomplete="off">' +
+        '<input id="nxBlA' + i + '" type="text" inputmode="decimal" placeholder="API" autocomplete="off">' +
+        '<input id="nxBlT' + i + '" type="text" inputmode="decimal" placeholder="Temp °F" autocomplete="off"></div>';
+    }
+    holder.innerHTML = html;
+    document.getElementById('nxBlendGo').addEventListener('click', function () {
+      var tv = 0, sa = 0, st = 0, used = 0;
+      for (var i = 1; i <= 5; i++) {
+        var v = nxNum('nxBlV' + i), a = nxNum('nxBlA' + i), t = nxNum('nxBlT' + i);
+        if (v !== null && v > 0) { tv += v; used++; if (a !== null) sa += v * a; if (t !== null) st += v * t; }
+      }
+      var box = document.getElementById('nxBlendResult');
+      if (!used || !tv) { box.hidden = true; return; }
+      box.innerHTML = 'Total volume: <strong>' + nxFmt(tv, 1) + ' bbl</strong> (' + used + ' tank' + (used > 1 ? 's' : '') + ')<br>' +
+        'Average API: <strong>' + (sa ? (sa / tv).toFixed(2) : '—') + '</strong><br>' +
+        'Average temperature: <strong>' + (st ? (st / tv).toFixed(1) + ' °F' : '—') + '</strong>';
+      box.hidden = false;
+    });
+  }
+
+  var NX_DOCS = [
+    { title: 'Before — loading / discharge', items: ['“Load Port Paperwork”', 'Bill of Lading', 'Load Port Ullage Report (inspector and vessel copy)', 'Clean Certificate (if empty)', 'Load Plan (if loading)', 'Stowage Plan', 'Last 3 Cargo', 'VEF', 'MMC/UTI Valid Calibration', 'Ship’s Particulars', 'Ship’s Top/Bottom Lines', 'Gauge Height Report', 'Bunker Report', 'Ballast Report', 'Ullage Report', 'Slop Tanks & ROT Report', 'Notice Of Readiness'] },
+    { title: 'After — loading / discharge', items: ['Ullage Report', 'Slop Tanks & ROT Report', 'Bunker Report', 'Statement of Facts', 'Pumping Log', 'Letters of Protest', 'Ballast Report', 'AmSpec Cell'] },
+    { title: 'Bunker survey — before', items: ['Last 3 Bunker Delivery Notes (per grade)', 'Last 3 Sludge Certificates', 'Engine Log Book pictures (previous day, arrival, departure)', 'Load Plan', 'Average Fuel Consumption (at sea; port; anchor)', 'Last port of call (date and time of departure)'] },
+    { title: 'Bunker survey — after', items: ['Sign Bunker Report', 'Copy of BDN', 'Sign Time Log'] }
+  ];
+  function nxDocState() { try { return JSON.parse(localStorage.getItem('nxDocCheckV1') || '{}'); } catch (e) { return {}; } }
+  function nxWireDocs() {
+    var holder = document.getElementById('nxDocCheck');
+    if (!holder) return;
+    var state = nxDocState();
+    var html = '';
+    NX_DOCS.forEach(function (g, gi) {
+      html += '<h4 class="nx-doc-h">' + g.title + '</h4>';
+      g.items.forEach(function (it, ii) {
+        var id = 'd' + gi + '_' + ii;
+        html += '<label class="nx-doc-item"><input type="checkbox" data-nxdoc="' + id + '"' + (state[id] ? ' checked' : '') + '> <span>' + it + '</span></label>';
+      });
+    });
+    holder.innerHTML = html;
+    holder.addEventListener('change', function (ev) {
+      var cb = ev.target.closest('[data-nxdoc]');
+      if (!cb) return;
+      var s = nxDocState();
+      if (cb.checked) s[cb.getAttribute('data-nxdoc')] = 1; else delete s[cb.getAttribute('data-nxdoc')];
+      try { localStorage.setItem('nxDocCheckV1', JSON.stringify(s)); } catch (e) {}
+    });
+    var clear = document.getElementById('nxDocClear');
+    if (clear) clear.addEventListener('click', function () {
+      try { localStorage.removeItem('nxDocCheckV1'); } catch (e) {}
+      holder.querySelectorAll('input[type=checkbox]').forEach(function (cb) { cb.checked = false; });
+    });
+  }
+
+  var NX_NOM_COLS = ['ULSD / ULSHO', 'HSDO', 'LS Kero', 'Ethanol', 'Jet Fuel', 'Gas'];
+  var NX_NOM_ROWS = [
+    ['ULSD / ULSHO', ['OK', 'OK', 'OK', 'Call', 'Call', 'OK']],
+    ['HSDO', ['Call', 'OK', 'Call', 'Call', 'Call', 'OK']],
+    ['LS Kero', ['Call', 'OK', 'OK', 'Call', 'Call', 'OK']],
+    ['Jet Fuel', ['Call', 'OK', 'Call', 'Call', 'OK', 'OK']],
+    ['Ethanol', ['OK', 'OK', 'OK', 'OK', 'Call', 'OK']],
+    ['Gas', ['Call', 'Call', 'Call', 'Call', 'Call', 'OK']]
+  ];
+  function nxRenderNom(el) {
+    if (!el) return;
+    var html = '<table class="nx-matrix"><thead><tr><th>Previous cargo</th>';
+    NX_NOM_COLS.forEach(function (c) { html += '<th>' + c + '</th>'; });
+    html += '</tr></thead><tbody>';
+    NX_NOM_ROWS.forEach(function (r) {
+      html += '<tr><th>' + r[0] + '</th>';
+      r[1].forEach(function (v) { html += '<td class="' + (v === 'OK' ? 'nx-ok' : 'nx-call') + '">' + v + '</td>'; });
+      html += '</tr>';
+    });
+    el.innerHTML = html + '</tbody></table>';
+  }
+
+  function nxRenderTags() {
+    var t = document.getElementById('nxTagsTable'), m = document.getElementById('nxTagsMinimums');
+    if (!t && !m) return;
+    fetch('data/tags.json').then(function (r) { return r.json(); }).then(function (data) {
+      if (t) {
+        var html = '<table class="nx-tagtable"><thead><tr><th>Product</th><th>Proper shipping name</th><th>Class</th><th>UN</th><th>PG</th><th>Tag</th><th>Bottle</th><th>Typ API</th></tr></thead><tbody>';
+        data.rows.forEach(function (r) {
+          html += '<tr><td>' + r.name + '</td><td>' + r.ship + '</td><td>' + r.cls + '</td><td>' + r.un + '</td><td>' + r.pg + '</td>' +
+            '<td class="tagcell" style="background:' + r.hex + ';color:' + (r.dark ? '#1a1a1a' : '#ffffff') + '">' + r.tag + '</td><td>' + (r.bottle || '') + '</td><td>' + (r.api || '') + '</td></tr>';
+        });
+        t.innerHTML = html + '</tbody></table>';
+      }
+      if (m) {
+        var mh = '<h4 class="nx-doc-h">Shore tank sampling &amp; gauging</h4><ul class="plain-list">';
+        data.minimums.shore.forEach(function (x) { mh += '<li>' + x + '</li>'; });
+        mh += '</ul><h4 class="nx-doc-h">Barge or vessel sampling</h4><ul class="plain-list">';
+        data.minimums.bargeVessel.forEach(function (x) { mh += '<li>' + x + '</li>'; });
+        m.innerHTML = mh + '</ul>';
+      }
+    }).catch(function () {});
+  }
+
+  function initNx() {
+    nxWireApi(); nxWireTemp(); nxWireBunker(); nxWireTonnage(); nxWireBlend();
+    nxWireDocs();
+    nxRenderNom(document.getElementById('nxNomMatrix'));
+    nxRenderNom(document.getElementById('nxNomMatrixInfo'));
+    nxRenderTags();
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', initNx); else initNx();
+
+  // ================= NX DOCS (Draft Marks / Field Book / API / Vocab) =================
+  var NXDOCS = null;
+  function nxLoadDocs(cb) {
+    if (NXDOCS) return cb(NXDOCS);
+    fetch('data/docs.json').then(function (r) { return r.json(); }).then(function (d) { NXDOCS = d; cb(d); }).catch(function () {});
+  }
+  function nxOpenFrame(frameId, cardId, titleId, file, title, page) {
+    var card = document.getElementById(cardId);
+    if (card) card.hidden = false;
+    if (titleId) document.getElementById(titleId).textContent = title || '';
+    var f = document.getElementById(frameId);
+    f.src = file + (page ? '#page=' + page : '');
+    if (card) card.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  }
+  var dmInit = false;
+  function initDm() {
+    if (dmInit) return; dmInit = true;
+    nxLoadDocs(function (d) {
+      var holder = document.getElementById('dmList');
+      var kinds = ['Lessons', 'Tests', 'Safety Meetings', 'Lessons Learned'];
+      var html = '';
+      kinds.forEach(function (k) {
+        var items = d.dm.filter(function (e) { return e.k === k; });
+        if (!items.length) return;
+        html += '<h4 class="nx-doc-h">' + k + ' (' + items.length + ')</h4>';
+        items.forEach(function (e, i) {
+          html += '<button class="nx-doc-btn" type="button" data-dm="' + k + ':' + i + '">' + e.t + '</button>';
+        });
+      });
+      holder.innerHTML = html;
+      holder.addEventListener('click', function (ev) {
+        var b = ev.target.closest('[data-dm]');
+        if (!b) return;
+        var parts = b.getAttribute('data-dm').split(':');
+        var items = d.dm.filter(function (e) { return e.k === parts[0]; });
+        var e = items[parseInt(parts[1], 10)];
+        if (!e) return;
+        holder.querySelectorAll('.nx-doc-btn').forEach(function (x) { x.classList.remove('active'); });
+        b.classList.add('active');
+        nxOpenFrame('dmFrame', 'dmViewerCard', 'dmTitle', e.f, e.t, null);
+        var qw = document.getElementById('dmQaWrap');
+        if (e.qa) { document.getElementById('dmQa').textContent = e.qa; qw.hidden = false; }
+        else qw.hidden = true;
+      });
+    });
+  }
+  var fbInit = false;
+  function initFb() {
+    if (fbInit) return; fbInit = true;
+    nxLoadDocs(function (d) { if (d.fieldbook) document.getElementById('fbFrame').src = d.fieldbook; });
+  }
+  var apiInit = false;
+  function initApi() {
+    if (apiInit) return; apiInit = true;
+    nxLoadDocs(function (d) {
+      var holder = document.getElementById('apiList');
+      var html = '';
+      d.api.forEach(function (e, i) {
+        html += '<button class="nx-doc-btn" type="button" data-api="' + i + '">' + e.t + (e.pages ? ' · ' + e.pages + ' pages' : '') + '</button>';
+      });
+      holder.innerHTML = html;
+      holder.addEventListener('click', function (ev) {
+        var b = ev.target.closest('[data-api]');
+        if (!b) return;
+        var e = d.api[parseInt(b.getAttribute('data-api'), 10)];
+        nxOpenFrame('apiFrame', 'apiViewerCard', 'apiTitle', e.f, e.t, null);
+      });
+      var search = document.getElementById('apiSearch');
+      search.addEventListener('input', function () {
+        var q = (search.value || '').toLowerCase().trim();
+        var box = document.getElementById('apiResults');
+        if (q.length < 3) { box.innerHTML = ''; return; }
+        var toks = q.split(/\s+/);
+        var hits = d.apiIndex.filter(function (x) {
+          var hay = (x.ch + ' ' + x.sec + ' ' + x.title).toLowerCase();
+          return toks.every(function (t) { return hay.indexOf(t) >= 0; });
+        }).slice(0, 30);
+        if (!hits.length) { box.innerHTML = '<p class="muted small">No section heading matches — try fewer words, or open the chapter and use Find.</p>'; return; }
+        box.innerHTML = hits.map(function (x, i) {
+          return '<button class="nx-doc-btn" type="button" data-apihit="' + i + '">' + x.ch + ' · §' + x.sec + ' — ' + x.title + ' (p. ' + x.page + ')</button>';
+        }).join('');
+        box.querySelectorAll('[data-apihit]').forEach(function (b) {
+          b.addEventListener('click', function () {
+            var x = hits[parseInt(b.getAttribute('data-apihit'), 10)];
+            nxOpenFrame('apiFrame', 'apiViewerCard', 'apiTitle', x.f, x.ch + ' · §' + x.sec, x.page);
+          });
+        });
+      });
+    });
+  }
+  var vocInit = false;
+  function initVocab() {
+    if (vocInit) return; vocInit = true;
+    fetch('data/vocab.json').then(function (r) { return r.json(); }).then(function (v) {
+      document.getElementById('vocabBody').textContent = (v.lines || []).join('\n');
+    }).catch(function () {});
+  }
+  var dmNav = document.querySelector('[data-nav="draftmarks"]');
+  if (dmNav) dmNav.addEventListener('click', initDm);
+  var fbNav = document.querySelector('[data-nav="fieldbook"]');
+  if (fbNav) fbNav.addEventListener('click', initFb);
+  var apiNav = document.querySelector('[data-nav="apichapters"]');
+  if (apiNav) apiNav.addEventListener('click', initApi);
+  var vocNav = document.querySelector('[data-nav="vocab"]');
+  if (vocNav) vocNav.addEventListener('click', initVocab);
+
   show(HOME);
 })();
