@@ -7719,10 +7719,7 @@
           ]
         }
       ],
-      "method": "",
-      "formerNames": [
-        "John Joseph"
-      ]
+      "method": ""
     },
     {
       "name": "John Blanche",
@@ -19961,7 +19958,16 @@
   "sheetNotes": [
     {
       "title": "Closed system sampling only",
-      "text": "These barges are sampled by closed system only: GM-6506, Crowley 650-1 (basically a ship), Houston, DR. Robert J. Beall, A-87, Fight ALS, and the DBL barges."
+      "text": "These barges are sampled by closed system only:",
+      "items": [
+        "GM-6506",
+        "Crowley 650-1 (basically a ship)",
+        "Houston",
+        "DR. Robert J. Beall",
+        "A-87",
+        "Fight ALS",
+        "DBL barges"
+      ]
     },
     {
       "title": "GM-6506",
@@ -19993,8 +19999,7 @@
         "RCM 252 — was B 252",
         "Marc N — was B 284, UMS 284",
         "HMS 2606 — was TB 222",
-        "Fight Multiple Myeloma — was ATB 852",
-        "James Joseph — was John Joseph"
+        "Fight Multiple Myeloma — was ATB 852"
       ]
     }
   ]

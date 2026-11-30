@@ -14,7 +14,8 @@
               "table": "Innage",
               "gaugeHt": "33'-0 1/8\"",
               "strapped": "1947",
-              "id": "c0"
+              "id": "c0",
+              "by": "MPC"
             }
           ]
         },
@@ -27,7 +28,8 @@
               "table": "Innage",
               "gaugeHt": "33'-0 7/8\"",
               "strapped": "1950",
-              "id": "c1"
+              "id": "c1",
+              "by": "MPC"
             }
           ]
         },
@@ -53,7 +55,8 @@
               "table": "Innage",
               "gaugeHt": "33'-2 1/4\"",
               "strapped": "1980",
-              "id": "c3"
+              "id": "c3",
+              "by": "MPC"
             }
           ]
         },
@@ -66,7 +69,8 @@
               "table": "Ullage",
               "gaugeHt": "64'-10 3/4\"",
               "strapped": "2018",
-              "id": "c4"
+              "id": "c4",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -79,7 +83,8 @@
               "table": "Ullage",
               "gaugeHt": "65'-0 3/8\"",
               "strapped": "2018",
-              "id": "c5"
+              "id": "c5",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -92,7 +97,8 @@
               "table": "Ullage",
               "gaugeHt": "48'-5 1/2\"",
               "strapped": "2024",
-              "id": "c6"
+              "id": "c6",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -105,7 +111,8 @@
               "table": "Ullage",
               "gaugeHt": "48'-7 1/4\"",
               "strapped": "2019",
-              "id": "c7"
+              "id": "c7",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -118,7 +125,8 @@
               "table": "Ullage",
               "gaugeHt": "48'-2 5/8\"",
               "strapped": "2022",
-              "id": "c8"
+              "id": "c8",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -131,7 +139,8 @@
               "table": "Ullage",
               "gaugeHt": "48'-8 1/4\"",
               "strapped": "2020",
-              "id": "c9"
+              "id": "c9",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -144,7 +153,8 @@
               "table": "Ullage",
               "gaugeHt": "48'-10 3/8\"",
               "strapped": "2021",
-              "id": "c10"
+              "id": "c10",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -157,7 +167,8 @@
               "table": "Ullage",
               "gaugeHt": "48'-11\"",
               "strapped": "2022",
-              "id": "c11"
+              "id": "c11",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -170,7 +181,8 @@
               "table": "Ullage",
               "gaugeHt": "49'-0 3/4\"",
               "strapped": "2001",
-              "id": "c12"
+              "id": "c12",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -183,7 +195,8 @@
               "table": "Ullage",
               "gaugeHt": "49'-0 1/8\"",
               "strapped": "2022",
-              "id": "c13"
+              "id": "c13",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -196,7 +209,8 @@
               "table": "Ullage",
               "gaugeHt": "65'-1 3/4\"",
               "strapped": "2023",
-              "id": "c14"
+              "id": "c14",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -208,7 +222,8 @@
               "files": 1,
               "table": "Unspecified",
               "settingsRecorded": false,
-              "id": "c15"
+              "id": "c15",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -220,7 +235,8 @@
               "files": 2,
               "table": "Unspecified",
               "settingsRecorded": false,
-              "id": "c16"
+              "id": "c16",
+              "by": "Saybolt LP"
             }
           ]
         }
@@ -258,7 +274,8 @@
               "table": "Ullage",
               "gaugeHt": "42'-8 1/2\"",
               "strapped": "2006",
-              "id": "c19"
+              "id": "c19",
+              "by": "Amerada Hess"
             },
             {
               "label": "Ullage chart \u00b7 gauge ht 57'-11 1/4\" \u00b7 strapped 2022",
@@ -287,7 +304,8 @@
               "table": "Ullage",
               "gaugeHt": "45'-2 3/8\"",
               "strapped": "2016",
-              "id": "c22"
+              "id": "c22",
+              "by": "Buckeye"
             }
           ]
         },
@@ -307,7 +325,8 @@
               "table": "Ullage",
               "gaugeHt": "42'-3 3/8\"",
               "strapped": "2004",
-              "id": "c24"
+              "id": "c24",
+              "by": "Saybolt LP"
             },
             {
               "label": "Ullage chart \u00b7 gauge ht 44'-4 1/4\" \u00b7 strapped 2024",
@@ -315,7 +334,8 @@
               "table": "Ullage",
               "gaugeHt": "44'-4 1/4\"",
               "strapped": "2024",
-              "id": "c25"
+              "id": "c25",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -335,7 +355,8 @@
               "table": "Ullage",
               "gaugeHt": "52'-1 3/8\"",
               "strapped": "1998",
-              "id": "c27"
+              "id": "c27",
+              "by": "Saybolt Inc."
             }
           ]
         },
@@ -355,7 +376,8 @@
               "table": "Ullage",
               "gaugeHt": "54'-10\"",
               "strapped": "2017",
-              "id": "c29"
+              "id": "c29",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -376,7 +398,8 @@
               "table": "Ullage",
               "gaugeHt": "46'-7 1/8\"",
               "strapped": "2018",
-              "id": "c31"
+              "id": "c31",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -396,7 +419,8 @@
               "table": "Ullage",
               "gaugeHt": "42'-7 3/4\"",
               "strapped": "2007",
-              "id": "c33"
+              "id": "c33",
+              "by": "Saybolt LP"
             },
             {
               "label": "Ullage chart \u00b7 gauge ht 45'-1\" \u00b7 strapped 2023",
@@ -404,7 +428,8 @@
               "table": "Ullage",
               "gaugeHt": "45'-1\"",
               "strapped": "2023",
-              "id": "c34"
+              "id": "c34",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -425,7 +450,8 @@
               "table": "Ullage",
               "gaugeHt": "57'-11 3/4\"",
               "strapped": "2017",
-              "id": "c36"
+              "id": "c36",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -446,7 +472,8 @@
               "table": "Ullage",
               "gaugeHt": "58'-1 1/4\"",
               "strapped": "2017",
-              "id": "c38"
+              "id": "c38",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -467,7 +494,8 @@
               "table": "Ullage",
               "gaugeHt": "59'-7 1/8\"",
               "strapped": "2018",
-              "id": "c40"
+              "id": "c40",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -480,7 +508,8 @@
               "table": "Unspecified",
               "gaugeHt": "57'-5 1/2\"",
               "strapped": "2011",
-              "id": "c41"
+              "id": "c41",
+              "by": "MTI"
             },
             {
               "label": "Ullage chart \u00b7 gauge ht 59'-11 1/4\" \u00b7 strapped 2022",
@@ -502,7 +531,8 @@
               "roof": "DOME ROOF",
               "gaugeHt": "57'-4\"",
               "strapped": "2011",
-              "id": "c43"
+              "id": "c43",
+              "by": "MTI"
             }
           ]
         },
@@ -515,7 +545,8 @@
               "table": "Unspecified",
               "gaugeHt": "57'-4 1/2\"",
               "strapped": "2011",
-              "id": "c44"
+              "id": "c44",
+              "by": "MTI"
             },
             {
               "label": "Ullage chart \u00b7 gauge ht 57'-11 1/4\" \u00b7 strapped 2022",
@@ -536,7 +567,8 @@
               "table": "Unspecified",
               "gaugeHt": "57'-4 1/2\"",
               "strapped": "2011",
-              "id": "c46"
+              "id": "c46",
+              "by": "MTI"
             },
             {
               "label": "Ullage chart \u00b7 gauge ht 59'-11 1/4\" \u00b7 strapped 2022",
@@ -556,7 +588,8 @@
               "files": 2,
               "table": "Unspecified",
               "settingsRecorded": false,
-              "id": "c48"
+              "id": "c48",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -569,7 +602,8 @@
               "table": "Ullage",
               "gaugeHt": "58'-9 1/4\"",
               "strapped": "2022",
-              "id": "c49"
+              "id": "c49",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -581,7 +615,8 @@
               "files": 2,
               "table": "Unspecified",
               "settingsRecorded": false,
-              "id": "c50"
+              "id": "c50",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -594,7 +629,8 @@
               "table": "Ullage",
               "gaugeHt": "56'-11 1/2\"",
               "strapped": "2015",
-              "id": "c51"
+              "id": "c51",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -607,7 +643,8 @@
               "table": "Ullage",
               "gaugeHt": "57'-5 5/8\"",
               "strapped": "2015",
-              "id": "c52"
+              "id": "c52",
+              "by": "Saybolt LP"
             },
             {
               "label": "Ullage chart \u00b7 gauge ht 58'-5 1/4\" \u00b7 strapped 2021",
@@ -615,7 +652,8 @@
               "table": "Ullage",
               "gaugeHt": "58'-5 1/4\"",
               "strapped": "2021",
-              "id": "c53"
+              "id": "c53",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -628,7 +666,8 @@
               "table": "Ullage",
               "gaugeHt": "46'-6 7/8\"",
               "strapped": "2019",
-              "id": "c54"
+              "id": "c54",
+              "by": "Saybolt LP"
             },
             {
               "label": "Ullage chart \u00b7 gauge ht 57'-2 1/8\" \u00b7 strapped 2020",
@@ -649,7 +688,8 @@
               "table": "Ullage",
               "gaugeHt": "53'-1\"",
               "strapped": "2012",
-              "id": "c56"
+              "id": "c56",
+              "by": "Intertek"
             },
             {
               "label": "Ullage chart \u00b7 gauge ht 57'-2 1/8\" \u00b7 strapped 2020",
@@ -670,7 +710,8 @@
               "table": "Ullage",
               "gaugeHt": "44'-0\"",
               "strapped": "2007",
-              "id": "c58"
+              "id": "c58",
+              "by": "Saybolt LP"
             },
             {
               "label": "Ullage chart \u00b7 gauge ht 56'-10 3/4\"",
@@ -690,7 +731,8 @@
               "table": "Ullage",
               "gaugeHt": "52'-3 1/8\"",
               "strapped": "2014",
-              "id": "c60"
+              "id": "c60",
+              "by": "Saybolt LP"
             },
             {
               "label": "Ullage chart \u00b7 gauge ht 54'-10 1/2\"",
@@ -710,7 +752,8 @@
               "table": "Unspecified",
               "gaugeHt": "53'-0 1/2\"",
               "strapped": "2013",
-              "id": "c62"
+              "id": "c62",
+              "by": "Intertek"
             },
             {
               "label": "Ullage chart \u00b7 gauge ht 52'-1 1/2\" \u00b7 strapped 2009",
@@ -718,7 +761,8 @@
               "table": "Ullage",
               "gaugeHt": "52'-1 1/2\"",
               "strapped": "2009",
-              "id": "c63"
+              "id": "c63",
+              "by": "Intertek"
             }
           ]
         },
@@ -731,7 +775,8 @@
               "table": "Ullage",
               "gaugeHt": "54'-9\"",
               "strapped": "2015",
-              "id": "c64"
+              "id": "c64",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -744,7 +789,8 @@
               "table": "Ullage",
               "gaugeHt": "53'-0 1/2\"",
               "strapped": "2013",
-              "id": "c65"
+              "id": "c65",
+              "by": "Intertek"
             }
           ]
         },
@@ -757,7 +803,8 @@
               "table": "Ullage",
               "gaugeHt": "43'-11\"",
               "strapped": "2005",
-              "id": "c66"
+              "id": "c66",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -770,7 +817,8 @@
               "table": "Ullage",
               "gaugeHt": "46'-4 1/4\"",
               "strapped": "2016",
-              "id": "c67"
+              "id": "c67",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -783,7 +831,8 @@
               "table": "Ullage",
               "gaugeHt": "47'-0 3/8\"",
               "strapped": "2010",
-              "id": "c68"
+              "id": "c68",
+              "by": "Intertek"
             }
           ]
         },
@@ -796,7 +845,8 @@
               "table": "Ullage",
               "gaugeHt": "43'-7 1/4\"",
               "strapped": "2020",
-              "id": "c69"
+              "id": "c69",
+              "by": "Saybolt LP"
             },
             {
               "label": "Ullage chart \u00b7 gauge ht 43'-8\" \u00b7 strapped 2004",
@@ -804,7 +854,8 @@
               "table": "Ullage",
               "gaugeHt": "43'-8\"",
               "strapped": "2004",
-              "id": "c70"
+              "id": "c70",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -817,7 +868,8 @@
               "table": "Ullage",
               "gaugeHt": "43'-10 1/2\"",
               "strapped": "2011",
-              "id": "c71"
+              "id": "c71",
+              "by": "Intertek"
             }
           ]
         },
@@ -830,7 +882,8 @@
               "table": "Ullage",
               "gaugeHt": "24'-4 1/4\"",
               "strapped": "2012",
-              "id": "c72"
+              "id": "c72",
+              "by": "Intertek"
             }
           ]
         }
@@ -847,7 +900,8 @@
               "files": 1,
               "table": "Unspecified",
               "settingsRecorded": false,
-              "id": "c73"
+              "id": "c73",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -859,7 +913,8 @@
               "files": 1,
               "table": "Unspecified",
               "settingsRecorded": false,
-              "id": "c74"
+              "id": "c74",
+              "by": "Saybolt Inc."
             }
           ]
         },
@@ -871,7 +926,8 @@
               "files": 1,
               "table": "Unspecified",
               "settingsRecorded": false,
-              "id": "c75"
+              "id": "c75",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -883,7 +939,8 @@
               "files": 1,
               "table": "Unspecified",
               "settingsRecorded": false,
-              "id": "c76"
+              "id": "c76",
+              "by": "Saybolt LP"
             }
           ]
         }
@@ -903,7 +960,8 @@
               "api": "45",
               "gaugeHt": "50'-11 3/8\"",
               "strapped": "2013",
-              "id": "c77"
+              "id": "c77",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -918,7 +976,8 @@
               "api": "60",
               "gaugeHt": "50'-3 3/4\"",
               "strapped": "2023",
-              "id": "c78"
+              "id": "c78",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -933,7 +992,8 @@
               "api": "60",
               "gaugeHt": "50'-5 3/8\"",
               "strapped": "07/22/13",
-              "id": "c79"
+              "id": "c79",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -948,7 +1008,8 @@
               "api": "60",
               "gaugeHt": "51'-0 7/8\"",
               "strapped": "2015",
-              "id": "c80"
+              "id": "c80",
+              "by": "AmSpec"
             }
           ]
         },
@@ -963,7 +1024,8 @@
               "api": "32",
               "gaugeHt": "50'-5 1/8\"",
               "strapped": "2013",
-              "id": "c81"
+              "id": "c81",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -978,7 +1040,8 @@
               "api": "32",
               "gaugeHt": "50'-5 1/4\"",
               "strapped": "2013",
-              "id": "c82"
+              "id": "c82",
+              "by": "Saybolt LP"
             },
             {
               "label": "Innage chart \u00b7 LOW ROOF \u00b7 32 API \u00b7 gauge ht 50'-5 1/4\" \u00b7 strapped 2013",
@@ -998,7 +1061,8 @@
               "api": "60",
               "gaugeHt": "50'-5 1/4\"",
               "strapped": "2013",
-              "id": "c84"
+              "id": "c84",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -1012,7 +1076,8 @@
               "roof": "FLOATING ROOF",
               "api": "60",
               "gaugeHt": "58'-0\"",
-              "id": "c85"
+              "id": "c85",
+              "by": "Saybolt LP"
             },
             {
               "label": "Innage chart \u00b7 LOW ROOF \u00b7 gauge ht 58'-0\" \u00b7 strapped 2013",
@@ -1036,7 +1101,8 @@
               "api": "32",
               "gaugeHt": "59'-2 1/2\"",
               "strapped": "2016",
-              "id": "c87"
+              "id": "c87",
+              "by": "Saybolt LP"
             },
             {
               "label": "Innage chart \u00b7 LOW ROOF \u00b7 32 API \u00b7 gauge ht 59'-2 1/2\" \u00b7 strapped 2016",
@@ -1046,7 +1112,8 @@
               "api": "32",
               "gaugeHt": "59'-2 1/2\"",
               "strapped": "2016",
-              "id": "c88"
+              "id": "c88",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -1061,7 +1128,8 @@
               "api": "32",
               "gaugeHt": "53'-5 1/2\"",
               "strapped": "2014",
-              "id": "c89"
+              "id": "c89",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -1075,7 +1143,8 @@
               "roof": "FLOATING ROOF",
               "api": "60",
               "gaugeHt": "55'-7 1/2\"",
-              "id": "c90"
+              "id": "c90",
+              "by": "Saybolt LP"
             },
             {
               "label": "Innage chart \u00b7 LOW ROOF \u00b7 gauge ht 55'-7 1/2\" \u00b7 strapped 2013",
@@ -1108,7 +1177,8 @@
               "api": "60",
               "gaugeHt": "49'-7 3/8\"",
               "strapped": "2013",
-              "id": "c93"
+              "id": "c93",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -1121,7 +1191,8 @@
               "table": "Innage",
               "gaugeHt": "49'-8 1/2\"",
               "strapped": "2013",
-              "id": "c94"
+              "id": "c94",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -1136,7 +1207,8 @@
               "api": "32",
               "gaugeHt": "43'-5\"",
               "strapped": "2014",
-              "id": "c95"
+              "id": "c95",
+              "by": "AmSpec"
             }
           ]
         },
@@ -1150,7 +1222,8 @@
               "roof": "LOW ROOF",
               "api": "47",
               "strapped": "2025",
-              "id": "c96"
+              "id": "c96",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -1162,7 +1235,8 @@
               "files": 2,
               "table": "Unspecified",
               "settingsRecorded": false,
-              "id": "c97"
+              "id": "c97",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -1174,7 +1248,8 @@
               "files": 1,
               "table": "Unspecified",
               "settingsRecorded": false,
-              "id": "c98"
+              "id": "c98",
+              "by": "Chas. Martin"
             }
           ]
         },
@@ -1186,7 +1261,8 @@
               "files": 1,
               "table": "Unspecified",
               "settingsRecorded": false,
-              "id": "c99"
+              "id": "c99",
+              "by": "Chas. Martin"
             }
           ]
         },
@@ -1198,7 +1274,8 @@
               "files": 1,
               "table": "Unspecified",
               "settingsRecorded": false,
-              "id": "c100"
+              "id": "c100",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -1211,7 +1288,8 @@
               "table": "Innage",
               "gaugeHt": "38'-6 1/8\"",
               "strapped": "2016",
-              "id": "c101"
+              "id": "c101",
+              "by": "Saybolt LP"
             },
             {
               "label": "Ullage chart \u00b7 gauge ht 38'-6 1/8\" \u00b7 strapped 2016",
@@ -1219,7 +1297,8 @@
               "table": "Ullage",
               "gaugeHt": "38'-6 1/8\"",
               "strapped": "2016",
-              "id": "c102"
+              "id": "c102",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -1232,7 +1311,8 @@
               "table": "Innage",
               "gaugeHt": "38'-6 1/4\"",
               "strapped": "2016",
-              "id": "c103"
+              "id": "c103",
+              "by": "Saybolt LP"
             },
             {
               "label": "Ullage chart \u00b7 gauge ht 38'-6 1/4\" \u00b7 strapped 2016",
@@ -1240,7 +1320,8 @@
               "table": "Ullage",
               "gaugeHt": "38'-6 1/4\"",
               "strapped": "2016",
-              "id": "c104"
+              "id": "c104",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -1253,7 +1334,8 @@
               "table": "Innage",
               "gaugeHt": "38'-1 1/2\"",
               "strapped": "2016",
-              "id": "c105"
+              "id": "c105",
+              "by": "Saybolt LP"
             },
             {
               "label": "Ullage chart \u00b7 gauge ht 38'-1 1/2\" \u00b7 strapped 2016",
@@ -1261,7 +1343,8 @@
               "table": "Ullage",
               "gaugeHt": "38'-1 1/2\"",
               "strapped": "2016",
-              "id": "c106"
+              "id": "c106",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -1274,7 +1357,8 @@
               "table": "Innage",
               "gaugeHt": "38'-2 1/2\"",
               "strapped": "2016",
-              "id": "c107"
+              "id": "c107",
+              "by": "Saybolt LP"
             },
             {
               "label": "Ullage chart \u00b7 gauge ht 38'-2 1/2\" \u00b7 strapped 2016",
@@ -1282,7 +1366,8 @@
               "table": "Ullage",
               "gaugeHt": "38'-2 1/2\"",
               "strapped": "2016",
-              "id": "c108"
+              "id": "c108",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -1295,7 +1380,8 @@
               "table": "Innage",
               "gaugeHt": "37'-7 1/8\"",
               "strapped": "2016",
-              "id": "c109"
+              "id": "c109",
+              "by": "Saybolt LP"
             },
             {
               "label": "Ullage chart \u00b7 gauge ht 37'-7 1/8\" \u00b7 strapped 2016",
@@ -1303,7 +1389,8 @@
               "table": "Ullage",
               "gaugeHt": "37'-7 1/8\"",
               "strapped": "2016",
-              "id": "c110"
+              "id": "c110",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -1316,7 +1403,8 @@
               "table": "Innage",
               "gaugeHt": "38'-4 1/2\"",
               "strapped": "2016",
-              "id": "c111"
+              "id": "c111",
+              "by": "Saybolt LP"
             },
             {
               "label": "Ullage chart \u00b7 gauge ht 38'-4 1/2\" \u00b7 strapped 2016",
@@ -1324,7 +1412,8 @@
               "table": "Ullage",
               "gaugeHt": "38'-4 1/2\"",
               "strapped": "2016",
-              "id": "c112"
+              "id": "c112",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -1336,7 +1425,8 @@
               "files": 2,
               "table": "Innage",
               "strapped": "2016",
-              "id": "c113"
+              "id": "c113",
+              "by": "Saybolt LP"
             },
             {
               "label": "Ullage chart \u00b7 gauge ht 37'-0 1/8\" \u00b7 strapped 2016",
@@ -1344,7 +1434,8 @@
               "table": "Ullage",
               "gaugeHt": "37'-0 1/8\"",
               "strapped": "2016",
-              "id": "c114"
+              "id": "c114",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -1358,7 +1449,8 @@
               "roof": "FLOATING ROOF",
               "api": "60",
               "gaugeHt": "53'-11\"",
-              "id": "c115"
+              "id": "c115",
+              "by": "Saybolt LP"
             },
             {
               "label": "Innage chart \u00b7 LOW ROOF \u00b7 32 API \u00b7 gauge ht 53'-11\" \u00b7 strapped 2013",
@@ -1368,7 +1460,8 @@
               "api": "32",
               "gaugeHt": "53'-11\"",
               "strapped": "2013",
-              "id": "c116"
+              "id": "c116",
+              "by": "Saybolt LP"
             },
             {
               "label": "Innage chart \u00b7 LOW ROOF \u00b7 60 API \u00b7 gauge ht 53'-11\" \u00b7 strapped 2013",
@@ -1392,7 +1485,8 @@
               "roof": "FLOATING ROOF",
               "api": "32",
               "gaugeHt": "53'-9\"",
-              "id": "c118"
+              "id": "c118",
+              "by": "Saybolt LP"
             },
             {
               "label": "Innage chart \u00b7 LOW ROOF \u00b7 32 API \u00b7 gauge ht 53'-9\" \u00b7 strapped 2013",
@@ -1424,7 +1518,8 @@
               "table": "Innage",
               "gaugeHt": "54'-8\"",
               "strapped": "2024",
-              "id": "c121"
+              "id": "c121",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -1439,7 +1534,8 @@
               "api": "60",
               "gaugeHt": "50'-3 1/2\"",
               "strapped": "2014",
-              "id": "c122"
+              "id": "c122",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -1454,7 +1550,8 @@
               "api": "60",
               "gaugeHt": "50'-10\"",
               "strapped": "2025",
-              "id": "c123"
+              "id": "c123",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -1467,7 +1564,8 @@
               "table": "Innage",
               "api": "7",
               "gaugeHt": "51'-4 1/2\"",
-              "id": "c124"
+              "id": "c124",
+              "by": "Saybolt LP"
             },
             {
               "label": "Ullage chart \u00b7 7 API \u00b7 gauge ht 51'-4 1/2\" \u00b7 strapped 2007",
@@ -1476,7 +1574,8 @@
               "api": "7",
               "gaugeHt": "51'-4 1/2\"",
               "strapped": "2007",
-              "id": "c125"
+              "id": "c125",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -1490,7 +1589,8 @@
               "api": "42",
               "gaugeHt": "50'-0 3/8\"",
               "strapped": "2013",
-              "id": "c126"
+              "id": "c126",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -1505,7 +1605,8 @@
               "api": "32",
               "gaugeHt": "51'-3 1/4\"",
               "strapped": "2014",
-              "id": "c127"
+              "id": "c127",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -1520,7 +1621,8 @@
               "api": "32",
               "gaugeHt": "42'-3 1/8\"",
               "strapped": "2014",
-              "id": "c128"
+              "id": "c128",
+              "by": "Saybolt LP"
             },
             {
               "label": "Innage chart \u00b7 LOW ROOF \u00b7 60 API \u00b7 gauge ht 42'-3 1/8\" \u00b7 strapped 2024",
@@ -1539,7 +1641,8 @@
               "roof": "LOW ROOF",
               "gaugeHt": "42'-3 1/2\"",
               "strapped": "2024",
-              "id": "c130"
+              "id": "c130",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -1554,7 +1657,8 @@
               "api": "32",
               "gaugeHt": "57'-3 1/2\"",
               "strapped": "2017",
-              "id": "c131"
+              "id": "c131",
+              "by": "Saybolt LP"
             },
             {
               "label": "Innage chart \u00b7 LOW ROOF \u00b7 32 API \u00b7 gauge ht 57'-3 5/8\" \u00b7 strapped 2017",
@@ -1564,7 +1668,8 @@
               "api": "32",
               "gaugeHt": "57'-3 5/8\"",
               "strapped": "2017",
-              "id": "c132"
+              "id": "c132",
+              "by": "Saybolt LP"
             },
             {
               "label": "Innage chart \u00b7 LOW ROOF \u00b7 60 API \u00b7 gauge ht 57'-3 5/8\" \u00b7 strapped 2015",
@@ -1574,7 +1679,8 @@
               "api": "60",
               "gaugeHt": "57'-3 5/8\"",
               "strapped": "2015",
-              "id": "c133"
+              "id": "c133",
+              "by": "AmSpec"
             }
           ]
         },
@@ -1599,7 +1705,8 @@
               "api": "32",
               "gaugeHt": "59'-2 3/4\"",
               "strapped": "2017",
-              "id": "c135"
+              "id": "c135",
+              "by": "Saybolt LP"
             },
             {
               "label": "Innage chart \u00b7 LOW ROOF \u00b7 45 API \u00b7 gauge ht 59'-2 3/4\" \u00b7 strapped 2013",
@@ -1609,7 +1716,8 @@
               "api": "45",
               "gaugeHt": "59'-2 3/4\"",
               "strapped": "2013",
-              "id": "c136"
+              "id": "c136",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -1624,7 +1732,8 @@
               "api": "42",
               "gaugeHt": "57'-4 1/8\"",
               "strapped": "2013",
-              "id": "c137"
+              "id": "c137",
+              "by": "Saybolt LP"
             },
             {
               "label": "Innage chart \u00b7 LOW ROOF \u00b7 60 API \u00b7 gauge ht 57'-4 1/8\" \u00b7 strapped 2013",
@@ -1634,7 +1743,8 @@
               "api": "60",
               "gaugeHt": "57'-4 1/8\"",
               "strapped": "2013",
-              "id": "c138"
+              "id": "c138",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -1649,7 +1759,8 @@
               "api": "60",
               "gaugeHt": "50'-7 7/8\"",
               "strapped": "2012",
-              "id": "c139"
+              "id": "c139",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -1663,7 +1774,8 @@
               "roof": "LOW ROOF",
               "gaugeHt": "50'-9\"",
               "strapped": "2020",
-              "id": "c140"
+              "id": "c140",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -1678,7 +1790,8 @@
               "api": "45",
               "gaugeHt": "59'-1 1/4\"",
               "strapped": "2014",
-              "id": "c141"
+              "id": "c141",
+              "by": "Saybolt LP"
             },
             {
               "label": "Innage chart \u00b7 LOW ROOF \u00b7 60 API \u00b7 gauge ht 59'-1 3/8\" \u00b7 strapped 2015",
@@ -1688,7 +1801,8 @@
               "api": "60",
               "gaugeHt": "59'-1 3/8\"",
               "strapped": "2015",
-              "id": "c142"
+              "id": "c142",
+              "by": "AmSpec"
             }
           ]
         },
@@ -1701,7 +1815,8 @@
               "table": "Innage",
               "roof": "LOW ROOF",
               "gaugeHt": "57'-2\"",
-              "id": "c143"
+              "id": "c143",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -1716,7 +1831,8 @@
               "api": "60",
               "gaugeHt": "50'-9 3/4\"",
               "strapped": "2020",
-              "id": "c144"
+              "id": "c144",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -1741,7 +1857,8 @@
               "api": "60",
               "gaugeHt": "50'-6\"",
               "strapped": "2022",
-              "id": "c146"
+              "id": "c146",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -1765,7 +1882,8 @@
               "roof": "LOW ROOF",
               "gaugeHt": "50'-10 3/8\"",
               "strapped": "2022",
-              "id": "c148"
+              "id": "c148",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -1779,7 +1897,8 @@
               "roof": "LOW ROOF",
               "api": "60",
               "gaugeHt": "50'-9\"",
-              "id": "c149"
+              "id": "c149",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -1793,7 +1912,8 @@
               "api": "32",
               "gaugeHt": "49'-11 7/8\"",
               "strapped": "2013",
-              "id": "c150"
+              "id": "c150",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -1808,7 +1928,8 @@
               "api": "70",
               "gaugeHt": "43'-3 3/8\"",
               "strapped": "2018",
-              "id": "c151"
+              "id": "c151",
+              "by": "Saybolt LP"
             }
           ]
         }
@@ -2635,7 +2756,8 @@
               "files": 2,
               "table": "Ullage",
               "strapped": "2019",
-              "id": "c218"
+              "id": "c218",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -2647,7 +2769,8 @@
               "files": 2,
               "table": "Unspecified",
               "settingsRecorded": false,
-              "id": "c219"
+              "id": "c219",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -2659,7 +2782,8 @@
               "files": 2,
               "table": "Unspecified",
               "settingsRecorded": false,
-              "id": "c220"
+              "id": "c220",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -2671,7 +2795,8 @@
               "files": 2,
               "table": "Unspecified",
               "settingsRecorded": false,
-              "id": "c221"
+              "id": "c221",
+              "by": "Intertek"
             }
           ]
         }
@@ -2730,7 +2855,8 @@
               "api": "47",
               "gaugeHt": "42'-1 1/8\"",
               "strapped": "2020",
-              "id": "c225"
+              "id": "c225",
+              "by": "AmSpec"
             }
           ]
         },
@@ -2742,14 +2868,16 @@
               "files": 2,
               "table": "Unspecified",
               "api": "32",
-              "id": "c226"
+              "id": "c226",
+              "by": "Intertek"
             },
             {
               "label": "Chart \u00b7 60 API",
               "files": 1,
               "table": "Unspecified",
               "api": "60",
-              "id": "c227"
+              "id": "c227",
+              "by": "Intertek"
             }
           ]
         },
@@ -2764,7 +2892,8 @@
               "api": "60",
               "gaugeHt": "50'-1 1/16\"",
               "strapped": "2018",
-              "id": "c228"
+              "id": "c228",
+              "by": "SGS"
             }
           ]
         },
@@ -2776,7 +2905,8 @@
               "files": 2,
               "table": "Unspecified",
               "api": "47",
-              "id": "c229"
+              "id": "c229",
+              "by": "SGS"
             }
           ]
         },
@@ -2788,7 +2918,8 @@
               "files": 2,
               "table": "Unspecified",
               "api": "34",
-              "id": "c230"
+              "id": "c230",
+              "by": "SGS"
             }
           ]
         },
@@ -2800,7 +2931,8 @@
               "files": 2,
               "table": "Unspecified",
               "api": "47",
-              "id": "c231"
+              "id": "c231",
+              "by": "AmSpec"
             }
           ]
         },
@@ -2812,21 +2944,24 @@
               "files": 1,
               "table": "Unspecified",
               "api": "32",
-              "id": "c232"
+              "id": "c232",
+              "by": "Intertek"
             },
             {
               "label": "Chart \u00b7 33 API",
               "files": 1,
               "table": "Unspecified",
               "api": "33",
-              "id": "c233"
+              "id": "c233",
+              "by": "AmSpec"
             },
             {
               "label": "Chart \u00b7 60 API",
               "files": 1,
               "table": "Unspecified",
               "api": "60",
-              "id": "c234"
+              "id": "c234",
+              "by": "Intertek"
             }
           ]
         },
@@ -2838,7 +2973,8 @@
               "files": 1,
               "table": "Unspecified",
               "api": "32",
-              "id": "c235"
+              "id": "c235",
+              "by": "Intertek"
             },
             {
               "label": "Innage chart \u00b7 FLOATING ROOF \u00b7 33 API \u00b7 gauge ht 42'-3 1/4\" \u00b7 strapped 2023",
@@ -2848,7 +2984,8 @@
               "api": "33",
               "gaugeHt": "42'-3 1/4\"",
               "strapped": "2023",
-              "id": "c236"
+              "id": "c236",
+              "by": "AmSpec"
             },
             {
               "label": "Innage chart \u00b7 FLOATING ROOF \u00b7 60 API \u00b7 gauge ht 42'-3 7/8\" \u00b7 strapped 2012",
@@ -2858,7 +2995,8 @@
               "api": "60",
               "gaugeHt": "42'-3 7/8\"",
               "strapped": "2012",
-              "id": "c237"
+              "id": "c237",
+              "by": "Intertek"
             }
           ]
         },
@@ -2880,7 +3018,8 @@
               "api": "47.5",
               "gaugeHt": "41'-5 3/4\"",
               "strapped": "2016",
-              "id": "c239"
+              "id": "c239",
+              "by": "SGS"
             }
           ]
         },
@@ -2895,7 +3034,8 @@
               "api": "60",
               "gaugeHt": "34'-6 1/2\"",
               "strapped": "2018",
-              "id": "c240"
+              "id": "c240",
+              "by": "SGS"
             }
           ]
         },
@@ -2907,14 +3047,16 @@
               "files": 1,
               "table": "Unspecified",
               "api": "32",
-              "id": "c241"
+              "id": "c241",
+              "by": "Intertek"
             },
             {
               "label": "Chart \u00b7 60 API",
               "files": 1,
               "table": "Unspecified",
               "api": "60",
-              "id": "c242"
+              "id": "c242",
+              "by": "Intertek"
             },
             {
               "label": "Innage chart \u00b7 FLOATING ROOF \u00b7 47 API \u00b7 gauge ht 41'-11 1/4\" \u00b7 strapped 2011",
@@ -2924,7 +3066,8 @@
               "api": "47",
               "gaugeHt": "41'-11 1/4\"",
               "strapped": "2011",
-              "id": "c243"
+              "id": "c243",
+              "by": "Intertek"
             }
           ]
         },
@@ -2939,7 +3082,8 @@
               "api": "60",
               "gaugeHt": "42'-9 1/2\"",
               "strapped": "2019",
-              "id": "c244"
+              "id": "c244",
+              "by": "SGS"
             }
           ]
         },
@@ -2954,7 +3098,8 @@
               "api": "60",
               "gaugeHt": "47'-10 1/4\"",
               "strapped": "2018",
-              "id": "c245"
+              "id": "c245",
+              "by": "SGS"
             }
           ]
         },
@@ -2966,7 +3111,8 @@
               "files": 2,
               "table": "Unspecified",
               "api": "32",
-              "id": "c246"
+              "id": "c246",
+              "by": "SGS"
             }
           ]
         },
@@ -2978,14 +3124,16 @@
               "files": 2,
               "table": "Unspecified",
               "api": "42",
-              "id": "c247"
+              "id": "c247",
+              "by": "AmSpec"
             },
             {
               "label": "Chart \u00b7 60 API",
               "files": 1,
               "table": "Unspecified",
               "api": "60",
-              "id": "c248"
+              "id": "c248",
+              "by": "AmSpec"
             },
             {
               "label": "Innage chart \u00b7 FLOATING ROOF \u00b7 32 API \u00b7 gauge ht 52'-4 1/2\" \u00b7 strapped 2014",
@@ -3005,7 +3153,8 @@
               "api": "32",
               "gaugeHt": "52'-4 5/8\"",
               "strapped": "2025",
-              "id": "c250"
+              "id": "c250",
+              "by": "AmSpec"
             }
           ]
         },
@@ -3017,7 +3166,8 @@
               "files": 1,
               "table": "Unspecified",
               "api": "60",
-              "id": "c251"
+              "id": "c251",
+              "by": "SGS"
             },
             {
               "label": "Innage chart \u00b7 FLOATING ROOF \u00b7 35 API \u00b7 gauge ht 52'-0 1/2\" \u00b7 strapped 2016",
@@ -3027,7 +3177,8 @@
               "api": "35",
               "gaugeHt": "52'-0 1/2\"",
               "strapped": "2016",
-              "id": "c252"
+              "id": "c252",
+              "by": "SGS"
             },
             {
               "label": "Innage chart \u00b7 FLOATING ROOF \u00b7 45 API \u00b7 gauge ht 52'-0 1/2\" \u00b7 strapped 2016",
@@ -3037,7 +3188,8 @@
               "api": "45",
               "gaugeHt": "52'-0 1/2\"",
               "strapped": "2016",
-              "id": "c253"
+              "id": "c253",
+              "by": "SGS"
             }
           ]
         },
@@ -3049,7 +3201,8 @@
               "files": 1,
               "table": "Unspecified",
               "api": "60",
-              "id": "c254"
+              "id": "c254",
+              "by": "Intertek"
             },
             {
               "label": "Innage chart \u00b7 FLOATING ROOF \u00b7 32 API \u00b7 gauge ht 52'-1 1/4\" \u00b7 strapped 2014",
@@ -3059,7 +3212,8 @@
               "api": "32",
               "gaugeHt": "52'-1 1/4\"",
               "strapped": "2014",
-              "id": "c255"
+              "id": "c255",
+              "by": "Intertek"
             }
           ]
         },
@@ -3071,7 +3225,8 @@
               "files": 1,
               "table": "Unspecified",
               "api": "60",
-              "id": "c256"
+              "id": "c256",
+              "by": "SGS"
             },
             {
               "label": "Chart \u00b7 FLOATING ROOF \u00b7 42 API \u00b7 gauge ht 52'-3 13/16\" \u00b7 strapped 2013",
@@ -3081,7 +3236,8 @@
               "api": "42",
               "gaugeHt": "52'-3 13/16\"",
               "strapped": "2013",
-              "id": "c257"
+              "id": "c257",
+              "by": "SGS"
             }
           ]
         },
@@ -3093,7 +3249,8 @@
               "files": 1,
               "table": "Unspecified",
               "api": "60",
-              "id": "c258"
+              "id": "c258",
+              "by": "SGS"
             },
             {
               "label": "Innage chart \u00b7 FLOATING ROOF \u00b7 32 API \u00b7 gauge ht 52'-4 5/16\" \u00b7 strapped 2016",
@@ -3103,7 +3260,8 @@
               "api": "32",
               "gaugeHt": "52'-4 5/16\"",
               "strapped": "2016",
-              "id": "c259"
+              "id": "c259",
+              "by": "SGS"
             }
           ]
         },
@@ -3115,14 +3273,16 @@
               "files": 1,
               "table": "Unspecified",
               "api": "42",
-              "id": "c260"
+              "id": "c260",
+              "by": "Intertek"
             },
             {
               "label": "Chart \u00b7 47 API",
               "files": 2,
               "table": "Unspecified",
               "api": "47",
-              "id": "c261"
+              "id": "c261",
+              "by": "AmSpec"
             }
           ]
         },
@@ -3134,7 +3294,8 @@
               "files": 2,
               "table": "Unspecified",
               "api": "42",
-              "id": "c262"
+              "id": "c262",
+              "by": "SGS"
             }
           ]
         },
@@ -3146,7 +3307,8 @@
               "files": 1,
               "table": "Unspecified",
               "api": "42",
-              "id": "c263"
+              "id": "c263",
+              "by": "SGS"
             },
             {
               "label": "Innage chart \u00b7 FLOATING ROOF \u00b7 60 API \u00b7 gauge ht 47'-10 1/8\" \u00b7 strapped 2014",
@@ -3156,7 +3318,8 @@
               "api": "60",
               "gaugeHt": "47'-10 1/8\"",
               "strapped": "2014",
-              "id": "c264"
+              "id": "c264",
+              "by": "SGS"
             }
           ]
         },
@@ -3168,7 +3331,8 @@
               "files": 2,
               "table": "Unspecified",
               "api": "42",
-              "id": "c265"
+              "id": "c265",
+              "by": "Intertek"
             }
           ]
         },
@@ -3180,7 +3344,8 @@
               "files": 2,
               "table": "Unspecified",
               "api": "32",
-              "id": "c266"
+              "id": "c266",
+              "by": "Intertek"
             },
             {
               "label": "Innage chart \u00b7 FLOATING ROOF \u00b7 60 API \u00b7 gauge ht 48'-6 1/4\" \u00b7 strapped 2014",
@@ -3190,7 +3355,8 @@
               "api": "60",
               "gaugeHt": "48'-6 1/4\"",
               "strapped": "2014",
-              "id": "c267"
+              "id": "c267",
+              "by": "Intertek"
             }
           ]
         },
@@ -3205,7 +3371,8 @@
               "api": "35",
               "gaugeHt": "48'-1 3/8\"",
               "strapped": "2014",
-              "id": "c268"
+              "id": "c268",
+              "by": "Intertek"
             },
             {
               "label": "Innage chart \u00b7 FLOATING ROOF \u00b7 60 API \u00b7 gauge ht 48'-1 3/8\" \u00b7 strapped 2014",
@@ -3215,7 +3382,8 @@
               "api": "60",
               "gaugeHt": "48'-1 3/8\"",
               "strapped": "2014",
-              "id": "c269"
+              "id": "c269",
+              "by": "Intertek"
             }
           ]
         },
@@ -3229,7 +3397,8 @@
               "api": "33",
               "gaugeHt": "47'-10\"",
               "strapped": "2012",
-              "id": "c270"
+              "id": "c270",
+              "by": "Intertek"
             }
           ]
         },
@@ -3241,7 +3410,8 @@
               "files": 2,
               "table": "Unspecified",
               "api": "35",
-              "id": "c271"
+              "id": "c271",
+              "by": "Intertek"
             }
           ]
         },
@@ -3253,7 +3423,8 @@
               "files": 2,
               "table": "Unspecified",
               "api": "35",
-              "id": "c272"
+              "id": "c272",
+              "by": "SGS"
             }
           ]
         },
@@ -3268,7 +3439,8 @@
               "api": "60",
               "gaugeHt": "48'-3 1/8\"",
               "strapped": "2015",
-              "id": "c273"
+              "id": "c273",
+              "by": "SGS"
             },
             {
               "label": "Innage chart \u00b7 FLOATING ROOF \u00b7 60 API \u00b7 gauge ht 48'-3 1/8\" \u00b7 strapped 2016",
@@ -3290,7 +3462,8 @@
               "files": 2,
               "table": "Unspecified",
               "api": "42",
-              "id": "c275"
+              "id": "c275",
+              "by": "SGS"
             },
             {
               "label": "Innage chart \u00b7 32 API \u00b7 gauge ht 50'-9 3/4\" \u00b7 strapped 2010",
@@ -3299,7 +3472,8 @@
               "api": "32",
               "gaugeHt": "50'-9 3/4\"",
               "strapped": "2010",
-              "id": "c276"
+              "id": "c276",
+              "by": "Intertek"
             }
           ]
         },
@@ -3311,7 +3485,8 @@
               "files": 2,
               "table": "Unspecified",
               "api": "32",
-              "id": "c277"
+              "id": "c277",
+              "by": "SGS"
             }
           ]
         },
@@ -3326,7 +3501,8 @@
               "api": "42",
               "gaugeHt": "48'-2 3/4\"",
               "strapped": "2008",
-              "id": "c278"
+              "id": "c278",
+              "by": "Saybolt LP"
             },
             {
               "label": "Innage chart \u00b7 FLOATING ROOF \u00b7 60 API \u00b7 gauge ht 48'-2 3/4\" \u00b7 strapped 2008",
@@ -3336,7 +3512,8 @@
               "api": "60",
               "gaugeHt": "48'-2 3/4\"",
               "strapped": "2008",
-              "id": "c279"
+              "id": "c279",
+              "by": "Saybolt LP"
             },
             {
               "label": "Innage chart \u00b7 FLOATING ROOF \u00b7 60 API \u00b7 gauge ht 48'-9\" \u00b7 strapped 2018",
@@ -3346,7 +3523,8 @@
               "api": "60",
               "gaugeHt": "48'-9\"",
               "strapped": "2018",
-              "id": "c280"
+              "id": "c280",
+              "by": "SGS"
             }
           ]
         },
@@ -3358,14 +3536,16 @@
               "files": 2,
               "table": "Unspecified",
               "api": "42",
-              "id": "c281"
+              "id": "c281",
+              "by": "SGS"
             },
             {
               "label": "Chart \u00b7 60 API",
               "files": 1,
               "table": "Unspecified",
               "api": "60",
-              "id": "c282"
+              "id": "c282",
+              "by": "SGS"
             }
           ]
         },
@@ -3380,7 +3560,8 @@
               "api": "60",
               "gaugeHt": "50'-6 1/8\"",
               "strapped": "2019",
-              "id": "c283"
+              "id": "c283",
+              "by": "SGS"
             }
           ]
         },
@@ -3392,14 +3573,16 @@
               "files": 2,
               "table": "Unspecified",
               "api": "42",
-              "id": "c284"
+              "id": "c284",
+              "by": "Intertek"
             },
             {
               "label": "Chart \u00b7 60 API",
               "files": 1,
               "table": "Unspecified",
               "api": "60",
-              "id": "c285"
+              "id": "c285",
+              "by": "Intertek"
             }
           ]
         }
@@ -3416,7 +3599,8 @@
               "files": 1,
               "table": "Unspecified",
               "settingsRecorded": false,
-              "id": "c286"
+              "id": "c286",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -3428,7 +3612,8 @@
               "files": 1,
               "table": "Unspecified",
               "settingsRecorded": false,
-              "id": "c287"
+              "id": "c287",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -3440,7 +3625,8 @@
               "files": 1,
               "table": "Unspecified",
               "settingsRecorded": false,
-              "id": "c288"
+              "id": "c288",
+              "by": "Saybolt LP"
             }
           ]
         }
@@ -3457,7 +3643,8 @@
               "files": 1,
               "table": "Unspecified",
               "settingsRecorded": false,
-              "id": "c289"
+              "id": "c289",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -3469,7 +3656,8 @@
               "files": 1,
               "table": "Unspecified",
               "settingsRecorded": false,
-              "id": "c290"
+              "id": "c290",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -3481,7 +3669,8 @@
               "files": 1,
               "table": "Unspecified",
               "settingsRecorded": false,
-              "id": "c291"
+              "id": "c291",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -3493,7 +3682,8 @@
               "files": 1,
               "table": "Unspecified",
               "settingsRecorded": false,
-              "id": "c292"
+              "id": "c292",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -3505,7 +3695,8 @@
               "files": 1,
               "table": "Unspecified",
               "settingsRecorded": false,
-              "id": "c293"
+              "id": "c293",
+              "by": "Saybolt LP"
             }
           ]
         }
@@ -5424,7 +5615,8 @@
               "table": "Innage",
               "gaugeHt": "44'-2 3/8\"",
               "strapped": "2024",
-              "id": "c450"
+              "id": "c450",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -5438,7 +5630,8 @@
               "api": "60",
               "gaugeHt": "43'-11\"",
               "strapped": "2024",
-              "id": "c451"
+              "id": "c451",
+              "by": "Saybolt LP"
             },
             {
               "label": "Innage chart \u00b7 gauge ht 33'-10 3/4\" \u00b7 strapped 2023",
@@ -5459,7 +5652,8 @@
               "table": "Innage",
               "gaugeHt": "33'-10 1/2\"",
               "strapped": "2023",
-              "id": "c453"
+              "id": "c453",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -5472,7 +5666,8 @@
               "table": "Innage",
               "gaugeHt": "33'-2 5/8\"",
               "strapped": "2022",
-              "id": "c454"
+              "id": "c454",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -5485,7 +5680,8 @@
               "table": "Innage",
               "gaugeHt": "33'-6 3/4\"",
               "strapped": "2023",
-              "id": "c455"
+              "id": "c455",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -5499,7 +5695,8 @@
               "roof": "LOW ROOF",
               "gaugeHt": "51'-7 1/4\"",
               "strapped": "2012",
-              "id": "c456"
+              "id": "c456",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -5512,7 +5709,8 @@
               "table": "Innage",
               "gaugeHt": "33'-8 3/4\"",
               "strapped": "2018",
-              "id": "c457"
+              "id": "c457",
+              "by": "Saybolt LP"
             },
             {
               "label": "Innage chart \u00b7 gauge ht 33'-8 3/4\" \u00b7 strapped 2019",
@@ -5542,7 +5740,8 @@
               "api": "32",
               "gaugeHt": "48'-9\"",
               "strapped": "2009",
-              "id": "c460"
+              "id": "c460",
+              "by": "Intertek"
             },
             {
               "label": "Innage chart \u00b7 gauge ht 48'-9\" \u00b7 strapped 2024",
@@ -5550,7 +5749,8 @@
               "table": "Innage",
               "gaugeHt": "48'-9\"",
               "strapped": "2024",
-              "id": "c461"
+              "id": "c461",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -5564,7 +5764,8 @@
               "roof": "LOW ROOF",
               "gaugeHt": "51'-3 3/8\"",
               "strapped": "2020",
-              "id": "c462"
+              "id": "c462",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -5578,7 +5779,8 @@
               "roof": "LOW ROOF",
               "gaugeHt": "48'-8 3/8\"",
               "strapped": "2015",
-              "id": "c463"
+              "id": "c463",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -5592,7 +5794,8 @@
               "roof": "LOW ROOF",
               "gaugeHt": "44'-1 1/2\"",
               "strapped": "2017",
-              "id": "c464"
+              "id": "c464",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -5604,7 +5807,8 @@
               "files": 1,
               "table": "Unspecified",
               "settingsRecorded": false,
-              "id": "c465"
+              "id": "c465",
+              "by": "PetroChem"
             }
           ]
         },
@@ -5616,7 +5820,8 @@
               "files": 1,
               "table": "Unspecified",
               "settingsRecorded": false,
-              "id": "c466"
+              "id": "c466",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -5628,7 +5833,8 @@
               "files": 1,
               "table": "Unspecified",
               "settingsRecorded": false,
-              "id": "c467"
+              "id": "c467",
+              "by": "MISTRAS"
             }
           ]
         },
@@ -5643,7 +5849,8 @@
               "api": "60",
               "gaugeHt": "59'-2 3/8\"",
               "strapped": "2022",
-              "id": "c468"
+              "id": "c468",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -5655,7 +5862,8 @@
               "files": 1,
               "table": "Unspecified",
               "settingsRecorded": false,
-              "id": "c469"
+              "id": "c469",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -5682,7 +5890,8 @@
               "api": "47.5",
               "gaugeHt": "59'-2 3/4\"",
               "strapped": "2007",
-              "id": "c471"
+              "id": "c471",
+              "by": "AmSpec"
             }
           ]
         },
@@ -5697,7 +5906,8 @@
               "api": "47.5",
               "gaugeHt": "59'-0 1/2\"",
               "strapped": "2007",
-              "id": "c472"
+              "id": "c472",
+              "by": "AmSpec"
             }
           ]
         },
@@ -5712,7 +5922,8 @@
               "api": "44.5",
               "gaugeHt": "43'-11 7/8\"",
               "strapped": "2018",
-              "id": "c473"
+              "id": "c473",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -5727,7 +5938,8 @@
               "api": "89.6",
               "gaugeHt": "44'-11 3/4\"",
               "strapped": "2023",
-              "id": "c474"
+              "id": "c474",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -5739,7 +5951,8 @@
               "files": 1,
               "table": "Unspecified",
               "settingsRecorded": false,
-              "id": "c475"
+              "id": "c475",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -5764,7 +5977,8 @@
               "table": "Innage",
               "api": "30",
               "gaugeHt": "42'-9 1/4\"",
-              "id": "c477"
+              "id": "c477",
+              "by": "Intertek"
             },
             {
               "label": "Innage chart \u00b7 60 API \u00b7 gauge ht 42'-9 1/4\"",
@@ -5772,7 +5986,8 @@
               "table": "Innage",
               "api": "60",
               "gaugeHt": "42'-9 1/4\"",
-              "id": "c478"
+              "id": "c478",
+              "by": "Intertek"
             }
           ]
         },
@@ -5810,7 +6025,8 @@
               "api": "35",
               "gaugeHt": "51'-1 1/4\"",
               "strapped": "2016",
-              "id": "c481"
+              "id": "c481",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -5825,7 +6041,8 @@
               "api": "60",
               "gaugeHt": "49'-9 5/8\"",
               "strapped": "2025",
-              "id": "c482"
+              "id": "c482",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -5840,7 +6057,8 @@
               "api": "60",
               "gaugeHt": "51'-3\"",
               "strapped": "2022",
-              "id": "c483"
+              "id": "c483",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -5852,7 +6070,8 @@
               "files": 1,
               "table": "Unspecified",
               "settingsRecorded": false,
-              "id": "c484"
+              "id": "c484",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -5879,7 +6098,8 @@
               "api": "60",
               "gaugeHt": "54'-3\"",
               "strapped": "2019",
-              "id": "c486"
+              "id": "c486",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -5893,7 +6113,8 @@
               "roof": "LOW ROOF",
               "gaugeHt": "48'-0 7/8\"",
               "strapped": "2019",
-              "id": "c487"
+              "id": "c487",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -5907,7 +6128,8 @@
               "roof": "LOW ROOF",
               "gaugeHt": "57'-1 3/8\"",
               "strapped": "2010",
-              "id": "c488"
+              "id": "c488",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -5922,7 +6144,8 @@
               "api": "60",
               "gaugeHt": "50'-5 5/8\"",
               "strapped": "2019",
-              "id": "c489"
+              "id": "c489",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -5947,7 +6170,8 @@
               "api": "60",
               "gaugeHt": "53'-11 3/8\"",
               "strapped": "2025",
-              "id": "c491"
+              "id": "c491",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -5962,7 +6186,8 @@
               "api": "60",
               "gaugeHt": "55'-0 1/2\"",
               "strapped": "2021",
-              "id": "c492"
+              "id": "c492",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -5976,7 +6201,8 @@
               "roof": "LOW ROOF",
               "gaugeHt": "53'-11 1/2\"",
               "strapped": "2019",
-              "id": "c493"
+              "id": "c493",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -5990,7 +6216,8 @@
               "roof": "LOW ROOF",
               "gaugeHt": "54'-7 1/4\"",
               "strapped": "2018",
-              "id": "c494"
+              "id": "c494",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -6005,7 +6232,8 @@
               "api": "60",
               "gaugeHt": "54'-1 3/4\"",
               "strapped": "2021",
-              "id": "c495"
+              "id": "c495",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -6019,7 +6247,8 @@
               "roof": "LOW ROOF",
               "gaugeHt": "54'-8 5/8\"",
               "strapped": "2019",
-              "id": "c496"
+              "id": "c496",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -6033,7 +6262,8 @@
               "roof": "FLOATING ROOF",
               "gaugeHt": "47'-0 1/4\"",
               "strapped": "2009",
-              "id": "c497"
+              "id": "c497",
+              "by": "Intertek"
             },
             {
               "label": "Innage chart \u00b7 LOW ROOF \u00b7 60 API \u00b7 gauge ht 47'-0\" \u00b7 strapped 2024",
@@ -6043,7 +6273,8 @@
               "api": "60",
               "gaugeHt": "47'-0\"",
               "strapped": "2024",
-              "id": "c498"
+              "id": "c498",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -6057,7 +6288,8 @@
               "roof": "LOW ROOF",
               "gaugeHt": "47'-4 3/4\"",
               "strapped": "2018",
-              "id": "c499"
+              "id": "c499",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -6072,7 +6304,8 @@
               "api": "60",
               "gaugeHt": "47'-7 5/8\"",
               "strapped": "2021",
-              "id": "c500"
+              "id": "c500",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -6086,7 +6319,8 @@
               "roof": "LOW ROOF",
               "gaugeHt": "62'-9 1/2\"",
               "strapped": "2023",
-              "id": "c501"
+              "id": "c501",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -6100,7 +6334,8 @@
               "roof": "LOW ROOF",
               "gaugeHt": "62'-9 3/4\"",
               "strapped": "2012",
-              "id": "c502"
+              "id": "c502",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -6114,7 +6349,8 @@
               "roof": "LOW ROOF",
               "gaugeHt": "62'-10 3/8\"",
               "strapped": "2022",
-              "id": "c503"
+              "id": "c503",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -6128,7 +6364,8 @@
               "roof": "LOW ROOF",
               "gaugeHt": "62'-10\"",
               "strapped": "2022",
-              "id": "c504"
+              "id": "c504",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -6143,7 +6380,8 @@
               "api": "60",
               "gaugeHt": "62'-9 1/8\"",
               "strapped": "2023",
-              "id": "c505"
+              "id": "c505",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -6158,7 +6396,8 @@
               "api": "60",
               "gaugeHt": "63'-6 3/4\"",
               "strapped": "2014",
-              "id": "c506"
+              "id": "c506",
+              "by": "Intertek"
             }
           ]
         },
@@ -6173,7 +6412,8 @@
               "api": "60",
               "gaugeHt": "63'-6 1/4\"",
               "strapped": "2014",
-              "id": "c507"
+              "id": "c507",
+              "by": "Intertek"
             }
           ]
         },
@@ -6187,7 +6427,8 @@
               "roof": "LOW ROOF",
               "gaugeHt": "63'-6 3/4\"",
               "strapped": "2019",
-              "id": "c508"
+              "id": "c508",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -6202,7 +6443,8 @@
               "api": "60",
               "gaugeHt": "62'-10 1/2\"",
               "strapped": "2022",
-              "id": "c509"
+              "id": "c509",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -6217,7 +6459,8 @@
               "api": "60",
               "gaugeHt": "62'-10 5/8\"",
               "strapped": "2022",
-              "id": "c510"
+              "id": "c510",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -6232,7 +6475,8 @@
               "api": "60",
               "gaugeHt": "63'-0 1/4\"",
               "strapped": "2022",
-              "id": "c511"
+              "id": "c511",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -6246,7 +6490,8 @@
               "roof": "LOW ROOF",
               "gaugeHt": "63'-2 5/8\"",
               "strapped": "2019",
-              "id": "c512"
+              "id": "c512",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -6261,7 +6506,8 @@
               "api": "60",
               "gaugeHt": "63'-2 7/8\"",
               "strapped": "2016",
-              "id": "c513"
+              "id": "c513",
+              "by": "AmSpec"
             }
           ]
         },
@@ -6276,7 +6522,8 @@
               "api": "60",
               "gaugeHt": "63'-3 1/4\"",
               "strapped": "2016",
-              "id": "c514"
+              "id": "c514",
+              "by": "AmSpec"
             }
           ]
         },
@@ -6291,7 +6538,8 @@
               "api": "60",
               "gaugeHt": "60'-8 7/8\"",
               "strapped": "2023",
-              "id": "c515"
+              "id": "c515",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -6306,7 +6554,8 @@
               "api": "60",
               "gaugeHt": "52'-8 7/8\"",
               "strapped": "2023",
-              "id": "c516"
+              "id": "c516",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -6320,7 +6569,8 @@
               "api": "42",
               "gaugeHt": "50'-2 1/4\"",
               "strapped": "2008",
-              "id": "c517"
+              "id": "c517",
+              "by": "Intertek"
             }
           ]
         },
@@ -6335,7 +6585,8 @@
               "api": "47.5",
               "gaugeHt": "51'-0 5/8\"",
               "strapped": "2017",
-              "id": "c518"
+              "id": "c518",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -6349,7 +6600,8 @@
               "api": "35",
               "gaugeHt": "39'-3 7/8\"",
               "strapped": "2019",
-              "id": "c519"
+              "id": "c519",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -6363,7 +6615,8 @@
               "roof": "LOW ROOF",
               "gaugeHt": "62'-7 3/8\"",
               "strapped": "2020",
-              "id": "c520"
+              "id": "c520",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -6378,7 +6631,8 @@
               "api": "60",
               "gaugeHt": "62'-11\"",
               "strapped": "2021",
-              "id": "c521"
+              "id": "c521",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -6393,7 +6647,8 @@
               "api": "60",
               "gaugeHt": "62'-9 1/2\"",
               "strapped": "2021",
-              "id": "c522"
+              "id": "c522",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -6406,7 +6661,8 @@
               "table": "Innage",
               "gaugeHt": "38'-7 3/4\"",
               "strapped": "2011",
-              "id": "c523"
+              "id": "c523",
+              "by": "Intertek"
             }
           ]
         },
@@ -6434,7 +6690,8 @@
               "api": "84.4",
               "gaugeHt": "51'-0 1/4\"",
               "strapped": "2021",
-              "id": "c525"
+              "id": "c525",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -6449,7 +6706,8 @@
               "api": "60",
               "gaugeHt": "51'-0 1/4\"",
               "strapped": "2017",
-              "id": "c526"
+              "id": "c526",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -6464,7 +6722,8 @@
               "api": "60",
               "gaugeHt": "52'-11 3/4\"",
               "strapped": "2017",
-              "id": "c527"
+              "id": "c527",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -6478,7 +6737,8 @@
               "roof": "LOW ROOF",
               "gaugeHt": "62'-10 1/8\"",
               "strapped": "2018",
-              "id": "c528"
+              "id": "c528",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -6493,7 +6753,8 @@
               "api": "60",
               "gaugeHt": "62'-10 1/8\"",
               "strapped": "2021",
-              "id": "c529"
+              "id": "c529",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -6508,7 +6769,8 @@
               "api": "60",
               "gaugeHt": "62'-9 1/2\"",
               "strapped": "2021",
-              "id": "c530"
+              "id": "c530",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -6522,7 +6784,8 @@
               "roof": "LOW ROOF",
               "gaugeHt": "62'-10 3/8\"",
               "strapped": "2019",
-              "id": "c531"
+              "id": "c531",
+              "by": "Saybolt LP"
             },
             {
               "label": "Innage chart \u00b7 gauge ht 64'-7 3/4\" \u00b7 strapped 2019",
@@ -6544,7 +6807,8 @@
               "roof": "LOW ROOF",
               "gaugeHt": "47'-3 1/2\"",
               "strapped": "2020",
-              "id": "c533"
+              "id": "c533",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -6559,7 +6823,8 @@
               "api": "60",
               "gaugeHt": "46'-6 1/4\"",
               "strapped": "2023",
-              "id": "c534"
+              "id": "c534",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -6574,7 +6839,8 @@
               "api": "60",
               "gaugeHt": "47'-10\"",
               "strapped": "2021",
-              "id": "c535"
+              "id": "c535",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -6588,7 +6854,8 @@
               "roof": "LOW ROOF",
               "gaugeHt": "47'-4 1/4\"",
               "strapped": "2022",
-              "id": "c536"
+              "id": "c536",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -6603,7 +6870,8 @@
               "api": "35",
               "gaugeHt": "47'-11\"",
               "strapped": "2024",
-              "id": "c537"
+              "id": "c537",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -6627,7 +6895,8 @@
               "files": 1,
               "table": "Unspecified",
               "settingsRecorded": false,
-              "id": "c539"
+              "id": "c539",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -6642,7 +6911,8 @@
               "api": "35",
               "gaugeHt": "63'-11 1/2\"",
               "strapped": "2020",
-              "id": "c540"
+              "id": "c540",
+              "by": "Saybolt LP"
             },
             {
               "label": "Innage chart \u00b7 gauge ht 46'-0 1/4\" \u00b7 strapped 2019",
@@ -6665,7 +6935,8 @@
               "api": "60",
               "gaugeHt": "63'-10 1/4\"",
               "strapped": "2021",
-              "id": "c542"
+              "id": "c542",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -6679,7 +6950,8 @@
               "roof": "LOW ROOF",
               "gaugeHt": "58'-5 1/4\"",
               "strapped": "2018",
-              "id": "c543"
+              "id": "c543",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -6694,7 +6966,8 @@
               "api": "60",
               "gaugeHt": "43'-0 1/2\"",
               "strapped": "2023",
-              "id": "c544"
+              "id": "c544",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -6706,7 +6979,8 @@
               "files": 3,
               "table": "Unspecified",
               "settingsRecorded": false,
-              "id": "c545"
+              "id": "c545",
+              "by": "Saybolt LP"
             }
           ]
         }
@@ -6726,7 +7000,8 @@
               "api": "35",
               "gaugeHt": "57'-1 1/8\"",
               "strapped": "2016",
-              "id": "c546"
+              "id": "c546",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -6741,7 +7016,8 @@
               "api": "47",
               "gaugeHt": "40'-4 1/2\"",
               "strapped": "2014",
-              "id": "c547"
+              "id": "c547",
+              "by": "AmSpec"
             }
           ]
         },
@@ -6756,7 +7032,8 @@
               "api": "60",
               "gaugeHt": "54'-11 1/2\"",
               "strapped": "2011",
-              "id": "c548"
+              "id": "c548",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -6768,7 +7045,8 @@
               "files": 1,
               "table": "Unspecified",
               "settingsRecorded": false,
-              "id": "c549"
+              "id": "c549",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -6783,7 +7061,8 @@
               "api": "60",
               "gaugeHt": "55'-9 7/8\"",
               "strapped": "2016",
-              "id": "c550"
+              "id": "c550",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -6795,7 +7074,8 @@
               "files": 2,
               "table": "Unspecified",
               "settingsRecorded": false,
-              "id": "c551"
+              "id": "c551",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -6807,7 +7087,8 @@
               "files": 1,
               "table": "Unspecified",
               "settingsRecorded": false,
-              "id": "c552"
+              "id": "c552",
+              "by": "MTI"
             }
           ]
         },
@@ -6830,7 +7111,8 @@
               "roof": "LOW ROOF",
               "gaugeHt": "58'-10 1/4\"",
               "strapped": "2022",
-              "id": "c554"
+              "id": "c554",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -6844,7 +7126,8 @@
               "roof": "LOW ROOF",
               "gaugeHt": "55'-10 5/8\"",
               "strapped": "2016",
-              "id": "c555"
+              "id": "c555",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -6856,7 +7139,8 @@
               "files": 1,
               "table": "Unspecified",
               "settingsRecorded": false,
-              "id": "c556"
+              "id": "c556",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -6868,7 +7152,8 @@
               "files": 1,
               "table": "Unspecified",
               "settingsRecorded": false,
-              "id": "c557"
+              "id": "c557",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -6882,7 +7167,8 @@
               "roof": "LOW ROOF",
               "gaugeHt": "56'-11\"",
               "strapped": "2017",
-              "id": "c558"
+              "id": "c558",
+              "by": "DTS"
             }
           ]
         },
@@ -6905,7 +7191,8 @@
               "roof": "LOW ROOF",
               "gaugeHt": "67'-0 7/8\"",
               "strapped": "2019",
-              "id": "c560"
+              "id": "c560",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -6919,7 +7206,8 @@
               "roof": "HIGH ROOF",
               "gaugeHt": "63'-5\"",
               "strapped": "2018",
-              "id": "c561"
+              "id": "c561",
+              "by": "Saybolt LP"
             },
             {
               "label": "Innage chart \u00b7 LOW ROOF \u00b7 gauge ht 63'-5\" \u00b7 strapped 2018",
@@ -6928,7 +7216,8 @@
               "roof": "LOW ROOF",
               "gaugeHt": "63'-5\"",
               "strapped": "2018",
-              "id": "c562"
+              "id": "c562",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -6942,7 +7231,8 @@
               "roof": "FLOATING ROOF",
               "gaugeHt": "59'-11 1/2\"",
               "strapped": "2014",
-              "id": "c563"
+              "id": "c563",
+              "by": "Intertek"
             }
           ]
         },
@@ -6968,7 +7258,8 @@
               "roof": "FLOATING ROOF",
               "gaugeHt": "61'-8 1/4\"",
               "strapped": "2014",
-              "id": "c565"
+              "id": "c565",
+              "by": "Intertek"
             }
           ]
         },
@@ -6984,7 +7275,8 @@
               "product": "Diesel",
               "gaugeHt": "58'-10 1/2\"",
               "strapped": "2013",
-              "id": "c566"
+              "id": "c566",
+              "by": "Saybolt LP"
             },
             {
               "label": "Innage chart \u00b7 LOW ROOF \u00b7 60 API \u00b7 gauge ht 58'-10 5/8\" \u00b7 strapped 2018",
@@ -6994,7 +7286,8 @@
               "api": "60",
               "gaugeHt": "58'-10 5/8\"",
               "strapped": "2018",
-              "id": "c567"
+              "id": "c567",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -7009,7 +7302,8 @@
               "api": "35",
               "product": "Diesel",
               "gaugeHt": "56'-3 3/4\"",
-              "id": "c568"
+              "id": "c568",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -7024,7 +7318,8 @@
               "product": "Asphalt",
               "gaugeHt": "56'-2 3/8\"",
               "strapped": "2017",
-              "id": "c569"
+              "id": "c569",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -7038,7 +7333,8 @@
               "api": "5.5",
               "gaugeHt": "56'-8 5/8\"",
               "strapped": "2010",
-              "id": "c570"
+              "id": "c570",
+              "by": "Intertek"
             }
           ]
         },
@@ -7052,7 +7348,8 @@
               "roof": "FLOATING ROOF",
               "gaugeHt": "63'-3 1/4\"",
               "strapped": "2014",
-              "id": "c571"
+              "id": "c571",
+              "by": "Intertek"
             }
           ]
         },
@@ -7066,7 +7363,8 @@
               "api": "39",
               "gaugeHt": "60'-10 3/4\"",
               "strapped": "2019",
-              "id": "c572"
+              "id": "c572",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -7078,7 +7376,8 @@
               "files": 2,
               "table": "Unspecified",
               "settingsRecorded": false,
-              "id": "c573"
+              "id": "c573",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -7090,7 +7389,8 @@
               "files": 1,
               "table": "Unspecified",
               "settingsRecorded": false,
-              "id": "c574"
+              "id": "c574",
+              "by": "DTS"
             }
           ]
         },
@@ -7102,7 +7402,8 @@
               "files": 2,
               "table": "Unspecified",
               "settingsRecorded": false,
-              "id": "c575"
+              "id": "c575",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -7114,7 +7415,8 @@
               "files": 2,
               "table": "Unspecified",
               "settingsRecorded": false,
-              "id": "c576"
+              "id": "c576",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -7128,7 +7430,8 @@
               "roof": "LOW ROOF",
               "gaugeHt": "62'-10\"",
               "strapped": "2013",
-              "id": "c577"
+              "id": "c577",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -7140,7 +7443,8 @@
               "files": 2,
               "table": "Unspecified",
               "settingsRecorded": false,
-              "id": "c578"
+              "id": "c578",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -7154,7 +7458,8 @@
               "roof": "FLOATING ROOF",
               "api": "60",
               "gaugeHt": "62'-8 7/8\"",
-              "id": "c579"
+              "id": "c579",
+              "by": "Saybolt LP"
             },
             {
               "label": "Innage chart \u00b7 LOW ROOF \u00b7 gauge ht 62'-8 7/8\" \u00b7 strapped 2008",
@@ -7177,7 +7482,8 @@
               "roof": "LOW ROOF",
               "api": "60",
               "gaugeHt": "62'-9\"",
-              "id": "c581"
+              "id": "c581",
+              "by": "Saybolt LP"
             }
           ]
         }
@@ -7195,7 +7501,8 @@
               "table": "Innage",
               "gaugeHt": "38'-1 3/4\"",
               "strapped": "2011",
-              "id": "c582"
+              "id": "c582",
+              "by": "Intertek"
             }
           ]
         },
@@ -7208,7 +7515,8 @@
               "table": "Innage",
               "gaugeHt": "37'-9 1/4\"",
               "strapped": "2007",
-              "id": "c583"
+              "id": "c583",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -7221,7 +7529,8 @@
               "table": "Innage",
               "gaugeHt": "45'-0 1/8\"",
               "strapped": "2017",
-              "id": "c584"
+              "id": "c584",
+              "by": "AmSpec"
             }
           ]
         },
@@ -7235,7 +7544,8 @@
               "roof": "FLOATING ROOF",
               "gaugeHt": "44'-0 3/8\"",
               "strapped": "2012",
-              "id": "c585"
+              "id": "c585",
+              "by": "Intertek"
             },
             {
               "label": "Innage chart \u00b7 FLOATING ROOF \u00b7 gauge ht 44'-8 3/8\" \u00b7 strapped 2012",
@@ -7244,7 +7554,8 @@
               "roof": "FLOATING ROOF",
               "gaugeHt": "44'-8 3/8\"",
               "strapped": "2012",
-              "id": "c586"
+              "id": "c586",
+              "by": "Intertek"
             }
           ]
         },
@@ -7258,7 +7569,8 @@
               "roof": "FLOATING ROOF",
               "gaugeHt": "43'-1 1/8\"",
               "strapped": "2011",
-              "id": "c587"
+              "id": "c587",
+              "by": "Intertek"
             }
           ]
         },
@@ -7270,7 +7582,8 @@
               "files": 1,
               "table": "Unspecified",
               "settingsRecorded": false,
-              "id": "c588"
+              "id": "c588",
+              "by": "Intertek"
             }
           ]
         },
@@ -7282,7 +7595,8 @@
               "files": 1,
               "table": "Unspecified",
               "settingsRecorded": false,
-              "id": "c589"
+              "id": "c589",
+              "by": "AmSpec"
             }
           ]
         },
@@ -7294,7 +7608,8 @@
               "files": 1,
               "table": "Unspecified",
               "settingsRecorded": false,
-              "id": "c590"
+              "id": "c590",
+              "by": "AmSpec"
             }
           ]
         },
@@ -7307,7 +7622,8 @@
               "table": "Innage",
               "gaugeHt": "55'-9 1/4\"",
               "strapped": "1998",
-              "id": "c591"
+              "id": "c591",
+              "by": "Saybolt Inc."
             }
           ]
         },
@@ -7322,7 +7638,8 @@
               "api": "32",
               "gaugeHt": "51'-5 1/4\"",
               "strapped": "2017",
-              "id": "c592"
+              "id": "c592",
+              "by": "AmSpec"
             }
           ]
         },
@@ -7334,7 +7651,8 @@
               "files": 1,
               "table": "Unspecified",
               "settingsRecorded": false,
-              "id": "c593"
+              "id": "c593",
+              "by": "AmSpec"
             }
           ]
         },
@@ -7346,7 +7664,8 @@
               "files": 1,
               "table": "Unspecified",
               "settingsRecorded": false,
-              "id": "c594"
+              "id": "c594",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -7359,7 +7678,8 @@
               "table": "Innage",
               "gaugeHt": "50'-10\"",
               "strapped": "2010",
-              "id": "c595"
+              "id": "c595",
+              "by": "Intertek"
             }
           ]
         },
@@ -7371,7 +7691,8 @@
               "files": 1,
               "table": "Unspecified",
               "settingsRecorded": false,
-              "id": "c596"
+              "id": "c596",
+              "by": "AmSpec"
             }
           ]
         },
@@ -7383,7 +7704,8 @@
               "files": 2,
               "table": "Unspecified",
               "settingsRecorded": false,
-              "id": "c597"
+              "id": "c597",
+              "by": "Brock"
             }
           ]
         },
@@ -7395,7 +7717,8 @@
               "files": 1,
               "table": "Unspecified",
               "settingsRecorded": false,
-              "id": "c598"
+              "id": "c598",
+              "by": "AmSpec"
             }
           ]
         }
@@ -7412,7 +7735,8 @@
               "files": 1,
               "table": "Unspecified",
               "settingsRecorded": false,
-              "id": "c599"
+              "id": "c599",
+              "by": "Saybolt"
             }
           ]
         },
@@ -7424,7 +7748,8 @@
               "files": 1,
               "table": "Unspecified",
               "settingsRecorded": false,
-              "id": "c600"
+              "id": "c600",
+              "by": "Saybolt"
             }
           ]
         },
@@ -7436,7 +7761,8 @@
               "files": 4,
               "table": "Ullage",
               "strapped": "2008",
-              "id": "c601"
+              "id": "c601",
+              "by": "Brock"
             }
           ]
         },
@@ -7448,7 +7774,8 @@
               "files": 1,
               "table": "Unspecified",
               "settingsRecorded": false,
-              "id": "c602"
+              "id": "c602",
+              "by": "ConocoPhillips"
             }
           ]
         },
@@ -7460,7 +7787,8 @@
               "files": 2,
               "table": "Unspecified",
               "settingsRecorded": false,
-              "id": "c603"
+              "id": "c603",
+              "by": "Saybolt Inc."
             }
           ]
         },
@@ -7472,7 +7800,8 @@
               "files": 2,
               "table": "Unspecified",
               "settingsRecorded": false,
-              "id": "c604"
+              "id": "c604",
+              "by": "Brock"
             }
           ]
         },
@@ -7484,7 +7813,8 @@
               "files": 2,
               "table": "Unspecified",
               "settingsRecorded": false,
-              "id": "c605"
+              "id": "c605",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -7496,7 +7826,8 @@
               "files": 1,
               "table": "Unspecified",
               "settingsRecorded": false,
-              "id": "c606"
+              "id": "c606",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -7508,7 +7839,8 @@
               "files": 1,
               "table": "Unspecified",
               "settingsRecorded": false,
-              "id": "c607"
+              "id": "c607",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -7522,7 +7854,8 @@
               "roof": "FLOATING ROOF",
               "gaugeHt": "49'-6 1/2\"",
               "strapped": "2020",
-              "id": "c608"
+              "id": "c608",
+              "by": "DTS"
             }
           ]
         },
@@ -7534,7 +7867,8 @@
               "files": 1,
               "table": "Unspecified",
               "settingsRecorded": false,
-              "id": "c609"
+              "id": "c609",
+              "by": "Saybolt LP"
             }
           ]
         }
@@ -7553,7 +7887,8 @@
               "api": "35",
               "gaugeHt": "24'-5 1/4\"",
               "strapped": "2016",
-              "id": "c610"
+              "id": "c610",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -7567,7 +7902,8 @@
               "api": "32",
               "gaugeHt": "24'-2 1/2\"",
               "strapped": "2021",
-              "id": "c611"
+              "id": "c611",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -7581,7 +7917,8 @@
               "api": "32",
               "gaugeHt": "26'-8 7/8\"",
               "strapped": "2025",
-              "id": "c612"
+              "id": "c612",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -7595,7 +7932,8 @@
               "api": "32",
               "gaugeHt": "26'-10 7/8\"",
               "strapped": "2025",
-              "id": "c613"
+              "id": "c613",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -7609,7 +7947,8 @@
               "api": "35",
               "gaugeHt": "36'-2 7/8\"",
               "strapped": "2019",
-              "id": "c614"
+              "id": "c614",
+              "by": "Saybolt LP"
             }
           ]
         }
@@ -7637,7 +7976,8 @@
               "roof": "LOW ROOF",
               "gaugeHt": "39'-9 3/8\"",
               "strapped": "2023",
-              "id": "c616"
+              "id": "c616",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -7649,7 +7989,8 @@
               "files": 5,
               "table": "Innage",
               "gaugeHt": "42'-10 1/4\"",
-              "id": "c617"
+              "id": "c617",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -7672,7 +8013,8 @@
               "roof": "FLOATING ROOF",
               "gaugeHt": "41'-9 1/2\"",
               "strapped": "2025",
-              "id": "c619"
+              "id": "c619",
+              "by": "Saybolt LP"
             },
             {
               "label": "Innage chart \u00b7 LOW ROOF \u00b7 gauge ht 39'-0 7/8\" \u00b7 strapped 2025",
@@ -7694,7 +8036,8 @@
               "table": "Innage",
               "gaugeHt": "44'-5 1/2\"",
               "strapped": "2025",
-              "id": "c621"
+              "id": "c621",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -7707,7 +8050,8 @@
               "table": "Innage",
               "gaugeHt": "45'-7 1/2\"",
               "strapped": "2020",
-              "id": "c622"
+              "id": "c622",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -7733,7 +8077,8 @@
               "roof": "LOW ROOF",
               "gaugeHt": "40'-7\"",
               "strapped": "2016",
-              "id": "c624"
+              "id": "c624",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -7746,7 +8091,8 @@
               "table": "Unspecified",
               "gaugeHt": "47'-4 1/4\"",
               "strapped": "2016",
-              "id": "c625"
+              "id": "c625",
+              "by": "Saybolt LP"
             },
             {
               "label": "Innage chart \u00b7 LOW ROOF \u00b7 gauge ht 40'-11 1/4\" \u00b7 strapped 2016",
@@ -7755,7 +8101,8 @@
               "roof": "LOW ROOF",
               "gaugeHt": "40'-11 1/4\"",
               "strapped": "2016",
-              "id": "c626"
+              "id": "c626",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -7768,7 +8115,8 @@
               "table": "Innage",
               "roof": "LOW ROOF",
               "gaugeHt": "38'-4 1/4\"",
-              "id": "c627"
+              "id": "c627",
+              "by": "Saybolt LP"
             },
             {
               "label": "Innage chart \u00b7 LOW ROOF \u00b7 gauge ht 41'-10 5/8\"",
@@ -7776,7 +8124,8 @@
               "table": "Innage",
               "roof": "LOW ROOF",
               "gaugeHt": "41'-10 5/8\"",
-              "id": "c628"
+              "id": "c628",
+              "by": "Saybolt LP"
             },
             {
               "label": "Ullage chart \u00b7 LOW ROOF \u00b7 gauge ht 38'-4 1/4\"",
@@ -7798,7 +8147,8 @@
               "roof": "LOW ROOF",
               "gaugeHt": "37'-9 1/2\"",
               "strapped": "2017",
-              "id": "c630"
+              "id": "c630",
+              "by": "Saybolt LP"
             },
             {
               "label": "Innage chart \u00b7 LOW ROOF \u00b7 gauge ht 43'-4 5/8\" \u00b7 strapped 2017",
@@ -7807,7 +8157,8 @@
               "roof": "LOW ROOF",
               "gaugeHt": "43'-4 5/8\"",
               "strapped": "2017",
-              "id": "c631"
+              "id": "c631",
+              "by": "Saybolt LP"
             },
             {
               "label": "Innage chart \u00b7 gauge ht 41'-2 1/2\" \u00b7 strapped 2017",
@@ -7838,7 +8189,8 @@
               "roof": "FLOATING ROOF",
               "gaugeHt": "37'-9\"",
               "strapped": "2019",
-              "id": "c634"
+              "id": "c634",
+              "by": "Saybolt LP"
             },
             {
               "label": "Innage chart \u00b7 FLOATING ROOF \u00b7 gauge ht 45'-5 5/8\" \u00b7 strapped 2019",
@@ -7847,7 +8199,8 @@
               "roof": "FLOATING ROOF",
               "gaugeHt": "45'-5 5/8\"",
               "strapped": "2019",
-              "id": "c635"
+              "id": "c635",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -7861,7 +8214,8 @@
               "roof": "LOW ROOF",
               "gaugeHt": "40'-7 3/4\"",
               "strapped": "2025",
-              "id": "c636"
+              "id": "c636",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -7884,7 +8238,8 @@
               "table": "Innage",
               "gaugeHt": "43'-8 1/8\"",
               "strapped": "2017",
-              "id": "c638"
+              "id": "c638",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -7899,7 +8254,8 @@
               "api": "49",
               "gaugeHt": "27'-0 1/8\"",
               "strapped": "2024",
-              "id": "c639"
+              "id": "c639",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -7914,7 +8270,8 @@
               "api": "60",
               "gaugeHt": "38'-6 3/8\"",
               "strapped": "2018",
-              "id": "c640"
+              "id": "c640",
+              "by": "Saybolt LP"
             },
             {
               "label": "Innage chart \u00b7 gauge ht 45'-11 1/8\" \u00b7 strapped 2018",
@@ -7922,7 +8279,8 @@
               "table": "Innage",
               "gaugeHt": "45'-11 1/8\"",
               "strapped": "2018",
-              "id": "c641"
+              "id": "c641",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -7936,7 +8294,8 @@
               "roof": "LOW ROOF",
               "gaugeHt": "40'-2\"",
               "strapped": "2021",
-              "id": "c642"
+              "id": "c642",
+              "by": "Saybolt LP"
             },
             {
               "label": "Innage chart \u00b7 gauge ht 48'-4\" \u00b7 strapped 2021",
@@ -7944,7 +8303,8 @@
               "table": "Innage",
               "gaugeHt": "48'-4\"",
               "strapped": "2021",
-              "id": "c643"
+              "id": "c643",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -7958,7 +8318,8 @@
               "roof": "FLOATING ROOF",
               "gaugeHt": "39'-8 7/8\"",
               "strapped": "2017",
-              "id": "c644"
+              "id": "c644",
+              "by": "Saybolt LP"
             },
             {
               "label": "Innage chart \u00b7 gauge ht 46'-11 3/8\" \u00b7 strapped 2017",
@@ -7966,7 +8327,8 @@
               "table": "Innage",
               "gaugeHt": "46'-11 3/8\"",
               "strapped": "2017",
-              "id": "c645"
+              "id": "c645",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -7980,7 +8342,8 @@
               "roof": "LOW ROOF",
               "gaugeHt": "47'-7 7/8\"",
               "strapped": "2019",
-              "id": "c646"
+              "id": "c646",
+              "by": "Saybolt LP"
             },
             {
               "label": "Innage chart \u00b7 gauge ht 42'-8 1/2\" \u00b7 strapped 2019",
@@ -7988,7 +8351,8 @@
               "table": "Innage",
               "gaugeHt": "42'-8 1/2\"",
               "strapped": "2019",
-              "id": "c647"
+              "id": "c647",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -8002,7 +8366,8 @@
               "roof": "LOW ROOF",
               "gaugeHt": "43'-0 5/8\"",
               "strapped": "2024",
-              "id": "c648"
+              "id": "c648",
+              "by": "Saybolt LP"
             },
             {
               "label": "Innage chart \u00b7 gauge ht 47'-10 1/4\" \u00b7 strapped 2015",
@@ -8010,7 +8375,8 @@
               "table": "Innage",
               "gaugeHt": "47'-10 1/4\"",
               "strapped": "2015",
-              "id": "c649"
+              "id": "c649",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -8024,7 +8390,8 @@
               "roof": "LOW ROOF",
               "gaugeHt": "48'-3\"",
               "strapped": "2017",
-              "id": "c650"
+              "id": "c650",
+              "by": "Saybolt LP"
             },
             {
               "label": "Innage chart \u00b7 gauge ht 40'-7 7/8\" \u00b7 strapped 2017",
@@ -8032,7 +8399,8 @@
               "table": "Innage",
               "gaugeHt": "40'-7 7/8\"",
               "strapped": "2017",
-              "id": "c651"
+              "id": "c651",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -8047,7 +8415,8 @@
               "api": "60",
               "gaugeHt": "42'-7 7/8\"",
               "strapped": "2018",
-              "id": "c652"
+              "id": "c652",
+              "by": "Saybolt LP"
             },
             {
               "label": "Innage chart \u00b7 LOW ROOF \u00b7 gauge ht 47'-1 1/2\" \u00b7 strapped 2018",
@@ -8056,7 +8425,8 @@
               "roof": "LOW ROOF",
               "gaugeHt": "47'-1 1/2\"",
               "strapped": "2018",
-              "id": "c653"
+              "id": "c653",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -8071,7 +8441,8 @@
               "api": "60",
               "gaugeHt": "33'-2\"",
               "strapped": "2001",
-              "id": "c654"
+              "id": "c654",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -8092,7 +8463,8 @@
               "table": "Innage",
               "gaugeHt": "41'-11 7/8\"",
               "strapped": "2012",
-              "id": "c656"
+              "id": "c656",
+              "by": "Saybolt LP"
             },
             {
               "label": "Innage chart \u00b7 gauge ht 42'-0\" \u00b7 strapped 2014",
@@ -8136,7 +8508,8 @@
               "table": "Innage",
               "gaugeHt": "44'-2\"",
               "strapped": "2025",
-              "id": "c661"
+              "id": "c661",
+              "by": "Saybolt LP"
             },
             {
               "label": "Innage chart \u00b7 strapped 2020",
@@ -8168,7 +8541,8 @@
               "table": "Innage",
               "gaugeHt": "31'-4 1/4\"",
               "strapped": "2009",
-              "id": "c664"
+              "id": "c664",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -8181,7 +8555,8 @@
               "table": "Innage",
               "gaugeHt": "41'-8 3/8\"",
               "strapped": "2012",
-              "id": "c665"
+              "id": "c665",
+              "by": "Saybolt LP"
             },
             {
               "label": "Ullage chart \u00b7 gauge ht 41'-8 3/8\"",
@@ -8210,7 +8585,8 @@
               "roof": "LOW ROOF",
               "gaugeHt": "44'-7\"",
               "strapped": "2020",
-              "id": "c668"
+              "id": "c668",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -8224,7 +8600,8 @@
               "roof": "LOW ROOF",
               "gaugeHt": "40'-3 1/2\"",
               "strapped": "2015",
-              "id": "c669"
+              "id": "c669",
+              "by": "Saybolt LP"
             },
             {
               "label": "Innage chart \u00b7 LOW ROOF \u00b7 gauge ht 41'-11 1/8\" \u00b7 strapped 2025",
@@ -8306,7 +8683,8 @@
               "roof": "LOW ROOF",
               "gaugeHt": "41'-11 1/8\"",
               "strapped": "2016",
-              "id": "c678"
+              "id": "c678",
+              "by": "Saybolt LP"
             },
             {
               "label": "Innage chart \u00b7 LOW ROOF \u00b7 gauge ht 43'-9 5/8\" \u00b7 strapped 2016",
@@ -8373,7 +8751,8 @@
               "api": "35",
               "gaugeHt": "40'-7\"",
               "strapped": "2015",
-              "id": "c684"
+              "id": "c684",
+              "by": "Saybolt LP"
             },
             {
               "label": "Innage chart \u00b7 LOW ROOF \u00b7 gauge ht 39'-10 1/4\" \u00b7 strapped 2019",
@@ -8443,7 +8822,8 @@
               "api": "32",
               "gaugeHt": "39'-9 3/8\"",
               "strapped": "2014",
-              "id": "c691"
+              "id": "c691",
+              "by": "Saybolt LP"
             },
             {
               "label": "Innage chart \u00b7 gauge ht 25'-3 1/4\"",
@@ -8494,7 +8874,8 @@
               "api": "45",
               "gaugeHt": "42'-6 1/2\"",
               "strapped": "2024",
-              "id": "c697"
+              "id": "c697",
+              "by": "Saybolt LP"
             },
             {
               "label": "Innage chart \u00b7 FLOATING ROOF \u00b7 gauge ht 43'-0\" \u00b7 strapped 2017",
@@ -8519,7 +8900,8 @@
               "table": "Innage",
               "gaugeHt": "39'-11 3/8\"",
               "strapped": "1996",
-              "id": "c700"
+              "id": "c700",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -8552,7 +8934,8 @@
               "product": "Fuel Oil",
               "gaugeHt": "48'-0 1/2\"",
               "strapped": "2014",
-              "id": "c703"
+              "id": "c703",
+              "by": "Saybolt LP"
             },
             {
               "label": "Innage chart \u00b7 LOW ROOF \u00b7 strapped 1999",
@@ -8584,7 +8967,8 @@
               "api": "47.5",
               "gaugeHt": "48'-6 1/8\"",
               "strapped": "2015",
-              "id": "c706"
+              "id": "c706",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -8599,7 +8983,8 @@
               "api": "47.5",
               "gaugeHt": "48'-6\"",
               "strapped": "2016",
-              "id": "c707"
+              "id": "c707",
+              "by": "Saybolt LP"
             },
             {
               "label": "Innage chart \u00b7 gauge ht 43'-5 3/4\"",
@@ -8628,7 +9013,8 @@
               "roof": "LOW ROOF",
               "gaugeHt": "49'-3 1/8\"",
               "strapped": "2017",
-              "id": "c710"
+              "id": "c710",
+              "by": "Saybolt LP"
             },
             {
               "label": "Ullage chart \u00b7 HIGH ROOF \u00b7 gauge ht 49'-3 1/8\"",
@@ -8658,7 +9044,8 @@
               "roof": "LOW ROOF",
               "gaugeHt": "49'-2\"",
               "strapped": "2017",
-              "id": "c713"
+              "id": "c713",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -8684,7 +9071,8 @@
               "files": 9,
               "table": "Innage",
               "gaugeHt": "48'-7 1/2\"",
-              "id": "c715"
+              "id": "c715",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -8698,7 +9086,8 @@
               "roof": "LOW ROOF",
               "gaugeHt": "48'-10 1/8\"",
               "strapped": "2023",
-              "id": "c716"
+              "id": "c716",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -8712,7 +9101,8 @@
               "roof": "LOW ROOF",
               "gaugeHt": "48'-8 1/8\"",
               "strapped": "2018",
-              "id": "c717"
+              "id": "c717",
+              "by": "Saybolt LP"
             },
             {
               "label": "Innage chart \u00b7 gauge ht 55'-2 7/8\"",
@@ -8732,7 +9122,8 @@
               "table": "Innage",
               "gaugeHt": "21'-10 7/8\"",
               "strapped": "2009",
-              "id": "c719"
+              "id": "c719",
+              "by": "Saybolt LP"
             },
             {
               "label": "Innage chart \u00b7 gauge ht 48'-7 3/4\" \u00b7 strapped 2018",
@@ -8762,7 +9153,8 @@
               "table": "Innage",
               "gaugeHt": "39'-11 7/8\"",
               "strapped": "2017",
-              "id": "c722"
+              "id": "c722",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -8774,7 +9166,8 @@
               "files": 8,
               "table": "Innage",
               "gaugeHt": "39'-8 5/8\"",
-              "id": "c723"
+              "id": "c723",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -8820,7 +9213,8 @@
               "table": "Innage",
               "gaugeHt": "41'-3 1/8\"",
               "strapped": "2022",
-              "id": "c727"
+              "id": "c727",
+              "by": "Saybolt LP"
             },
             {
               "label": "Innage chart \u00b7 gauge ht 41'-3 3/8\" \u00b7 strapped 2013",
@@ -8828,7 +9222,8 @@
               "table": "Innage",
               "gaugeHt": "41'-3 3/8\"",
               "strapped": "2013",
-              "id": "c728"
+              "id": "c728",
+              "by": "Saybolt LP"
             },
             {
               "label": "Innage chart \u00b7 gauge ht 57'-0 1/2\" \u00b7 strapped 2022",
@@ -8861,7 +9256,8 @@
               "table": "Innage",
               "gaugeHt": "41'-2 7/8\"",
               "strapped": "2022",
-              "id": "c731"
+              "id": "c731",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -8897,7 +9293,8 @@
               "files": 9,
               "table": "Innage",
               "strapped": "2017",
-              "id": "c734"
+              "id": "c734",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -8910,7 +9307,8 @@
               "table": "Innage",
               "gaugeHt": "40'-3 1/8\"",
               "strapped": "2021",
-              "id": "c735"
+              "id": "c735",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -8923,7 +9321,8 @@
               "table": "Innage",
               "gaugeHt": "42'-7 1/2\"",
               "strapped": "2023",
-              "id": "c736"
+              "id": "c736",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -8938,7 +9337,8 @@
               "api": "47",
               "gaugeHt": "43'-3\"",
               "strapped": "2024",
-              "id": "c737"
+              "id": "c737",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -8998,7 +9398,8 @@
               "table": "Innage",
               "gaugeHt": "38'-9\"",
               "strapped": "2014",
-              "id": "c742"
+              "id": "c742",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -9023,7 +9424,8 @@
               "table": "Innage",
               "roof": "LOW ROOF",
               "strapped": "2016",
-              "id": "c744"
+              "id": "c744",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -9048,7 +9450,8 @@
               "files": 6,
               "table": "Innage",
               "roof": "LOW ROOF",
-              "id": "c746"
+              "id": "c746",
+              "by": "Saybolt LP"
             }
           ]
         },
