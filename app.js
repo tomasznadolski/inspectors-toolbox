@@ -218,7 +218,7 @@
     if (ch.api) rows.push(['API gravity', ch.api]);
     if (ch.product) rows.push(['Product', ch.product]);
     if (ch.gaugeHt) rows.push(['Gauge height', ch.gaugeHt]);
-    if (ch.strapped) rows.push(['Strapped', ch.strapped]);
+    if (ch.strapped || ch.by) rows.push(['Strapped', (ch.strapped || '') + (ch.by ? (ch.strapped ? ' by ' : 'by ') + ch.by : '')]);
     var tbl = TABLES && TABLES.tables ? TABLES.tables[ch.id] : null;
     if (tbl && tbl.critZones && tbl.critZones.length) {
       rows.push(['Critical zone', tbl.critZones.map(function (z) { return bgFmtGauge(z[0]) + ' to ' + bgFmtGauge(z[1]); }).join(' · ')]);
