@@ -1975,11 +1975,25 @@
   },
   {
    "title": "Dispatch & launch",
-   "text": "DS Dispatch \u2014 410 735 8240 \u00b7 RTC Dispatch \u2014 1 718 816 8167 \u00b7 DBL Dispatch \u2014 713 435 1330 \u00b7 Miller Launch \u2014 1 718 727 7303."
+   "text": "",
+   "items": [
+    "DS Dispatch \u2014 410 735 8240",
+    "RTC Dispatch \u2014 1 718 816 8167",
+    "DBL Dispatch \u2014 713 435 1330",
+    "Miller Launch \u2014 1 718 727 7303"
+   ]
   },
   {
    "title": "Rose Cay Marine / RCM renames",
-   "text": "Many Bouchard barges are now running under Rose Cay Marine (\"RCM\"). Renames applied in this toolbox: RCM 250 and B 250 are now Double Skin 550; B 252 is now RCM 252; B 284 and UMS 284 are now Marc N; TB 222 is now HMS 2606; ATB 852 is now Fight Multiple Myeloma; John Joseph is now James Joseph."
+   "text": "Many Bouchard barges are now running under Rose Cay Marine (\"RCM\"). Renames applied in this toolbox, grouped by the current name:",
+   "items": [
+    "Double Skin 550 \u2014 was RCM 250, B 250",
+    "RCM 252 \u2014 was B 252",
+    "Marc N \u2014 was B 284, UMS 284",
+    "HMS 2606 \u2014 was TB 222",
+    "Fight Multiple Myeloma \u2014 was ATB 852",
+    "James Joseph \u2014 was John Joseph"
+   ]
   }
  ]
 }
