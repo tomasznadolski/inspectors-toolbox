@@ -400,8 +400,7 @@
   vcApplyLabels();
 
   var vcPhotoTaken = false;
-  document.getElementById('vcPhoto').addEventListener('change', function () {
-    var input = document.getElementById('vcPhoto');
+  function vcShowPhoto(input) {
     var img = document.getElementById('vcPhotoPreview');
     var f = input.files && input.files[0];
     if (!f) { vcPhotoTaken = false; img.hidden = true; return; }
@@ -409,7 +408,11 @@
     var reader = new FileReader();
     reader.onload = function () { img.src = reader.result; img.hidden = false; };
     reader.readAsDataURL(f);
-  });
+  }
+  document.getElementById('vcPhoto').addEventListener('change', function () { vcShowPhoto(this); });
+  document.getElementById('vcPhotoCam').addEventListener('change', function () { vcShowPhoto(this); });
+  document.getElementById('vcTakePhoto').addEventListener('click', function () { document.getElementById('vcPhotoCam').click(); });
+  document.getElementById('vcChoosePhoto').addEventListener('click', function () { document.getElementById('vcPhoto').click(); });
 
   document.getElementById('vcPrepare').addEventListener('click', function () {
     var sys = document.getElementById('vcSystem').value;
@@ -426,17 +429,18 @@
       L.density + ': ' + val('vcDensity'),
       vcPhotoTaken
         ? 'Photo: taken — send it together with this text.'
-        : 'Photo: NOT attached yet — take a photo of the strapping chart and send it together with this text.'
+        : 'Photo: NOT attached yet — take a photo of the strapping chart and send it together with this text.',
+      'Interpolate the volume for the gauge above from the strapping chart in the photo. Show the two bracketing chart rows and the interpolated result.'
     ];
     document.getElementById('vcOutput').value = lines.join('\n');
-    document.getElementById('vcCopyNote').textContent = 'Request prepared below — copy it and send it together with the chart photo.';
+    document.getElementById('vcCopyNote').textContent = 'Request text is below — copy it, then paste it into your AI chat together with the chart photo.';
   });
 
   document.getElementById('vcCopy').addEventListener('click', function () {
     var out = document.getElementById('vcOutput');
     var note = document.getElementById('vcCopyNote');
     if (!out.value) { note.textContent = 'Prepare the request first.'; return; }
-    function done() { note.textContent = 'Copied — paste it together with the chart photo wherever you send the request.'; }
+    function done() { note.textContent = 'Copied. Paste it into your AI chat and attach the chart photo — the interpolated number comes back there.'; }
     if (navigator.clipboard && navigator.clipboard.writeText) {
       navigator.clipboard.writeText(out.value).then(done, function () {
         out.select(); document.execCommand('copy'); done();
@@ -639,6 +643,15 @@
     document.getElementById('bgBarge').addEventListener('change', bgRenderTanks);
     document.getElementById('bgDictate').addEventListener('click', bgDictateAll);
     document.getElementById('bgCalc').addEventListener('click', bgCalculateAll);
+    document.getElementById('bgClear').addEventListener('click', function () {
+      document.querySelectorAll('.bg-gauge').forEach(function (i) { i.value = ''; });
+      document.getElementById('bgDraftF').value = '';
+      document.getElementById('bgDraftA').value = '';
+      var res = document.getElementById('bgResult');
+      res.hidden = true; res.innerHTML = '';
+      document.getElementById('bgNoData').hidden = true;
+      document.getElementById('bgDictateNote').textContent = 'Cleared — all gauges and drafts are empty.';
+    });
   }
   function bgCalculateAll() {
     initBargeCalc();
@@ -864,7 +877,7 @@
   document.querySelectorAll('#workModes .seg-btn').forEach(function (b) {
     b.addEventListener('click', function () { setWorkMode(b.getAttribute('data-wmode')); });
   });
-  setWorkMode('convert');
+  setWorkMode('info');
 
   function compLabel(lab) {
     var m = /^(\d+)([PSC])$/.exec(lab || '');

@@ -143,7 +143,7 @@
     <section class="page" id="page-vessel" hidden>
       <div class="card">
         <h2>Vessel Calculations</h2>
-        <p class="muted small">Vessel tables are per-vessel — there is no in-app table to calculate from, and no result is faked here. Take a photo of the vessel's strapping chart, fill in the figures, prepare the request, then send the photo together with the prepared text to whoever runs the interpolation — the number is worked from the chart photo plus these figures.</p>
+        <p class="muted small">A vessel's table lives on the vessel — this app has no chart for it. Enter the gauge, take a photo of the vessel's strapping chart, and the app writes the request text for you. Send the photo and the text to an AI chat — Muse, ChatGPT, Gemini, whichever you use — and the interpolation is worked from the chart: photo plus gauge in, number out. No AI chat? The Documents checklist below is the paper half of the job.</p>
         <label class="field">
           <span>System</span>
           <select id="vcSystem">
@@ -152,18 +152,23 @@
           </select>
         </label>
         <label class="field">
-          <span>Strapping chart photo</span>
-          <input id="vcPhoto" type="file" accept="image/*">
-        </label>
-        <img id="vcPhotoPreview" class="photo-preview" alt="Strapping chart photo preview" hidden>
-        <p class="muted small">The photo stays on this device — it is a preview only. Send the actual photo together with the prepared text below.</p>
-        <label class="field">
           <span id="vcGaugeLabel">Sounding / gauge (m)</span>
           <div class="input-row">
             <input id="vcGauge" type="text" autocomplete="off">
             <button class="voice-btn" data-voice="vcGauge" type="button">Voice</button>
           </div>
         </label>
+        <div class="field">
+          <span>Strapping chart photo</span>
+          <div class="input-row">
+            <button class="secondary-btn" id="vcTakePhoto" type="button">Take photo</button>
+            <button class="secondary-btn" id="vcChoosePhoto" type="button">Choose photo</button>
+          </div>
+          <input id="vcPhotoCam" type="file" accept="image/*" capture="environment" hidden>
+          <input id="vcPhoto" type="file" accept="image/*" hidden>
+        </div>
+        <img id="vcPhotoPreview" class="photo-preview" alt="Strapping chart photo preview" hidden>
+        <p class="muted small">Take the photo right here, or pick one from the gallery. The preview stays on this device — you send the actual photo together with the request text below.</p>
         <label class="field">
           <span id="vcWaterLabel">Free water</span>
           <div class="input-row">
@@ -199,9 +204,9 @@
             <button class="voice-btn" data-voice="vcDensity" type="button">Voice</button>
           </div>
         </label>
-        <button class="primary-btn" id="vcPrepare" type="button">Prepare request</button>
+        <button class="primary-btn" id="vcPrepare" type="button">Write the request text</button>
         <label class="field">
-          <span>Prepared request — copy and send with the photo</span>
+          <span>Request text — copy it, then paste it in the chat together with the photo</span>
           <textarea id="vcOutput" rows="9" readonly></textarea>
         </label>
         <button class="secondary-btn" id="vcCopy" type="button">Copy request</button>
@@ -255,6 +260,7 @@
         <button class="primary-btn" id="bgCalc" type="button" style="margin-top:12px">Calculate TOVs</button>
         <div id="bgNoData" class="notice" hidden></div>
         <div id="bgResult" class="result" hidden></div>
+        <button class="secondary-btn" id="bgClear" type="button" style="margin-top:10px">Clear all</button>
       </div>
       <div class="card">
         <p class="muted small">Drafts set the trim: the difference between aft and forward drafts, down by the deeper end. Where the book prints a trim-correction table, the correction is added to the observed ullage exactly as the book's own worked example shows. Where the book prints none, the gauge is used as read. Tables are transcribed as printed — the blank range at the top of each tank is blank in the book itself.</p>
