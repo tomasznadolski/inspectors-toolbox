@@ -3,1348 +3,1348 @@
   "edition": "September 2026 data",
   "barges": [
     {
-      "name": "Accurate Marine - DBL 30 (1033119)",
-      "loadUpdated": "2026-09-16",
-      "loadVef": "1.0021",
-      "dischargeUpdated": "2026-09-17",
-      "dischargeVef": "1.0009"
-    },
-    {
-      "name": "ALOHA SPIRIT (1087420)",
-      "loadUpdated": "2026-04-07",
-      "loadVef": "1.0026",
-      "dischargeUpdated": "2021-10-10",
-      "dischargeVef": "1.0030"
-    },
-    {
-      "name": "Andrie Transportation Group - Margaret (1178588)",
-      "loadUpdated": "2020-12-14",
-      "loadVef": "1.0026",
-      "dischargeUpdated": "2026-06-22",
-      "dischargeVef": "1.0015"
-    },
-    {
-      "name": "Ankora Marine Transport - ANDY DUFRESNE (D1208363)",
-      "loadUpdated": "2026-07-08",
-      "loadVef": "1.0000",
-      "dischargeUpdated": null,
-      "dischargeVef": "1.0000"
-    },
-    {
-      "name": "Ankora Marine Transport - JAMES JOSEPH (1257897)",
-      "loadUpdated": "2026-09-17",
-      "loadVef": "1.0050",
-      "dischargeUpdated": "2025-12-06",
-      "dischargeVef": "1.0003"
-    },
-    {
-      "name": "Ankora Marine Transport - JOHN BLANCHE (9669321)",
-      "loadUpdated": "2026-09-23",
-      "loadVef": "1.0094",
-      "dischargeUpdated": "2026-09-24",
-      "dischargeVef": "1.0065"
-    },
-    {
-      "name": "ATB Legend 750-2 (9601792)",
-      "loadUpdated": "2026-07-25",
-      "loadVef": "1.0013",
-      "dischargeUpdated": "2026-09-20",
-      "dischargeVef": "1.0011"
-    },
-    {
-      "name": "ATB Millville 1964 (9831397)",
-      "loadUpdated": "2026-09-19",
-      "loadVef": "0.9996",
-      "dischargeUpdated": "2026-09-01",
-      "dischargeVef": "1.0006"
-    },
-    {
-      "name": "Balico Marine Services - BALICO 100 (1074636)",
-      "loadUpdated": "2026-09-28",
-      "loadVef": "0.9984",
-      "dischargeUpdated": "2026-09-25",
-      "dischargeVef": "1.0011"
-    },
-    {
-      "name": "Boston Marine - NEW ENGLAND 29 (1205954)",
-      "loadUpdated": "2026-09-13",
-      "loadVef": "1.0036",
-      "dischargeUpdated": "2026-09-14",
-      "dischargeVef": "1.0045"
-    },
-    {
-      "name": "Boston Marine Transport - NEW YORK 30 (1253156)",
-      "loadUpdated": "2026-09-21",
-      "loadVef": "1.0061",
-      "dischargeUpdated": "2026-09-22",
-      "dischargeVef": "1.0055"
-    },
-    {
-      "name": "Centerline - JACKSON EADES (1243141)",
-      "loadUpdated": "2026-09-13",
-      "loadVef": "0.9998",
-      "dischargeUpdated": "2026-05-13",
-      "dischargeVef": "0.9986"
-    },
-    {
-      "name": "Centerline - LOREN EADES (1246997)",
-      "loadUpdated": "2026-08-24",
-      "loadVef": "1.0021",
-      "dischargeUpdated": "2024-01-30",
-      "dischargeVef": "1.0000"
-    },
-    {
-      "name": "Centerline - MARC N (1216341)",
-      "loadUpdated": "2026-07-29",
-      "loadVef": "0.9991",
-      "dischargeUpdated": "2026-07-11",
-      "dischargeVef": "0.9981"
-    },
-    {
-      "name": "Centerline - PATSY PAULIE (1181626)",
-      "loadUpdated": "2026-09-25",
-      "loadVef": "0.9968",
-      "dischargeUpdated": "2026-09-24",
-      "dischargeVef": "0.9963"
-    },
-    {
-      "name": "Centerline - SIXTY FIVE ROSES (1223665)",
-      "loadUpdated": "2026-09-13",
-      "loadVef": "0.9976",
-      "dischargeUpdated": "2026-09-28",
-      "dischargeVef": "0.9971"
-    },
-    {
-      "name": "Centerline - TB-602 (1225718)",
-      "loadUpdated": "2026-09-13",
-      "loadVef": "0.9953",
-      "dischargeUpdated": "2026-09-20",
-      "dischargeVef": "0.9954"
-    },
-    {
-      "name": "Centerline Logistics - ATB-119H (1191747)",
-      "loadUpdated": "2026-03-01",
-      "loadVef": "1.0073",
-      "dischargeUpdated": "2026-09-26",
-      "dischargeVef": "1.0081"
-    },
-    {
-      "name": "Centerline Logistics - CHABRIA SEA (1190800)",
-      "loadUpdated": "2023-07-17",
-      "loadVef": "0.9992",
-      "dischargeUpdated": "2023-07-03",
-      "dischargeVef": "0.9989"
-    },
-    {
-      "name": "Centerline Logistics - CHRESTENSEN SEA (1190799)",
-      "loadUpdated": "2022-01-20",
-      "loadVef": "0.9983",
-      "dischargeUpdated": "2021-11-19",
-      "dischargeVef": "0.9997"
-    },
-    {
-      "name": "Centerline Logistics - Dr. Robert J. Beall (1255909)",
-      "loadUpdated": "2026-05-16",
-      "loadVef": "1.0007",
-      "dischargeUpdated": "2025-08-24",
-      "dischargeVef": "0.9996"
-    },
-    {
-      "name": "Centerline Logistics - Fight ALS (1255404)",
-      "loadUpdated": "2026-09-02",
-      "loadVef": "1.0008",
-      "dischargeUpdated": "2026-09-05",
-      "dischargeVef": "1.0032"
-    },
-    {
-      "name": "Centerline Logistics - FIGHT MULTIPLE MYELOMA (1204610)",
-      "loadUpdated": "2026-04-12",
-      "loadVef": "0.9987",
-      "dischargeUpdated": "2026-04-09",
-      "dischargeVef": "0.9987"
-    },
-    {
-      "name": "Centerline Logistics - HMS 2605 (1178544)",
-      "loadUpdated": "2026-08-12",
-      "loadVef": "0.9991",
-      "dischargeUpdated": "2023-11-26",
-      "dischargeVef": "0.9988"
-    },
-    {
-      "name": "Centerline Logistics - HMS 2606 (1189488)",
-      "loadUpdated": "2026-06-10",
-      "loadVef": "1.0019",
-      "dischargeUpdated": "2026-03-19",
-      "dischargeVef": "1.0027"
-    },
-    {
-      "name": "Centerline Logistics - STODDARD SEA (1190801)",
-      "loadUpdated": "2026-08-06",
-      "loadVef": "1.0004",
-      "dischargeUpdated": "2026-08-05",
-      "dischargeVef": "0.9975"
-    },
-    {
-      "name": "Centerline Logistics - TB-601H (9417658)",
-      "loadUpdated": "2026-08-18",
-      "loadVef": "1.0043",
-      "dischargeUpdated": "2026-08-23",
-      "dischargeVef": "1.0017"
-    },
-    {
-      "name": "Clean Waters - BARGE 3 (1323183)",
-      "loadUpdated": "2026-04-28",
-      "loadVef": "1.0000",
-      "dischargeUpdated": "2025-02-06",
-      "dischargeVef": "1.0000"
-    },
-    {
-      "name": "Colonial Oil - CTOW 330 (1358474)",
-      "loadUpdated": "2026-09-02",
-      "loadVef": "1.0000",
-      "dischargeUpdated": null,
-      "dischargeVef": "1.0000"
-    },
-    {
-      "name": "Colonial Oil - CTOW 400 (1053249)",
-      "loadUpdated": "2026-03-10",
-      "loadVef": "0.9955",
-      "dischargeUpdated": "2025-11-24",
-      "dischargeVef": "1.0000"
-    },
-    {
-      "name": "Crowley - 550-4 (1134952)",
-      "loadUpdated": "2026-09-12",
-      "loadVef": "1.0003",
-      "dischargeUpdated": "2026-09-14",
-      "dischargeVef": "1.0013"
-    },
-    {
-      "name": "Crowley - 650-4 (1197647)",
-      "loadUpdated": "2022-12-03",
-      "loadVef": "1.0015",
-      "dischargeUpdated": "2026-08-27",
-      "dischargeVef": "1.0005"
-    },
-    {
-      "name": "Crowley - 650-5 (1197648)",
-      "loadUpdated": "2026-06-30",
-      "loadVef": "1.0021",
-      "dischargeUpdated": "2026-06-10",
-      "dischargeVef": "1.0021"
-    },
-    {
-      "name": "Crowley - 650-8 (1214913)",
-      "loadUpdated": "2024-07-18",
-      "loadVef": "1.0029",
-      "dischargeUpdated": "2026-09-26",
-      "dischargeVef": "1.0012"
-    },
-    {
-      "name": "Crowley - 650-9 (1214914)",
-      "loadUpdated": "2026-09-09",
-      "loadVef": "0.9983",
-      "dischargeUpdated": "2026-09-12",
-      "dischargeVef": "0.9998"
-    },
-    {
-      "name": "Crowley - Legacy 750-1 (9475076)",
-      "loadUpdated": "2026-09-16",
-      "loadVef": "1.0013",
-      "dischargeUpdated": "2026-09-23",
-      "dischargeVef": "1.0012"
-    },
-    {
-      "name": "Dann Marine Towing - DMT 140 (998038)",
-      "loadUpdated": "2026-09-19",
-      "loadVef": "1.0007",
-      "dischargeUpdated": "2026-09-23",
-      "dischargeVef": "1.0003"
-    },
-    {
-      "name": "DEFIANT (tel:1231834)",
-      "loadUpdated": "2025-10-05",
-      "loadVef": "1.0018",
-      "dischargeUpdated": "2025-10-09",
-      "dischargeVef": "1.0000"
-    },
-    {
-      "name": "ENDURANCE (1183025)",
-      "loadUpdated": null,
-      "loadVef": "1.0000",
-      "dischargeUpdated": "2026-08-21",
-      "dischargeVef": "1.0019"
-    },
-    {
-      "name": "ENSCO DS-8 (9659531)",
-      "loadUpdated": "2024-06-13",
-      "loadVef": "1.0045",
-      "dischargeUpdated": null,
-      "dischargeVef": "1.0000"
-    },
-    {
-      "name": "Florida (2333625)",
-      "loadUpdated": null,
-      "loadVef": "1.0000",
-      "dischargeUpdated": "2026-09-07",
-      "dischargeVef": "1.0000"
-    },
-    {
-      "name": "Florida Marine - FMT B1 (1208363)",
-      "loadUpdated": "2025-04-13",
-      "loadVef": "1.0000",
-      "dischargeUpdated": "2020-06-05",
-      "dischargeVef": "0.9916"
-    },
-    {
-      "name": "Genesis Marine - GM 6506 (1196471)",
-      "loadUpdated": "2026-09-22",
-      "loadVef": "1.0015",
-      "dischargeUpdated": "2026-06-04",
-      "dischargeVef": "1.0016"
-    },
-    {
-      "name": "Genesis Marine - GM 6507 (1196549)",
-      "loadUpdated": "2026-07-23",
-      "loadVef": "1.0006",
-      "dischargeUpdated": "2026-09-14",
-      "dischargeVef": "1.0012"
-    },
-    {
-      "name": "Genesis Marine - GM 6508 (1196474)",
-      "loadUpdated": "2026-09-20",
-      "loadVef": "1.0012",
-      "dischargeUpdated": "2026-09-20",
-      "dischargeVef": "1.0011"
-    },
-    {
-      "name": "Genesis Marine - GM 8001 (1039800)",
-      "loadUpdated": "2026-09-01",
-      "loadVef": "0.9982",
-      "dischargeUpdated": "2026-09-02",
-      "dischargeVef": "0.9960"
-    },
-    {
-      "name": "Genesis Marine - GM 11103 (1170699)",
-      "loadUpdated": "2026-09-05",
-      "loadVef": "1.0009",
-      "dischargeUpdated": "2026-02-09",
-      "dischargeVef": "1.0011"
-    },
-    {
-      "name": "Genesis Marine - GM 11104 (1173624)",
-      "loadUpdated": "2026-09-16",
-      "loadVef": "1.0022",
-      "dischargeUpdated": "2026-09-17",
-      "dischargeVef": "1.0022"
-    },
-    {
-      "name": "Genesis Marine - GM 11105 (1175715)",
-      "loadUpdated": "2026-09-18",
-      "loadVef": "1.0004",
-      "dischargeUpdated": "2026-08-21",
-      "dischargeVef": "1.0003"
-    },
-    {
-      "name": "Genesis Marine - GM 13501 (9328869)",
-      "loadUpdated": "2026-09-21",
-      "loadVef": "0.9996",
-      "dischargeUpdated": "2026-09-10",
-      "dischargeVef": "0.9983"
-    },
-    {
-      "name": "Great Lake Dredge & Dock - FUEL BARGE 1003 (1255706)",
-      "loadUpdated": "2025-09-10",
-      "loadVef": "1.0000",
-      "dischargeUpdated": null,
-      "dischargeVef": "1.0000"
-    },
-    {
-      "name": "Kirby - 407 (1202100)",
-      "loadUpdated": "2024-03-30",
-      "loadVef": "1.0005",
-      "dischargeUpdated": null,
-      "dischargeVef": "1.0000"
-    },
-    {
-      "name": "Kirby - ASC 257 (1062494)",
-      "loadUpdated": "2026-05-04",
-      "loadVef": "0.9986",
-      "dischargeUpdated": "2026-01-21",
-      "dischargeVef": "1.0078"
-    },
-    {
-      "name": "Kirby - CHESAPEAKE (9378759)",
-      "loadUpdated": "2026-09-23",
-      "loadVef": "1.0118",
-      "dischargeUpdated": "2026-09-19",
-      "dischargeVef": "1.0115"
-    },
-    {
-      "name": "Kirby - PENN NO 80 (1226850)",
-      "loadUpdated": "2026-08-26",
-      "loadVef": "1.0100",
-      "dischargeUpdated": "2026-08-30",
-      "dischargeVef": "1.0134"
-    },
-    {
-      "name": "Kirby Corp - 406 (1202099)",
+      "name": "406",
       "loadUpdated": "2024-03-29",
       "loadVef": "0.9979",
       "dischargeUpdated": null,
       "dischargeVef": "1.0000"
     },
     {
-      "name": "Kirby Corp - ATC 21 (293266)",
-      "loadUpdated": "2026-09-16",
-      "loadVef": "1.0031",
-      "dischargeUpdated": "2026-08-22",
-      "dischargeVef": "1.0029"
-    },
-    {
-      "name": "Kirby Inland Marine - ASC 300 (1021874)",
-      "loadUpdated": "2025-11-09",
-      "loadVef": "1.0000",
-      "dischargeUpdated": "2026-05-21",
-      "dischargeVef": "1.0000"
-    },
-    {
-      "name": "Kirby Inland Marine - KIRBY 401 (1131325)",
+      "name": "407",
       "loadUpdated": "2024-03-30",
-      "loadVef": "1.0000",
+      "loadVef": "1.0005",
       "dischargeUpdated": null,
       "dischargeVef": "1.0000"
     },
     {
-      "name": "Kirby Inland Marine - Kirby 403 (1153102)",
-      "loadUpdated": "2024-02-07",
-      "loadVef": "1.0000",
-      "dischargeUpdated": null,
-      "dischargeVef": "1.0000"
-    },
-    {
-      "name": "Kirby Marine - DBL 76 (1212984)",
-      "loadUpdated": "2026-06-08",
+      "name": "550-4",
+      "loadUpdated": "2026-09-12",
       "loadVef": "1.0003",
-      "dischargeUpdated": "2026-09-24",
-      "dischargeVef": "1.0004"
+      "dischargeUpdated": "2026-09-14",
+      "dischargeVef": "1.0013"
     },
     {
-      "name": "Kirby Marine - DBL 81 (1132231)",
-      "loadUpdated": "2026-08-28",
-      "loadVef": "1.0013",
-      "dischargeUpdated": "2026-08-29",
-      "dischargeVef": "1.0022"
+      "name": "650-4",
+      "loadUpdated": "2022-12-03",
+      "loadVef": "1.0015",
+      "dischargeUpdated": "2026-08-27",
+      "dischargeVef": "1.0005"
     },
     {
-      "name": "Kirby Marine - DBL 82 (1137538)",
-      "loadUpdated": "2026-09-26",
-      "loadVef": "1.0004",
-      "dischargeUpdated": "2026-08-20",
-      "dischargeVef": "1.0011"
-    },
-    {
-      "name": "Kirby Marine - DBL 101 (1119760)",
-      "loadUpdated": "2026-09-25",
-      "loadVef": "1.0019",
-      "dischargeUpdated": "2026-09-20",
+      "name": "650-5",
+      "loadUpdated": "2026-06-30",
+      "loadVef": "1.0021",
+      "dischargeUpdated": "2026-06-10",
       "dischargeVef": "1.0021"
     },
     {
-      "name": "Kirby Marine - DBL 102 (1146491)",
-      "loadUpdated": "2026-09-19",
-      "loadVef": "0.9983",
-      "dischargeUpdated": "2026-09-17",
-      "dischargeVef": "0.9973"
-    },
-    {
-      "name": "Kirby Marine - DBL 103 (1170633)",
-      "loadUpdated": "2026-08-26",
-      "loadVef": "0.9971",
-      "dischargeUpdated": "2026-08-28",
-      "dischargeVef": "0.9983"
-    },
-    {
-      "name": "Kirby Marine - DBL 104 (1193787)",
-      "loadUpdated": "2026-09-24",
-      "loadVef": "0.9961",
-      "dischargeUpdated": "2026-09-20",
-      "dischargeVef": "0.9967"
-    },
-    {
-      "name": "Kirby Marine - DBL 140 (1090503)",
-      "loadUpdated": "2026-07-02",
-      "loadVef": "0.9990",
-      "dischargeUpdated": "2026-07-08",
-      "dischargeVef": "0.9990"
-    },
-    {
-      "name": "Kirby Marine - PENN 81 (1231560)",
-      "loadUpdated": "2025-09-13",
-      "loadVef": "1.0048",
-      "dischargeUpdated": "2026-06-27",
-      "dischargeVef": "1.0032"
-    },
-    {
-      "name": "Kirby Marine - PENN 91 (1208556)",
-      "loadUpdated": "2026-09-19",
-      "loadVef": "0.9973",
-      "dischargeUpdated": "2026-09-19",
-      "dischargeVef": "0.9997"
-    },
-    {
-      "name": "Kirby Marine - PENN NO 92 (1215272)",
-      "loadUpdated": "2026-09-26",
-      "loadVef": "1.0041",
-      "dischargeUpdated": "2026-09-03",
-      "dischargeVef": "1.0027"
-    },
-    {
-      "name": "Kirby Offshore Marine - KIRBY 155-01 (1331868)",
-      "loadUpdated": "2026-09-11",
-      "loadVef": "1.0022",
-      "dischargeUpdated": "2026-09-08",
-      "dischargeVef": "1.0015"
-    },
-    {
-      "name": "Kirby Offshore Marine - KIRBY 185-02 (1268080)",
-      "loadUpdated": "2026-09-24",
+      "name": "650-8",
+      "loadUpdated": "2024-07-18",
       "loadVef": "1.0029",
-      "dischargeUpdated": "2026-06-18",
-      "dischargeVef": "1.0033"
+      "dischargeUpdated": "2026-09-26",
+      "dischargeVef": "1.0012"
     },
     {
-      "name": "Kirby Offshore Marine Pacific LLC - KIRBY 185-01 (1262367)",
-      "loadUpdated": "2026-09-18",
-      "loadVef": "1.0038",
-      "dischargeUpdated": "2026-09-24",
-      "dischargeVef": "1.0043"
-    },
-    {
-      "name": "MCASPHALT MARINE TRANSPORT - NORMAN MCLEOD (8636219)",
-      "loadUpdated": null,
-      "loadVef": "1.0000",
-      "dischargeUpdated": "2025-05-29",
-      "dischargeVef": "1.0000"
-    },
-    {
-      "name": "Midstream Fuel Service - M 6000 (1215084)",
-      "loadUpdated": "2026-09-17",
-      "loadVef": "0.9972",
-      "dischargeUpdated": "2026-09-23",
-      "dischargeVef": "0.9971"
-    },
-    {
-      "name": "Moran Towing - CONNECTICUT (999754)",
-      "loadUpdated": "2026-02-18",
-      "loadVef": "1.0000",
-      "dischargeUpdated": "2026-09-08",
-      "dischargeVef": "1.0000"
-    },
-    {
-      "name": "Moran Towing - GEORGIA (1161559)",
-      "loadUpdated": "2026-09-10",
-      "loadVef": "1.0030",
-      "dischargeUpdated": "2026-09-11",
-      "dischargeVef": "1.0022"
-    },
-    {
-      "name": "Moran Towing - HOUSTON (1205750)",
-      "loadUpdated": "2021-11-02",
-      "loadVef": "1.0023",
-      "dischargeUpdated": "2022-10-27",
-      "dischargeVef": "1.0027"
-    },
-    {
-      "name": "Moran Towing - LOUISIANA (1267671)",
-      "loadUpdated": "2026-05-27",
-      "loadVef": "1.0015",
-      "dischargeUpdated": "2026-05-23",
-      "dischargeVef": "1.0020"
-    },
-    {
-      "name": "Moran Towing - MASSACHUSETTS (643069)",
-      "loadUpdated": "2020-05-28",
-      "loadVef": "0.9996",
-      "dischargeUpdated": "2020-06-06",
-      "dischargeVef": "1.0001"
-    },
-    {
-      "name": "Moran Towing Corp - Philadelphia (1215132)",
-      "loadUpdated": "2026-01-14",
-      "loadVef": "1.0041",
-      "dischargeUpdated": "2025-07-21",
-      "dischargeVef": "1.0054"
-    },
-    {
-      "name": "Moran Towing Corporation - TEXAS (1257867)",
-      "loadUpdated": "2025-08-18",
-      "loadVef": "1.0027",
-      "dischargeUpdated": "2026-06-20",
-      "dischargeVef": "1.0027"
-    },
-    {
-      "name": "Overseas Shipping Group - OSG 205 (1308553)",
-      "loadUpdated": "2025-06-27",
-      "loadVef": "1.0000",
-      "dischargeUpdated": "2026-09-18",
+      "name": "650-9",
+      "loadUpdated": "2026-09-09",
+      "loadVef": "0.9983",
+      "dischargeUpdated": "2026-09-12",
       "dischargeVef": "0.9998"
     },
     {
-      "name": "Overseas Shipping Group - OSG 350 (1223554)",
-      "loadUpdated": "2026-07-17",
-      "loadVef": "0.9995",
-      "dischargeUpdated": "2026-09-18",
-      "dischargeVef": "1.0024"
-    },
-    {
-      "name": "Overseas Shipping Group - OSG 351 (1229615)",
-      "loadUpdated": "2023-10-26",
-      "loadVef": "1.0000",
-      "dischargeUpdated": "2026-09-21",
-      "dischargeVef": "0.9977"
-    },
-    {
-      "name": "P & C LLC - A-87 (1255066)",
+      "name": "A-87",
       "loadUpdated": "2026-09-19",
       "loadVef": "0.9987",
       "dischargeUpdated": "2024-01-14",
       "dischargeVef": "1.0015"
     },
     {
-      "name": "P & C LLC - EDWIN A POLING (500079)",
-      "loadUpdated": "2026-09-24",
-      "loadVef": "1.0032",
-      "dischargeUpdated": "2026-09-21",
-      "dischargeVef": "1.0038"
+      "name": "ALOHA SPIRIT",
+      "loadUpdated": "2026-04-07",
+      "loadVef": "1.0026",
+      "dischargeUpdated": "2021-10-10",
+      "dischargeVef": "1.0030"
     },
     {
-      "name": "P & C LLC - EVA LEIGH CUTLER (1204293)",
-      "loadUpdated": "2026-09-18",
-      "loadVef": "1.0070",
-      "dischargeUpdated": "2026-09-21",
-      "dischargeVef": "1.0060"
-    },
-    {
-      "name": "P & C LLC - NOELLE CUTLER (274301)",
-      "loadUpdated": "2026-09-17",
-      "loadVef": "1.0017",
-      "dischargeUpdated": "2026-09-23",
-      "dischargeVef": "1.0014"
-    },
-    {
-      "name": "P & C LLC - NUMBER FIVE (1184523)",
-      "loadUpdated": "2026-06-13",
-      "loadVef": "1.0049",
-      "dischargeUpdated": "2029-05-30",
-      "dischargeVef": "1.0041"
-    },
-    {
-      "name": "P & C LLC - PATRICIA E POLING (1224535)",
-      "loadUpdated": "2026-09-19",
-      "loadVef": "1.0007",
-      "dischargeUpdated": "2026-09-20",
-      "dischargeVef": "0.9995"
-    },
-    {
-      "name": "Patriot (9282699)",
-      "loadUpdated": "2026-09-10",
-      "loadVef": "1.0028",
-      "dischargeUpdated": "2026-09-24",
-      "dischargeVef": "1.0027"
-    },
-    {
-      "name": "Penn Maritime - PENN NO 110 (1220985)",
-      "loadUpdated": "2026-06-18",
-      "loadVef": "1.0022",
-      "dischargeUpdated": "2026-06-23",
-      "dischargeVef": "1.0053"
-    },
-    {
-      "name": "PETROCHEM PRODUCER (9385714)",
-      "loadUpdated": "2026-05-16",
-      "loadVef": "0.9973",
-      "dischargeUpdated": "2026-08-11",
-      "dischargeVef": "0.9966"
-    },
-    {
-      "name": "Petrochem Supplier (8745747)",
-      "loadUpdated": "2025-03-21",
-      "loadVef": "0.9974",
-      "dischargeUpdated": "2025-09-01",
-      "dischargeVef": "0.9980"
-    },
-    {
-      "name": "Plaza Marine - OMS 101 (1291324)",
-      "loadUpdated": "2026-09-04",
+      "name": "ANDY DUFRESNE",
+      "loadUpdated": "2026-07-08",
       "loadVef": "1.0000",
-      "dischargeUpdated": "2026-09-07",
+      "dischargeUpdated": null,
       "dischargeVef": "1.0000"
     },
     {
-      "name": "Reinauer - RTC 26 (1200667)",
-      "loadUpdated": "2026-09-20",
-      "loadVef": "1.0015",
-      "dischargeUpdated": "2026-09-23",
-      "dischargeVef": "1.0022"
-    },
-    {
-      "name": "Reinauer - RTC 27 (1200668)",
-      "loadUpdated": "2026-09-02",
-      "loadVef": "1.0000",
-      "dischargeUpdated": "2021-01-29",
-      "dischargeVef": "1.0010"
-    },
-    {
-      "name": "Reinauer - RTC 28 (1212792)",
-      "loadUpdated": "2026-09-25",
-      "loadVef": "1.0032",
-      "dischargeUpdated": "2026-09-25",
-      "dischargeVef": "1.0027"
-    },
-    {
-      "name": "Reinauer - RTC 42 (1240837)",
-      "loadUpdated": "2026-09-11",
-      "loadVef": "1.0029",
-      "dischargeUpdated": "2026-09-13",
-      "dischargeVef": "1.0027"
-    },
-    {
-      "name": "Reinauer - RTC 60 (1226399)",
-      "loadUpdated": "2026-09-24",
-      "loadVef": "0.9953",
-      "dischargeUpdated": "2026-10-25",
-      "dischargeVef": "0.9950"
-    },
-    {
-      "name": "Reinauer - RTC 61 (1228916)",
-      "loadUpdated": "2026-09-29",
-      "loadVef": "0.9990",
-      "dischargeUpdated": "2026-09-01",
-      "dischargeVef": "0.9990"
-    },
-    {
-      "name": "Reinauer - RTC 62 (1231310)",
-      "loadUpdated": "2026-09-23",
-      "loadVef": "0.9976",
-      "dischargeUpdated": "2026-09-28",
-      "dischargeVef": "0.9968"
-    },
-    {
-      "name": "Reinauer - RTC 80 (1196517)",
-      "loadUpdated": "2026-09-21",
-      "loadVef": "1.0031",
-      "dischargeUpdated": "2026-08-30",
-      "dischargeVef": "1.0027"
-    },
-    {
-      "name": "Reinauer - RTC 81 (1200042)",
-      "loadUpdated": "2026-09-11",
-      "loadVef": "1.0045",
-      "dischargeUpdated": "2026-08-15",
-      "dischargeVef": "1.0061"
-    },
-    {
-      "name": "Reinauer - RTC 82 (1205655)",
-      "loadUpdated": "2026-09-16",
-      "loadVef": "1.0006",
-      "dischargeUpdated": "2026-09-26",
-      "dischargeVef": "1.0009"
-    },
-    {
-      "name": "Reinauer - RTC 83 (1209445)",
-      "loadUpdated": "2026-09-22",
-      "loadVef": "1.0014",
-      "dischargeUpdated": "2026-09-25",
-      "dischargeVef": "1.0013"
-    },
-    {
-      "name": "Reinauer - RTC 84 (1223055)",
-      "loadUpdated": "2026-08-25",
-      "loadVef": "0.9996",
-      "dischargeUpdated": "2026-08-22",
-      "dischargeVef": "0.9996"
-    },
-    {
-      "name": "Reinauer - RTC 85 (1224930)",
-      "loadUpdated": "2026-09-26",
-      "loadVef": "0.9966",
-      "dischargeUpdated": "2026-09-28",
-      "dischargeVef": "0.9973"
-    },
-    {
-      "name": "Reinauer - RTC 100 (1170443)",
-      "loadUpdated": "2026-09-14",
-      "loadVef": "1.0019",
-      "dischargeUpdated": "2026-08-01",
-      "dischargeVef": "1.0017"
-    },
-    {
-      "name": "Reinauer - RTC 102 (1214663)",
-      "loadUpdated": "2026-09-07",
+      "name": "ASC 257",
+      "loadUpdated": "2026-05-04",
       "loadVef": "0.9986",
-      "dischargeUpdated": "2026-09-04",
-      "dischargeVef": "0.9994"
+      "dischargeUpdated": "2026-01-21",
+      "dischargeVef": "1.0078"
     },
     {
-      "name": "Reinauer - RTC 103 (1214893)",
-      "loadUpdated": "2026-09-12",
-      "loadVef": "0.9987",
-      "dischargeUpdated": "2026-09-27",
-      "dischargeVef": "0.9991"
+      "name": "ASC 300",
+      "loadUpdated": "2025-11-09",
+      "loadVef": "1.0000",
+      "dischargeUpdated": "2026-05-21",
+      "dischargeVef": "1.0000"
     },
     {
-      "name": "Reinauer - RTC 104 (1234439)",
-      "loadUpdated": "2026-09-03",
+      "name": "ATB Legend 750-2",
+      "loadUpdated": "2026-07-25",
+      "loadVef": "1.0013",
+      "dischargeUpdated": "2026-09-20",
+      "dischargeVef": "1.0011"
+    },
+    {
+      "name": "ATB Millville 1964",
+      "loadUpdated": "2026-09-19",
       "loadVef": "0.9996",
-      "dischargeUpdated": "2026-08-30",
-      "dischargeVef": "0.9988"
-    },
-    {
-      "name": "Reinauer - RTC 106 (1244835)",
-      "loadUpdated": "2026-09-11",
-      "loadVef": "0.9990",
-      "dischargeUpdated": "2026-09-17",
-      "dischargeVef": "0.9993"
-    },
-    {
-      "name": "Reinauer - RTC 107 (1252825)",
-      "loadUpdated": "2026-09-14",
-      "loadVef": "0.9976",
-      "dischargeUpdated": "2026-09-05",
-      "dischargeVef": "0.9977"
-    },
-    {
-      "name": "Reinauer - RTC 108 (1258783)",
-      "loadUpdated": "2026-09-20",
-      "loadVef": "1.0003",
-      "dischargeUpdated": "2026-09-22",
+      "dischargeUpdated": "2026-09-01",
       "dischargeVef": "1.0006"
     },
     {
-      "name": "Reinauer - RTC 109 (1268425)",
-      "loadUpdated": "2026-09-25",
-      "loadVef": "0.9997",
-      "dischargeUpdated": "2026-09-21",
-      "dischargeVef": "1.0001"
+      "name": "ATB-119H",
+      "loadUpdated": "2026-03-01",
+      "loadVef": "1.0073",
+      "dischargeUpdated": "2026-09-26",
+      "dischargeVef": "1.0081"
     },
     {
-      "name": "Reinauer - RTC 135 (1089422)",
-      "loadUpdated": "2026-09-17",
-      "loadVef": "1.0030",
-      "dischargeUpdated": "2026-09-20",
-      "dischargeVef": "1.0028"
+      "name": "ATC 21",
+      "loadUpdated": "2026-09-16",
+      "loadVef": "1.0031",
+      "dischargeUpdated": "2026-08-22",
+      "dischargeVef": "1.0029"
     },
     {
-      "name": "Reinauer - RTC 145 (1120514)",
+      "name": "B 30",
       "loadUpdated": "2026-09-20",
       "loadVef": "0.9993",
-      "dischargeUpdated": "2026-09-04",
-      "dischargeVef": "0.9988"
+      "dischargeUpdated": "2026-09-21",
+      "dischargeVef": "1.0006"
     },
     {
-      "name": "Reinauer - RTC 150 (1139735)",
-      "loadUpdated": "2026-03-17",
-      "loadVef": "1.0006",
-      "dischargeUpdated": "2026-05-13",
-      "dischargeVef": "1.0012"
+      "name": "BALICO 100",
+      "loadUpdated": "2026-09-28",
+      "loadVef": "0.9984",
+      "dischargeUpdated": "2026-09-25",
+      "dischargeVef": "1.0011"
     },
     {
-      "name": "Reinauer - RTC 165 (1273527)",
-      "loadUpdated": "2026-08-30",
-      "loadVef": "1.0008",
-      "dischargeUpdated": "2026-09-04",
-      "dischargeVef": "1.0015"
+      "name": "BARGE 3",
+      "loadUpdated": "2026-04-28",
+      "loadVef": "1.0000",
+      "dischargeUpdated": "2025-02-06",
+      "dischargeVef": "1.0000"
     },
     {
-      "name": "Rose Cay Maritime - RCM 245 (1050073)",
-      "loadUpdated": "2025-04-11",
-      "loadVef": "1.0032",
-      "dischargeUpdated": "2025-06-17",
-      "dischargeVef": "1.0028"
+      "name": "CHABRIA SEA",
+      "loadUpdated": "2023-07-17",
+      "loadVef": "0.9992",
+      "dischargeUpdated": "2023-07-03",
+      "dischargeVef": "0.9989"
     },
     {
-      "name": "Rose Cay Maritime - RCM 270 (1257373)",
-      "loadUpdated": "2026-09-05",
-      "loadVef": "1.0016",
-      "dischargeUpdated": "2026-08-10",
-      "dischargeVef": "1.0015"
-    },
-    {
-      "name": "Savage Marine Services - MAM 80 (1258845)",
-      "loadUpdated": "2026-08-22",
-      "loadVef": "0.9995",
-      "dischargeUpdated": "2026-08-24",
-      "dischargeVef": "0.9987"
-    },
-    {
-      "name": "Savage Marine Services - RCM 225 (1139764)",
-      "loadUpdated": "2026-09-25",
-      "loadVef": "1.0005",
-      "dischargeUpdated": "2026-09-13",
-      "dischargeVef": "0.9993"
-    },
-    {
-      "name": "Seabulk - SEA CHEM 1 (1268304)",
-      "loadUpdated": "2026-05-10",
-      "loadVef": "1.0015",
-      "dischargeUpdated": "2026-05-16",
-      "dischargeVef": "1.0012"
-    },
-    {
-      "name": "USCS ATB LLC - CHEMICAL TRANSPORTER (9385702)",
+      "name": "CHEMICAL TRANSPORTER",
       "loadUpdated": "2026-08-06",
       "loadVef": "1.0057",
       "dischargeUpdated": "2026-08-10",
       "dischargeVef": "1.0029"
     },
     {
-      "name": "USCS ATB LLC - PETROCHEM TRADER (1211796)",
-      "loadUpdated": "2025-07-10",
-      "loadVef": "0.9964",
-      "dischargeUpdated": "2026-08-26",
-      "dischargeVef": "0.9979"
+      "name": "CHESAPEAKE",
+      "loadUpdated": "2026-09-23",
+      "loadVef": "1.0118",
+      "dischargeUpdated": "2026-09-19",
+      "dischargeVef": "1.0115"
     },
     {
-      "name": "Vane Brother - DOUBLE SKIN 33 (12475263)",
-      "loadUpdated": "2026-09-11",
-      "loadVef": "1.0066",
-      "dischargeUpdated": "2026-09-05",
-      "dischargeVef": "1.0056"
+      "name": "CHRESTENSEN SEA",
+      "loadUpdated": "2022-01-20",
+      "loadVef": "0.9983",
+      "dischargeUpdated": "2021-11-19",
+      "dischargeVef": "0.9997"
     },
     {
-      "name": "Vane Brothers - B 30 (1173257)",
-      "loadUpdated": "2026-09-20",
-      "loadVef": "0.9993",
-      "dischargeUpdated": "2026-09-21",
-      "dischargeVef": "1.0006"
+      "name": "CONNECTICUT",
+      "loadUpdated": "2026-02-18",
+      "loadVef": "1.0000",
+      "dischargeUpdated": "2026-09-08",
+      "dischargeVef": "1.0000"
     },
     {
-      "name": "Vane Brothers - DBL 25 (1207733)",
+      "name": "CTOW 330",
+      "loadUpdated": "2026-09-02",
+      "loadVef": "1.0000",
+      "dischargeUpdated": null,
+      "dischargeVef": "1.0000"
+    },
+    {
+      "name": "CTOW 400",
+      "loadUpdated": "2026-03-10",
+      "loadVef": "0.9955",
+      "dischargeUpdated": "2025-11-24",
+      "dischargeVef": "1.0000"
+    },
+    {
+      "name": "DBL 25",
       "loadUpdated": "2026-09-16",
       "loadVef": "1.0073",
       "dischargeUpdated": "2025-06-16",
       "dischargeVef": "1.0054"
     },
     {
-      "name": "Vane Brothers - DOUBLE SKIN 8 (1048305)",
+      "name": "DBL 30",
+      "loadUpdated": "2026-09-16",
+      "loadVef": "1.0021",
+      "dischargeUpdated": "2026-09-17",
+      "dischargeVef": "1.0009"
+    },
+    {
+      "name": "DBL 76",
+      "loadUpdated": "2026-06-08",
+      "loadVef": "1.0003",
+      "dischargeUpdated": "2026-09-24",
+      "dischargeVef": "1.0004"
+    },
+    {
+      "name": "DBL 81",
+      "loadUpdated": "2026-08-28",
+      "loadVef": "1.0013",
+      "dischargeUpdated": "2026-08-29",
+      "dischargeVef": "1.0022"
+    },
+    {
+      "name": "DBL 82",
+      "loadUpdated": "2026-09-26",
+      "loadVef": "1.0004",
+      "dischargeUpdated": "2026-08-20",
+      "dischargeVef": "1.0011"
+    },
+    {
+      "name": "DBL 101",
+      "loadUpdated": "2026-09-25",
+      "loadVef": "1.0019",
+      "dischargeUpdated": "2026-09-20",
+      "dischargeVef": "1.0021"
+    },
+    {
+      "name": "DBL 102",
+      "loadUpdated": "2026-09-19",
+      "loadVef": "0.9983",
+      "dischargeUpdated": "2026-09-17",
+      "dischargeVef": "0.9973"
+    },
+    {
+      "name": "DBL 103",
+      "loadUpdated": "2026-08-26",
+      "loadVef": "0.9971",
+      "dischargeUpdated": "2026-08-28",
+      "dischargeVef": "0.9983"
+    },
+    {
+      "name": "DBL 104",
+      "loadUpdated": "2026-09-24",
+      "loadVef": "0.9961",
+      "dischargeUpdated": "2026-09-20",
+      "dischargeVef": "0.9967"
+    },
+    {
+      "name": "DBL 140",
+      "loadUpdated": "2026-07-02",
+      "loadVef": "0.9990",
+      "dischargeUpdated": "2026-07-08",
+      "dischargeVef": "0.9990"
+    },
+    {
+      "name": "DEFIANT",
+      "loadUpdated": "2025-10-05",
+      "loadVef": "1.0018",
+      "dischargeUpdated": "2025-10-09",
+      "dischargeVef": "1.0000"
+    },
+    {
+      "name": "DMT 140",
+      "loadUpdated": "2026-09-19",
+      "loadVef": "1.0007",
+      "dischargeUpdated": "2026-09-23",
+      "dischargeVef": "1.0003"
+    },
+    {
+      "name": "Dr. Robert J. Beall",
+      "loadUpdated": "2026-05-16",
+      "loadVef": "1.0007",
+      "dischargeUpdated": "2025-08-24",
+      "dischargeVef": "0.9996"
+    },
+    {
+      "name": "DS 8",
       "loadUpdated": "2025-11-25",
       "loadVef": "1.0060",
       "dischargeUpdated": "2025-11-30",
       "dischargeVef": "1.0000"
     },
     {
-      "name": "Vane Brothers - DOUBLE SKIN 12 (982553)",
+      "name": "DS 12",
       "loadUpdated": "2027-04-28",
       "loadVef": "0.9995",
       "dischargeUpdated": null,
       "dischargeVef": "1.0000"
     },
     {
-      "name": "Vane Brothers - DOUBLE SKIN 27 (1079242)",
+      "name": "DS 27",
       "loadUpdated": "2026-09-08",
       "loadVef": "0.9980",
       "dischargeUpdated": "2026-09-07",
       "dischargeVef": "0.9960"
     },
     {
-      "name": "VANE BROTHERS - DOUBLE SKIN 29 (WDG9671)",
+      "name": "DS 29",
       "loadUpdated": "2025-04-08",
       "loadVef": "1.0035",
       "dischargeUpdated": "2024-01-12",
       "dischargeVef": "1.0000"
     },
     {
-      "name": "Vane Brothers - DOUBLE SKIN 30 (1180702)",
+      "name": "DS 30",
       "loadUpdated": "2026-09-24",
       "loadVef": "1.0026",
       "dischargeUpdated": null,
       "dischargeVef": "1.0000"
     },
     {
-      "name": "Vane Brothers - DOUBLE SKIN 32 (1180701)",
+      "name": "DS 32",
       "loadUpdated": "2026-06-20",
       "loadVef": "1.0037",
       "dischargeUpdated": "2026-06-20",
       "dischargeVef": "1.0000"
     },
     {
-      "name": "Vane Brothers - DOUBLE SKIN 34 (1175552)",
+      "name": "DS 33",
+      "loadUpdated": "2026-09-11",
+      "loadVef": "1.0066",
+      "dischargeUpdated": "2026-09-05",
+      "dischargeVef": "1.0056"
+    },
+    {
+      "name": "DS 34",
       "loadUpdated": "2026-07-17",
       "loadVef": "1.0039",
       "dischargeUpdated": "2026-04-28",
       "dischargeVef": "1.0035"
     },
     {
-      "name": "Vane Brothers - DOUBLE SKIN 35 (1086504)",
+      "name": "DS 35",
       "loadUpdated": "2026-07-22",
       "loadVef": "0.9994",
       "dischargeUpdated": "2026-07-17",
       "dischargeVef": "1.0000"
     },
     {
-      "name": "Vane Brothers - DOUBLE SKIN 36 (1175554)",
+      "name": "DS 36",
       "loadUpdated": "2026-08-18",
       "loadVef": "1.0045",
       "dischargeUpdated": "2025-07-06",
       "dischargeVef": "1.0000"
     },
     {
-      "name": "Vane Brothers - Double Skin 37 (1201301)",
+      "name": "DS 37",
       "loadUpdated": "2026-09-17",
       "loadVef": "1.0063",
       "dischargeUpdated": "2026-09-18",
       "dischargeVef": "1.0051"
     },
     {
-      "name": "Vane Brothers - DOUBLE SKIN 38 (1588188)",
+      "name": "DS 38",
       "loadUpdated": "2026-07-29",
       "loadVef": "0.9963",
       "dischargeUpdated": "2026-07-30",
       "dischargeVef": "0.9958"
     },
     {
-      "name": "Vane Brothers - DOUBLE SKIN 39 (1201302)",
+      "name": "DS 39",
       "loadUpdated": "2026-04-12",
       "loadVef": "1.0000",
       "dischargeUpdated": "2011-12-31",
       "dischargeVef": "1.0000"
     },
     {
-      "name": "Vane Brothers - DOUBLE SKIN 40 (1170370)",
+      "name": "DS 40",
       "loadUpdated": "2026-08-10",
       "loadVef": "1.0057",
       "dischargeUpdated": "2025-11-20",
       "dischargeVef": "1.0040"
     },
     {
-      "name": "Vane Brothers - DOUBLE SKIN 41 (1214462)",
+      "name": "DS 41",
       "loadUpdated": "2025-11-23",
       "loadVef": "1.0032",
       "dischargeUpdated": "2025-11-02",
       "dischargeVef": "1.0008"
     },
     {
-      "name": "Vane Brothers - DOUBLE SKIN 43 (456987)",
+      "name": "DS 43",
       "loadUpdated": "2026-08-05",
       "loadVef": "1.0047",
       "dischargeUpdated": "2026-08-05",
       "dischargeVef": "1.0042"
     },
     {
-      "name": "Vane Brothers - DOUBLE SKIN 50 (1198242)",
+      "name": "DS 50",
       "loadUpdated": "2026-09-18",
       "loadVef": "0.9896",
       "dischargeUpdated": "2026-09-16",
       "dischargeVef": "0.9895"
     },
     {
-      "name": "Vane Brothers - DOUBLE SKIN 51 (1131261)",
+      "name": "DS 51",
       "loadUpdated": "2026-09-05",
       "loadVef": "1.0025",
       "dischargeUpdated": "2026-09-12",
       "dischargeVef": "1.0011"
     },
     {
-      "name": "Vane Brothers - DOUBLE SKIN 52 (1132402)",
+      "name": "DS 52",
       "loadUpdated": "2026-09-17",
       "loadVef": "1.0048",
       "dischargeUpdated": "2026-09-18",
       "dischargeVef": "1.0029"
     },
     {
-      "name": "Vane Brothers - Double Skin 53 (1182114)",
+      "name": "DS 53",
       "loadUpdated": "2026-09-16",
       "loadVef": "1.0025",
       "dischargeUpdated": "2026-09-16",
       "dischargeVef": "1.0018"
     },
     {
-      "name": "Vane Brothers - Double Skin 54 (1164917)",
+      "name": "DS 54",
       "loadUpdated": "2026-07-27",
       "loadVef": "0.9935",
       "dischargeUpdated": "2026-07-28",
       "dischargeVef": "0.9938"
     },
     {
-      "name": "Vane Brothers - Double Skin 55 (1153012)",
+      "name": "DS 55",
       "loadUpdated": "2026-08-17",
       "loadVef": "1.0025",
       "dischargeUpdated": "2023-04-03",
       "dischargeVef": "1.0034"
     },
     {
-      "name": "Vane Brothers - DOUBLE SKIN 56 (1182115)",
+      "name": "DS 56",
       "loadUpdated": "2026-09-18",
       "loadVef": "0.9953",
       "dischargeUpdated": "2026-09-25",
       "dischargeVef": "0.9953"
     },
     {
-      "name": "Vane Brothers - DOUBLE SKIN 57 (1153013)",
+      "name": "DS 57",
       "loadUpdated": "2024-08-26",
       "loadVef": "1.0010",
       "dischargeUpdated": "2023-03-07",
       "dischargeVef": "1.0010"
     },
     {
-      "name": "Vane Brothers - DOUBLE SKIN 58 (1198218)",
+      "name": "DS 58",
       "loadUpdated": "2026-09-21",
       "loadVef": "0.9917",
       "dischargeUpdated": "2027-02-15",
       "dischargeVef": "0.9913"
     },
     {
-      "name": "Vane Brothers - DOUBLE SKIN 59 (1164918)",
+      "name": "DS 59",
       "loadUpdated": "2026-08-21",
       "loadVef": "1.0017",
       "dischargeUpdated": "2026-08-23",
       "dischargeVef": "1.0002"
     },
     {
-      "name": "Vane Brothers - DOUBLE SKIN 143 (1202002)",
+      "name": "DS 143",
       "loadUpdated": "2025-06-16",
       "loadVef": "1.0053",
       "dischargeUpdated": "2025-05-04",
       "dischargeVef": "1.0049"
     },
     {
-      "name": "Vane Brothers - DOUBLE SKIN 206 (1236476)",
+      "name": "DS 206",
       "loadUpdated": "2026-09-03",
       "loadVef": "1.0008",
       "dischargeUpdated": "2026-09-03",
       "dischargeVef": "1.0009"
     },
     {
-      "name": "Vane Brothers - DOUBLE SKIN 208 (1236475)",
+      "name": "DS 208",
       "loadUpdated": "2026-06-27",
       "loadVef": "1.0000",
       "dischargeUpdated": null,
       "dischargeVef": "1.0000"
     },
     {
-      "name": "Vane Brothers - DOUBLE SKIN 210 (1238206)",
+      "name": "DS 210",
       "loadUpdated": "2026-02-02",
       "loadVef": "1.0022",
       "dischargeUpdated": "2026-03-09",
       "dischargeVef": "0.9995"
     },
     {
-      "name": "Vane Brothers - DOUBLE SKIN 212 (1238207)",
+      "name": "DS 212",
       "loadUpdated": "2026-09-08",
       "loadVef": "1.0011",
       "dischargeUpdated": "2026-09-18",
       "dischargeVef": "1.0002"
     },
     {
-      "name": "Vane Brothers - DOUBLE SKIN 214 (1238205)",
+      "name": "DS 214",
       "loadUpdated": "2026-01-13",
       "loadVef": "1.0020",
       "dischargeUpdated": "2026-09-20",
       "dischargeVef": "1.0021"
     },
     {
-      "name": "Vane Brothers - DOUBLE SKIN 216 (1238204)",
+      "name": "DS 216",
       "loadUpdated": "2026-07-13",
       "loadVef": "1.0016",
       "dischargeUpdated": "2026-07-13",
       "dischargeVef": "1.0034"
     },
     {
-      "name": "Vane Brothers - DOUBLE SKIN 218 (1238208)",
+      "name": "DS 218",
       "loadUpdated": "2025-09-14",
       "loadVef": "1.0002",
       "dischargeUpdated": "2026-07-05",
       "dischargeVef": "1.0005"
     },
     {
-      "name": "Vane Brothers - DOUBLE SKIN 301 (1201303)",
+      "name": "DS 301",
       "loadUpdated": "2026-09-28",
       "loadVef": "1.0056",
       "dischargeUpdated": "2026-09-14",
       "dischargeVef": "1.0058"
     },
     {
-      "name": "Vane Brothers - DOUBLE SKIN 302 (1201304)",
+      "name": "DS 302",
       "loadUpdated": "2022-10-08",
       "loadVef": "0.9978",
       "dischargeUpdated": "2024-08-28",
       "dischargeVef": "0.9966"
     },
     {
-      "name": "Vane Brothers - Double Skin 304 (1201306)",
+      "name": "DS 304",
       "loadUpdated": "2026-05-24",
       "loadVef": "1.0020",
       "dischargeUpdated": "2026-05-10",
       "dischargeVef": "1.0020"
     },
     {
-      "name": "Vane Brothers - DOUBLE SKIN 305 (1252167)",
+      "name": "DS 305",
       "loadUpdated": "2026-09-06",
       "loadVef": "0.9998",
       "dischargeUpdated": "2024-01-12",
       "dischargeVef": "1.0000"
     },
     {
-      "name": "Vane Brothers - DOUBLE SKIN 306 (1201305)",
+      "name": "DS 306",
       "loadUpdated": "2026-03-10",
       "loadVef": "1.0054",
       "dischargeUpdated": "2025-09-22",
       "dischargeVef": "1.0038"
     },
     {
-      "name": "Vane Brothers - DOUBLE SKIN 309 (1252169)",
+      "name": "DS 309",
       "loadUpdated": "2025-05-15",
       "loadVef": "1.0010",
       "dischargeUpdated": "2025-03-27",
       "dischargeVef": "1.0000"
     },
     {
-      "name": "Vane Brothers - DOUBLE SKIN 313 (1252171)",
+      "name": "DS 313",
       "loadUpdated": "2025-09-13",
       "loadVef": "1.0005",
       "dischargeUpdated": "2025-09-15",
       "dischargeVef": "1.0010"
     },
     {
-      "name": "Vane Brothers - DOUBLE SKIN 315 (1258624)",
+      "name": "DS 315",
       "loadUpdated": "2026-09-14",
       "loadVef": "0.9998",
       "dischargeUpdated": "2023-06-05",
       "dischargeVef": "1.0012"
     },
     {
-      "name": "Vane Brothers - DOUBLE SKIN 317 (1258625)",
+      "name": "DS 317",
       "loadUpdated": "2026-08-24",
       "loadVef": "0.9993",
       "dischargeUpdated": "2026-09-29",
       "dischargeVef": "0.9984"
     },
     {
-      "name": "Vane Brothers - DOUBLE SKIN 502 (1209557)",
+      "name": "DS 502",
       "loadUpdated": "2026-09-14",
       "loadVef": "0.9937",
       "dischargeUpdated": "2026-09-22",
       "dischargeVef": "0.9918"
     },
     {
-      "name": "Vane Brothers - DOUBLE SKIN 503 (1255589)",
+      "name": "DS 503",
       "loadUpdated": "2026-09-02",
       "loadVef": "0.9997",
       "dischargeUpdated": "2026-09-03",
       "dischargeVef": "0.9991"
     },
     {
-      "name": "Vane Brothers - DOUBLE SKIN 504 (1216540)",
+      "name": "DS 504",
       "loadUpdated": "2026-09-25",
       "loadVef": "0.9933",
       "dischargeUpdated": "2025-03-13",
       "dischargeVef": "0.9932"
     },
     {
-      "name": "Vane Brothers - DOUBLE SKIN 506 (1223051)",
+      "name": "DS 506",
       "loadUpdated": "2026-09-19",
       "loadVef": "0.9918",
       "dischargeUpdated": "2026-09-21",
       "dischargeVef": "0.9930"
     },
     {
-      "name": "Vane Brothers - DOUBLE SKIN 507 (1258742)",
+      "name": "DS 507",
       "loadUpdated": "2026-09-17",
       "loadVef": "1.0020",
       "dischargeUpdated": "2026-09-19",
       "dischargeVef": "1.0036"
     },
     {
-      "name": "Vane Brothers - DOUBLE SKIN 508 (1223052)",
+      "name": "DS 508",
       "loadUpdated": "2026-09-06",
       "loadVef": "0.9902",
       "dischargeUpdated": "2026-09-04",
       "dischargeVef": "0.9909"
     },
     {
-      "name": "Vane Brothers - Double Skin 509A (1258617)",
+      "name": "DS 509A",
       "loadUpdated": "2020-03-29",
       "loadVef": "0.9990",
       "dischargeUpdated": "2026-09-13",
       "dischargeVef": "1.0055"
     },
     {
-      "name": "Vane Brothers - DOUBLE SKIN 510A (1266770)",
+      "name": "DS 510A",
       "loadUpdated": "2026-07-30",
       "loadVef": "0.9926",
       "dischargeUpdated": "2026-09-17",
       "dischargeVef": "0.9931"
     },
     {
-      "name": "Vane Brothers - DOUBLE SKIN 552 (1292046)",
-      "loadUpdated": "2026-09-21",
-      "loadVef": "1.0018",
-      "dischargeUpdated": "2026-09-19",
-      "dischargeVef": "1.0016"
-    },
-    {
-      "name": "Vane Brothers - DOUBLE SKIN 601 (1258621)",
-      "loadUpdated": "2026-04-12",
-      "loadVef": "0.9937",
-      "dischargeUpdated": "2026-04-14",
-      "dischargeVef": "0.9935"
-    },
-    {
-      "name": "Vane Brothers - DOUBLE SKIN 602 (1258622)",
-      "loadUpdated": "2026-09-08",
-      "loadVef": "1.0000",
-      "dischargeUpdated": "2026-09-09",
-      "dischargeVef": "1.0016"
-    },
-    {
-      "name": "Vane Brothers - DOUBLE SKIN 801 (1266767)",
-      "loadUpdated": "2026-08-28",
-      "loadVef": "1.0027",
-      "dischargeUpdated": "2026-09-02",
-      "dischargeVef": "1.0035"
-    },
-    {
-      "name": "Vane Brothers - DOUBLE SKIN 802 (1266768)",
-      "loadUpdated": "2026-09-05",
-      "loadVef": "1.0007",
-      "dischargeUpdated": "2026-09-25",
-      "dischargeVef": "1.0011"
-    },
-    {
-      "name": "Vane Brothers - DOUBLE SKIN 803 (1266769)",
-      "loadUpdated": "2026-09-12",
-      "loadVef": "0.9998",
-      "dischargeUpdated": "2026-09-19",
-      "dischargeVef": "0.9980"
-    },
-    {
-      "name": "Vane Brothers - DS 550 (1235496)",
+      "name": "DS 550",
       "loadUpdated": "2026-09-20",
       "loadVef": "1.0010",
       "dischargeUpdated": "2026-09-23",
       "dischargeVef": "1.0002"
     },
     {
-      "name": "Vane Brothers - RCM 260 (1210060)",
+      "name": "DS 552",
+      "loadUpdated": "2026-09-21",
+      "loadVef": "1.0018",
+      "dischargeUpdated": "2026-09-19",
+      "dischargeVef": "1.0016"
+    },
+    {
+      "name": "DS 601",
+      "loadUpdated": "2026-04-12",
+      "loadVef": "0.9937",
+      "dischargeUpdated": "2026-04-14",
+      "dischargeVef": "0.9935"
+    },
+    {
+      "name": "DS 602",
+      "loadUpdated": "2026-09-08",
+      "loadVef": "1.0000",
+      "dischargeUpdated": "2026-09-09",
+      "dischargeVef": "1.0016"
+    },
+    {
+      "name": "DS 801",
+      "loadUpdated": "2026-08-28",
+      "loadVef": "1.0027",
+      "dischargeUpdated": "2026-09-02",
+      "dischargeVef": "1.0035"
+    },
+    {
+      "name": "DS 802",
+      "loadUpdated": "2026-09-05",
+      "loadVef": "1.0007",
+      "dischargeUpdated": "2026-09-25",
+      "dischargeVef": "1.0011"
+    },
+    {
+      "name": "DS 803",
+      "loadUpdated": "2026-09-12",
+      "loadVef": "0.9998",
+      "dischargeUpdated": "2026-09-19",
+      "dischargeVef": "0.9980"
+    },
+    {
+      "name": "EDWIN A POLING",
+      "loadUpdated": "2026-09-24",
+      "loadVef": "1.0032",
+      "dischargeUpdated": "2026-09-21",
+      "dischargeVef": "1.0038"
+    },
+    {
+      "name": "ENDURANCE",
+      "loadUpdated": null,
+      "loadVef": "1.0000",
+      "dischargeUpdated": "2026-08-21",
+      "dischargeVef": "1.0019"
+    },
+    {
+      "name": "ENSCO DS-8",
+      "loadUpdated": "2024-06-13",
+      "loadVef": "1.0045",
+      "dischargeUpdated": null,
+      "dischargeVef": "1.0000"
+    },
+    {
+      "name": "EVA LEIGH CUTLER",
+      "loadUpdated": "2026-09-18",
+      "loadVef": "1.0070",
+      "dischargeUpdated": "2026-09-21",
+      "dischargeVef": "1.0060"
+    },
+    {
+      "name": "Fight ALS",
+      "loadUpdated": "2026-09-02",
+      "loadVef": "1.0008",
+      "dischargeUpdated": "2026-09-05",
+      "dischargeVef": "1.0032"
+    },
+    {
+      "name": "FIGHT MULTIPLE MYELOMA",
+      "loadUpdated": "2026-04-12",
+      "loadVef": "0.9987",
+      "dischargeUpdated": "2026-04-09",
+      "dischargeVef": "0.9987"
+    },
+    {
+      "name": "Florida",
+      "loadUpdated": null,
+      "loadVef": "1.0000",
+      "dischargeUpdated": "2026-09-07",
+      "dischargeVef": "1.0000"
+    },
+    {
+      "name": "FMT B1",
+      "loadUpdated": "2025-04-13",
+      "loadVef": "1.0000",
+      "dischargeUpdated": "2020-06-05",
+      "dischargeVef": "0.9916"
+    },
+    {
+      "name": "FUEL BARGE 1003",
+      "loadUpdated": "2025-09-10",
+      "loadVef": "1.0000",
+      "dischargeUpdated": null,
+      "dischargeVef": "1.0000"
+    },
+    {
+      "name": "GEORGIA",
+      "loadUpdated": "2026-09-10",
+      "loadVef": "1.0030",
+      "dischargeUpdated": "2026-09-11",
+      "dischargeVef": "1.0022"
+    },
+    {
+      "name": "GM 6506",
+      "loadUpdated": "2026-09-22",
+      "loadVef": "1.0015",
+      "dischargeUpdated": "2026-06-04",
+      "dischargeVef": "1.0016"
+    },
+    {
+      "name": "GM 6507",
+      "loadUpdated": "2026-07-23",
+      "loadVef": "1.0006",
+      "dischargeUpdated": "2026-09-14",
+      "dischargeVef": "1.0012"
+    },
+    {
+      "name": "GM 6508",
+      "loadUpdated": "2026-09-20",
+      "loadVef": "1.0012",
+      "dischargeUpdated": "2026-09-20",
+      "dischargeVef": "1.0011"
+    },
+    {
+      "name": "GM 8001",
+      "loadUpdated": "2026-09-01",
+      "loadVef": "0.9982",
+      "dischargeUpdated": "2026-09-02",
+      "dischargeVef": "0.9960"
+    },
+    {
+      "name": "GM 11103",
+      "loadUpdated": "2026-09-05",
+      "loadVef": "1.0009",
+      "dischargeUpdated": "2026-02-09",
+      "dischargeVef": "1.0011"
+    },
+    {
+      "name": "GM 11104",
+      "loadUpdated": "2026-09-16",
+      "loadVef": "1.0022",
+      "dischargeUpdated": "2026-09-17",
+      "dischargeVef": "1.0022"
+    },
+    {
+      "name": "GM 11105",
+      "loadUpdated": "2026-09-18",
+      "loadVef": "1.0004",
+      "dischargeUpdated": "2026-08-21",
+      "dischargeVef": "1.0003"
+    },
+    {
+      "name": "GM 13501",
+      "loadUpdated": "2026-09-21",
+      "loadVef": "0.9996",
+      "dischargeUpdated": "2026-09-10",
+      "dischargeVef": "0.9983"
+    },
+    {
+      "name": "HMS 2605",
+      "loadUpdated": "2026-08-12",
+      "loadVef": "0.9991",
+      "dischargeUpdated": "2023-11-26",
+      "dischargeVef": "0.9988"
+    },
+    {
+      "name": "HMS 2606",
+      "loadUpdated": "2026-06-10",
+      "loadVef": "1.0019",
+      "dischargeUpdated": "2026-03-19",
+      "dischargeVef": "1.0027"
+    },
+    {
+      "name": "HOUSTON",
+      "loadUpdated": "2021-11-02",
+      "loadVef": "1.0023",
+      "dischargeUpdated": "2022-10-27",
+      "dischargeVef": "1.0027"
+    },
+    {
+      "name": "JACKSON EADES",
+      "loadUpdated": "2026-09-13",
+      "loadVef": "0.9998",
+      "dischargeUpdated": "2026-05-13",
+      "dischargeVef": "0.9986"
+    },
+    {
+      "name": "JAMES JOSEPH",
+      "loadUpdated": "2026-09-17",
+      "loadVef": "1.0050",
+      "dischargeUpdated": "2025-12-06",
+      "dischargeVef": "1.0003"
+    },
+    {
+      "name": "JOHN BLANCHE",
+      "loadUpdated": "2026-09-23",
+      "loadVef": "1.0094",
+      "dischargeUpdated": "2026-09-24",
+      "dischargeVef": "1.0065"
+    },
+    {
+      "name": "KIRBY 155-01",
+      "loadUpdated": "2026-09-11",
+      "loadVef": "1.0022",
+      "dischargeUpdated": "2026-09-08",
+      "dischargeVef": "1.0015"
+    },
+    {
+      "name": "KIRBY 185-01",
+      "loadUpdated": "2026-09-18",
+      "loadVef": "1.0038",
+      "dischargeUpdated": "2026-09-24",
+      "dischargeVef": "1.0043"
+    },
+    {
+      "name": "KIRBY 185-02",
+      "loadUpdated": "2026-09-24",
+      "loadVef": "1.0029",
+      "dischargeUpdated": "2026-06-18",
+      "dischargeVef": "1.0033"
+    },
+    {
+      "name": "KIRBY 401",
+      "loadUpdated": "2024-03-30",
+      "loadVef": "1.0000",
+      "dischargeUpdated": null,
+      "dischargeVef": "1.0000"
+    },
+    {
+      "name": "Kirby 403",
+      "loadUpdated": "2024-02-07",
+      "loadVef": "1.0000",
+      "dischargeUpdated": null,
+      "dischargeVef": "1.0000"
+    },
+    {
+      "name": "Legacy 750-1",
+      "loadUpdated": "2026-09-16",
+      "loadVef": "1.0013",
+      "dischargeUpdated": "2026-09-23",
+      "dischargeVef": "1.0012"
+    },
+    {
+      "name": "LOREN EADES",
+      "loadUpdated": "2026-08-24",
+      "loadVef": "1.0021",
+      "dischargeUpdated": "2024-01-30",
+      "dischargeVef": "1.0000"
+    },
+    {
+      "name": "LOUISIANA",
+      "loadUpdated": "2026-05-27",
+      "loadVef": "1.0015",
+      "dischargeUpdated": "2026-05-23",
+      "dischargeVef": "1.0020"
+    },
+    {
+      "name": "M 6000",
+      "loadUpdated": "2026-09-17",
+      "loadVef": "0.9972",
+      "dischargeUpdated": "2026-09-23",
+      "dischargeVef": "0.9971"
+    },
+    {
+      "name": "MAM 80",
+      "loadUpdated": "2026-08-22",
+      "loadVef": "0.9995",
+      "dischargeUpdated": "2026-08-24",
+      "dischargeVef": "0.9987"
+    },
+    {
+      "name": "MARC N",
+      "loadUpdated": "2026-07-29",
+      "loadVef": "0.9991",
+      "dischargeUpdated": "2026-07-11",
+      "dischargeVef": "0.9981"
+    },
+    {
+      "name": "Margaret",
+      "loadUpdated": "2020-12-14",
+      "loadVef": "1.0026",
+      "dischargeUpdated": "2026-06-22",
+      "dischargeVef": "1.0015"
+    },
+    {
+      "name": "MASSACHUSETTS",
+      "loadUpdated": "2020-05-28",
+      "loadVef": "0.9996",
+      "dischargeUpdated": "2020-06-06",
+      "dischargeVef": "1.0001"
+    },
+    {
+      "name": "NEW ENGLAND 29",
+      "loadUpdated": "2026-09-13",
+      "loadVef": "1.0036",
+      "dischargeUpdated": "2026-09-14",
+      "dischargeVef": "1.0045"
+    },
+    {
+      "name": "NEW YORK 30",
+      "loadUpdated": "2026-09-21",
+      "loadVef": "1.0061",
+      "dischargeUpdated": "2026-09-22",
+      "dischargeVef": "1.0055"
+    },
+    {
+      "name": "NOELLE CUTLER",
+      "loadUpdated": "2026-09-17",
+      "loadVef": "1.0017",
+      "dischargeUpdated": "2026-09-23",
+      "dischargeVef": "1.0014"
+    },
+    {
+      "name": "NORMAN MCLEOD",
+      "loadUpdated": null,
+      "loadVef": "1.0000",
+      "dischargeUpdated": "2025-05-29",
+      "dischargeVef": "1.0000"
+    },
+    {
+      "name": "NUMBER FIVE",
+      "loadUpdated": "2026-06-13",
+      "loadVef": "1.0049",
+      "dischargeUpdated": "2029-05-30",
+      "dischargeVef": "1.0041"
+    },
+    {
+      "name": "OMS 101",
+      "loadUpdated": "2026-09-04",
+      "loadVef": "1.0000",
+      "dischargeUpdated": "2026-09-07",
+      "dischargeVef": "1.0000"
+    },
+    {
+      "name": "OSG 205",
+      "loadUpdated": "2025-06-27",
+      "loadVef": "1.0000",
+      "dischargeUpdated": "2026-09-18",
+      "dischargeVef": "0.9998"
+    },
+    {
+      "name": "OSG 350",
+      "loadUpdated": "2026-07-17",
+      "loadVef": "0.9995",
+      "dischargeUpdated": "2026-09-18",
+      "dischargeVef": "1.0024"
+    },
+    {
+      "name": "OSG 351",
+      "loadUpdated": "2023-10-26",
+      "loadVef": "1.0000",
+      "dischargeUpdated": "2026-09-21",
+      "dischargeVef": "0.9977"
+    },
+    {
+      "name": "PATRICIA E POLING",
+      "loadUpdated": "2026-09-19",
+      "loadVef": "1.0007",
+      "dischargeUpdated": "2026-09-20",
+      "dischargeVef": "0.9995"
+    },
+    {
+      "name": "Patriot",
+      "loadUpdated": "2026-09-10",
+      "loadVef": "1.0028",
+      "dischargeUpdated": "2026-09-24",
+      "dischargeVef": "1.0027"
+    },
+    {
+      "name": "PATSY PAULIE",
+      "loadUpdated": "2026-09-25",
+      "loadVef": "0.9968",
+      "dischargeUpdated": "2026-09-24",
+      "dischargeVef": "0.9963"
+    },
+    {
+      "name": "PENN 81",
+      "loadUpdated": "2025-09-13",
+      "loadVef": "1.0048",
+      "dischargeUpdated": "2026-06-27",
+      "dischargeVef": "1.0032"
+    },
+    {
+      "name": "PENN 91",
+      "loadUpdated": "2026-09-19",
+      "loadVef": "0.9973",
+      "dischargeUpdated": "2026-09-19",
+      "dischargeVef": "0.9997"
+    },
+    {
+      "name": "PENN NO 80",
+      "loadUpdated": "2026-08-26",
+      "loadVef": "1.0100",
+      "dischargeUpdated": "2026-08-30",
+      "dischargeVef": "1.0134"
+    },
+    {
+      "name": "PENN NO 92",
+      "loadUpdated": "2026-09-26",
+      "loadVef": "1.0041",
+      "dischargeUpdated": "2026-09-03",
+      "dischargeVef": "1.0027"
+    },
+    {
+      "name": "PENN NO 110",
+      "loadUpdated": "2026-06-18",
+      "loadVef": "1.0022",
+      "dischargeUpdated": "2026-06-23",
+      "dischargeVef": "1.0053"
+    },
+    {
+      "name": "PETROCHEM PRODUCER",
+      "loadUpdated": "2026-05-16",
+      "loadVef": "0.9973",
+      "dischargeUpdated": "2026-08-11",
+      "dischargeVef": "0.9966"
+    },
+    {
+      "name": "Petrochem Supplier",
+      "loadUpdated": "2025-03-21",
+      "loadVef": "0.9974",
+      "dischargeUpdated": "2025-09-01",
+      "dischargeVef": "0.9980"
+    },
+    {
+      "name": "PETROCHEM TRADER",
+      "loadUpdated": "2025-07-10",
+      "loadVef": "0.9964",
+      "dischargeUpdated": "2026-08-26",
+      "dischargeVef": "0.9979"
+    },
+    {
+      "name": "Philadelphia",
+      "loadUpdated": "2026-01-14",
+      "loadVef": "1.0041",
+      "dischargeUpdated": "2025-07-21",
+      "dischargeVef": "1.0054"
+    },
+    {
+      "name": "RCM 225",
+      "loadUpdated": "2026-09-25",
+      "loadVef": "1.0005",
+      "dischargeUpdated": "2026-09-13",
+      "dischargeVef": "0.9993"
+    },
+    {
+      "name": "RCM 245",
+      "loadUpdated": "2025-04-11",
+      "loadVef": "1.0032",
+      "dischargeUpdated": "2025-06-17",
+      "dischargeVef": "1.0028"
+    },
+    {
+      "name": "RCM 260",
       "loadUpdated": "2026-03-02",
       "loadVef": "1.0012",
       "dischargeUpdated": "2026-03-03",
       "dischargeVef": "1.0013"
     },
     {
-      "name": "Vane Brothers - RCM 262 (1216336)",
+      "name": "RCM 262",
       "loadUpdated": "2026-09-17",
       "loadVef": "0.9952",
       "dischargeUpdated": "2026-09-18",
       "dischargeVef": "0.9953"
     },
     {
-      "name": "Vane Brothers - RICHARDSON SEA (1190798)",
+      "name": "RCM 270",
+      "loadUpdated": "2026-09-05",
+      "loadVef": "1.0016",
+      "dischargeUpdated": "2026-08-10",
+      "dischargeVef": "1.0015"
+    },
+    {
+      "name": "RICHARDSON SEA",
       "loadUpdated": "2026-05-08",
       "loadVef": "0.9987",
       "dischargeUpdated": "2025-01-28",
       "dischargeVef": "1.0004"
+    },
+    {
+      "name": "RTC 26",
+      "loadUpdated": "2026-09-20",
+      "loadVef": "1.0015",
+      "dischargeUpdated": "2026-09-23",
+      "dischargeVef": "1.0022"
+    },
+    {
+      "name": "RTC 27",
+      "loadUpdated": "2026-09-02",
+      "loadVef": "1.0000",
+      "dischargeUpdated": "2021-01-29",
+      "dischargeVef": "1.0010"
+    },
+    {
+      "name": "RTC 28",
+      "loadUpdated": "2026-09-25",
+      "loadVef": "1.0032",
+      "dischargeUpdated": "2026-09-25",
+      "dischargeVef": "1.0027"
+    },
+    {
+      "name": "RTC 42",
+      "loadUpdated": "2026-09-11",
+      "loadVef": "1.0029",
+      "dischargeUpdated": "2026-09-13",
+      "dischargeVef": "1.0027"
+    },
+    {
+      "name": "RTC 60",
+      "loadUpdated": "2026-09-24",
+      "loadVef": "0.9953",
+      "dischargeUpdated": "2026-10-25",
+      "dischargeVef": "0.9950"
+    },
+    {
+      "name": "RTC 61",
+      "loadUpdated": "2026-09-29",
+      "loadVef": "0.9990",
+      "dischargeUpdated": "2026-09-01",
+      "dischargeVef": "0.9990"
+    },
+    {
+      "name": "RTC 62",
+      "loadUpdated": "2026-09-23",
+      "loadVef": "0.9976",
+      "dischargeUpdated": "2026-09-28",
+      "dischargeVef": "0.9968"
+    },
+    {
+      "name": "RTC 80",
+      "loadUpdated": "2026-09-21",
+      "loadVef": "1.0031",
+      "dischargeUpdated": "2026-08-30",
+      "dischargeVef": "1.0027"
+    },
+    {
+      "name": "RTC 81",
+      "loadUpdated": "2026-09-11",
+      "loadVef": "1.0045",
+      "dischargeUpdated": "2026-08-15",
+      "dischargeVef": "1.0061"
+    },
+    {
+      "name": "RTC 82",
+      "loadUpdated": "2026-09-16",
+      "loadVef": "1.0006",
+      "dischargeUpdated": "2026-09-26",
+      "dischargeVef": "1.0009"
+    },
+    {
+      "name": "RTC 83",
+      "loadUpdated": "2026-09-22",
+      "loadVef": "1.0014",
+      "dischargeUpdated": "2026-09-25",
+      "dischargeVef": "1.0013"
+    },
+    {
+      "name": "RTC 84",
+      "loadUpdated": "2026-08-25",
+      "loadVef": "0.9996",
+      "dischargeUpdated": "2026-08-22",
+      "dischargeVef": "0.9996"
+    },
+    {
+      "name": "RTC 85",
+      "loadUpdated": "2026-09-26",
+      "loadVef": "0.9966",
+      "dischargeUpdated": "2026-09-28",
+      "dischargeVef": "0.9973"
+    },
+    {
+      "name": "RTC 100",
+      "loadUpdated": "2026-09-14",
+      "loadVef": "1.0019",
+      "dischargeUpdated": "2026-08-01",
+      "dischargeVef": "1.0017"
+    },
+    {
+      "name": "RTC 102",
+      "loadUpdated": "2026-09-07",
+      "loadVef": "0.9986",
+      "dischargeUpdated": "2026-09-04",
+      "dischargeVef": "0.9994"
+    },
+    {
+      "name": "RTC 103",
+      "loadUpdated": "2026-09-12",
+      "loadVef": "0.9987",
+      "dischargeUpdated": "2026-09-27",
+      "dischargeVef": "0.9991"
+    },
+    {
+      "name": "RTC 104",
+      "loadUpdated": "2026-09-03",
+      "loadVef": "0.9996",
+      "dischargeUpdated": "2026-08-30",
+      "dischargeVef": "0.9988"
+    },
+    {
+      "name": "RTC 106",
+      "loadUpdated": "2026-09-11",
+      "loadVef": "0.9990",
+      "dischargeUpdated": "2026-09-17",
+      "dischargeVef": "0.9993"
+    },
+    {
+      "name": "RTC 107",
+      "loadUpdated": "2026-09-14",
+      "loadVef": "0.9976",
+      "dischargeUpdated": "2026-09-05",
+      "dischargeVef": "0.9977"
+    },
+    {
+      "name": "RTC 108",
+      "loadUpdated": "2026-09-20",
+      "loadVef": "1.0003",
+      "dischargeUpdated": "2026-09-22",
+      "dischargeVef": "1.0006"
+    },
+    {
+      "name": "RTC 109",
+      "loadUpdated": "2026-09-25",
+      "loadVef": "0.9997",
+      "dischargeUpdated": "2026-09-21",
+      "dischargeVef": "1.0001"
+    },
+    {
+      "name": "RTC 135",
+      "loadUpdated": "2026-09-17",
+      "loadVef": "1.0030",
+      "dischargeUpdated": "2026-09-20",
+      "dischargeVef": "1.0028"
+    },
+    {
+      "name": "RTC 145",
+      "loadUpdated": "2026-09-20",
+      "loadVef": "0.9993",
+      "dischargeUpdated": "2026-09-04",
+      "dischargeVef": "0.9988"
+    },
+    {
+      "name": "RTC 150",
+      "loadUpdated": "2026-03-17",
+      "loadVef": "1.0006",
+      "dischargeUpdated": "2026-05-13",
+      "dischargeVef": "1.0012"
+    },
+    {
+      "name": "RTC 165",
+      "loadUpdated": "2026-08-30",
+      "loadVef": "1.0008",
+      "dischargeUpdated": "2026-09-04",
+      "dischargeVef": "1.0015"
+    },
+    {
+      "name": "SEA CHEM 1",
+      "loadUpdated": "2026-05-10",
+      "loadVef": "1.0015",
+      "dischargeUpdated": "2026-05-16",
+      "dischargeVef": "1.0012"
+    },
+    {
+      "name": "SIXTY FIVE ROSES",
+      "loadUpdated": "2026-09-13",
+      "loadVef": "0.9976",
+      "dischargeUpdated": "2026-09-28",
+      "dischargeVef": "0.9971"
+    },
+    {
+      "name": "STODDARD SEA",
+      "loadUpdated": "2026-08-06",
+      "loadVef": "1.0004",
+      "dischargeUpdated": "2026-08-05",
+      "dischargeVef": "0.9975"
+    },
+    {
+      "name": "TB-601H",
+      "loadUpdated": "2026-08-18",
+      "loadVef": "1.0043",
+      "dischargeUpdated": "2026-08-23",
+      "dischargeVef": "1.0017"
+    },
+    {
+      "name": "TB-602",
+      "loadUpdated": "2026-09-13",
+      "loadVef": "0.9953",
+      "dischargeUpdated": "2026-09-20",
+      "dischargeVef": "0.9954"
+    },
+    {
+      "name": "TEXAS",
+      "loadUpdated": "2025-08-18",
+      "loadVef": "1.0027",
+      "dischargeUpdated": "2026-06-20",
+      "dischargeVef": "1.0027"
     }
   ]
 }
