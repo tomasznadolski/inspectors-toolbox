@@ -327,7 +327,7 @@ button.card.tool-link:hover{border-color:rgba(224,164,88,.45)}
 }
 
 /* Instruments: unit photos */
-.inst-photo{display:block; max-width:100%; height:auto; border-radius:8px; margin:10px 0}
+.inst-photo{display:block; width:100%; max-width:300px; height:auto; border-radius:8px; margin:10px 0}
 
 /* Reference & Observed Heights combined table + copy buttons */
 .rh-table { width: 100%; border-collapse: collapse; margin-top: 8px; }

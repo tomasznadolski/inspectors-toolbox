@@ -7,11 +7,11 @@
   'use strict';
 
   var TITLES = {
-    strapping: 'Strapping Charts', vessel: 'Vessel Calculations', work: 'Work Toolbox',
+    strapping: 'Strapping Charts', inforef: 'Barge Info and Reference', vessel: 'Vessel Calculations', work: 'Work Toolbox',
     bargecalc: 'Reinauer Barge Calculations', vef: 'VEF', guides: 'Guides & Checklists',
     instruments: 'Instruments'
   };
-  var DOCK = ['strapping', 'vessel', 'work', 'instruments'];
+  var DOCK = ['strapping', 'inforef', 'bargecalc', 'instruments'];
   var HOME = 'strapping';
 
   /* ---------- navigation (folder semantics, per the owner) ----------
@@ -36,6 +36,7 @@
     document.getElementById('main').scrollTop = 0;
     window.scrollTo(0, 0);
     if (page === 'work') initWork();
+    if (page === 'inforef') initWork();
     if (page === 'bargecalc') initBargeCalc();
     if (page === 'vef') initVef();
     if (page === 'instruments') initInstruments();
@@ -905,20 +906,20 @@
       });
   }
 
-  var workMode = 'info';
+  var workMode = 'convert';
   function setWorkMode(mode) {
     workMode = mode;
     document.querySelectorAll('#workModes .seg-btn').forEach(function (b) {
       b.classList.toggle('active', b.getAttribute('data-wmode') === mode);
     });
-    ['rh', 'info', 'contacts', 'tags', 'convert'].forEach(function (m) {
+    ['convert', 'contacts', 'tags'].forEach(function (m) {
       document.getElementById('wpanel-' + m).hidden = (m !== mode);
     });
   }
   document.querySelectorAll('#workModes .seg-btn').forEach(function (b) {
     b.addEventListener('click', function () { setWorkMode(b.getAttribute('data-wmode')); });
   });
-  setWorkMode('info');
+  setWorkMode('convert');
 
   function compLabel(lab) {
     var m = /^(\d+)([PSC])$/.exec(lab || '');
@@ -1017,25 +1018,9 @@
     });
     box.innerHTML = html;
   }
-  function onRhBarge() {
-    var name = document.getElementById('wkRhBarge').value;
-    wkRhEntry = (WORK.refHeights || []).filter(function (e) { return e.name === name; })[0] || null;
-    var field = document.getElementById('wkRhSetField');
-    var setSel = document.getElementById('wkRhSet');
-    if (wkRhEntry && wkRhEntry.sets.length > 1) {
-      var items = wkRhEntry.sets.map(function (s, i) { return { value: String(i), label: s.label }; });
-      items.push({ value: 'all', label: 'All sets' });
-      fillSelect(setSel, items, 'Pick a set…');
-      setSel.value = '0';
-      field.hidden = false;
-    } else {
-      field.hidden = true;
-    }
-    renderRh();
-  }
-
   /* --- Barge Info panel --- */
   var wkInfoCard = null;
+  var wkRefName = null;
   function renderInfo() {
     var box = document.getElementById('wkInfoResult');
     if (!wkInfoCard) { box.innerHTML = ''; return; }
@@ -1059,17 +1044,34 @@
   function fillInfoSelect(filter) {
     var sel = document.getElementById('wkInfoBarge');
     var q = (filter || '').trim().toLowerCase();
-    var names = (WORK.bargeInfo || []).map(function (c) { return c.name; })
-      .filter(function (n) { return !q || n.toLowerCase().indexOf(q) >= 0; });
+    var seenN = {}, names = [];
+    (WORK.refHeights || []).forEach(function (e) { if (!seenN[e.name]) { seenN[e.name] = 1; names.push(e.name); } });
+    (WORK.bargeInfo || []).forEach(function (c) { if (!seenN[c.name]) { seenN[c.name] = 1; names.push(c.name); } });
+    names.sort(natCmp);
+    names = names.filter(function (n) { return !q || n.toLowerCase().indexOf(q) >= 0; });
     fillSelect(sel, names.map(function (n) { return { value: n, label: n }; }), 'Pick a barge…');
     if (names.length === 1) { sel.value = names[0]; onInfoBarge(); }
-    else if (wkInfoCard && names.indexOf(wkInfoCard.name) >= 0) { sel.value = wkInfoCard.name; }
-    else { wkInfoCard = null; renderInfo(); }
+    else if (wkRefName && names.indexOf(wkRefName) >= 0) { sel.value = wkRefName; }
+    else { wkRefName = null; wkInfoCard = null; wkRhEntry = null; document.getElementById('wkRhSetField').hidden = true; renderInfo(); renderRh(); }
   }
   function onInfoBarge() {
     var name = document.getElementById('wkInfoBarge').value;
+    wkRefName = name;
     wkInfoCard = (WORK.bargeInfo || []).filter(function (c) { return c.name === name; })[0] || null;
+    wkRhEntry = (WORK.refHeights || []).filter(function (e) { return e.name === name; })[0] || null;
+    var field = document.getElementById('wkRhSetField');
+    var setSel = document.getElementById('wkRhSet');
+    if (wkRhEntry && wkRhEntry.sets.length > 1) {
+      var items = wkRhEntry.sets.map(function (s, i) { return { value: String(i), label: s.label }; });
+      items.push({ value: 'all', label: 'All sets' });
+      fillSelect(setSel, items, 'Pick a set…');
+      setSel.value = '0';
+      field.hidden = false;
+    } else {
+      field.hidden = true;
+    }
     renderInfo();
+    renderRh();
   }
 
   /* --- Contacts panel --- */
@@ -1102,15 +1104,11 @@
               return h + '</li>';
             }).join('')
           : (WORK.rhNotes || []).map(function (n) { return '<li>' + esc(n) + '</li>'; }).join('');
-      fillSelect(document.getElementById('wkRhBarge'),
-        (WORK.refHeights || []).map(function (e) { return { value: e.name, label: e.name }; }),
-        'Pick a barge…');
       fillInfoSelect('');
       renderContacts();
       cvPopulate();
     });
   }
-  document.getElementById('wkRhBarge').addEventListener('change', onRhBarge);
   document.getElementById('wkRhSet').addEventListener('change', renderRh);
   document.getElementById('wkInfoBarge').addEventListener('change', onInfoBarge);
   document.getElementById('wkInfoSearch').addEventListener('input', function () {
