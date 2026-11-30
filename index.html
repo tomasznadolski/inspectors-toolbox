@@ -106,6 +106,34 @@
         <div id="stNoData" class="notice" hidden></div>
       </div>
       <div class="card">
+          <h3>Ullage ↔ innage</h3>
+          <p class="muted small">For shore tanks: the other reading is the gauge height minus the reading you took.</p>
+          <label class="field">
+            <span>Reference / gauge height (feet-inches)</span>
+            <div class="input-row">
+              <input id="cvURef" type="text" autocomplete="off" placeholder="e.g. 61-2">
+              <button class="voice-btn" data-voice="cvURef" type="button">Voice</button>
+            </div>
+          </label>
+          <label class="field">
+            <span>Reading (feet-inches)</span>
+            <div class="input-row">
+              <input id="cvUVal" type="text" autocomplete="off" placeholder="e.g. 13-6">
+              <button class="voice-btn" data-voice="cvUVal" type="button">Voice</button>
+            </div>
+          </label>
+          <label class="field">
+            <span>Reading is</span>
+            <select id="cvUDir">
+              <option value="ullage">Ullage → give me the innage</option>
+              <option value="innage">Innage → give me the ullage</option>
+            </select>
+          </label>
+          <button class="primary-btn" id="cvUGo" type="button">Convert</button>
+          <div id="cvUResult" class="result" hidden></div>
+        </div>
+
+      <div class="card">
         <p class="muted small">Works offline after the first load. iPhone: open in Safari → Share → Add to Home Screen.</p>
         <p class="muted small">Inspector's Toolbox · version it-v4 · No login and no keys — everything is in the app, and updates arrive on their own the next time you open it with a connection.</p>
       </div>
@@ -238,6 +266,13 @@
         <h2>VEF — Vessel Experience Factor</h2>
         <p class="muted small">From the AIMS East Coast Barge VEF roster. Pick the barge and the operation — the VEF shown is the one for that side, with the date AIMS last updated it.</p>
         <label class="field">
+          <span>Search barge</span>
+          <div class="input-row">
+            <input id="vefSearch" type="text" placeholder="Type a barge name…" autocomplete="off">
+            <button class="voice-btn" data-voice="vefSearch" type="button">Voice</button>
+          </div>
+        </label>
+        <label class="field">
           <span>Barge</span>
           <select id="vefBarge"></select>
         </label>
@@ -289,11 +324,7 @@
       </div>
 
       <div class="hub-panel" id="wpanel-info" hidden>
-        <div class="card">
-          <h3>Tank preparation — nominated cargos to load</h3>
-          <p class="muted small">Previous cargo on the left, cargo to load on top. Full notes are on the Vessel page.</p>
-          <div id="nxNomMatrixInfo"></div>
-        </div>
+        
 
         <div class="card">
           <h3>Barge information</h3>
@@ -310,9 +341,12 @@
           </label>
           <div id="wkInfoResult"></div>
         </div>
-      </div>
-
-      <div class="hub-panel" id="wpanel-contacts" hidden>
+<div class="card">
+          <h3>Tank preparation — nominated cargos to load</h3>
+          <p class="muted small">Previous cargo on the left, cargo to load on top.</p>
+          <div id="nxNomMatrixInfo"></div>
+        </div>
+      </div><div class="hub-panel" id="wpanel-contacts" hidden>
         <div class="card">
           <h3>Contacts</h3>
           <p class="muted small" id="wkContactsNote">From the Inspector's Toolbox file — dispatch roster update pending.</p>
@@ -335,38 +369,22 @@
       </div>
 
       <div class="hub-panel" id="wpanel-convert" hidden>
+        
         <div class="card">
-          <h3>Ullage ↔ Innage</h3>
-          <p class="muted small">Pick the barge and tank — the reference height fills in from the toolbox (you can also type any reference height). Enter either gauge and the other is calculated.</p>
-          <label class="field">
-            <span>Barge</span>
-            <select id="cvBarge"></select>
-          </label>
-          <label class="field">
-            <span>Tank</span>
-            <select id="cvTank"></select>
-          </label>
-          <label class="field">
-            <span>Reference height</span>
-            <input id="cvRef" type="text" placeholder="e.g. 32-7 5/8" autocomplete="off">
-          </label>
-          <label class="field">
-            <span>Ullage</span>
-            <div class="input-row">
-              <input id="cvUllage" type="text" placeholder="e.g. 7-10 1/2" autocomplete="off">
-              <button class="voice-btn" data-voice="cvUllage" type="button">Voice</button>
-            </div>
-          </label>
-          <label class="field">
-            <span>Innage</span>
-            <div class="input-row">
-              <input id="cvInnage" type="text" placeholder="e.g. 24-9 1/8" autocomplete="off">
-              <button class="voice-btn" data-voice="cvInnage" type="button">Voice</button>
-            </div>
-          </label>
-          <div id="cvUiResult" class="result" hidden></div>
-        </div>
-        <div class="card">
+        <label class="field">
+          <span>Conversion</span>
+          <select id="cvPick">
+            <option value="volume">Volume</option>
+            <option value="weight">Weight ↔ volume</option>
+            <option value="caustic">Caustic soda (NaOH)</option>
+            <option value="api">API ⇄ Density @ 15°C</option>
+            <option value="temp">Temperature °F ⇄ °C</option>
+            <option value="bunker">Bunker fuel</option>
+            <option value="tonnage">Tonnage</option>
+          </select>
+        </label>
+      </div>
+      <div class="card" data-conv="volume"
           <h3>Volume converter</h3>
           <label class="field">
             <span>Value</span>
@@ -397,7 +415,7 @@
           <div id="cvVolResult" class="result" hidden></div>
         </div>
 
-        <div class="card">
+        <div class="card" data-conv="weight" hidden
           <h3>Weight ↔ volume</h3>
           <label class="field">
             <span>Method</span>
@@ -432,7 +450,7 @@
           <div id="cvWResult" class="result" hidden></div>
         </div>
 
-        <div class="card">
+        <div class="card" data-conv="caustic" hidden
           <h3>Caustic soda (NaOH)</h3>
           <label class="field">
             <span>Value</span>
@@ -452,7 +470,7 @@
           <button class="primary-btn" id="cvCGo" type="button">Convert</button>
           <div id="cvCResult" class="result" hidden></div>
         </div>
-        <div class="card">
+        <div class="card" data-conv="api" hidden
           <h3>API ⇄ Density @ 15°C</h3>
           <p class="muted small">The API to DENSITY sheet method. Type in either box.</p>
           <label class="field">
@@ -472,7 +490,7 @@
           <div id="nxApiResult" class="result" hidden></div>
         </div>
 
-        <div class="card">
+        <div class="card" data-conv="temp" hidden
           <h3>Temperature °F ⇄ °C</h3>
           <label class="field">
             <span>Fahrenheit</span>
@@ -490,7 +508,7 @@
           </label>
         </div>
 
-        <div class="card">
+        <div class="card" data-conv="bunker" hidden
           <h3>Bunker fuel conversion</h3>
           <p class="muted small">From the Bunker Fuel Conversion Tool — with the buoyancy (in-air) correction.</p>
           <label class="field">
@@ -519,7 +537,7 @@
           <div id="nxBkResult" class="result" hidden></div>
         </div>
 
-        <div class="card">
+        <div class="card" data-conv="tonnage" hidden
           <h3>Tonnage conversion</h3>
           <p class="muted small">Barrels @ 60°F + API → weights. Same method as the bunker tool (Tables 8/11 style factors); the full Tonnage Conversions VS workbook stays the reference for official figures.</p>
           <label class="field">
@@ -541,33 +559,7 @@
         </div>
 
 
-        <div class="card">
-          <h3>Ullage ↔ innage</h3>
-          <p class="muted small">From the Convert Ullage to Innage sheet: the other reading is the gauge height minus the reading you took.</p>
-          <label class="field">
-            <span>Reference / gauge height (feet-inches)</span>
-            <div class="input-row">
-              <input id="cvURef" type="text" autocomplete="off" placeholder="e.g. 61-2">
-              <button class="voice-btn" data-voice="cvURef" type="button">Voice</button>
-            </div>
-          </label>
-          <label class="field">
-            <span>Reading (feet-inches)</span>
-            <div class="input-row">
-              <input id="cvUVal" type="text" autocomplete="off" placeholder="e.g. 13-6">
-              <button class="voice-btn" data-voice="cvUVal" type="button">Voice</button>
-            </div>
-          </label>
-          <label class="field">
-            <span>Reading is</span>
-            <select id="cvUDir">
-              <option value="ullage">Ullage → give me the innage</option>
-              <option value="innage">Innage → give me the ullage</option>
-            </select>
-          </label>
-          <button class="primary-btn" id="cvUGo" type="button">Convert</button>
-          <div id="cvUResult" class="result" hidden></div>
-        </div>
+        
       </div>
     </section>
 

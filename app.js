@@ -697,6 +697,19 @@
         'Roster data: ' + (VEF.edition || '—') + ' · Source: ' + (VEF.source || 'AIMS VEF') +
         '. If this edition is not the current month, the new AIMS email has not been put in yet.';
       renderVef();
+      var vs = document.getElementById('vefSearch');
+      if (vs) {
+        var vefFilter = function () {
+          var q = vs.value.trim().toUpperCase();
+          var list = (VEF.barges || []).filter(function (b) { return !q || b.name.toUpperCase().indexOf(q) !== -1; });
+          fillSelect(document.getElementById('vefBarge'),
+            list.map(function (b) { return { value: b.name, label: b.name }; }),
+            list.length ? 'Pick a barge…' : 'No barge matches');
+          renderVef();
+        };
+        vs.addEventListener('input', vefFilter);
+        vs.addEventListener('change', vefFilter);
+      }
     });
     document.getElementById('vefBarge').addEventListener('change', renderVef);
     document.getElementById('vefOp').addEventListener('change', renderVef);
@@ -763,7 +776,8 @@
       var sn = document.getElementById('gdSheetNotes');
       if (sn) sn.innerHTML = (GUIDES.sheetNotes || []).map(function (n) {
         return '<div class="work-block"><div class="work-head">' + esc(n.title) + '</div>' +
-          '<div class="work-line">' + esc(n.text) + '</div></div>';
+          (n.text ? '<div class="work-line">' + esc(n.text) + '</div>' : '') +
+          (n.items ? n.items.map(function (i) { return '<div class="work-line">' + esc(i) + '</div>'; }).join('') : '') + '</div>';
       }).join('');
       var ref = document.getElementById('gdRefTables');
       ref.innerHTML = (GUIDES.reference || []).map(function (t) {
@@ -815,7 +829,7 @@
     document.querySelectorAll('#workModes .seg-btn').forEach(function (b) {
       b.classList.toggle('active', b.getAttribute('data-wmode') === mode);
     });
-    ['rh', 'info', 'contacts', 'convert'].forEach(function (m) {
+    ['rh', 'info', 'contacts', 'tags', 'convert'].forEach(function (m) {
       document.getElementById('wpanel-' + m).hidden = (m !== mode);
     });
   }
@@ -999,7 +1013,12 @@
       document.getElementById('wkRhNote').textContent = WORK.rhNote || '';
       document.getElementById('wkRhNotes').innerHTML =
         (WORK.sheetNotes && WORK.sheetNotes.length)
-          ? WORK.sheetNotes.map(function (n) { return '<li><strong>' + esc(n.title) + '</strong> — ' + esc(n.text) + '</li>'; }).join('')
+          ? WORK.sheetNotes.map(function (n) {
+              var h = '<li><strong>' + esc(n.title) + '</strong>';
+              if (n.text) h += ' — ' + esc(n.text);
+              if (n.items && n.items.length) h += '<ul class="plain-list">' + n.items.map(function (i) { return '<li>' + esc(i) + '</li>'; }).join('') + '</ul>';
+              return h + '</li>';
+            }).join('')
           : (WORK.rhNotes || []).map(function (n) { return '<li>' + esc(n) + '</li>'; }).join('');
       fillSelect(document.getElementById('wkRhBarge'),
         (WORK.refHeights || []).map(function (e) { return { value: e.name, label: e.name }; }),
@@ -1147,6 +1166,18 @@
       fmtGauge(out) + ' ' + given));
   });
 
+
+  /* ---------- converters picker: one conversion at a time ---------- */
+  var cvPick = document.getElementById('cvPick');
+  if (cvPick) {
+    var showConv = function () {
+      document.querySelectorAll('#wpanel-convert [data-conv]').forEach(function (c) {
+        c.hidden = c.getAttribute('data-conv') !== cvPick.value;
+      });
+    };
+    cvPick.addEventListener('change', showConv);
+    showConv();
+  }
 
   /* ---------- ullage <-> innage converter (top of Converters) ----------
      Uses the tank's reference height from the Work Toolbox data; the
