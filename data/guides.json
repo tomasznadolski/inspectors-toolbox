@@ -68,8 +68,17 @@
             "3 x Ullage Report (for Amspec, Terminal, Barge)",
             "3 x OBQ/ROB Report (for Amspec, Terminal, Barge)",
             "3 x Line Verification (for Amspec, Terminal, Barge)",
+            "3 x Key Meeting (for AmSpec, Terminal and Barge)",
             "1 x Shore Report (for Terminal)",
             "1 x Generic Calculation (for Terminal)"
+          ]
+        },
+        {
+          "title": "Terminals to receive paperwork by email",
+          "lines": [
+            "KMI Perth Amboy",
+            "KMI Carteret",
+            "Buckeye Port Reading"
           ]
         }
       ]
