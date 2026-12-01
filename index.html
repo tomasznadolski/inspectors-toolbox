@@ -753,6 +753,7 @@
       </div>
     </section>
     <section class="page" id="page-more" hidden>
+      <p class="muted small" id="appVer"></p>
       <div class="card hero">
         <h2>More</h2>
         <p class="muted">Every section of the toolbox.</p>
@@ -793,24 +794,50 @@
 if ('serviceWorker' in navigator) {
   /* Auto-update: when a NEW service worker takes control of a page that
      already had one, reload once so the new version lands on this same
-     open — nobody has to do anything. Guards (in-memory + sessionStorage)
-     make a reload loop impossible. */
+     open. The guard is a 15-second timestamp window — it breaks reload
+     loops without ever blocking a later, real update (iOS keeps
+     sessionStorage alive across PWA restarts, so a set-once flag would
+     silently disable updates forever). */
   var hadController = !!navigator.serviceWorker.controller;
-  var reloadGuard = false;
   navigator.serviceWorker.addEventListener('controllerchange', function () {
-    if (!hadController || reloadGuard) return; // first install: nothing to update from
-    reloadGuard = true;
+    if (!hadController) return; // first install: nothing to update from
     try {
-      if (sessionStorage.getItem('it-reloaded')) return;
-      sessionStorage.setItem('it-reloaded', '1');
-    } catch (e) { /* storage unavailable — the in-memory guard still applies */ }
+      var last = +(sessionStorage.getItem('it-reloaded') || 0);
+      if (Date.now() - last < 15000) return;
+      sessionStorage.setItem('it-reloaded', '' + Date.now());
+    } catch (e) { /* storage unavailable — proceed anyway */ }
     window.location.reload();
   });
+  /* Actively check for a new service worker: on load, when iOS restores
+     the app from a snapshot (pageshow), and whenever the app returns to
+     the foreground. iOS does not re-check on its own for home-screen
+     apps — without this, an iPhone can sit on a stale copy for days
+     while Android updates itself. Throttled to once a minute. */
+  var swReg = null, lastCheck = 0;
+  function checkForUpdate() {
+    var now = Date.now();
+    if (!swReg || now - lastCheck < 60000) return;
+    lastCheck = now;
+    try { swReg.update(); } catch (e) { /* best effort */ }
+  }
   window.addEventListener('load', function () {
     try {
-      var reg = navigator.serviceWorker.register('sw.js');
-      if (reg && reg.catch) reg.catch(function () { /* offline layer unavailable */ });
+      navigator.serviceWorker.register('sw.js').then(function (reg) {
+        swReg = reg;
+        checkForUpdate();
+        /* Show the running version on the More page (read from sw.js
+           itself, so it can never drift from the real build). */
+        fetch('sw.js', { cache: 'no-store' }).then(function (r) { return r.text(); }).then(function (t) {
+          var m = t.match(/VERSION\s*=\s*'([^']+)'/);
+          var el = document.getElementById('appVer');
+          if (m && el) el.textContent = 'App version ' + m[1];
+        }).catch(function () {});
+      }).catch(function () { /* offline layer unavailable */ });
     } catch (e) { /* offline layer unavailable */ }
+  });
+  window.addEventListener('pageshow', checkForUpdate);
+  document.addEventListener('visibilitychange', function () {
+    if (document.visibilityState === 'visible') checkForUpdate();
   });
 }
 </script>
