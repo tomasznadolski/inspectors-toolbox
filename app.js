@@ -1379,15 +1379,17 @@
   function initEquip() {
     var render = function () {
       if (!EQUIP) return;
-      var head = '<table class="nx-table"><thead><tr><th>Unit</th><th>Serial #</th><th>Certified</th><th>Next cal.</th><th>Calibrated in</th><th>Product</th><th>Assigned to</th></tr></thead><tbody>';
-      var row = function (r) {
-        return '<tr><td>' + esc(r[0]) + '</td><td>' + esc(r[1]) + '</td><td>' + esc(r[2]) + '</td><td>' + esc(r[3]) + '</td><td>' + esc(r[4]) + '</td><td>' + esc(r[5]) + '</td><td>' + esc(r[6] || '—') + '</td></tr>';
+      var fields = ['Serial #', 'Certified', 'Next cal.', 'Calibrated in', 'Product', 'Assigned to'];
+      var unit = function (r) {
+        var h = '<div class="eq-unit"><div class="eq-name">' + esc(r[0]) + '</div>';
+        for (var i = 0; i < fields.length; i++) h += '<div class="eq-line"><span>' + fields[i] + '</span><strong>' + esc(r[i + 1] || '—') + '</strong></div>';
+        return h + '</div>';
       };
       var el;
       el = document.getElementById('eqHerm');
-      if (el) el.innerHTML = head + EQUIP.hermetic.map(row).join('') + '</tbody></table>';
+      if (el) el.innerHTML = EQUIP.hermetic.map(unit).join('');
       el = document.getElementById('eqMmc');
-      if (el) el.innerHTML = head + EQUIP.mmc.map(row).join('') + '</tbody></table>';
+      if (el) el.innerHTML = EQUIP.mmc.map(unit).join('');
       el = document.getElementById('eqNote');
       if (el && EQUIP.note) el.textContent = EQUIP.note;
     };
@@ -1549,7 +1551,10 @@
     fetch('data/tags.json').then(function (r) { return r.json(); }).then(function (data) {
       if (t) {
         var html = '<table class="nx-tagtable"><thead><tr><th>Product</th><th>Proper shipping name</th><th>Class</th><th>UN</th><th>PG</th><th>Tag</th><th>Bottle</th><th>Typ API</th></tr></thead><tbody>';
-        data.rows.forEach(function (r) {
+        var seenAll = false;
+        data.rows.forEach(function (r, i) {
+          if (r.top && i === 0) html += '<tr class="nx-tagsec"><td colspan="8">MOST USED</td></tr>';
+          if (!r.top && !seenAll) { seenAll = true; html += '<tr class="nx-tagsec nx-tagsec-all"><td colspan="8">ALL PRODUCTS</td></tr>'; }
           html += '<tr><td>' + r.name + '</td><td>' + r.ship + '</td><td>' + r.cls + '</td><td>' + r.un + '</td><td>' + r.pg + '</td>' +
             '<td class="tagcell" style="background:' + r.hex + ';color:' + (r.dark ? '#1a1a1a' : '#ffffff') + '">' + r.tag + '</td><td>' + (r.bottle || '') + '</td><td>' + (r.api || '') + '</td></tr>';
         });

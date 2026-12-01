@@ -382,3 +382,11 @@ td.tagcell { font-weight: 700; }
 .vocab-block{ margin-bottom:10px; }
 .vocab-term{ font-weight:700; }
 .brand-mark::before{ content:""; }
+
+/* Tags chart sections + equipment inventory cards (Dec 1, 2026) */
+.nx-tagsec td{ font-weight:700; letter-spacing:.06em; padding:9px 10px; background:rgba(128,128,128,.20); }
+.nx-tagsec-all td{ background:transparent; border-top:16px solid rgba(128,128,128,.28); }
+.eq-unit{ border:1px solid rgba(128,128,128,.38); border-radius:10px; padding:10px 12px; margin:0 0 10px; }
+.eq-name{ font-weight:700; margin-bottom:6px; }
+.eq-line{ display:flex; justify-content:space-between; gap:14px; padding:2px 0; }
+.eq-line span{ opacity:.62; }
