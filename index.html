@@ -30,6 +30,7 @@
         <button class="nav-item" data-nav="vessel">Vessel Calculations</button>
         <button class="nav-item" data-nav="work">Work Toolbox</button>
         <button class="nav-item" data-nav="instruments">Instruments</button>
+        <button class="nav-item" data-nav="contacts">Contacts</button>
         <button class="nav-item" data-nav="guides">Guides &amp; Checklists</button>
         <button class="nav-item" data-nav="draftmarks">Draft Marks</button>
         <button class="nav-item" data-nav="fieldbook">Field Book</button>
@@ -342,24 +343,10 @@
         <div class="segmented" id="workModes">
           <button class="seg-btn" data-wmode="convert" type="button">Converters</button>
           <button class="seg-btn" data-wmode="tags" type="button">Tags &amp; Samples</button>
-          <button class="seg-btn" data-wmode="contacts" type="button">Contacts</button>
         </div>
       </div>
 
-<div class="hub-panel" id="wpanel-contacts" hidden>
-        <div class="card">
-          <h3>Contacts</h3>
-          <p class="muted small" id="wkContactsNote">From the Inspector's Toolbox file — dispatch roster update pending.</p>
-        </div>
-        <label class="field">
-          <span>Search</span>
-          <div class="input-row">
-            <input id="wkContactSearch" type="text" placeholder="Type a name to filter contacts…" autocomplete="off">
-            <button class="voice-btn" data-voice="wkContactSearch" type="button">Voice</button>
-          </div>
-        </label>
-        <div id="wkContacts"></div>
-      </div>
+
 
             <div class="hub-panel" id="wpanel-tags" hidden>
         <div class="card">
@@ -607,6 +594,21 @@
     </section>
 
     <!-- GUIDES & CHECKLISTS -->
+    <section class="page" id="page-contacts" hidden>
+      <div class="card">
+        <h3>Contacts</h3>
+        <p class="muted small" id="wkContactsNote">From the Inspector's Toolbox file — dispatch roster update pending.</p>
+      </div>
+      <label class="field">
+        <span>Search</span>
+        <div class="input-row">
+          <input id="wkContactSearch" type="text" placeholder="Type a name to filter contacts…" autocomplete="off">
+          <button class="voice-btn" data-voice="wkContactSearch" type="button">Voice</button>
+        </div>
+      </label>
+      <div id="wkContacts"></div>
+    </section>
+
     <section class="page" id="page-guides" hidden>
       <div class="card hero">
         <h2>Guides &amp; Checklists</h2>
@@ -717,8 +719,9 @@
         <button class="card tool-link" data-nav="bargecalc"><div class="tool-name">Reinauer Barge Calculations</div><div class="muted small">RTC ullage tables: all tanks at once, drafts, corrections, TOVs.</div></button>
         <button class="card tool-link" data-nav="vef"><div class="tool-name">VEF</div><div class="muted small">AIMS vessel experience factor by barge — loading or discharge.</div></button>
         <button class="card tool-link" data-nav="vessel"><div class="tool-name">Vessel Calculations</div><div class="muted small">Prepare a vessel calculation request from a photo of the table.</div></button>
-        <button class="card tool-link" data-nav="work"><div class="tool-name">Work Toolbox</div><div class="muted small">Converters, tags &amp; samples, contacts.</div></button>
+        <button class="card tool-link" data-nav="work"><div class="tool-name">Work Toolbox</div><div class="muted small">Converters, tags &amp; samples.</div></button>
         <button class="card tool-link" data-nav="instruments"><div class="tool-name">Instruments</div><div class="muted small">MMC, HERMetic, TankTech — photos and notes.</div></button>
+        <button class="card tool-link" data-nav="contacts"><div class="tool-name">Contacts</div><div class="muted small">Dispatch, terminals, barge companies.</div></button>
         <button class="card tool-link" data-nav="guides"><div class="tool-name">Guides &amp; Checklists</div><div class="muted small">Barge, ship and sampler guidelines, checklists, discrepancy steps.</div></button>
         <button class="card tool-link" data-nav="draftmarks"><div class="tool-name">Draft Marks</div><div class="muted small">Draft mark reading lessons.</div></button>
         <button class="card tool-link" data-nav="fieldbook"><div class="tool-name">Field Book</div><div class="muted small">Reference pages from the field book.</div></button>

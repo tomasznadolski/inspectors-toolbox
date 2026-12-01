@@ -18,7 +18,7 @@
  */
 'use strict';
 
-var VERSION = 'it-v30';
+var VERSION = 'it-v31';
 var CACHE = VERSION;
 
 var PRECACHE = [
@@ -75,7 +75,7 @@ self.addEventListener('fetch', function (event) {
   var url = new URL(req.url);
   if (url.origin !== self.location.origin) return; // cross-origin: untouched passthrough
 
-  var isNav = req.mode === 'navigate';
+  var isNav = req.mode === 'navigate' && req.destination !== 'iframe' && !/\.pdf($|\?)/i.test(url.pathname);
   var matchReq = isNav ? 'index.html' : req;
 
   event.respondWith(

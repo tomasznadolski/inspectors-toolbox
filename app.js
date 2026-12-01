@@ -9,7 +9,7 @@
   var TITLES = {
     strapping: 'Strapping Charts', inforef: 'Barge Info and Reference', vessel: 'Vessel Calculations', work: 'Work Toolbox',
     bargecalc: 'Reinauer Barge Calculations', vef: 'VEF', guides: 'Guides & Checklists',
-    instruments: 'Instruments', draftmarks: 'Draft Marks', fieldbook: 'Field Book',
+    instruments: 'Instruments', contacts: 'Contacts', draftmarks: 'Draft Marks', fieldbook: 'Field Book',
     apichapters: 'API Chapters', vocab: 'Vocabulary', more: 'More'
   };
   var DOCK = ['strapping', 'inforef', 'bargecalc', 'instruments', 'more'];
@@ -41,6 +41,12 @@
     if (page === 'bargecalc') initBargeCalc();
     if (page === 'vef') initVef();
     if (page === 'instruments') initInstruments();
+    if (page === 'guides') initGuides();
+    if (page === 'draftmarks') initDm();
+    if (page === 'fieldbook') initFb();
+    if (page === 'apichapters') initApi();
+    if (page === 'vocab') initVocab();
+    if (page === 'contacts') initWork();
   }
 
   function navigate(page) {
@@ -941,7 +947,7 @@
     document.querySelectorAll('#workModes .seg-btn').forEach(function (b) {
       b.classList.toggle('active', b.getAttribute('data-wmode') === mode);
     });
-    ['convert', 'contacts', 'tags'].forEach(function (m) {
+    ['convert', 'tags'].forEach(function (m) {
       document.getElementById('wpanel-' + m).hidden = (m !== mode);
     });
   }
@@ -1659,17 +1665,8 @@
   function initVocab() {
     if (vocInit) return; vocInit = true;
     fetch('data/vocab.json').then(function (r) { return r.json(); }).then(function (v) {
-      var raw = (v.lines || []).slice(3);
-      var blocks = [], cur = null;
-      raw.forEach(function (l0) {
-        var l = l0.replace(/\u00a0/g, ' ').trim();
-        if (!l) return;
-        if (l.indexOf('Definition:') === 0) { if (cur) cur.def = (cur.def ? cur.def + ' ' : '') + l.slice(11).trim(); return; }
-        if (cur && !cur.def && l.length > 60) { cur.def = l; return; }
-        cur = { term: l, def: '' }; blocks.push(cur);
-      });
       var vb = document.getElementById('vocabBody');
-      vb.innerHTML = blocks.map(function (b) {
+      vb.innerHTML = (v.blocks || []).map(function (b) {
         return '<div class="vocab-block">' + (b.term ? '<div class="vocab-term">' + esc(b.term) + '</div>' : '') +
           (b.def ? '<div>' + esc(b.def) + '</div>' : '') + '</div>';
       }).join('');
