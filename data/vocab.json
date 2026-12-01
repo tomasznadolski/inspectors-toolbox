@@ -1,53 +1,257 @@
 {
-  "title": "05.2021 Terminology ie T.O.V., G.O.V., G.S.V., N.S.V., T.C.V",
+  "title": "Vocabulary",
   "blocks": [
     {
-      "term": "Volume",
-      "def": "The amount of space occupied by a fluid at certain conditions of temperature and pressure.  As measurement is related to volumes, we should be certain that we are all familiar with the definitions of volume."
+      "term": "Aft (Stern)",
+      "def": "The rear or back end of the vessel."
     },
     {
-      "term": "",
-      "def": "Various types of VOLUMES used in marine custody transfer are defined as follows:"
+      "term": "All-Levels Sample",
+      "def": "A sample obtained by submerging a stoppered bottle to a point as near as possible to the draw-off level, then opening the sampler and raising it at a rate such that it is approximately three-fourths full as it emerges from the liquid."
     },
     {
-      "term": "T.O.V. Total Observed Volume",
-      "def": "The total measured volume of all petroleum liquids, sediment and water, and free water at observed temperature and pressure, that is, “everything in a tank”."
+      "term": "API",
+      "def": "American Petroleum Institute."
     },
     {
-      "term": "G.O.V. Gross Observed Volume",
+      "term": "API Gravity",
+      "def": "A term used by the petroleum industry to express the relative density of petroleum liquids. API gravity is measured by a hydrometer instrument having a scale graduated in degrees API. API Gravity at 60°F = 141.5 / Relative density 60/60°F − 131.5."
+    },
+    {
+      "term": "Barrel (Bbl or bbl)",
+      "def": "A unit of quantity for oil equal to 42 US gallons or 9702.0 cubic inches."
+    },
+    {
+      "term": "Bottom Sample",
+      "def": "A spot sample collected from material at the bottom of the tank."
+    },
+    {
+      "term": "Water Sample",
+      "def": "A spot sample of free water taken from beneath (or occasionally above) the petroleum contained in a ship or barge compartment or a storage tank."
+    },
+    {
+      "term": "Composite Spot Sample",
+      "def": "A blend of spot samples mixed in proportion to the volumes of material from which the spot samples were obtained."
+    },
+    {
+      "term": "Critical Zone",
+      "def": "The distance between the point where a floating roof is resting on its normal supports, and the point where the roof is floating freely. The critical zone is typically marked on the tank capacity table."
+    },
+    {
+      "term": "Cut",
+      "def": "The mark created in the water or product finding paste that is placed on a gauge tape or bob by the liquid being measured."
+    },
+    {
+      "term": "Draft",
+      "def": "The depth of a vessel below the waterline measured from the surface of the water to the bottom of the vessel’s keel."
+    },
+    {
+      "term": "Even Keel",
+      "def": "The position of a vessel in the water where both of the fore and aft draft mark readings are the same and the vessel is level in the water."
+    },
+    {
+      "term": "First-foot Sample",
+      "def": "Sample of the first foot of product received into an empty tank."
+    },
+    {
+      "term": "Forward (fore, bow)",
+      "def": "The front end of a vessel."
+    },
+    {
+      "term": "Floating Roof Correction",
+      "def": "The correction to the liquid level measurement, which allows for the oil displaced by the floating roof."
+    },
+    {
+      "term": "Free Flowing Liquid",
+      "def": "The liquid which is left in cargo tanks after unloading (ROB) which is capable of free flow."
+    },
+    {
+      "term": "Free Water (FW)",
+      "def": "The water that exists as a separate phase."
+    },
+    {
+      "term": "Gross Observed Volume (GOV)",
       "def": "The total volume of all petroleum liquids and sediment and water, excluding free water, at observed temperature and pressure."
     },
     {
-      "term": "G.S.V. Gross Standard Volume",
-      "def": "The total volume of all petroleum liquids and sediment and water, excluding free water, corrected by the appropriate volume correction factor (VCF) for the observed temperature and API gravity, relative density, or density to a standard temperature such as 15°C or 60°F (United States) and also corrected by the applicable pressure correction factor and meter factor."
+      "term": "Gross Standard Volume (GSV)",
+      "def": "The total volume of all petroleum liquids and sediment and water, excluding free water, corrected by the appropriate volume correction factor for the observed temperature and API gravity, relative density, or density to a standard temperature such as 60°F or 15°C."
     },
     {
-      "term": "N.S.V. Net Standard Volume",
-      "def": "This is the previous one (GSV) with S&W deducted, corrected to the standard temperature which is 15ºC or 60℉ (United States)."
+      "term": "Innage Gauge",
+      "def": "A process to determine the depth of liquid in a tank, which is measured from the surface of the liquid to the tank bottom or to a fixed datum plate."
     },
     {
-      "term": "T.C.V. Total Calculated Volume",
-      "def": "The total volume of all  petroleum liquids and sediment and water, corrected by the appropriate volume correction factor (VCF) for the observed temperature and API gravity, relative density, or density to a standard temperature such as 15°C or 60°F (United States) and also corrected by the applicable pressure factor and meter factor, and all free water measured at observed temperature and pressure (GSV + Free Water). Primarily, this is a loss control tool."
+      "term": "In-transit Difference",
+      "def": "The difference between the vessel’s Total Calculated Volume on departure from one port and TCV upon arrival at the next port."
     },
     {
-      "term": "Free Water",
-      "def": "The water that exists in a separate layer (It typically lies beneath the oil)"
+      "term": "Key Meeting",
+      "def": "A meeting that includes inspectors, vessel representatives, shore operational personnel, and other interested parties held before loading or discharging a vessel."
     },
     {
-      "term": "V.C.F. Volume Correction Factor",
-      "def": "The numerical value determined by laboratory analysis or by standardized computer arithmetic that when multiplied by the Gross Observed Volume at tank temperature results in the volume of the product at its standard temperature (15C or 60F)."
+      "term": "Letter of Protest (LOP)",
+      "def": "A letter issued by any participant in a custody transfer citing any condition with which issue is taken. This serves as a written record that a particular action or finding was questioned at the time of the occurrence."
     },
     {
-      "term": "Sediment",
-      "def": "Suspended Sediment: Non-hydrocarbon solids present within the oil but not in solution. Bottom Sediment: Non-hydrocarbon solids present in a tank as a separate layer at the bottom. Total Sediment: The total of the suspended and bottom sediment."
+      "term": "Line Displacement",
+      "def": "An operation to verify the fullness of a pipeline."
     },
     {
-      "term": "OBQ (On Board Quantity)",
-      "def": "The material remaining in vessel tanks, void spaces, and/or pipelines prior to loading. On-board quantity includes water, oil, slops, oil residue, oil/water emulsions, sludge, and sediment."
+      "term": "Line Drop",
+      "def": "Opening (venting to atmosphere) a vessel’s piping system so as to allow, to the extent possible, its drainage into a tank or tanks where the material may be gauged and accounted for."
     },
     {
-      "term": "ROB (Remain on Board)",
-      "def": "The material remaining in vessel tanks, void spaces, and/or pipelines after discharge. Remaining on board quantity includes water, oil, slops, oil residue, oil/water emulsions, sludge, and sediment."
+      "term": "Line Press",
+      "def": "An operation to verify the fullness of a pipeline."
+    },
+    {
+      "term": "List",
+      "def": "The leaning or inclination of a vessel, expressed in degrees port or starboard."
+    },
+    {
+      "term": "List Correction",
+      "def": "The correction applied to the volume or gauge observed in a vessel’s tank when the vessel is listing, provided that the liquid is in contact with all bulkheads in the tank. List corrections may be accomplished by referring to the list correction tables for each of the vessel’s tanks or by mathematical calculation."
+    },
+    {
+      "term": "Lower Sample",
+      "def": "A spot sample from the mid-point of the lower one-third of the tank contents."
+    },
+    {
+      "term": "Middle Sample",
+      "def": "A spot sample collected from the mid-point of the middle third of the tank contents."
+    },
+    {
+      "term": "Multi Tank Composite Sample",
+      "def": "A mixture of individual samples or composites of samples that have been obtained from several tanks or vessel compartments containing the same grade of material. The mixture is blended in proportion to the volume of material contained in the respective tanks or compartments."
+    },
+    {
+      "term": "Net Standard Volume (NSV)",
+      "def": "The entire volume of all petroleum liquids, excluding suspended Sediment and Water and Free Water, corrected by the appropriate correction factor for the measured temperature and density to a standard reference temperature and also corrected by the applicable pressure correction factor and meter factor."
+    },
+    {
+      "term": "Notice of Apparent Discrepancy (NOAD)",
+      "def": "A letter issued by any participant in a custody transfer citing an issue regarding cargo quantity. This serves as a written record that the particular finding was questioned at the time of occurrence."
+    },
+    {
+      "term": "Notice of Readiness (NOR)",
+      "def": "A document delivered on behalf of the Master of the vessel to the representative of the charterer, stating that the vessel is ready to commence cargo operations."
+    },
+    {
+      "term": "On Board Quantity (OBQ)",
+      "def": "Material present in a vessel’s cargo tanks, void spaces, and / or pipelines before the vessel is loaded. Onboard quantity includes a combination of water, oil, slops, oil residue, oil/water emulsion, sludge and sediment."
+    },
+    {
+      "term": "Port",
+      "def": "The left side of a vessel when you are facing forward."
+    },
+    {
+      "term": "Reference Gauge Point",
+      "def": "The point where the reference height is determined and from which the gauge is taken."
+    },
+    {
+      "term": "Remaining on Board (ROB)",
+      "def": "The materials remaining in a vessel’s cargo tanks, void spaces, and / or pipelines after the cargo is discharged. ROB includes any combination of water, oil, slops, oil residue, oil water emulsion, sludge, and sediment."
+    },
+    {
+      "term": "Representative Sample",
+      "def": "A portion extracted from a total volume that contains the constituents in the same proportions as are present in the total volume."
+    },
+    {
+      "term": "Restricted Opening Sample",
+      "def": "A running sample taken with a container whose opening has been reduced in size to slow the fill rate."
+    },
+    {
+      "term": "Running Sample",
+      "def": "A sample obtained by lowering a bottle to the level of the bottom of the outlet connection or swing line and returning it to the top of the oil at a rate such that the bottle is about three-fourths full when withdrawn from the oil."
+    },
+    {
+      "term": "Sediment & Water (S&W)",
+      "def": "Non-hydrocarbon solids and water that are in suspension in a petroleum liquid, usually heavy fuel or crude oil."
+    },
+    {
+      "term": "Single Tank Composite",
+      "def": "A blend of Upper, Middle and Lower Spot samples in equal parts."
+    },
+    {
+      "term": "Slops",
+      "def": "Oil, oil / water / sediment, and emulsions contained in slop tanks or designated cargo tanks. The mixture usually results from tank stripping, tank washing or dirty ballast phase separation."
+    },
+    {
+      "term": "Spot Sample",
+      "def": "A sample taken at a specific location in a tank or from a flowing stream in a pipeline at a specific time."
+    },
+    {
+      "term": "Starboard",
+      "def": "The right side of the vessel when facing forward."
+    },
+    {
+      "term": "Statement of Facts",
+      "def": "An official document containing full details of the times of all happenings and operations relating to the vessel’s visit."
+    },
+    {
+      "term": "Suspended Water",
+      "def": "Water particles commingled with the cargo that do not settle to the tank bottom."
+    },
+    {
+      "term": "Top Sample",
+      "def": "A spot sample taken from a tank obtained 6 inches below the top surface of the liquid."
+    },
+    {
+      "term": "Total Calculated Volume (TCV)",
+      "def": "The total volume of all petroleum liquids and sediment and water, corrected by the appropriate volume correction factor for the observed temperature and API gravity, relative density, or density to a standard temperature such as 60°F or 15°C and also corrected by the applicable pressure correction factor and meter factor, plus all free water measured at observed temperature and pressure."
+    },
+    {
+      "term": "Total Observed Volume (TOV)",
+      "def": "The total measured volume of all petroleum liquids, sludges, sediment and water, and free water at observed temperature and pressure."
+    },
+    {
+      "term": "Trim",
+      "def": "The difference between fore and aft drafts expressed “by the head” or “by the stern” to indicate the end of the vessel that is deeper in the water."
+    },
+    {
+      "term": "Trim Correction",
+      "def": "The correction applied to the volumes or gauge observed in a vessel’s tank when the vessel is out of trim, provided that the liquid is in contact with all bulkheads in the tank. Trim correction may be accomplished by referring to the trim correction tables for each of the vessel’s tanks or by calculation."
+    },
+    {
+      "term": "Ullage",
+      "def": "The distance to the surface of the liquid from the reference gauge point."
+    },
+    {
+      "term": "Upper Sample",
+      "def": "A spot sample taken in the middle of the upper one-third of the tank contents."
+    },
+    {
+      "term": "Vessel Experience Factor (VEF)",
+      "def": "A historical comparison between the vessel measurements, adjusted for On-Board Quantity (OBQ) or remaining On Board (ROB) and the TCV shore measurements. Separate VEFs should be developed for both load and discharge terminals."
+    },
+    {
+      "term": "Vessel Discharge Ratio (VDR)",
+      "def": "The total calculated volume (TCV) by vessel measurement on arrival, less remaining onboard (ROB), divided by the TCV shore measurement at discharge [VDR = (TCV arrival volume — ROB)/TCV received on shore at discharge]."
+    },
+    {
+      "term": "Vessel Load Ratio (VLR)",
+      "def": "The total calculated volume (TCV) by vessel measurement on sailing, less on board quantity (OBQ), divided by TCV by shore measurement at loading [VLR = (TCV sailing volume — OBQ)/TCV received from shore at loading]."
+    },
+    {
+      "term": "Vessel / Shore Difference",
+      "def": "The difference between the total calculated volume (TCV) recorded by the vessel corrected for OBQ or ROB as appropriate and the TCV recorded by the shore."
+    },
+    {
+      "term": "Volume Correction Factor (VCF)",
+      "def": "A factor for correcting oil volumes to a standard reference temperature, typically 60°F or 15°C."
+    },
+    {
+      "term": "Water Cut",
+      "def": "The procedure of locating the oil/water interface for the purpose of determining the volume of free water in a shore tank or vessel compartment. It is also used to refer to the line of demarcation of the oil/water interface."
+    },
+    {
+      "term": "Wedge Formula",
+      "def": "A mathematical means of approximating the small quantities of liquid and solid cargo and free water onboard a vessel before it is loaded and after its cargo is discharged. The formula is based on cargo compartment dimensions and vessel trim. The wedge formula shall only be used when a wedge exists and when the liquid does not touch all bulkheads of the vessel’s tank."
+    },
+    {
+      "term": "Wedge Tables",
+      "def": "Pre-calculated vessel tables based on the wedge formula and displayed in much the same way as the vessel innage / Ullage tables. Wedge tables are used for small quantities when the liquid does not touch all bulkheads of the vessel’s tank."
     }
   ]
 }
