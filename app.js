@@ -812,8 +812,7 @@
       fillSelect(document.getElementById('vefBarge'),
         (VEF.barges || []).map(function (b) { return { value: b.name, label: b.name }; }), 'Pick a barge…');
       document.getElementById('vefEdition').textContent =
-        'Roster data: ' + (VEF.edition || '—') + ' · Source: ' + (VEF.source || 'AIMS VEF') +
-        '. If this edition is not the current month, the new AIMS email has not been put in yet.';
+        'Last updated: ' + (VEF.updated || '—') + ' · ' + (VEF.edition || '');
       renderVef();
       var vs = document.getElementById('vefSearch');
       if (vs) {
@@ -1519,14 +1518,7 @@
       r[1].forEach(function (v) { html += '<td class="' + (v === 'OK' ? 'nx-ok' : 'nx-call') + '">' + v + '</td>'; });
       html += '</tr>';
     });
-    el.innerHTML = '<div class="table-scroll">' + html + '</tbody></table></div>' +
-      '<button class="btn" id="nxNomCopy" type="button">Copy for Excel</button>';
-    var nb = document.getElementById('nxNomCopy');
-    if (nb) nb.addEventListener('click', function () {
-      var lines = [['Previous cargo'].concat(NX_NOM_COLS).join('\t')];
-      NX_NOM_ROWS.forEach(function (r) { lines.push([r[0]].concat(r[1]).join('\t')); });
-      nxCopyText(lines.join('\n'), nb);
-    });
+    el.innerHTML = '<div class="table-scroll">' + html + '</tbody></table></div>';
   }
 
   function nxRenderTags() {
