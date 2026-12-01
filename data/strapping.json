@@ -218,10 +218,12 @@
           "tank": "9002",
           "charts": [
             {
-              "label": "Chart \u00b7 settings not recorded",
+              "label": "Ullage chart \u00b7 33 API \u00b7 gauge ht 42'-8 5/8\" \u00b7 strapped 2025",
               "files": 1,
-              "table": "Unspecified",
-              "settingsRecorded": false,
+              "table": "Ullage",
+              "api": "33",
+              "gaugeHt": "42'-8 5/8\"",
+              "strapped": "2025",
               "id": "c15",
               "by": "Saybolt LP"
             }
@@ -231,10 +233,11 @@
           "tank": "9004",
           "charts": [
             {
-              "label": "Chart \u00b7 settings not recorded",
+              "label": "Ullage chart \u00b7 gauge ht 42'-2 5/8\" \u00b7 strapped 2019",
               "files": 2,
-              "table": "Unspecified",
-              "settingsRecorded": false,
+              "table": "Ullage",
+              "gaugeHt": "42'-2 5/8\"",
+              "strapped": "2019",
               "id": "c16",
               "by": "Saybolt LP"
             }
@@ -503,9 +506,10 @@
           "tank": "2612",
           "charts": [
             {
-              "label": "Chart \u00b7 gauge ht 57'-5 1/2\" \u00b7 strapped 2011",
+              "label": "Ullage chart \u00b7 DOME ROOF \u00b7 gauge ht 57'-5 1/2\" \u00b7 strapped 2011",
               "files": 2,
-              "table": "Unspecified",
+              "table": "Ullage",
+              "roof": "DOME ROOF",
               "gaugeHt": "57'-5 1/2\"",
               "strapped": "2011",
               "id": "c41",
@@ -525,9 +529,9 @@
           "tank": "2613",
           "charts": [
             {
-              "label": "Chart \u00b7 DOME ROOF \u00b7 gauge ht 57'-4\" \u00b7 strapped 2011",
+              "label": "Ullage chart \u00b7 DOME ROOF \u00b7 gauge ht 57'-4\" \u00b7 strapped 2011",
               "files": 2,
-              "table": "Unspecified",
+              "table": "Ullage",
               "roof": "DOME ROOF",
               "gaugeHt": "57'-4\"",
               "strapped": "2011",
@@ -540,9 +544,10 @@
           "tank": "2614",
           "charts": [
             {
-              "label": "Chart \u00b7 gauge ht 57'-4 1/2\" \u00b7 strapped 2011",
+              "label": "Ullage chart \u00b7 DOME ROOF \u00b7 gauge ht 57'-4 1/2\" \u00b7 strapped 2011",
               "files": 2,
-              "table": "Unspecified",
+              "table": "Ullage",
+              "roof": "DOME ROOF",
               "gaugeHt": "57'-4 1/2\"",
               "strapped": "2011",
               "id": "c44",
@@ -562,9 +567,10 @@
           "tank": "2615",
           "charts": [
             {
-              "label": "Chart \u00b7 gauge ht 57'-4 1/2\" \u00b7 strapped 2011",
+              "label": "Ullage chart \u00b7 DOME ROOF \u00b7 gauge ht 57'-4 1/2\" \u00b7 strapped 2011",
               "files": 2,
-              "table": "Unspecified",
+              "table": "Ullage",
+              "roof": "DOME ROOF",
               "gaugeHt": "57'-4 1/2\"",
               "strapped": "2011",
               "id": "c46",
@@ -584,10 +590,12 @@
           "tank": "2616",
           "charts": [
             {
-              "label": "Chart \u00b7 settings not recorded",
+              "label": "Ullage chart \u00b7 32 API \u00b7 gauge ht 58'-9 5/8\" \u00b7 strapped 2022",
               "files": 2,
-              "table": "Unspecified",
-              "settingsRecorded": false,
+              "table": "Ullage",
+              "api": "32",
+              "gaugeHt": "58'-9 5/8\"",
+              "strapped": "2022",
               "id": "c48",
               "by": "Saybolt LP"
             }
@@ -611,10 +619,12 @@
           "tank": "2618",
           "charts": [
             {
-              "label": "Chart \u00b7 settings not recorded",
+              "label": "Ullage chart \u00b7 32 API \u00b7 gauge ht 58'-9 3/4\" \u00b7 strapped 2022",
               "files": 2,
-              "table": "Unspecified",
-              "settingsRecorded": false,
+              "table": "Ullage",
+              "api": "32",
+              "gaugeHt": "58'-9 3/4\"",
+              "strapped": "2022",
               "id": "c50",
               "by": "Saybolt LP"
             }
@@ -747,9 +757,10 @@
           "tank": "2625",
           "charts": [
             {
-              "label": "Chart \u00b7 gauge ht 53'-0 1/2\" \u00b7 strapped 2013",
+              "label": "Ullage chart \u00b7 15 API \u00b7 gauge ht 53'-0 1/2\" \u00b7 strapped 2013",
               "files": 2,
-              "table": "Unspecified",
+              "table": "Ullage",
+              "api": "15",
               "gaugeHt": "53'-0 1/2\"",
               "strapped": "2013",
               "id": "c62",
@@ -896,10 +907,13 @@
           "tank": "116",
           "charts": [
             {
-              "label": "Chart \u00b7 settings not recorded",
+              "label": "Innage chart \u00b7 LOW ROOF \u00b7 60 API \u00b7 gauge ht 55'-4 1/4\" \u00b7 strapped 2014",
               "files": 1,
-              "table": "Unspecified",
-              "settingsRecorded": false,
+              "table": "Innage",
+              "roof": "LOW ROOF",
+              "api": "60",
+              "gaugeHt": "55'-4 1/4\"",
+              "strapped": "2014",
               "id": "c73",
               "by": "Saybolt LP"
             }
@@ -909,10 +923,12 @@
           "tank": "149",
           "charts": [
             {
-              "label": "Chart \u00b7 settings not recorded",
+              "label": "Innage chart \u00b7 35 API \u00b7 gauge ht 56'-8 1/2\" \u00b7 strapped 1999",
               "files": 1,
-              "table": "Unspecified",
-              "settingsRecorded": false,
+              "table": "Innage",
+              "api": "35",
+              "gaugeHt": "56'-8 1/2\"",
+              "strapped": "1999",
               "id": "c74",
               "by": "Saybolt Inc."
             }
@@ -922,10 +938,12 @@
           "tank": "153",
           "charts": [
             {
-              "label": "Chart \u00b7 settings not recorded",
+              "label": "Innage chart \u00b7 43 API \u00b7 gauge ht 64'-4 1/8\" \u00b7 strapped 2016",
               "files": 1,
-              "table": "Unspecified",
-              "settingsRecorded": false,
+              "table": "Innage",
+              "api": "43",
+              "gaugeHt": "64'-4 1/8\"",
+              "strapped": "2016",
               "id": "c75",
               "by": "Saybolt LP"
             }
@@ -935,10 +953,11 @@
           "tank": "154",
           "charts": [
             {
-              "label": "Chart \u00b7 settings not recorded",
+              "label": "Innage chart \u00b7 44 API \u00b7 gauge ht 53'-11 1/8\"",
               "files": 1,
-              "table": "Unspecified",
-              "settingsRecorded": false,
+              "table": "Innage",
+              "api": "44",
+              "gaugeHt": "53'-11 1/8\"",
               "id": "c76",
               "by": "Saybolt LP"
             }
@@ -1231,10 +1250,13 @@
           "tank": "326",
           "charts": [
             {
-              "label": "Chart \u00b7 settings not recorded",
+              "label": "Innage chart \u00b7 FLOATING ROOF \u00b7 10 API \u00b7 gauge ht 42'-5 3/4\" \u00b7 strapped 2003",
               "files": 2,
-              "table": "Unspecified",
-              "settingsRecorded": false,
+              "table": "Innage",
+              "roof": "FLOATING ROOF",
+              "api": "10",
+              "gaugeHt": "42'-5 3/4\"",
+              "strapped": "2003",
               "id": "c97",
               "by": "Saybolt LP"
             }
@@ -1244,10 +1266,12 @@
           "tank": "327",
           "charts": [
             {
-              "label": "Chart \u00b7 settings not recorded",
+              "label": "Innage chart \u00b7 FLOATING ROOF \u00b7 gauge ht 35'-10 5/8\" \u00b7 strapped 1980",
               "files": 1,
-              "table": "Unspecified",
-              "settingsRecorded": false,
+              "table": "Innage",
+              "roof": "FLOATING ROOF",
+              "gaugeHt": "35'-10 5/8\"",
+              "strapped": "1980",
               "id": "c98",
               "by": "Chas. Martin"
             }
@@ -1257,10 +1281,9 @@
           "tank": "328",
           "charts": [
             {
-              "label": "Chart \u00b7 settings not recorded",
+              "label": "Innage chart",
               "files": 1,
-              "table": "Unspecified",
-              "settingsRecorded": false,
+              "table": "Innage",
               "id": "c99",
               "by": "Chas. Martin"
             }
@@ -1270,10 +1293,13 @@
           "tank": "330",
           "charts": [
             {
-              "label": "Chart \u00b7 settings not recorded",
+              "label": "Innage chart \u00b7 FLOATING ROOF \u00b7 10 API \u00b7 gauge ht 51'-10 5/8\" \u00b7 strapped 2001",
               "files": 1,
-              "table": "Unspecified",
-              "settingsRecorded": false,
+              "table": "Innage",
+              "roof": "FLOATING ROOF",
+              "api": "10",
+              "gaugeHt": "51'-10 5/8\"",
+              "strapped": "2001",
               "id": "c100",
               "by": "Saybolt LP"
             }
@@ -2765,10 +2791,12 @@
           "tank": "245",
           "charts": [
             {
-              "label": "Chart \u00b7 settings not recorded",
+              "label": "Ullage chart \u00b7 32 API \u00b7 gauge ht 48'-0 1/2\" \u00b7 strapped 2003",
               "files": 2,
-              "table": "Unspecified",
-              "settingsRecorded": false,
+              "table": "Ullage",
+              "api": "32",
+              "gaugeHt": "48'-0 1/2\"",
+              "strapped": "2003",
               "id": "c219",
               "by": "Saybolt LP"
             }
@@ -2778,10 +2806,12 @@
           "tank": "246",
           "charts": [
             {
-              "label": "Chart \u00b7 settings not recorded",
+              "label": "Ullage chart \u00b7 35 API \u00b7 gauge ht 51'-0\" \u00b7 strapped 2015",
               "files": 2,
-              "table": "Unspecified",
-              "settingsRecorded": false,
+              "table": "Ullage",
+              "api": "35",
+              "gaugeHt": "51'-0\"",
+              "strapped": "2015",
               "id": "c220",
               "by": "Saybolt LP"
             }
@@ -2791,10 +2821,12 @@
           "tank": "0248",
           "charts": [
             {
-              "label": "Chart \u00b7 settings not recorded",
+              "label": "Ullage chart \u00b7 28 API \u00b7 gauge ht 51'-3 1/4\" \u00b7 strapped 2011",
               "files": 2,
-              "table": "Unspecified",
-              "settingsRecorded": false,
+              "table": "Ullage",
+              "api": "28",
+              "gaugeHt": "51'-3 1/4\"",
+              "strapped": "2011",
               "id": "c221",
               "by": "Intertek"
             }
@@ -2809,10 +2841,13 @@
           "tank": "40",
           "charts": [
             {
-              "label": "Chart \u00b7 47 API",
+              "label": "Innage chart \u00b7 FLOATING ROOF \u00b7 47 API \u00b7 gauge ht 48'-4 1/8\" \u00b7 strapped 2017",
               "files": 2,
-              "table": "Unspecified",
+              "table": "Innage",
+              "roof": "FLOATING ROOF",
               "api": "47",
+              "gaugeHt": "48'-4 1/8\"",
+              "strapped": "2017",
               "id": "c222"
             }
           ]
@@ -2821,10 +2856,13 @@
           "tank": "41",
           "charts": [
             {
-              "label": "Chart \u00b7 41 API",
+              "label": "Innage chart \u00b7 FLOATING ROOF \u00b7 41 API \u00b7 gauge ht 48'-0 1/4\" \u00b7 strapped 2016",
               "files": 2,
-              "table": "Unspecified",
+              "table": "Innage",
+              "roof": "FLOATING ROOF",
               "api": "41",
+              "gaugeHt": "48'-0 1/4\"",
+              "strapped": "2016",
               "id": "c223"
             }
           ]
@@ -2864,18 +2902,22 @@
           "tank": "49",
           "charts": [
             {
-              "label": "Chart \u00b7 32 API",
+              "label": "Innage chart \u00b7 32 API \u00b7 gauge ht 36'-3 1/2\" \u00b7 strapped 2012",
               "files": 2,
-              "table": "Unspecified",
+              "table": "Innage",
               "api": "32",
+              "gaugeHt": "36'-3 1/2\"",
+              "strapped": "2012",
               "id": "c226",
               "by": "Intertek"
             },
             {
-              "label": "Chart \u00b7 60 API",
+              "label": "Innage chart \u00b7 60 API \u00b7 gauge ht 36'-3 1/2\" \u00b7 strapped 2012",
               "files": 1,
-              "table": "Unspecified",
+              "table": "Innage",
               "api": "60",
+              "gaugeHt": "36'-3 1/2\"",
+              "strapped": "2012",
               "id": "c227",
               "by": "Intertek"
             }
@@ -2901,10 +2943,13 @@
           "tank": "51",
           "charts": [
             {
-              "label": "Chart \u00b7 47 API",
+              "label": "Innage chart \u00b7 FLOATING ROOF \u00b7 47 API \u00b7 gauge ht 48'-8 13/16\" \u00b7 strapped 2015",
               "files": 2,
-              "table": "Unspecified",
+              "table": "Innage",
+              "roof": "FLOATING ROOF",
               "api": "47",
+              "gaugeHt": "48'-8 13/16\"",
+              "strapped": "2015",
               "id": "c229",
               "by": "SGS"
             }
@@ -2914,10 +2959,13 @@
           "tank": "52",
           "charts": [
             {
-              "label": "Chart \u00b7 34 API",
+              "label": "Innage chart \u00b7 FLOATING ROOF \u00b7 34 API \u00b7 gauge ht 40'-2 2/8\" \u00b7 strapped 2017",
               "files": 2,
-              "table": "Unspecified",
+              "table": "Innage",
+              "roof": "FLOATING ROOF",
               "api": "34",
+              "gaugeHt": "40'-2 2/8\"",
+              "strapped": "2017",
               "id": "c230",
               "by": "SGS"
             }
@@ -2927,10 +2975,13 @@
           "tank": "53",
           "charts": [
             {
-              "label": "Chart \u00b7 47 API",
+              "label": "Innage chart \u00b7 FLOATING ROOF \u00b7 47 API \u00b7 gauge ht 52'-2 3/8\" \u00b7 strapped 2023",
               "files": 2,
-              "table": "Unspecified",
+              "table": "Innage",
+              "roof": "FLOATING ROOF",
               "api": "47",
+              "gaugeHt": "52'-2 3/8\"",
+              "strapped": "2023",
               "id": "c231",
               "by": "AmSpec"
             }
@@ -2940,26 +2991,32 @@
           "tank": "55",
           "charts": [
             {
-              "label": "Chart \u00b7 32 API",
+              "label": "Innage chart \u00b7 32 API \u00b7 gauge ht 41'-1 1/2\" \u00b7 strapped 2011",
               "files": 1,
-              "table": "Unspecified",
+              "table": "Innage",
               "api": "32",
+              "gaugeHt": "41'-1 1/2\"",
+              "strapped": "2011",
               "id": "c232",
               "by": "Intertek"
             },
             {
-              "label": "Chart \u00b7 33 API",
+              "label": "Innage chart \u00b7 33 API \u00b7 gauge ht 41'-7\" \u00b7 strapped 2022",
               "files": 1,
-              "table": "Unspecified",
+              "table": "Innage",
               "api": "33",
+              "gaugeHt": "41'-7\"",
+              "strapped": "2022",
               "id": "c233",
               "by": "AmSpec"
             },
             {
-              "label": "Chart \u00b7 60 API",
+              "label": "Innage chart \u00b7 60 API \u00b7 gauge ht 41'-1 1/2\" \u00b7 strapped 2011",
               "files": 1,
-              "table": "Unspecified",
+              "table": "Innage",
               "api": "60",
+              "gaugeHt": "41'-1 1/2\"",
+              "strapped": "2011",
               "id": "c234",
               "by": "Intertek"
             }
@@ -2969,10 +3026,12 @@
           "tank": "56",
           "charts": [
             {
-              "label": "Chart \u00b7 32 API",
+              "label": "Innage chart \u00b7 32 API \u00b7 gauge ht 42'-3 7/8\" \u00b7 strapped 2012",
               "files": 1,
-              "table": "Unspecified",
+              "table": "Innage",
               "api": "32",
+              "gaugeHt": "42'-3 7/8\"",
+              "strapped": "2012",
               "id": "c235",
               "by": "Intertek"
             },
@@ -3043,18 +3102,22 @@
           "tank": "59",
           "charts": [
             {
-              "label": "Chart \u00b7 32 API",
+              "label": "Innage chart \u00b7 32 API \u00b7 gauge ht 41'-11 1/4\" \u00b7 strapped 2011",
               "files": 1,
-              "table": "Unspecified",
+              "table": "Innage",
               "api": "32",
+              "gaugeHt": "41'-11 1/4\"",
+              "strapped": "2011",
               "id": "c241",
               "by": "Intertek"
             },
             {
-              "label": "Chart \u00b7 60 API",
+              "label": "Innage chart \u00b7 60 API \u00b7 gauge ht 41'-11 1/4\" \u00b7 strapped 2011",
               "files": 1,
-              "table": "Unspecified",
+              "table": "Innage",
               "api": "60",
+              "gaugeHt": "41'-11 1/4\"",
+              "strapped": "2011",
               "id": "c242",
               "by": "Intertek"
             },
@@ -3107,10 +3170,12 @@
           "tank": "63",
           "charts": [
             {
-              "label": "Chart \u00b7 32 API",
+              "label": "Innage chart \u00b7 32 API \u00b7 gauge ht 48'-2 1/8\" \u00b7 strapped 2014",
               "files": 2,
-              "table": "Unspecified",
+              "table": "Innage",
               "api": "32",
+              "gaugeHt": "48'-2 1/8\"",
+              "strapped": "2014",
               "id": "c246",
               "by": "SGS"
             }
@@ -3120,18 +3185,24 @@
           "tank": "500",
           "charts": [
             {
-              "label": "Chart \u00b7 42 API",
+              "label": "Innage chart \u00b7 FLOATING ROOF \u00b7 42 API \u00b7 gauge ht 52'-4 5/8\" \u00b7 strapped 2025",
               "files": 2,
-              "table": "Unspecified",
+              "table": "Innage",
+              "roof": "FLOATING ROOF",
               "api": "42",
+              "gaugeHt": "52'-4 5/8\"",
+              "strapped": "2025",
               "id": "c247",
               "by": "AmSpec"
             },
             {
-              "label": "Chart \u00b7 60 API",
+              "label": "Innage chart \u00b7 FLOATING ROOF \u00b7 60 API \u00b7 gauge ht 52'-4 5/8\" \u00b7 strapped 2025",
               "files": 1,
-              "table": "Unspecified",
+              "table": "Innage",
+              "roof": "FLOATING ROOF",
               "api": "60",
+              "gaugeHt": "52'-4 5/8\"",
+              "strapped": "2025",
               "id": "c248",
               "by": "AmSpec"
             },
@@ -3162,10 +3233,13 @@
           "tank": "501",
           "charts": [
             {
-              "label": "Chart \u00b7 60 API",
+              "label": "Innage chart \u00b7 FLOATING ROOF \u00b7 60 API \u00b7 gauge ht 52'-0 1/2\" \u00b7 strapped 2016",
               "files": 1,
-              "table": "Unspecified",
+              "table": "Innage",
+              "roof": "FLOATING ROOF",
               "api": "60",
+              "gaugeHt": "52'-0 1/2\"",
+              "strapped": "2016",
               "id": "c251",
               "by": "SGS"
             },
@@ -3197,10 +3271,12 @@
           "tank": "502",
           "charts": [
             {
-              "label": "Chart \u00b7 60 API",
+              "label": "Innage chart \u00b7 60 API \u00b7 gauge ht 52'-1 1/4\" \u00b7 strapped 2014",
               "files": 1,
-              "table": "Unspecified",
+              "table": "Innage",
               "api": "60",
+              "gaugeHt": "52'-1 1/4\"",
+              "strapped": "2014",
               "id": "c254",
               "by": "Intertek"
             },
@@ -3221,17 +3297,20 @@
           "tank": "504",
           "charts": [
             {
-              "label": "Chart \u00b7 60 API",
+              "label": "Innage chart \u00b7 FLOATING ROOF \u00b7 60 API \u00b7 gauge ht 52'-3 13/16\" \u00b7 strapped 2013",
               "files": 1,
-              "table": "Unspecified",
+              "table": "Innage",
+              "roof": "FLOATING ROOF",
               "api": "60",
+              "gaugeHt": "52'-3 13/16\"",
+              "strapped": "2013",
               "id": "c256",
               "by": "SGS"
             },
             {
-              "label": "Chart \u00b7 FLOATING ROOF \u00b7 42 API \u00b7 gauge ht 52'-3 13/16\" \u00b7 strapped 2013",
+              "label": "Innage chart \u00b7 FLOATING ROOF \u00b7 42 API \u00b7 gauge ht 52'-3 13/16\" \u00b7 strapped 2013",
               "files": 3,
-              "table": "Unspecified",
+              "table": "Innage",
               "roof": "FLOATING ROOF",
               "api": "42",
               "gaugeHt": "52'-3 13/16\"",
@@ -3245,10 +3324,13 @@
           "tank": "505",
           "charts": [
             {
-              "label": "Chart \u00b7 60 API",
+              "label": "Innage chart \u00b7 FLOATING ROOF \u00b7 60 API \u00b7 gauge ht 52'-4 5/16\" \u00b7 strapped 2016",
               "files": 1,
-              "table": "Unspecified",
+              "table": "Innage",
+              "roof": "FLOATING ROOF",
               "api": "60",
+              "gaugeHt": "52'-4 5/16\"",
+              "strapped": "2016",
               "id": "c258",
               "by": "SGS"
             },
@@ -3269,18 +3351,22 @@
           "tank": "506",
           "charts": [
             {
-              "label": "Chart \u00b7 42 API",
+              "label": "Innage chart \u00b7 42 API \u00b7 gauge ht 41'-7\" \u00b7 strapped 2012",
               "files": 1,
-              "table": "Unspecified",
+              "table": "Innage",
               "api": "42",
+              "gaugeHt": "41'-7\"",
+              "strapped": "2012",
               "id": "c260",
               "by": "Intertek"
             },
             {
-              "label": "Chart \u00b7 47 API",
+              "label": "Innage chart \u00b7 47 API \u00b7 gauge ht 44'-4 5/8\" \u00b7 strapped 2023",
               "files": 2,
-              "table": "Unspecified",
+              "table": "Innage",
               "api": "47",
+              "gaugeHt": "44'-4 5/8\"",
+              "strapped": "2023",
               "id": "c261",
               "by": "AmSpec"
             }
@@ -3290,10 +3376,12 @@
           "tank": "508",
           "charts": [
             {
-              "label": "Chart \u00b7 42 API",
+              "label": "Innage chart \u00b7 42 API \u00b7 gauge ht 42'-7 7/8\" \u00b7 strapped 2018",
               "files": 2,
-              "table": "Unspecified",
+              "table": "Innage",
               "api": "42",
+              "gaugeHt": "42'-7 7/8\"",
+              "strapped": "2018",
               "id": "c262",
               "by": "SGS"
             }
@@ -3303,10 +3391,13 @@
           "tank": "509",
           "charts": [
             {
-              "label": "Chart \u00b7 42 API",
+              "label": "Innage chart \u00b7 FLOATING ROOF \u00b7 42 API \u00b7 gauge ht 47'-10 1/8\" \u00b7 strapped 2014",
               "files": 1,
-              "table": "Unspecified",
+              "table": "Innage",
+              "roof": "FLOATING ROOF",
               "api": "42",
+              "gaugeHt": "47'-10 1/8\"",
+              "strapped": "2014",
               "id": "c263",
               "by": "SGS"
             },
@@ -3327,10 +3418,12 @@
           "tank": "521",
           "charts": [
             {
-              "label": "Chart \u00b7 42 API",
+              "label": "Innage chart \u00b7 42 API \u00b7 gauge ht 52'-6 1/8\" \u00b7 strapped 2011",
               "files": 2,
-              "table": "Unspecified",
+              "table": "Innage",
               "api": "42",
+              "gaugeHt": "52'-6 1/8\"",
+              "strapped": "2011",
               "id": "c265",
               "by": "Intertek"
             }
@@ -3340,10 +3433,13 @@
           "tank": "522",
           "charts": [
             {
-              "label": "Chart \u00b7 32 API",
+              "label": "Innage chart \u00b7 FLOATING ROOF \u00b7 32 API \u00b7 gauge ht 48'-6 1/4\" \u00b7 strapped 2014",
               "files": 2,
-              "table": "Unspecified",
+              "table": "Innage",
+              "roof": "FLOATING ROOF",
               "api": "32",
+              "gaugeHt": "48'-6 1/4\"",
+              "strapped": "2014",
               "id": "c266",
               "by": "Intertek"
             },
@@ -3406,10 +3502,12 @@
           "tank": "525",
           "charts": [
             {
-              "label": "Chart \u00b7 35 API",
+              "label": "Innage chart \u00b7 35 API \u00b7 gauge ht 50'-4 1/8\" \u00b7 strapped 2012",
               "files": 2,
-              "table": "Unspecified",
+              "table": "Innage",
               "api": "35",
+              "gaugeHt": "50'-4 1/8\"",
+              "strapped": "2012",
               "id": "c271",
               "by": "Intertek"
             }
@@ -3419,10 +3517,12 @@
           "tank": "526",
           "charts": [
             {
-              "label": "Chart \u00b7 35 API",
+              "label": "Innage chart \u00b7 35 API \u00b7 gauge ht 48'-11 1/2\" \u00b7 strapped 2015",
               "files": 2,
-              "table": "Unspecified",
+              "table": "Innage",
               "api": "35",
+              "gaugeHt": "48'-11 1/2\"",
+              "strapped": "2015",
               "id": "c272",
               "by": "SGS"
             }
@@ -3458,10 +3558,12 @@
           "tank": "528",
           "charts": [
             {
-              "label": "Chart \u00b7 42 API",
+              "label": "Innage chart \u00b7 42 API \u00b7 gauge ht 50'-9\" \u00b7 strapped 2019",
               "files": 2,
-              "table": "Unspecified",
+              "table": "Innage",
               "api": "42",
+              "gaugeHt": "50'-9\"",
+              "strapped": "2019",
               "id": "c275",
               "by": "SGS"
             },
@@ -3481,10 +3583,12 @@
           "tank": "529",
           "charts": [
             {
-              "label": "Chart \u00b7 32 API",
+              "label": "Innage chart \u00b7 32 API \u00b7 gauge ht 48'-0 7/8\" \u00b7 strapped 2017",
               "files": 2,
-              "table": "Unspecified",
+              "table": "Innage",
               "api": "32",
+              "gaugeHt": "48'-0 7/8\"",
+              "strapped": "2017",
               "id": "c277",
               "by": "SGS"
             }
@@ -3532,18 +3636,24 @@
           "tank": "531",
           "charts": [
             {
-              "label": "Chart \u00b7 42 API",
+              "label": "Innage chart \u00b7 FLOATING ROOF \u00b7 42 API \u00b7 gauge ht 54'-7\" \u00b7 strapped 2014",
               "files": 2,
-              "table": "Unspecified",
+              "table": "Innage",
+              "roof": "FLOATING ROOF",
               "api": "42",
+              "gaugeHt": "54'-7\"",
+              "strapped": "2014",
               "id": "c281",
               "by": "SGS"
             },
             {
-              "label": "Chart \u00b7 60 API",
+              "label": "Innage chart \u00b7 FLOATING ROOF \u00b7 60 API \u00b7 gauge ht 54'-7\" \u00b7 strapped 2014",
               "files": 1,
-              "table": "Unspecified",
+              "table": "Innage",
+              "roof": "FLOATING ROOF",
               "api": "60",
+              "gaugeHt": "54'-7\"",
+              "strapped": "2014",
               "id": "c282",
               "by": "SGS"
             }
@@ -3569,18 +3679,22 @@
           "tank": "533",
           "charts": [
             {
-              "label": "Chart \u00b7 42 API",
+              "label": "Innage chart \u00b7 42 API \u00b7 gauge ht 47'-11 3/8\" \u00b7 strapped 2014",
               "files": 2,
-              "table": "Unspecified",
+              "table": "Innage",
               "api": "42",
+              "gaugeHt": "47'-11 3/8\"",
+              "strapped": "2014",
               "id": "c284",
               "by": "Intertek"
             },
             {
-              "label": "Chart \u00b7 60 API",
+              "label": "Innage chart \u00b7 60 API \u00b7 gauge ht 47'-11 3/8\" \u00b7 strapped 2014",
               "files": 1,
-              "table": "Unspecified",
+              "table": "Innage",
               "api": "60",
+              "gaugeHt": "47'-11 3/8\"",
+              "strapped": "2014",
               "id": "c285",
               "by": "Intertek"
             }
@@ -3595,10 +3709,13 @@
           "tank": "1",
           "charts": [
             {
-              "label": "Chart \u00b7 settings not recorded",
+              "label": "Innage chart \u00b7 FLOATING ROOF \u00b7 58 API \u00b7 gauge ht 40'-7 1/8\" \u00b7 strapped 2005",
               "files": 1,
-              "table": "Unspecified",
-              "settingsRecorded": false,
+              "table": "Innage",
+              "roof": "FLOATING ROOF",
+              "api": "58",
+              "gaugeHt": "40'-7 1/8\"",
+              "strapped": "2005",
               "id": "c286",
               "by": "Saybolt LP"
             }
@@ -3608,10 +3725,13 @@
           "tank": "10",
           "charts": [
             {
-              "label": "Chart \u00b7 settings not recorded",
+              "label": "Innage chart \u00b7 LOW ROOF \u00b7 60 API \u00b7 gauge ht 43'-1 5/8\" \u00b7 strapped 2008",
               "files": 1,
-              "table": "Unspecified",
-              "settingsRecorded": false,
+              "table": "Innage",
+              "roof": "LOW ROOF",
+              "api": "60",
+              "gaugeHt": "43'-1 5/8\"",
+              "strapped": "2008",
               "id": "c287",
               "by": "Saybolt LP"
             }
@@ -3621,10 +3741,13 @@
           "tank": "11",
           "charts": [
             {
-              "label": "Chart \u00b7 settings not recorded",
+              "label": "Innage chart \u00b7 LOW ROOF \u00b7 47.3 API \u00b7 gauge ht 43'-9 3/4\" \u00b7 strapped 2004",
               "files": 1,
-              "table": "Unspecified",
-              "settingsRecorded": false,
+              "table": "Innage",
+              "roof": "LOW ROOF",
+              "api": "47.3",
+              "gaugeHt": "43'-9 3/4\"",
+              "strapped": "2004",
               "id": "c288",
               "by": "Saybolt LP"
             }
@@ -3639,10 +3762,12 @@
           "tank": "2503",
           "charts": [
             {
-              "label": "Chart \u00b7 settings not recorded",
+              "label": "Ullage chart \u00b7 28.5 API \u00b7 gauge ht 35'-6\" \u00b7 strapped 2024",
               "files": 1,
-              "table": "Unspecified",
-              "settingsRecorded": false,
+              "table": "Ullage",
+              "api": "28.5",
+              "gaugeHt": "35'-6\"",
+              "strapped": "2024",
               "id": "c289",
               "by": "Saybolt LP"
             }
@@ -3652,10 +3777,12 @@
           "tank": "5002",
           "charts": [
             {
-              "label": "Chart \u00b7 settings not recorded",
+              "label": "Innage chart \u00b7 41.7 API \u00b7 gauge ht 44'-10 3/4\" \u00b7 strapped 2014",
               "files": 1,
-              "table": "Unspecified",
-              "settingsRecorded": false,
+              "table": "Innage",
+              "api": "41.7",
+              "gaugeHt": "44'-10 3/4\"",
+              "strapped": "2014",
               "id": "c290",
               "by": "Saybolt LP"
             }
@@ -3665,10 +3792,12 @@
           "tank": "S-1",
           "charts": [
             {
-              "label": "Chart \u00b7 settings not recorded",
+              "label": "Ullage chart \u00b7 11.8 API \u00b7 gauge ht 49'-9 7/8\" \u00b7 strapped 1999",
               "files": 1,
-              "table": "Unspecified",
-              "settingsRecorded": false,
+              "table": "Ullage",
+              "api": "11.8",
+              "gaugeHt": "49'-9 7/8\"",
+              "strapped": "1999",
               "id": "c291",
               "by": "Saybolt LP"
             }
@@ -3678,10 +3807,12 @@
           "tank": "S-2",
           "charts": [
             {
-              "label": "Chart \u00b7 settings not recorded",
+              "label": "Ullage chart \u00b7 11.5 API \u00b7 gauge ht 50'-6 1/8\" \u00b7 strapped 2003",
               "files": 1,
-              "table": "Unspecified",
-              "settingsRecorded": false,
+              "table": "Ullage",
+              "api": "11.5",
+              "gaugeHt": "50'-6 1/8\"",
+              "strapped": "2003",
               "id": "c292",
               "by": "Saybolt LP"
             }
@@ -3691,10 +3822,12 @@
           "tank": "S-3",
           "charts": [
             {
-              "label": "Chart \u00b7 settings not recorded",
+              "label": "Ullage chart \u00b7 11.5 API \u00b7 gauge ht 49'-4 3/4\" \u00b7 strapped 2007",
               "files": 1,
-              "table": "Unspecified",
-              "settingsRecorded": false,
+              "table": "Ullage",
+              "api": "11.5",
+              "gaugeHt": "49'-4 3/4\"",
+              "strapped": "2007",
               "id": "c293",
               "by": "Saybolt LP"
             }
@@ -3723,13 +3856,15 @@
           "tank": "24",
           "charts": [
             {
-              "label": "Chart \u00b7 HIGH ROOF \u00b7 gauge ht 61'-8\" \u00b7 strapped 2024",
+              "label": "Innage chart \u00b7 HIGH ROOF \u00b7 47.6 API \u00b7 gauge ht 61'-8\" \u00b7 strapped 2024",
               "files": 2,
-              "table": "Unspecified",
+              "table": "Innage",
               "roof": "HIGH ROOF",
+              "api": "47.6",
               "gaugeHt": "61'-8\"",
               "strapped": "2024",
-              "id": "c295"
+              "id": "c295",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -3737,10 +3872,13 @@
           "tank": "1104",
           "charts": [
             {
-              "label": "Chart \u00b7 settings not recorded",
+              "label": "Innage chart \u00b7 CONE ROOF \u00b7 32 API \u00b7 gauge ht 35'-6 1/2\" \u00b7 strapped 2014",
               "files": 1,
-              "table": "Unspecified",
-              "settingsRecorded": false,
+              "table": "Innage",
+              "roof": "CONE ROOF",
+              "api": "32",
+              "gaugeHt": "35'-6 1/2\"",
+              "strapped": "2014",
               "id": "c296"
             }
           ]
@@ -3749,18 +3887,24 @@
           "tank": "1109",
           "charts": [
             {
-              "label": "Innage chart \u00b7 settings not recorded",
+              "label": "Innage chart \u00b7 41 API \u00b7 gauge ht 35'-8 1/4\" \u00b7 strapped 2006",
               "files": 1,
               "table": "Innage",
-              "settingsRecorded": false,
-              "id": "c297"
+              "api": "41",
+              "gaugeHt": "35'-8 1/4\"",
+              "strapped": "2006",
+              "id": "c297",
+              "by": "Intertek"
             },
             {
-              "label": "Ullage chart \u00b7 settings not recorded",
+              "label": "Ullage chart \u00b7 41 API \u00b7 gauge ht 35'-8 1/4\" \u00b7 strapped 2006",
               "files": 1,
               "table": "Ullage",
-              "settingsRecorded": false,
-              "id": "c298"
+              "api": "41",
+              "gaugeHt": "35'-8 1/4\"",
+              "strapped": "2006",
+              "id": "c298",
+              "by": "Intertek"
             }
           ]
         },
@@ -3768,17 +3912,23 @@
           "tank": "1110",
           "charts": [
             {
-              "label": "Innage chart \u00b7 settings not recorded",
+              "label": "Innage chart \u00b7 CONE ROOF \u00b7 32 API \u00b7 gauge ht 35'-10 1/8\" \u00b7 strapped 2014",
               "files": 1,
               "table": "Innage",
-              "settingsRecorded": false,
+              "roof": "CONE ROOF",
+              "api": "32",
+              "gaugeHt": "35'-10 1/8\"",
+              "strapped": "2014",
               "id": "c299"
             },
             {
-              "label": "Ullage chart \u00b7 settings not recorded",
+              "label": "Ullage chart \u00b7 CONE ROOF \u00b7 32 API \u00b7 gauge ht 35'-10 1/8\" \u00b7 strapped 2014",
               "files": 1,
               "table": "Ullage",
-              "settingsRecorded": false,
+              "roof": "CONE ROOF",
+              "api": "32",
+              "gaugeHt": "35'-10 1/8\"",
+              "strapped": "2014",
               "id": "c300"
             }
           ]
@@ -3802,11 +3952,13 @@
           "tank": "1120",
           "charts": [
             {
-              "label": "Chart \u00b7 settings not recorded",
+              "label": "Ullage chart \u00b7 gauge ht 36'-4\" \u00b7 strapped 2006",
               "files": 1,
-              "table": "Unspecified",
-              "settingsRecorded": false,
-              "id": "c302"
+              "table": "Ullage",
+              "gaugeHt": "36'-4\"",
+              "strapped": "2006",
+              "id": "c302",
+              "by": "Intertek"
             }
           ]
         },
@@ -3814,11 +3966,14 @@
           "tank": "1121",
           "charts": [
             {
-              "label": "Chart \u00b7 settings not recorded",
+              "label": "Ullage chart \u00b7 39.6 API \u00b7 gauge ht 43'-11 3/8\" \u00b7 strapped 2003",
               "files": 1,
-              "table": "Unspecified",
-              "settingsRecorded": false,
-              "id": "c303"
+              "table": "Ullage",
+              "api": "39.6",
+              "gaugeHt": "43'-11 3/8\"",
+              "strapped": "2003",
+              "id": "c303",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -3826,11 +3981,14 @@
           "tank": "1161",
           "charts": [
             {
-              "label": "Chart \u00b7 settings not recorded",
+              "label": "Ullage chart \u00b7 32 API \u00b7 gauge ht 40'-7 3/8\" \u00b7 strapped 2001",
               "files": 1,
-              "table": "Unspecified",
-              "settingsRecorded": false,
-              "id": "c304"
+              "table": "Ullage",
+              "api": "32",
+              "gaugeHt": "40'-7 3/8\"",
+              "strapped": "2001",
+              "id": "c304",
+              "by": "Saybolt Inc."
             }
           ]
         },
@@ -3864,11 +4022,14 @@
           "tank": "1702",
           "charts": [
             {
-              "label": "Chart \u00b7 settings not recorded",
+              "label": "Ullage chart \u00b7 17 API \u00b7 gauge ht 49'-6 1/4\" \u00b7 strapped 2000",
               "files": 1,
-              "table": "Unspecified",
-              "settingsRecorded": false,
-              "id": "c307"
+              "table": "Ullage",
+              "api": "17",
+              "gaugeHt": "49'-6 1/4\"",
+              "strapped": "2000",
+              "id": "c307",
+              "by": "Saybolt LP"
             }
           ]
         },
@@ -3891,11 +4052,14 @@
           "tank": "1711",
           "charts": [
             {
-              "label": "Chart \u00b7 settings not recorded",
+              "label": "Ullage chart \u00b7 17 API \u00b7 gauge ht 60'-6 1/8\" \u00b7 strapped 2008",
               "files": 1,
-              "table": "Unspecified",
-              "settingsRecorded": false,
-              "id": "c309"
+              "table": "Ullage",
+              "api": "17",
+              "gaugeHt": "60'-6 1/8\"",
+              "strapped": "2008",
+              "id": "c309",
+              "by": "Intertek"
             }
           ]
         },
@@ -3903,11 +4067,14 @@
           "tank": "3921",
           "charts": [
             {
-              "label": "Chart \u00b7 settings not recorded",
+              "label": "Ullage chart \u00b7 17 API \u00b7 gauge ht 48'-7 5/8\" \u00b7 strapped 2011",
               "files": 1,
-              "table": "Unspecified",
-              "settingsRecorded": false,
-              "id": "c310"
+              "table": "Ullage",
+              "api": "17",
+              "gaugeHt": "48'-7 5/8\"",
+              "strapped": "2011",
+              "id": "c310",
+              "by": "Intertek"
             }
           ]
         },
@@ -3915,11 +4082,14 @@
           "tank": "3922",
           "charts": [
             {
-              "label": "Chart \u00b7 settings not recorded",
+              "label": "Ullage chart \u00b7 17 API \u00b7 gauge ht 48'-4 1/8\" \u00b7 strapped 2000",
               "files": 1,
-              "table": "Unspecified",
-              "settingsRecorded": false,
-              "id": "c311"
+              "table": "Ullage",
+              "api": "17",
+              "gaugeHt": "48'-4 1/8\"",
+              "strapped": "2000",
+              "id": "c311",
+              "by": "Saybolt Inc."
             }
           ]
         },
@@ -3927,11 +4097,14 @@
           "tank": "3923",
           "charts": [
             {
-              "label": "Chart \u00b7 settings not recorded",
+              "label": "Ullage chart \u00b7 17 API \u00b7 gauge ht 48'-4 7/8\" \u00b7 strapped 2000",
               "files": 1,
-              "table": "Unspecified",
-              "settingsRecorded": false,
-              "id": "c312"
+              "table": "Ullage",
+              "api": "17",
+              "gaugeHt": "48'-4 7/8\"",
+              "strapped": "2000",
+              "id": "c312",
+              "by": "Saybolt Inc."
             }
           ]
         },
@@ -3939,10 +4112,13 @@
           "tank": "4001",
           "charts": [
             {
-              "label": "Chart \u00b7 settings not recorded",
+              "label": "Innage chart \u00b7 CONE ROOF \u00b7 32 API \u00b7 gauge ht 50'-2 1/2\" \u00b7 strapped 2013",
               "files": 1,
-              "table": "Unspecified",
-              "settingsRecorded": false,
+              "table": "Innage",
+              "roof": "CONE ROOF",
+              "api": "32",
+              "gaugeHt": "50'-2 1/2\"",
+              "strapped": "2013",
               "id": "c313"
             }
           ]
@@ -3965,10 +4141,13 @@
           "tank": "4003",
           "charts": [
             {
-              "label": "Chart \u00b7 settings not recorded",
+              "label": "Innage chart \u00b7 CONE ROOF \u00b7 32 API \u00b7 gauge ht 50'-0\" \u00b7 strapped 2013",
               "files": 1,
-              "table": "Unspecified",
-              "settingsRecorded": false,
+              "table": "Innage",
+              "roof": "CONE ROOF",
+              "api": "32",
+              "gaugeHt": "50'-0\"",
+              "strapped": "2013",
               "id": "c315"
             }
           ]
@@ -3991,10 +4170,13 @@
           "tank": "4005",
           "charts": [
             {
-              "label": "Chart \u00b7 settings not recorded",
+              "label": "Innage chart \u00b7 CONE ROOF \u00b7 32 API \u00b7 gauge ht 50'-2\" \u00b7 strapped 2013",
               "files": 1,
-              "table": "Unspecified",
-              "settingsRecorded": false,
+              "table": "Innage",
+              "roof": "CONE ROOF",
+              "api": "32",
+              "gaugeHt": "50'-2\"",
+              "strapped": "2013",
               "id": "c317"
             }
           ]
@@ -4003,10 +4185,13 @@
           "tank": "4007",
           "charts": [
             {
-              "label": "Chart \u00b7 settings not recorded",
+              "label": "Innage chart \u00b7 CONE ROOF \u00b7 32 API \u00b7 gauge ht 50'-1 1/2\" \u00b7 strapped 2013",
               "files": 1,
-              "table": "Unspecified",
-              "settingsRecorded": false,
+              "table": "Innage",
+              "roof": "CONE ROOF",
+              "api": "32",
+              "gaugeHt": "50'-1 1/2\"",
+              "strapped": "2013",
               "id": "c318"
             }
           ]
@@ -4015,10 +4200,13 @@
           "tank": "4008",
           "charts": [
             {
-              "label": "Chart \u00b7 settings not recorded",
+              "label": "Innage chart \u00b7 CONE ROOF \u00b7 32 API \u00b7 gauge ht 50'-2\" \u00b7 strapped 2013",
               "files": 1,
-              "table": "Unspecified",
-              "settingsRecorded": false,
+              "table": "Innage",
+              "roof": "CONE ROOF",
+              "api": "32",
+              "gaugeHt": "50'-2\"",
+              "strapped": "2013",
               "id": "c319"
             }
           ]
@@ -4027,11 +4215,15 @@
           "tank": "4009",
           "charts": [
             {
-              "label": "Chart \u00b7 settings not recorded",
+              "label": "Innage chart \u00b7 LOW ROOF \u00b7 60 API \u00b7 gauge ht 60'-6 1/2\" \u00b7 strapped 2011",
               "files": 2,
-              "table": "Unspecified",
-              "settingsRecorded": false,
-              "id": "c320"
+              "table": "Innage",
+              "roof": "LOW ROOF",
+              "api": "60",
+              "gaugeHt": "60'-6 1/2\"",
+              "strapped": "2011",
+              "id": "c320",
+              "by": "MTI"
             }
           ]
         },
@@ -4063,10 +4255,13 @@
           "tank": "4010",
           "charts": [
             {
-              "label": "Chart \u00b7 settings not recorded",
+              "label": "Innage chart \u00b7 HIGH ROOF \u00b7 30 API \u00b7 gauge ht 60'-10 1/4\" \u00b7 strapped 2013",
               "files": 1,
-              "table": "Unspecified",
-              "settingsRecorded": false,
+              "table": "Innage",
+              "roof": "HIGH ROOF",
+              "api": "30",
+              "gaugeHt": "60'-10 1/4\"",
+              "strapped": "2013",
               "id": "c323"
             }
           ]
@@ -4075,11 +4270,15 @@
           "tank": "4011",
           "charts": [
             {
-              "label": "Chart \u00b7 settings not recorded",
+              "label": "Ullage chart \u00b7 LOW ROOF \u00b7 30 API \u00b7 gauge ht 60'-7 3/8\" \u00b7 strapped 2007",
               "files": 1,
-              "table": "Unspecified",
-              "settingsRecorded": false,
-              "id": "c324"
+              "table": "Ullage",
+              "roof": "LOW ROOF",
+              "api": "30",
+              "gaugeHt": "60'-7 3/8\"",
+              "strapped": "2007",
+              "id": "c324",
+              "by": "Intertek"
             }
           ]
         },
@@ -4087,10 +4286,13 @@
           "tank": "4012",
           "charts": [
             {
-              "label": "Chart \u00b7 settings not recorded",
+              "label": "Ullage chart \u00b7 HIGH ROOF \u00b7 28 API \u00b7 gauge ht 59'-11 3/8\" \u00b7 strapped 2014",
               "files": 1,
-              "table": "Unspecified",
-              "settingsRecorded": false,
+              "table": "Ullage",
+              "roof": "HIGH ROOF",
+              "api": "28",
+              "gaugeHt": "59'-11 3/8\"",
+              "strapped": "2014",
               "id": "c325"
             }
           ]
@@ -4099,17 +4301,23 @@
           "tank": "4013",
           "charts": [
             {
-              "label": "Innage chart \u00b7 settings not recorded",
+              "label": "Innage chart \u00b7 HIGH ROOF \u00b7 32 API \u00b7 gauge ht 60'-11 7/8\" \u00b7 strapped 2014",
               "files": 1,
               "table": "Innage",
-              "settingsRecorded": false,
+              "roof": "HIGH ROOF",
+              "api": "32",
+              "gaugeHt": "60'-11 7/8\"",
+              "strapped": "2014",
               "id": "c326"
             },
             {
-              "label": "Ullage chart \u00b7 settings not recorded",
+              "label": "Ullage chart \u00b7 HIGH ROOF \u00b7 32 API \u00b7 gauge ht 60'-11 7/8\" \u00b7 strapped 2014",
               "files": 1,
               "table": "Ullage",
-              "settingsRecorded": false,
+              "roof": "HIGH ROOF",
+              "api": "32",
+              "gaugeHt": "60'-11 7/8\"",
+              "strapped": "2014",
               "id": "c327"
             }
           ]
@@ -4130,11 +4338,15 @@
           "tank": "4014 High",
           "charts": [
             {
-              "label": "Chart \u00b7 settings not recorded",
+              "label": "Innage chart \u00b7 HIGH ROOF \u00b7 60 API \u00b7 gauge ht 60'-8 1/8\" \u00b7 strapped 2011",
               "files": 1,
-              "table": "Unspecified",
-              "settingsRecorded": false,
-              "id": "c329"
+              "table": "Innage",
+              "roof": "HIGH ROOF",
+              "api": "60",
+              "gaugeHt": "60'-8 1/8\"",
+              "strapped": "2011",
+              "id": "c329",
+              "by": "MTI"
             }
           ]
         },
@@ -4142,11 +4354,15 @@
           "tank": "4014 Low",
           "charts": [
             {
-              "label": "Chart \u00b7 settings not recorded",
+              "label": "Innage chart \u00b7 LOW ROOF \u00b7 60 API \u00b7 gauge ht 60'-8 1/8\" \u00b7 strapped 2011",
               "files": 1,
-              "table": "Unspecified",
-              "settingsRecorded": false,
-              "id": "c330"
+              "table": "Innage",
+              "roof": "LOW ROOF",
+              "api": "60",
+              "gaugeHt": "60'-8 1/8\"",
+              "strapped": "2011",
+              "id": "c330",
+              "by": "AmSpec"
             }
           ]
         },
@@ -4154,11 +4370,15 @@
           "tank": "4015",
           "charts": [
             {
-              "label": "Chart \u00b7 settings not recorded",
+              "label": "Ullage chart \u00b7 HIGH ROOF \u00b7 33.1 API \u00b7 gauge ht 59'-10 3/8\" \u00b7 strapped 2011",
               "files": 1,
-              "table": "Unspecified",
-              "settingsRecorded": false,
-              "id": "c331"
+              "table": "Ullage",
+              "roof": "HIGH ROOF",
+              "api": "33.1",
+              "gaugeHt": "59'-10 3/8\"",
+              "strapped": "2011",
+              "id": "c331",
+              "by": "Intertek"
             }
           ]
         },
@@ -4284,11 +4504,15 @@
           "tank": "5156",
           "charts": [
             {
-              "label": "Chart \u00b7 settings not recorded",
+              "label": "Innage chart \u00b7 LOW ROOF \u00b7 60 API \u00b7 gauge ht 44'-9 3/8\" \u00b7 strapped 2017",
               "files": 1,
-              "table": "Unspecified",
-              "settingsRecorded": false,
-              "id": "c341"
+              "table": "Innage",
+              "roof": "LOW ROOF",
+              "api": "60",
+              "gaugeHt": "44'-9 3/8\"",
+              "strapped": "2017",
+              "id": "c341",
+              "by": "AmSpec"
             }
           ]
         },
@@ -4296,11 +4520,15 @@
           "tank": "5184",
           "charts": [
             {
-              "label": "Chart \u00b7 settings not recorded",
+              "label": "Innage chart \u00b7 LOW ROOF \u00b7 60 API \u00b7 gauge ht 32'-9 1/4\" \u00b7 strapped 2011",
               "files": 1,
-              "table": "Unspecified",
-              "settingsRecorded": false,
-              "id": "c342"
+              "table": "Innage",
+              "roof": "LOW ROOF",
+              "api": "60",
+              "gaugeHt": "32'-9 1/4\"",
+              "strapped": "2011",
+              "id": "c342",
+              "by": "MTI"
             }
           ]
         },
@@ -4308,11 +4536,15 @@
           "tank": "5186",
           "charts": [
             {
-              "label": "Chart \u00b7 settings not recorded",
+              "label": "Innage chart \u00b7 LOW ROOF \u00b7 60 API \u00b7 gauge ht 44'-7 1/2\" \u00b7 strapped 2020",
               "files": 1,
-              "table": "Unspecified",
-              "settingsRecorded": false,
-              "id": "c343"
+              "table": "Innage",
+              "roof": "LOW ROOF",
+              "api": "60",
+              "gaugeHt": "44'-7 1/2\"",
+              "strapped": "2020",
+              "id": "c343",
+              "by": "AmSpec"
             }
           ]
         },
@@ -4361,11 +4593,15 @@
           "tank": "5209",
           "charts": [
             {
-              "label": "Chart \u00b7 settings not recorded",
+              "label": "Innage chart \u00b7 LOW ROOF \u00b7 60 API \u00b7 gauge ht 40'-11 5/8\" \u00b7 strapped 2020",
               "files": 1,
-              "table": "Unspecified",
-              "settingsRecorded": false,
-              "id": "c347"
+              "table": "Innage",
+              "roof": "LOW ROOF",
+              "api": "60",
+              "gaugeHt": "40'-11 5/8\"",
+              "strapped": "2020",
+              "id": "c347",
+              "by": "AmSpec"
             }
           ]
         },
@@ -4373,10 +4609,13 @@
           "tank": "5211",
           "charts": [
             {
-              "label": "Chart \u00b7 settings not recorded",
+              "label": "Innage chart \u00b7 LOW ROOF \u00b7 60 API \u00b7 gauge ht 26'-1 5/8\" \u00b7 strapped 2015",
               "files": 1,
-              "table": "Unspecified",
-              "settingsRecorded": false,
+              "table": "Innage",
+              "roof": "LOW ROOF",
+              "api": "60",
+              "gaugeHt": "26'-1 5/8\"",
+              "strapped": "2015",
               "id": "c348"
             }
           ]
@@ -4385,11 +4624,15 @@
           "tank": "5212",
           "charts": [
             {
-              "label": "Chart \u00b7 settings not recorded",
+              "label": "Innage chart \u00b7 LOW ROOF \u00b7 60 API \u00b7 gauge ht 42'-0 3/8\" \u00b7 strapped 2018",
               "files": 1,
-              "table": "Unspecified",
-              "settingsRecorded": false,
-              "id": "c349"
+              "table": "Innage",
+              "roof": "LOW ROOF",
+              "api": "60",
+              "gaugeHt": "42'-0 3/8\"",
+              "strapped": "2018",
+              "id": "c349",
+              "by": "AmSpec"
             }
           ]
         },
@@ -4397,10 +4640,13 @@
           "tank": "5213",
           "charts": [
             {
-              "label": "Chart \u00b7 settings not recorded",
+              "label": "Innage chart \u00b7 FLOATING ROOF \u00b7 60 API \u00b7 gauge ht 42'-1\" \u00b7 strapped 2012",
               "files": 1,
-              "table": "Unspecified",
-              "settingsRecorded": false,
+              "table": "Innage",
+              "roof": "FLOATING ROOF",
+              "api": "60",
+              "gaugeHt": "42'-1\"",
+              "strapped": "2012",
               "id": "c350"
             }
           ]
@@ -4409,11 +4655,14 @@
           "tank": "5605",
           "charts": [
             {
-              "label": "Chart \u00b7 settings not recorded",
+              "label": "Innage chart \u00b7 32 API \u00b7 gauge ht 42'-4 1/8\" \u00b7 strapped 2000",
               "files": 1,
-              "table": "Unspecified",
-              "settingsRecorded": false,
-              "id": "c351"
+              "table": "Innage",
+              "api": "32",
+              "gaugeHt": "42'-4 1/8\"",
+              "strapped": "2000",
+              "id": "c351",
+              "by": "Saybolt"
             }
           ]
         },
@@ -4436,11 +4685,15 @@
           "tank": "5803",
           "charts": [
             {
-              "label": "Chart \u00b7 settings not recorded",
+              "label": "Innage chart \u00b7 LOW ROOF \u00b7 60 API \u00b7 gauge ht 46'-5 5/8\" \u00b7 strapped 2023",
               "files": 1,
-              "table": "Unspecified",
-              "settingsRecorded": false,
-              "id": "c353"
+              "table": "Innage",
+              "roof": "LOW ROOF",
+              "api": "60",
+              "gaugeHt": "46'-5 5/8\"",
+              "strapped": "2023",
+              "id": "c353",
+              "by": "AmSpec"
             }
           ]
         },
@@ -4448,11 +4701,15 @@
           "tank": "5804",
           "charts": [
             {
-              "label": "Chart \u00b7 settings not recorded",
+              "label": "Innage chart \u00b7 LOW ROOF \u00b7 60 API \u00b7 gauge ht 41'-9 3/4\" \u00b7 strapped 2021",
               "files": 1,
-              "table": "Unspecified",
-              "settingsRecorded": false,
-              "id": "c354"
+              "table": "Innage",
+              "roof": "LOW ROOF",
+              "api": "60",
+              "gaugeHt": "41'-9 3/4\"",
+              "strapped": "2021",
+              "id": "c354",
+              "by": "AmSpec"
             }
           ]
         },
@@ -4474,11 +4731,15 @@
           "tank": "5809",
           "charts": [
             {
-              "label": "Chart \u00b7 settings not recorded",
+              "label": "Innage chart \u00b7 HIGH ROOF \u00b7 60 API \u00b7 gauge ht 43'-4 3/4\" \u00b7 strapped 2020",
               "files": 1,
-              "table": "Unspecified",
-              "settingsRecorded": false,
-              "id": "c356"
+              "table": "Innage",
+              "roof": "HIGH ROOF",
+              "api": "60",
+              "gaugeHt": "43'-4 3/4\"",
+              "strapped": "2020",
+              "id": "c356",
+              "by": "AmSpec"
             }
           ]
         },
@@ -4524,10 +4785,13 @@
           "tank": "5812",
           "charts": [
             {
-              "label": "Chart \u00b7 settings not recorded",
+              "label": "Innage chart \u00b7 FLOATING ROOF \u00b7 32 API \u00b7 gauge ht 42'-2 1/4\" \u00b7 strapped 2005",
               "files": 1,
-              "table": "Unspecified",
-              "settingsRecorded": false,
+              "table": "Innage",
+              "roof": "FLOATING ROOF",
+              "api": "32",
+              "gaugeHt": "42'-2 1/4\"",
+              "strapped": "2005",
               "id": "c360"
             }
           ]
@@ -4536,13 +4800,15 @@
           "tank": "6002",
           "charts": [
             {
-              "label": "Chart \u00b7 LOW ROOF \u00b7 gauge ht 62'-10 3/4\" \u00b7 strapped 2025",
+              "label": "Innage chart \u00b7 LOW ROOF \u00b7 60 API \u00b7 gauge ht 62'-10 3/4\" \u00b7 strapped 2025",
               "files": 2,
-              "table": "Unspecified",
+              "table": "Innage",
               "roof": "LOW ROOF",
+              "api": "60",
               "gaugeHt": "62'-10 3/4\"",
               "strapped": "2025",
-              "id": "c361"
+              "id": "c361",
+              "by": "DTS"
             }
           ]
         },
@@ -4550,10 +4816,13 @@
           "tank": "6003",
           "charts": [
             {
-              "label": "Chart \u00b7 settings not recorded",
+              "label": "Innage chart \u00b7 CONE ROOF \u00b7 32 API \u00b7 gauge ht 55'-9\" \u00b7 strapped 2013",
               "files": 1,
-              "table": "Unspecified",
-              "settingsRecorded": false,
+              "table": "Innage",
+              "roof": "CONE ROOF",
+              "api": "32",
+              "gaugeHt": "55'-9\"",
+              "strapped": "2013",
               "id": "c362"
             }
           ]
@@ -4572,10 +4841,13 @@
               "id": "c363"
             },
             {
-              "label": "Ullage chart \u00b7 settings not recorded",
+              "label": "Ullage chart \u00b7 CONE ROOF \u00b7 32 API \u00b7 gauge ht 56'-0 5/8\" \u00b7 strapped 2013",
               "files": 1,
               "table": "Ullage",
-              "settingsRecorded": false,
+              "roof": "CONE ROOF",
+              "api": "32",
+              "gaugeHt": "56'-0 5/8\"",
+              "strapped": "2013",
               "id": "c364"
             }
           ]
@@ -4596,11 +4868,15 @@
           "tank": "6006 High",
           "charts": [
             {
-              "label": "Chart \u00b7 settings not recorded",
+              "label": "Innage chart \u00b7 HIGH ROOF \u00b7 60 API \u00b7 gauge ht 58'-11\" \u00b7 strapped 2008",
               "files": 1,
-              "table": "Unspecified",
-              "settingsRecorded": false,
-              "id": "c366"
+              "table": "Innage",
+              "roof": "HIGH ROOF",
+              "api": "60",
+              "gaugeHt": "58'-11\"",
+              "strapped": "2008",
+              "id": "c366",
+              "by": "Intertek"
             }
           ]
         },
@@ -4608,11 +4884,15 @@
           "tank": "6006 Low",
           "charts": [
             {
-              "label": "Chart \u00b7 settings not recorded",
+              "label": "Innage chart \u00b7 LOW ROOF \u00b7 60 API \u00b7 gauge ht 58'-11 1/4\" \u00b7 strapped 2016",
               "files": 1,
-              "table": "Unspecified",
-              "settingsRecorded": false,
-              "id": "c367"
+              "table": "Innage",
+              "roof": "LOW ROOF",
+              "api": "60",
+              "gaugeHt": "58'-11 1/4\"",
+              "strapped": "2016",
+              "id": "c367",
+              "by": "AmSpec"
             }
           ]
         },
@@ -4620,11 +4900,15 @@
           "tank": "6007",
           "charts": [
             {
-              "label": "Chart \u00b7 settings not recorded",
+              "label": "Innage chart \u00b7 LOW ROOF \u00b7 60 API \u00b7 gauge ht 58'-5 3/4\" \u00b7 strapped 2016",
               "files": 1,
-              "table": "Unspecified",
-              "settingsRecorded": false,
-              "id": "c368"
+              "table": "Innage",
+              "roof": "LOW ROOF",
+              "api": "60",
+              "gaugeHt": "58'-5 3/4\"",
+              "strapped": "2016",
+              "id": "c368",
+              "by": "AmSpec"
             }
           ]
         },
@@ -4647,17 +4931,23 @@
           "tank": "6009",
           "charts": [
             {
-              "label": "Innage chart \u00b7 settings not recorded",
+              "label": "Innage chart \u00b7 FLOATING ROOF \u00b7 60 API \u00b7 gauge ht 59'-3\" \u00b7 strapped 2012",
               "files": 1,
               "table": "Innage",
-              "settingsRecorded": false,
+              "roof": "FLOATING ROOF",
+              "api": "60",
+              "gaugeHt": "59'-3\"",
+              "strapped": "2012",
               "id": "c370"
             },
             {
-              "label": "Ullage chart \u00b7 settings not recorded",
+              "label": "Ullage chart \u00b7 FLOATING ROOF \u00b7 60 API \u00b7 gauge ht 59'-3\" \u00b7 strapped 2012",
               "files": 2,
               "table": "Ullage",
-              "settingsRecorded": false,
+              "roof": "FLOATING ROOF",
+              "api": "60",
+              "gaugeHt": "59'-3\"",
+              "strapped": "2012",
               "id": "c371"
             }
           ]
@@ -4680,10 +4970,13 @@
           "tank": "6012",
           "charts": [
             {
-              "label": "Chart \u00b7 settings not recorded",
+              "label": "Innage chart \u00b7 CONE ROOF \u00b7 32 API \u00b7 gauge ht 55'-11\" \u00b7 strapped 2013",
               "files": 1,
-              "table": "Unspecified",
-              "settingsRecorded": false,
+              "table": "Innage",
+              "roof": "CONE ROOF",
+              "api": "32",
+              "gaugeHt": "55'-11\"",
+              "strapped": "2013",
               "id": "c373"
             }
           ]
@@ -4705,11 +4998,14 @@
           "tank": "6204",
           "charts": [
             {
-              "label": "Chart \u00b7 settings not recorded",
+              "label": "Ullage chart \u00b7 15 API \u00b7 gauge ht 36'-8 1/2\" \u00b7 strapped 2010",
               "files": 1,
-              "table": "Unspecified",
-              "settingsRecorded": false,
-              "id": "c375"
+              "table": "Ullage",
+              "api": "15",
+              "gaugeHt": "36'-8 1/2\"",
+              "strapped": "2010",
+              "id": "c375",
+              "by": "Intertek"
             }
           ]
         },
@@ -4779,11 +5075,14 @@
           "tank": "7505",
           "charts": [
             {
-              "label": "Chart \u00b7 settings not recorded",
+              "label": "Ullage chart \u00b7 17 API \u00b7 gauge ht 60'-11 3/4\" \u00b7 strapped 2012",
               "files": 1,
-              "table": "Unspecified",
-              "settingsRecorded": false,
-              "id": "c381"
+              "table": "Ullage",
+              "api": "17",
+              "gaugeHt": "60'-11 3/4\"",
+              "strapped": "2012",
+              "id": "c381",
+              "by": "MTI"
             }
           ]
         },
@@ -4791,17 +5090,23 @@
           "tank": "7506",
           "charts": [
             {
-              "label": "Innage chart \u00b7 settings not recorded",
+              "label": "Innage chart \u00b7 CONE ROOF \u00b7 32 API \u00b7 gauge ht 40'-2 3/8\" \u00b7 strapped 2014",
               "files": 1,
               "table": "Innage",
-              "settingsRecorded": false,
+              "roof": "CONE ROOF",
+              "api": "32",
+              "gaugeHt": "40'-2 3/8\"",
+              "strapped": "2014",
               "id": "c382"
             },
             {
-              "label": "Ullage chart \u00b7 settings not recorded",
+              "label": "Ullage chart \u00b7 CONE ROOF \u00b7 32 API \u00b7 gauge ht 40'-2 3/8\" \u00b7 strapped 2014",
               "files": 1,
               "table": "Ullage",
-              "settingsRecorded": false,
+              "roof": "CONE ROOF",
+              "api": "32",
+              "gaugeHt": "40'-2 3/8\"",
+              "strapped": "2014",
               "id": "c383"
             }
           ]
@@ -4823,10 +5128,13 @@
           "tank": "7509",
           "charts": [
             {
-              "label": "Chart \u00b7 settings not recorded",
+              "label": "Innage chart \u00b7 CONE ROOF \u00b7 32 API \u00b7 gauge ht 56'-2 1/2\" \u00b7 strapped 2014",
               "files": 1,
-              "table": "Unspecified",
-              "settingsRecorded": false,
+              "table": "Innage",
+              "roof": "CONE ROOF",
+              "api": "32",
+              "gaugeHt": "56'-2 1/2\"",
+              "strapped": "2014",
               "id": "c385"
             }
           ]
@@ -4835,10 +5143,13 @@
           "tank": "7510",
           "charts": [
             {
-              "label": "Chart \u00b7 settings not recorded",
+              "label": "Innage chart \u00b7 CONE ROOF \u00b7 32 API \u00b7 gauge ht 56'-1 7/8\" \u00b7 strapped 2014",
               "files": 1,
-              "table": "Unspecified",
-              "settingsRecorded": false,
+              "table": "Innage",
+              "roof": "CONE ROOF",
+              "api": "32",
+              "gaugeHt": "56'-1 7/8\"",
+              "strapped": "2014",
               "id": "c386"
             }
           ]
@@ -4847,11 +5158,14 @@
           "tank": "7511",
           "charts": [
             {
-              "label": "Ullage chart \u00b7 settings not recorded",
+              "label": "Ullage chart \u00b7 17 API \u00b7 gauge ht 60'-0 5/8\" \u00b7 strapped 2025",
               "files": 2,
               "table": "Ullage",
-              "settingsRecorded": false,
-              "id": "c387"
+              "api": "17",
+              "gaugeHt": "60'-0 5/8\"",
+              "strapped": "2025",
+              "id": "c387",
+              "by": "DTS"
             }
           ]
         },
@@ -4880,10 +5194,13 @@
           "tank": "7513",
           "charts": [
             {
-              "label": "Chart \u00b7 settings not recorded",
+              "label": "Innage chart \u00b7 CONE ROOF \u00b7 32 API \u00b7 gauge ht 56'-1 1/2\" \u00b7 strapped 2014",
               "files": 1,
-              "table": "Unspecified",
-              "settingsRecorded": false,
+              "table": "Innage",
+              "roof": "CONE ROOF",
+              "api": "32",
+              "gaugeHt": "56'-1 1/2\"",
+              "strapped": "2014",
               "id": "c390"
             }
           ]
@@ -4892,10 +5209,13 @@
           "tank": "7516",
           "charts": [
             {
-              "label": "Chart \u00b7 settings not recorded",
+              "label": "Innage chart \u00b7 CONE ROOF \u00b7 32 API \u00b7 gauge ht 56'-0 3/8\" \u00b7 strapped 2014",
               "files": 1,
-              "table": "Unspecified",
-              "settingsRecorded": false,
+              "table": "Innage",
+              "roof": "CONE ROOF",
+              "api": "32",
+              "gaugeHt": "56'-0 3/8\"",
+              "strapped": "2014",
               "id": "c391"
             }
           ]
@@ -4904,10 +5224,13 @@
           "tank": "7517",
           "charts": [
             {
-              "label": "Chart \u00b7 settings not recorded",
+              "label": "Innage chart \u00b7 CONE ROOF \u00b7 32 API \u00b7 gauge ht 56'-1 5/8\" \u00b7 strapped 2015",
               "files": 1,
-              "table": "Unspecified",
-              "settingsRecorded": false,
+              "table": "Innage",
+              "roof": "CONE ROOF",
+              "api": "32",
+              "gaugeHt": "56'-1 5/8\"",
+              "strapped": "2015",
               "id": "c392"
             }
           ]
@@ -4943,10 +5266,13 @@
           "tank": "7710",
           "charts": [
             {
-              "label": "Chart \u00b7 settings not recorded",
+              "label": "Innage chart \u00b7 CONE ROOF \u00b7 32 API \u00b7 gauge ht 41'-7\" \u00b7 strapped 2014",
               "files": 1,
-              "table": "Unspecified",
-              "settingsRecorded": false,
+              "table": "Innage",
+              "roof": "CONE ROOF",
+              "api": "32",
+              "gaugeHt": "41'-7\"",
+              "strapped": "2014",
               "id": "c395"
             }
           ]
@@ -4955,10 +5281,13 @@
           "tank": "8025",
           "charts": [
             {
-              "label": "Chart \u00b7 settings not recorded",
+              "label": "Innage chart \u00b7 CONE ROOF \u00b7 32 API \u00b7 gauge ht 47'-0 3/4\" \u00b7 strapped 2003",
               "files": 1,
-              "table": "Unspecified",
-              "settingsRecorded": false,
+              "table": "Innage",
+              "roof": "CONE ROOF",
+              "api": "32",
+              "gaugeHt": "47'-0 3/4\"",
+              "strapped": "2003",
               "id": "c396"
             }
           ]
@@ -4967,18 +5296,24 @@
           "tank": "8029",
           "charts": [
             {
-              "label": "Innage chart \u00b7 settings not recorded",
+              "label": "Innage chart \u00b7 DOME ROOF \u00b7 32 API \u00b7 gauge ht 43'-1 1/2\" \u00b7 strapped 2005",
               "files": 2,
               "table": "Innage",
-              "settingsRecorded": false,
+              "roof": "DOME ROOF",
+              "api": "32",
+              "gaugeHt": "43'-1 1/2\"",
+              "strapped": "2005",
               "id": "c397"
             },
             {
-              "label": "Ullage chart \u00b7 settings not recorded",
+              "label": "Ullage chart \u00b7 17 API \u00b7 gauge ht 43'-1 1/2\" \u00b7 strapped 2005",
               "files": 1,
               "table": "Ullage",
-              "settingsRecorded": false,
-              "id": "c398"
+              "api": "17",
+              "gaugeHt": "43'-1 1/2\"",
+              "strapped": "2005",
+              "id": "c398",
+              "by": "Intertek"
             }
           ]
         },
@@ -4986,11 +5321,13 @@
           "tank": "8047",
           "charts": [
             {
-              "label": "Chart \u00b7 settings not recorded",
+              "label": "Ullage chart \u00b7 gauge ht 42'-7 3/8\" \u00b7 strapped 2010",
               "files": 1,
-              "table": "Unspecified",
-              "settingsRecorded": false,
-              "id": "c399"
+              "table": "Ullage",
+              "gaugeHt": "42'-7 3/8\"",
+              "strapped": "2010",
+              "id": "c399",
+              "by": "Intertek"
             }
           ]
         },
@@ -5012,11 +5349,13 @@
           "tank": "8066",
           "charts": [
             {
-              "label": "Chart \u00b7 settings not recorded",
+              "label": "Ullage chart \u00b7 gauge ht 62'-7 5/8\" \u00b7 strapped 1994",
               "files": 1,
-              "table": "Unspecified",
-              "settingsRecorded": false,
-              "id": "c401"
+              "table": "Ullage",
+              "gaugeHt": "62'-7 5/8\"",
+              "strapped": "1994",
+              "id": "c401",
+              "by": "Saybolt Inc."
             }
           ]
         },
@@ -5024,11 +5363,14 @@
           "tank": "8067",
           "charts": [
             {
-              "label": "Chart \u00b7 settings not recorded",
+              "label": "Ullage chart \u00b7 17 API \u00b7 gauge ht 63'-1 1/2\" \u00b7 strapped 2016",
               "files": 1,
-              "table": "Unspecified",
-              "settingsRecorded": false,
-              "id": "c402"
+              "table": "Ullage",
+              "api": "17",
+              "gaugeHt": "63'-1 1/2\"",
+              "strapped": "2016",
+              "id": "c402",
+              "by": "AmSpec"
             }
           ]
         },
@@ -5050,11 +5392,14 @@
           "tank": "8069",
           "charts": [
             {
-              "label": "Chart \u00b7 settings not recorded",
+              "label": "Ullage chart \u00b7 17 API \u00b7 gauge ht 64'-1 3/4\" \u00b7 strapped 2008",
               "files": 1,
-              "table": "Unspecified",
-              "settingsRecorded": false,
-              "id": "c404"
+              "table": "Ullage",
+              "api": "17",
+              "gaugeHt": "64'-1 3/4\"",
+              "strapped": "2008",
+              "id": "c404",
+              "by": "Intertek"
             }
           ]
         },
@@ -5062,18 +5407,22 @@
           "tank": "8553",
           "charts": [
             {
-              "label": "Innage chart \u00b7 settings not recorded",
+              "label": "Innage chart \u00b7 gauge ht 42'-6\" \u00b7 strapped 2016",
               "files": 2,
               "table": "Innage",
-              "settingsRecorded": false,
-              "id": "c405"
+              "gaugeHt": "42'-6\"",
+              "strapped": "2016",
+              "id": "c405",
+              "by": "AmSpec"
             },
             {
-              "label": "Ullage chart \u00b7 settings not recorded",
+              "label": "Ullage chart \u00b7 gauge ht 42'-6\" \u00b7 strapped 2016",
               "files": 1,
               "table": "Ullage",
-              "settingsRecorded": false,
-              "id": "c406"
+              "gaugeHt": "42'-6\"",
+              "strapped": "2016",
+              "id": "c406",
+              "by": "AmSpec"
             }
           ]
         },
@@ -5095,11 +5444,14 @@
           "tank": "8555",
           "charts": [
             {
-              "label": "Chart \u00b7 settings not recorded",
+              "label": "Ullage chart \u00b7 17 API \u00b7 gauge ht 42'-11 3/8\" \u00b7 strapped 2011",
               "files": 1,
-              "table": "Unspecified",
-              "settingsRecorded": false,
-              "id": "c408"
+              "table": "Ullage",
+              "api": "17",
+              "gaugeHt": "42'-11 3/8\"",
+              "strapped": "2011",
+              "id": "c408",
+              "by": "Intertek"
             }
           ]
         },
@@ -5107,11 +5459,14 @@
           "tank": "8556",
           "charts": [
             {
-              "label": "Chart \u00b7 settings not recorded",
+              "label": "Ullage chart \u00b7 17 API \u00b7 gauge ht 42'-11\" \u00b7 strapped 2006",
               "files": 1,
-              "table": "Unspecified",
-              "settingsRecorded": false,
-              "id": "c409"
+              "table": "Ullage",
+              "api": "17",
+              "gaugeHt": "42'-11\"",
+              "strapped": "2006",
+              "id": "c409",
+              "by": "Intertek"
             }
           ]
         },
@@ -5119,11 +5474,14 @@
           "tank": "8557",
           "charts": [
             {
-              "label": "Innage chart \u00b7 settings not recorded",
+              "label": "Innage chart \u00b7 32 API \u00b7 gauge ht 42'-8 1/8\" \u00b7 strapped 2019",
               "files": 2,
               "table": "Innage",
-              "settingsRecorded": false,
-              "id": "c410"
+              "api": "32",
+              "gaugeHt": "42'-8 1/8\"",
+              "strapped": "2019",
+              "id": "c410",
+              "by": "AmSpec"
             }
           ]
         },
@@ -5145,11 +5503,15 @@
           "tank": "8559",
           "charts": [
             {
-              "label": "Chart \u00b7 settings not recorded",
+              "label": "Innage chart \u00b7 LOW ROOF \u00b7 60 API \u00b7 gauge ht 60'-7 3/8\" \u00b7 strapped 2008",
               "files": 1,
-              "table": "Unspecified",
-              "settingsRecorded": false,
-              "id": "c412"
+              "table": "Innage",
+              "roof": "LOW ROOF",
+              "api": "60",
+              "gaugeHt": "60'-7 3/8\"",
+              "strapped": "2008",
+              "id": "c412",
+              "by": "Intertek"
             }
           ]
         },
@@ -5157,11 +5519,15 @@
           "tank": "8560",
           "charts": [
             {
-              "label": "Chart \u00b7 32 API",
+              "label": "Innage chart \u00b7 HIGH ROOF \u00b7 32 API \u00b7 gauge ht 57'-1 1/8\" \u00b7 strapped 2019",
               "files": 1,
-              "table": "Unspecified",
+              "table": "Innage",
+              "roof": "HIGH ROOF",
               "api": "32",
-              "id": "c413"
+              "gaugeHt": "57'-1 1/8\"",
+              "strapped": "2019",
+              "id": "c413",
+              "by": "AmSpec"
             },
             {
               "label": "Innage chart \u00b7 HIGH ROOF \u00b7 60 API \u00b7 gauge ht 57'-1 1/8\" \u00b7 strapped 2019",
@@ -5189,11 +5555,15 @@
           "tank": "8560 API 32 Low",
           "charts": [
             {
-              "label": "Chart \u00b7 32 API",
+              "label": "Innage chart \u00b7 LOW ROOF \u00b7 32 API \u00b7 gauge ht 57'-1 1/8\" \u00b7 strapped 2019",
               "files": 1,
-              "table": "Unspecified",
+              "table": "Innage",
+              "roof": "LOW ROOF",
               "api": "32",
-              "id": "c416"
+              "gaugeHt": "57'-1 1/8\"",
+              "strapped": "2019",
+              "id": "c416",
+              "by": "AmSpec"
             }
           ]
         },
@@ -5242,11 +5612,15 @@
           "tank": "8571",
           "charts": [
             {
-              "label": "Chart \u00b7 32 API",
+              "label": "Innage chart \u00b7 LOW ROOF \u00b7 32 API \u00b7 gauge ht 62'-8 1/2\" \u00b7 strapped 2019",
               "files": 1,
-              "table": "Unspecified",
+              "table": "Innage",
+              "roof": "LOW ROOF",
               "api": "32",
-              "id": "c420"
+              "gaugeHt": "62'-8 1/2\"",
+              "strapped": "2019",
+              "id": "c420",
+              "by": "AmSpec"
             },
             {
               "label": "Innage chart \u00b7 LOW ROOF \u00b7 60 API \u00b7 gauge ht 62'-8 1/2\" \u00b7 strapped 2019",
@@ -5363,22 +5737,26 @@
           "tank": "9918",
           "charts": [
             {
-              "label": "Chart \u00b7 LOW ROOF \u00b7 gauge ht 60'-4 1/2\" \u00b7 strapped 2003",
+              "label": "Innage chart \u00b7 LOW ROOF \u00b7 60 API \u00b7 gauge ht 60'-4 1/2\" \u00b7 strapped 2003",
               "files": 6,
-              "table": "Unspecified",
+              "table": "Innage",
               "roof": "LOW ROOF",
+              "api": "60",
               "gaugeHt": "60'-4 1/2\"",
               "strapped": "2003",
-              "id": "c430"
+              "id": "c430",
+              "by": "Saybolt LP"
             },
             {
-              "label": "Chart \u00b7 LOW ROOF \u00b7 gauge ht 60'-8 1/2\" \u00b7 strapped 2021",
+              "label": "Innage chart \u00b7 LOW ROOF \u00b7 60 API \u00b7 gauge ht 60'-8 1/2\" \u00b7 strapped 2021",
               "files": 1,
-              "table": "Unspecified",
+              "table": "Innage",
               "roof": "LOW ROOF",
+              "api": "60",
               "gaugeHt": "60'-8 1/2\"",
               "strapped": "2021",
-              "id": "c431"
+              "id": "c431",
+              "by": "AmSpec"
             }
           ]
         },
@@ -5400,14 +5778,15 @@
           "tank": "9920",
           "charts": [
             {
-              "label": "Chart \u00b7 LOW ROOF \u00b7 60 API \u00b7 gauge ht 60'-5 1/4\" \u00b7 strapped 2011",
+              "label": "Innage chart \u00b7 LOW ROOF \u00b7 60 API \u00b7 gauge ht 60'-5 1/4\" \u00b7 strapped 2011",
               "files": 2,
-              "table": "Unspecified",
+              "table": "Innage",
               "roof": "LOW ROOF",
               "api": "60",
               "gaugeHt": "60'-5 1/4\"",
               "strapped": "2011",
-              "id": "c433"
+              "id": "c433",
+              "by": "AmSpec"
             }
           ]
         },
@@ -5415,11 +5794,15 @@
           "tank": "9921",
           "charts": [
             {
-              "label": "Chart \u00b7 settings not recorded",
+              "label": "Innage chart \u00b7 FLOATING ROOF \u00b7 60 API \u00b7 gauge ht 60'-3 3/4\" \u00b7 strapped 2011",
               "files": 2,
-              "table": "Unspecified",
-              "settingsRecorded": false,
-              "id": "c434"
+              "table": "Innage",
+              "roof": "FLOATING ROOF",
+              "api": "60",
+              "gaugeHt": "60'-3 3/4\"",
+              "strapped": "2011",
+              "id": "c434",
+              "by": "MTI"
             }
           ]
         },
@@ -5441,11 +5824,14 @@
           "tank": "11669",
           "charts": [
             {
-              "label": "Ullage chart \u00b7 settings not recorded",
+              "label": "Ullage chart \u00b7 0.8200 (specific gravity) API \u00b7 gauge ht 54'-10 3/8\" \u00b7 strapped 2018",
               "files": 1,
               "table": "Ullage",
-              "settingsRecorded": false,
-              "id": "c436"
+              "api": "0.8200 (specific gravity)",
+              "gaugeHt": "54'-10 3/8\"",
+              "strapped": "2018",
+              "id": "c436",
+              "by": "AmSpec"
             }
           ]
         },
@@ -5453,11 +5839,14 @@
           "tank": "11680",
           "charts": [
             {
-              "label": "Chart \u00b7 settings not recorded",
+              "label": "Ullage chart \u00b7 30 API \u00b7 gauge ht 68'-7 1/4\" \u00b7 strapped 2007",
               "files": 1,
-              "table": "Unspecified",
-              "settingsRecorded": false,
-              "id": "c437"
+              "table": "Ullage",
+              "api": "30",
+              "gaugeHt": "68'-7 1/4\"",
+              "strapped": "2007",
+              "id": "c437",
+              "by": "Intertek"
             }
           ]
         },
@@ -5465,11 +5854,15 @@
           "tank": "11681",
           "charts": [
             {
-              "label": "Chart \u00b7 settings not recorded",
+              "label": "Ullage chart \u00b7 FLOATING ROOF \u00b7 30 API \u00b7 gauge ht 68'-6 1/2\" \u00b7 strapped 2016",
               "files": 1,
-              "table": "Unspecified",
-              "settingsRecorded": false,
-              "id": "c438"
+              "table": "Ullage",
+              "roof": "FLOATING ROOF",
+              "api": "30",
+              "gaugeHt": "68'-6 1/2\"",
+              "strapped": "2016",
+              "id": "c438",
+              "by": "AmSpec"
             }
           ]
         },
@@ -5477,10 +5870,13 @@
           "tank": "11682",
           "charts": [
             {
-              "label": "Chart \u00b7 settings not recorded",
+              "label": "Ullage chart \u00b7 FLOATING ROOF \u00b7 0.7961 (specific gravity) API \u00b7 gauge ht 68'-11 3/8\" \u00b7 strapped 2014",
               "files": 1,
-              "table": "Unspecified",
-              "settingsRecorded": false,
+              "table": "Ullage",
+              "roof": "FLOATING ROOF",
+              "api": "0.7961 (specific gravity)",
+              "gaugeHt": "68'-11 3/8\"",
+              "strapped": "2014",
               "id": "c439"
             }
           ]
@@ -5489,11 +5885,15 @@
           "tank": "11684",
           "charts": [
             {
-              "label": "Chart \u00b7 settings not recorded",
+              "label": "Ullage chart \u00b7 LOW ROOF \u00b7 0.7961 (specific gravity) API \u00b7 gauge ht 69'-0 1/4\" \u00b7 strapped 2017",
               "files": 1,
-              "table": "Unspecified",
-              "settingsRecorded": false,
-              "id": "c440"
+              "table": "Ullage",
+              "roof": "LOW ROOF",
+              "api": "0.7961 (specific gravity)",
+              "gaugeHt": "69'-0 1/4\"",
+              "strapped": "2017",
+              "id": "c440",
+              "by": "AmSpec"
             }
           ]
         },
@@ -5501,11 +5901,14 @@
           "tank": "11686",
           "charts": [
             {
-              "label": "Chart \u00b7 settings not recorded",
+              "label": "Ullage chart \u00b7 28.6 API \u00b7 gauge ht 68'-6 1/4\" \u00b7 strapped 2007",
               "files": 1,
-              "table": "Unspecified",
-              "settingsRecorded": false,
-              "id": "c441"
+              "table": "Ullage",
+              "api": "28.6",
+              "gaugeHt": "68'-6 1/4\"",
+              "strapped": "2007",
+              "id": "c441",
+              "by": "Intertek"
             }
           ]
         },
@@ -5513,11 +5916,14 @@
           "tank": "11687",
           "charts": [
             {
-              "label": "Chart \u00b7 settings not recorded",
+              "label": "Ullage chart \u00b7 30 API \u00b7 gauge ht 68'-8 1/4\" \u00b7 strapped 2016",
               "files": 1,
-              "table": "Unspecified",
-              "settingsRecorded": false,
-              "id": "c442"
+              "table": "Ullage",
+              "api": "30",
+              "gaugeHt": "68'-8 1/4\"",
+              "strapped": "2016",
+              "id": "c442",
+              "by": "AmSpec"
             }
           ]
         },
@@ -5525,11 +5931,14 @@
           "tank": "11688",
           "charts": [
             {
-              "label": "Chart \u00b7 settings not recorded",
+              "label": "Ullage chart \u00b7 1.0655 (specific gravity) API \u00b7 gauge ht 68'-7 1/4\" \u00b7 strapped 2006",
               "files": 1,
-              "table": "Unspecified",
-              "settingsRecorded": false,
-              "id": "c443"
+              "table": "Ullage",
+              "api": "1.0655 (specific gravity)",
+              "gaugeHt": "68'-7 1/4\"",
+              "strapped": "2006",
+              "id": "c443",
+              "by": "Intertek"
             }
           ]
         },
@@ -5537,11 +5946,14 @@
           "tank": "12400",
           "charts": [
             {
-              "label": "Chart \u00b7 settings not recorded",
+              "label": "Ullage chart \u00b7 1.5423 (specific gravity) API \u00b7 gauge ht 34'-1\" \u00b7 strapped 2016",
               "files": 1,
-              "table": "Unspecified",
-              "settingsRecorded": false,
-              "id": "c444"
+              "table": "Ullage",
+              "api": "1.5423 (specific gravity)",
+              "gaugeHt": "34'-1\"",
+              "strapped": "2016",
+              "id": "c444",
+              "by": "AmSpec"
             }
           ]
         },
@@ -5549,11 +5961,15 @@
           "tank": "12601 Inn High",
           "charts": [
             {
-              "label": "Innage chart \u00b7 settings not recorded",
+              "label": "Innage chart \u00b7 HIGH ROOF \u00b7 30 API \u00b7 gauge ht 70'-2\" \u00b7 strapped 2007",
               "files": 1,
               "table": "Innage",
-              "settingsRecorded": false,
-              "id": "c445"
+              "roof": "HIGH ROOF",
+              "api": "30",
+              "gaugeHt": "70'-2\"",
+              "strapped": "2007",
+              "id": "c445",
+              "by": "Intertek"
             }
           ]
         },
@@ -5561,11 +5977,15 @@
           "tank": "12601 Ull Low",
           "charts": [
             {
-              "label": "Ullage chart \u00b7 settings not recorded",
+              "label": "Ullage chart \u00b7 FLOATING ROOF \u00b7 30 API \u00b7 gauge ht 70'-2\" \u00b7 strapped 2007",
               "files": 1,
               "table": "Ullage",
-              "settingsRecorded": false,
-              "id": "c446"
+              "roof": "FLOATING ROOF",
+              "api": "30",
+              "gaugeHt": "70'-2\"",
+              "strapped": "2007",
+              "id": "c446",
+              "by": "Intertek"
             }
           ]
         },
@@ -5573,11 +5993,15 @@
           "tank": "12602",
           "charts": [
             {
-              "label": "Chart \u00b7 settings not recorded",
+              "label": "Ullage chart \u00b7 FLOATING ROOF \u00b7 30 API \u00b7 gauge ht 70'-9\" \u00b7 strapped 2007",
               "files": 1,
-              "table": "Unspecified",
-              "settingsRecorded": false,
-              "id": "c447"
+              "table": "Ullage",
+              "roof": "FLOATING ROOF",
+              "api": "30",
+              "gaugeHt": "70'-9\"",
+              "strapped": "2007",
+              "id": "c447",
+              "by": "Intertek"
             }
           ]
         },
@@ -5585,11 +6009,14 @@
           "tank": "12604",
           "charts": [
             {
-              "label": "Chart \u00b7 settings not recorded",
+              "label": "Ullage chart \u00b7 0.8379 (specific gravity) API \u00b7 gauge ht 70'-9 3/8\" \u00b7 strapped 2020",
               "files": 1,
-              "table": "Unspecified",
-              "settingsRecorded": false,
-              "id": "c448"
+              "table": "Ullage",
+              "api": "0.8379 (specific gravity)",
+              "gaugeHt": "70'-9 3/8\"",
+              "strapped": "2020",
+              "id": "c448",
+              "by": "AmSpec"
             }
           ]
         }
@@ -5734,9 +6161,9 @@
           "tank": "14",
           "charts": [
             {
-              "label": "Chart \u00b7 32 API \u00b7 gauge ht 48'-9\" \u00b7 strapped 2009",
+              "label": "Innage chart \u00b7 32 API \u00b7 gauge ht 48'-9\" \u00b7 strapped 2009",
               "files": 1,
-              "table": "Unspecified",
+              "table": "Innage",
               "api": "32",
               "gaugeHt": "48'-9\"",
               "strapped": "2009",
@@ -5803,10 +6230,12 @@
           "tank": "18",
           "charts": [
             {
-              "label": "Chart \u00b7 settings not recorded",
+              "label": "Innage chart \u00b7 58 API \u00b7 gauge ht 44'-5 7/8\" \u00b7 strapped 2013",
               "files": 1,
-              "table": "Unspecified",
-              "settingsRecorded": false,
+              "table": "Innage",
+              "api": "58",
+              "gaugeHt": "44'-5 7/8\"",
+              "strapped": "2013",
               "id": "c465",
               "by": "PetroChem"
             }
@@ -5816,10 +6245,13 @@
           "tank": "19",
           "charts": [
             {
-              "label": "Chart \u00b7 settings not recorded",
+              "label": "Innage chart \u00b7 LOW ROOF \u00b7 60 API \u00b7 gauge ht 44'-7 1/4\" \u00b7 strapped 2014",
               "files": 1,
-              "table": "Unspecified",
-              "settingsRecorded": false,
+              "table": "Innage",
+              "roof": "LOW ROOF",
+              "api": "60",
+              "gaugeHt": "44'-7 1/4\"",
+              "strapped": "2014",
               "id": "c466",
               "by": "Saybolt LP"
             }
@@ -5829,10 +6261,13 @@
           "tank": "25",
           "charts": [
             {
-              "label": "Chart \u00b7 settings not recorded",
+              "label": "Innage chart \u00b7 FLOATING ROOF \u00b7 46.71 API \u00b7 gauge ht 44'-8\" \u00b7 strapped 2014",
               "files": 1,
-              "table": "Unspecified",
-              "settingsRecorded": false,
+              "table": "Innage",
+              "roof": "FLOATING ROOF",
+              "api": "46.71",
+              "gaugeHt": "44'-8\"",
+              "strapped": "2014",
               "id": "c467",
               "by": "MISTRAS"
             }
@@ -5858,10 +6293,13 @@
           "tank": "35-2 hi",
           "charts": [
             {
-              "label": "Chart \u00b7 settings not recorded",
+              "label": "Innage chart \u00b7 HIGH ROOF \u00b7 60 API \u00b7 gauge ht 59'-2 3/8\" \u00b7 strapped 2022",
               "files": 1,
-              "table": "Unspecified",
-              "settingsRecorded": false,
+              "table": "Innage",
+              "roof": "HIGH ROOF",
+              "api": "60",
+              "gaugeHt": "59'-2 3/8\"",
+              "strapped": "2022",
               "id": "c469",
               "by": "Saybolt LP"
             }
@@ -5947,10 +6385,13 @@
           "tank": "45 hi",
           "charts": [
             {
-              "label": "Chart \u00b7 settings not recorded",
+              "label": "Innage chart \u00b7 HIGH ROOF \u00b7 89.6 API \u00b7 gauge ht 44'-11 3/4\" \u00b7 strapped 2023",
               "files": 1,
-              "table": "Unspecified",
-              "settingsRecorded": false,
+              "table": "Innage",
+              "roof": "HIGH ROOF",
+              "api": "89.6",
+              "gaugeHt": "44'-11 3/4\"",
+              "strapped": "2023",
               "id": "c475",
               "by": "Saybolt LP"
             }
@@ -6066,10 +6507,13 @@
           "tank": "65 hi",
           "charts": [
             {
-              "label": "Chart \u00b7 settings not recorded",
+              "label": "Innage chart \u00b7 HIGH ROOF \u00b7 60 API \u00b7 gauge ht 51'-3\" \u00b7 strapped 2022",
               "files": 1,
-              "table": "Unspecified",
-              "settingsRecorded": false,
+              "table": "Innage",
+              "roof": "HIGH ROOF",
+              "api": "60",
+              "gaugeHt": "51'-3\"",
+              "strapped": "2022",
               "id": "c484",
               "by": "Saybolt LP"
             }
@@ -6256,10 +6700,11 @@
           "tank": "100-7",
           "charts": [
             {
-              "label": "Chart \u00b7 FLOATING ROOF \u00b7 gauge ht 47'-0 1/4\" \u00b7 strapped 2009",
+              "label": "Innage chart \u00b7 FLOATING ROOF \u00b7 60 API \u00b7 gauge ht 47'-0 1/4\" \u00b7 strapped 2009",
               "files": 1,
-              "table": "Unspecified",
+              "table": "Innage",
               "roof": "FLOATING ROOF",
+              "api": "60",
               "gaugeHt": "47'-0 1/4\"",
               "strapped": "2009",
               "id": "c497",
@@ -6563,9 +7008,9 @@
           "tank": "120",
           "charts": [
             {
-              "label": "Chart \u00b7 42 API \u00b7 gauge ht 50'-2 1/4\" \u00b7 strapped 2008",
+              "label": "Innage chart \u00b7 42 API \u00b7 gauge ht 50'-2 1/4\" \u00b7 strapped 2008",
               "files": 2,
-              "table": "Unspecified",
+              "table": "Innage",
               "api": "42",
               "gaugeHt": "50'-2 1/4\"",
               "strapped": "2008",
@@ -6891,10 +7336,13 @@
           "tank": "260-5 at 60",
           "charts": [
             {
-              "label": "Chart \u00b7 settings not recorded",
+              "label": "Innage chart \u00b7 LOW ROOF \u00b7 60 API \u00b7 gauge ht 47'-11\" \u00b7 strapped 2024",
               "files": 1,
-              "table": "Unspecified",
-              "settingsRecorded": false,
+              "table": "Innage",
+              "roof": "LOW ROOF",
+              "api": "60",
+              "gaugeHt": "47'-11\"",
+              "strapped": "2024",
               "id": "c539",
               "by": "Saybolt LP"
             }
@@ -6975,10 +7423,13 @@
           "tank": "260-61",
           "charts": [
             {
-              "label": "Chart \u00b7 settings not recorded",
+              "label": "Innage chart \u00b7 FLOATING ROOF \u00b7 60 API \u00b7 gauge ht 43'-10 3/8\" \u00b7 strapped 2012",
               "files": 3,
-              "table": "Unspecified",
-              "settingsRecorded": false,
+              "table": "Innage",
+              "roof": "FLOATING ROOF",
+              "api": "60",
+              "gaugeHt": "43'-10 3/8\"",
+              "strapped": "2012",
               "id": "c545",
               "by": "Saybolt LP"
             }
@@ -7041,10 +7492,13 @@
           "tank": "9",
           "charts": [
             {
-              "label": "Chart \u00b7 settings not recorded",
+              "label": "Innage chart \u00b7 FLOATING ROOF \u00b7 47 API \u00b7 gauge ht 56'-11 5/8\" \u00b7 strapped 2013",
               "files": 1,
-              "table": "Unspecified",
-              "settingsRecorded": false,
+              "table": "Innage",
+              "roof": "FLOATING ROOF",
+              "api": "47",
+              "gaugeHt": "56'-11 5/8\"",
+              "strapped": "2013",
               "id": "c549",
               "by": "Saybolt LP"
             }
@@ -7070,10 +7524,13 @@
           "tank": "11",
           "charts": [
             {
-              "label": "Chart \u00b7 settings not recorded",
+              "label": "Innage chart \u00b7 LOW ROOF \u00b7 60 API \u00b7 gauge ht 56'-3 1/4\" \u00b7 strapped 2017",
               "files": 2,
-              "table": "Unspecified",
-              "settingsRecorded": false,
+              "table": "Innage",
+              "roof": "LOW ROOF",
+              "api": "60",
+              "gaugeHt": "56'-3 1/4\"",
+              "strapped": "2017",
               "id": "c551",
               "by": "Saybolt LP"
             }
@@ -7083,10 +7540,13 @@
           "tank": "12",
           "charts": [
             {
-              "label": "Chart \u00b7 settings not recorded",
+              "label": "Innage chart \u00b7 FLOATING ROOF \u00b7 47 API \u00b7 gauge ht 69'-3 1/2\" \u00b7 strapped 2011",
               "files": 1,
-              "table": "Unspecified",
-              "settingsRecorded": false,
+              "table": "Innage",
+              "roof": "FLOATING ROOF",
+              "api": "47",
+              "gaugeHt": "69'-3 1/2\"",
+              "strapped": "2011",
               "id": "c552",
               "by": "MTI"
             }
@@ -7095,15 +7555,6 @@
         {
           "tank": "14",
           "charts": [
-            {
-              "label": "Innage chart \u00b7 LOW ROOF \u00b7 gauge ht 58'-10 1/4\" \u00b7 strapped 2012",
-              "files": 1,
-              "table": "Innage",
-              "roof": "LOW ROOF",
-              "gaugeHt": "58'-10 1/4\"",
-              "strapped": "2012",
-              "id": "c553"
-            },
             {
               "label": "Innage chart \u00b7 LOW ROOF \u00b7 gauge ht 58'-10 1/4\" \u00b7 strapped 2022",
               "files": 3,
@@ -7135,10 +7586,13 @@
           "tank": "16",
           "charts": [
             {
-              "label": "Chart \u00b7 settings not recorded",
+              "label": "Innage chart \u00b7 HIGH ROOF \u00b7 60 API \u00b7 gauge ht 50'-10 7/8\" \u00b7 strapped 2018",
               "files": 1,
-              "table": "Unspecified",
-              "settingsRecorded": false,
+              "table": "Innage",
+              "roof": "HIGH ROOF",
+              "api": "60",
+              "gaugeHt": "50'-10 7/8\"",
+              "strapped": "2018",
               "id": "c556",
               "by": "Saybolt LP"
             }
@@ -7148,10 +7602,13 @@
           "tank": "17",
           "charts": [
             {
-              "label": "Chart \u00b7 settings not recorded",
+              "label": "Innage chart \u00b7 LOW ROOF \u00b7 60 API \u00b7 gauge ht 57'-0 5/8\" \u00b7 strapped 2017",
               "files": 1,
-              "table": "Unspecified",
-              "settingsRecorded": false,
+              "table": "Innage",
+              "roof": "LOW ROOF",
+              "api": "60",
+              "gaugeHt": "57'-0 5/8\"",
+              "strapped": "2017",
               "id": "c557",
               "by": "Saybolt LP"
             }
@@ -7161,10 +7618,11 @@
           "tank": "19",
           "charts": [
             {
-              "label": "Chart \u00b7 LOW ROOF \u00b7 gauge ht 56'-11\" \u00b7 strapped 2017",
+              "label": "Innage chart \u00b7 LOW ROOF \u00b7 60 API \u00b7 gauge ht 56'-11\" \u00b7 strapped 2017",
               "files": 2,
-              "table": "Unspecified",
+              "table": "Innage",
               "roof": "LOW ROOF",
+              "api": "60",
               "gaugeHt": "56'-11\"",
               "strapped": "2017",
               "id": "c558",
@@ -7175,15 +7633,6 @@
         {
           "tank": "20",
           "charts": [
-            {
-              "label": "Chart \u00b7 LOW ROOF \u00b7 gauge ht 67'-0 5/8\" \u00b7 strapped 2009",
-              "files": 1,
-              "table": "Unspecified",
-              "roof": "LOW ROOF",
-              "gaugeHt": "67'-0 5/8\"",
-              "strapped": "2009",
-              "id": "c559"
-            },
             {
               "label": "Innage chart \u00b7 LOW ROOF \u00b7 gauge ht 67'-0 7/8\" \u00b7 strapped 2019",
               "files": 5,
@@ -7225,26 +7674,15 @@
           "tank": "22",
           "charts": [
             {
-              "label": "Chart \u00b7 FLOATING ROOF \u00b7 gauge ht 59'-11 1/2\" \u00b7 strapped 2014",
+              "label": "Innage chart \u00b7 FLOATING ROOF \u00b7 47 API \u00b7 gauge ht 59'-11 1/2\" \u00b7 strapped 2014",
               "files": 2,
-              "table": "Unspecified",
+              "table": "Innage",
               "roof": "FLOATING ROOF",
+              "api": "47",
               "gaugeHt": "59'-11 1/2\"",
               "strapped": "2014",
               "id": "c563",
               "by": "Intertek"
-            }
-          ]
-        },
-        {
-          "tank": "23",
-          "charts": [
-            {
-              "label": "Chart \u00b7 settings not recorded",
-              "files": 1,
-              "table": "Unspecified",
-              "settingsRecorded": false,
-              "id": "c564"
             }
           ]
         },
@@ -7372,10 +7810,13 @@
           "tank": "52",
           "charts": [
             {
-              "label": "Chart \u00b7 settings not recorded",
+              "label": "Innage chart \u00b7 LOW ROOF \u00b7 60 API \u00b7 gauge ht 62'-7\" \u00b7 strapped 2016",
               "files": 2,
-              "table": "Unspecified",
-              "settingsRecorded": false,
+              "table": "Innage",
+              "roof": "LOW ROOF",
+              "api": "60",
+              "gaugeHt": "62'-7\"",
+              "strapped": "2016",
               "id": "c573",
               "by": "Saybolt LP"
             }
@@ -7385,10 +7826,13 @@
           "tank": "54",
           "charts": [
             {
-              "label": "Chart \u00b7 settings not recorded",
+              "label": "Innage chart \u00b7 FLOATING ROOF \u00b7 60 API \u00b7 gauge ht 62'-10 1/2\" \u00b7 strapped 2017",
               "files": 1,
-              "table": "Unspecified",
-              "settingsRecorded": false,
+              "table": "Innage",
+              "roof": "FLOATING ROOF",
+              "api": "60",
+              "gaugeHt": "62'-10 1/2\"",
+              "strapped": "2017",
               "id": "c574",
               "by": "DTS"
             }
@@ -7398,10 +7842,13 @@
           "tank": "55",
           "charts": [
             {
-              "label": "Chart \u00b7 settings not recorded",
+              "label": "Innage chart \u00b7 LOW ROOF \u00b7 60 API \u00b7 gauge ht 62'-8 7/8\" \u00b7 strapped 2017",
               "files": 2,
-              "table": "Unspecified",
-              "settingsRecorded": false,
+              "table": "Innage",
+              "roof": "LOW ROOF",
+              "api": "60",
+              "gaugeHt": "62'-8 7/8\"",
+              "strapped": "2017",
               "id": "c575",
               "by": "Saybolt LP"
             }
@@ -7411,11 +7858,25 @@
           "tank": "56",
           "charts": [
             {
-              "label": "Chart \u00b7 settings not recorded",
+              "label": "Innage chart \u00b7 LOW ROOF \u00b7 60 API \u00b7 gauge ht 62'-8 7/8\" \u00b7 strapped 2016",
               "files": 2,
-              "table": "Unspecified",
-              "settingsRecorded": false,
+              "table": "Innage",
+              "roof": "LOW ROOF",
+              "api": "60",
+              "gaugeHt": "62'-8 7/8\"",
+              "strapped": "2016",
               "id": "c576",
+              "by": "Saybolt LP"
+            },
+            {
+              "label": "Innage chart \u00b7 HIGH ROOF \u00b7 60 API \u00b7 gauge ht 62'-8 7/8\" \u00b7 strapped 2016",
+              "files": 1,
+              "table": "Innage",
+              "roof": "HIGH ROOF",
+              "api": "60",
+              "gaugeHt": "62'-8 7/8\"",
+              "strapped": "2016",
+              "id": "c576b",
               "by": "Saybolt LP"
             }
           ]
@@ -7431,6 +7892,17 @@
               "gaugeHt": "62'-10\"",
               "strapped": "2013",
               "id": "c577",
+              "by": "Saybolt LP"
+            },
+            {
+              "label": "Innage chart \u00b7 LOW ROOF \u00b7 60 API \u00b7 gauge ht 62'-10\" \u00b7 strapped 2007",
+              "files": 2,
+              "table": "Innage",
+              "roof": "LOW ROOF",
+              "api": "60",
+              "gaugeHt": "62'-10\"",
+              "strapped": "2007",
+              "id": "c577b",
               "by": "Saybolt LP"
             }
           ]
@@ -7460,15 +7932,6 @@
               "gaugeHt": "62'-8 7/8\"",
               "id": "c579",
               "by": "Saybolt LP"
-            },
-            {
-              "label": "Innage chart \u00b7 LOW ROOF \u00b7 gauge ht 62'-8 7/8\" \u00b7 strapped 2008",
-              "files": 4,
-              "table": "Innage",
-              "roof": "LOW ROOF",
-              "gaugeHt": "62'-8 7/8\"",
-              "strapped": "2008",
-              "id": "c580"
             }
           ]
         },
@@ -7578,10 +8041,12 @@
           "tank": "22",
           "charts": [
             {
-              "label": "Chart \u00b7 settings not recorded",
+              "label": "Innage chart \u00b7 58 API \u00b7 gauge ht 43'-10\" \u00b7 strapped 2009",
               "files": 1,
-              "table": "Unspecified",
-              "settingsRecorded": false,
+              "table": "Innage",
+              "api": "58",
+              "gaugeHt": "43'-10\"",
+              "strapped": "2009",
               "id": "c588",
               "by": "Intertek"
             }
@@ -7591,10 +8056,13 @@
           "tank": "23",
           "charts": [
             {
-              "label": "Chart \u00b7 settings not recorded",
+              "label": "Innage chart \u00b7 LOW ROOF \u00b7 70.63 API \u00b7 gauge ht 51'-8 3/8\" \u00b7 strapped 2017",
               "files": 1,
-              "table": "Unspecified",
-              "settingsRecorded": false,
+              "table": "Innage",
+              "roof": "LOW ROOF",
+              "api": "70.63",
+              "gaugeHt": "51'-8 3/8\"",
+              "strapped": "2017",
               "id": "c589",
               "by": "AmSpec"
             }
@@ -7604,10 +8072,13 @@
           "tank": "25",
           "charts": [
             {
-              "label": "Chart \u00b7 settings not recorded",
+              "label": "Innage chart \u00b7 LOW ROOF \u00b7 42 API \u00b7 gauge ht 53'-2\" \u00b7 strapped 2016",
               "files": 1,
-              "table": "Unspecified",
-              "settingsRecorded": false,
+              "table": "Innage",
+              "roof": "LOW ROOF",
+              "api": "42",
+              "gaugeHt": "53'-2\"",
+              "strapped": "2016",
               "id": "c590",
               "by": "AmSpec"
             }
@@ -7647,10 +8118,11 @@
           "tank": "30",
           "charts": [
             {
-              "label": "Chart \u00b7 settings not recorded",
+              "label": "Innage chart \u00b7 gauge ht 55'-0\" \u00b7 strapped 2016",
               "files": 1,
-              "table": "Unspecified",
-              "settingsRecorded": false,
+              "table": "Innage",
+              "gaugeHt": "55'-0\"",
+              "strapped": "2016",
               "id": "c593",
               "by": "AmSpec"
             }
@@ -7660,10 +8132,12 @@
           "tank": "31",
           "charts": [
             {
-              "label": "Chart \u00b7 settings not recorded",
+              "label": "Innage chart \u00b7 41 API \u00b7 gauge ht 55'-8 7/8\" \u00b7 strapped 2004",
               "files": 1,
-              "table": "Unspecified",
-              "settingsRecorded": false,
+              "table": "Innage",
+              "api": "41",
+              "gaugeHt": "55'-8 7/8\"",
+              "strapped": "2004",
               "id": "c594",
               "by": "Saybolt LP"
             }
@@ -7687,10 +8161,13 @@
           "tank": "37",
           "charts": [
             {
-              "label": "Chart \u00b7 settings not recorded",
+              "label": "Innage chart \u00b7 LOW ROOF \u00b7 60 API \u00b7 gauge ht 51'-8 1/2\" \u00b7 strapped 2019",
               "files": 1,
-              "table": "Unspecified",
-              "settingsRecorded": false,
+              "table": "Innage",
+              "roof": "LOW ROOF",
+              "api": "60",
+              "gaugeHt": "51'-8 1/2\"",
+              "strapped": "2019",
               "id": "c596",
               "by": "AmSpec"
             }
@@ -7700,10 +8177,12 @@
           "tank": "39",
           "charts": [
             {
-              "label": "Chart \u00b7 settings not recorded",
+              "label": "Innage chart \u00b7 46 API \u00b7 gauge ht 50'-8 1/8\" \u00b7 strapped 2021",
               "files": 2,
-              "table": "Unspecified",
-              "settingsRecorded": false,
+              "table": "Innage",
+              "api": "46",
+              "gaugeHt": "50'-8 1/8\"",
+              "strapped": "2021",
               "id": "c597",
               "by": "Brock"
             }
@@ -7713,10 +8192,13 @@
           "tank": "40",
           "charts": [
             {
-              "label": "Chart \u00b7 settings not recorded",
+              "label": "Innage chart \u00b7 LOW ROOF \u00b7 32 API \u00b7 gauge ht 55'-0 7/8\" \u00b7 strapped 2017",
               "files": 1,
-              "table": "Unspecified",
-              "settingsRecorded": false,
+              "table": "Innage",
+              "roof": "LOW ROOF",
+              "api": "32",
+              "gaugeHt": "55'-0 7/8\"",
+              "strapped": "2017",
               "id": "c598",
               "by": "AmSpec"
             }
@@ -7731,10 +8213,11 @@
           "tank": "1",
           "charts": [
             {
-              "label": "Chart \u00b7 settings not recorded",
+              "label": "Ullage chart \u00b7 gauge ht 47'-9 1/4\" \u00b7 strapped 1990",
               "files": 1,
-              "table": "Unspecified",
-              "settingsRecorded": false,
+              "table": "Ullage",
+              "gaugeHt": "47'-9 1/4\"",
+              "strapped": "1990",
               "id": "c599",
               "by": "Saybolt"
             }
@@ -7744,10 +8227,11 @@
           "tank": "2",
           "charts": [
             {
-              "label": "Chart \u00b7 settings not recorded",
+              "label": "Ullage chart \u00b7 gauge ht 47'-8 3/4\" \u00b7 strapped 1990",
               "files": 1,
-              "table": "Unspecified",
-              "settingsRecorded": false,
+              "table": "Ullage",
+              "gaugeHt": "47'-8 3/4\"",
+              "strapped": "1990",
               "id": "c600",
               "by": "Saybolt"
             }
@@ -7770,10 +8254,13 @@
           "tank": "6",
           "charts": [
             {
-              "label": "Chart \u00b7 settings not recorded",
+              "label": "Ullage chart \u00b7 CONE ROOF \u00b7 12 API \u00b7 gauge ht 50'-9 1/4\" \u00b7 strapped 2009",
               "files": 1,
-              "table": "Unspecified",
-              "settingsRecorded": false,
+              "table": "Ullage",
+              "roof": "CONE ROOF",
+              "api": "12",
+              "gaugeHt": "50'-9 1/4\"",
+              "strapped": "2009",
               "id": "c602",
               "by": "ConocoPhillips"
             }
@@ -7783,10 +8270,11 @@
           "tank": "7",
           "charts": [
             {
-              "label": "Chart \u00b7 settings not recorded",
+              "label": "Ullage chart \u00b7 gauge ht 48'-4 1/4\" \u00b7 strapped 1958",
               "files": 2,
-              "table": "Unspecified",
-              "settingsRecorded": false,
+              "table": "Ullage",
+              "gaugeHt": "48'-4 1/4\"",
+              "strapped": "1958",
               "id": "c603",
               "by": "Saybolt Inc."
             }
@@ -7796,10 +8284,12 @@
           "tank": "8",
           "charts": [
             {
-              "label": "Chart \u00b7 settings not recorded",
+              "label": "Ullage chart \u00b7 30 API \u00b7 gauge ht 47'-7\" \u00b7 strapped 2011",
               "files": 2,
-              "table": "Unspecified",
-              "settingsRecorded": false,
+              "table": "Ullage",
+              "api": "30",
+              "gaugeHt": "47'-7\"",
+              "strapped": "2011",
               "id": "c604",
               "by": "Brock"
             }
@@ -7809,10 +8299,11 @@
           "tank": "10",
           "charts": [
             {
-              "label": "Chart \u00b7 settings not recorded",
+              "label": "Ullage chart \u00b7 gauge ht 48'-2\" \u00b7 strapped 2014",
               "files": 2,
-              "table": "Unspecified",
-              "settingsRecorded": false,
+              "table": "Ullage",
+              "gaugeHt": "48'-2\"",
+              "strapped": "2014",
               "id": "c605",
               "by": "Saybolt LP"
             }
@@ -7822,10 +8313,12 @@
           "tank": "11",
           "charts": [
             {
-              "label": "Chart \u00b7 settings not recorded",
+              "label": "Ullage chart \u00b7 18 API \u00b7 gauge ht 48'-1 1/2\" \u00b7 strapped 2001",
               "files": 1,
-              "table": "Unspecified",
-              "settingsRecorded": false,
+              "table": "Ullage",
+              "api": "18",
+              "gaugeHt": "48'-1 1/2\"",
+              "strapped": "2001",
               "id": "c606",
               "by": "Saybolt LP"
             }
@@ -7835,10 +8328,12 @@
           "tank": "12",
           "charts": [
             {
-              "label": "Chart \u00b7 settings not recorded",
+              "label": "Ullage chart \u00b7 35 API \u00b7 gauge ht 50'-11 1/4\" \u00b7 strapped 2013",
               "files": 1,
-              "table": "Unspecified",
-              "settingsRecorded": false,
+              "table": "Ullage",
+              "api": "35",
+              "gaugeHt": "50'-11 1/4\"",
+              "strapped": "2013",
               "id": "c607",
               "by": "Saybolt LP"
             }
@@ -7863,10 +8358,13 @@
           "tank": "15",
           "charts": [
             {
-              "label": "Chart \u00b7 settings not recorded",
+              "label": "Ullage chart \u00b7 LOW ROOF \u00b7 35 API \u00b7 gauge ht 46'-6 7/8\" \u00b7 strapped 2013",
               "files": 1,
-              "table": "Unspecified",
-              "settingsRecorded": false,
+              "table": "Ullage",
+              "roof": "LOW ROOF",
+              "api": "35",
+              "gaugeHt": "46'-6 7/8\"",
+              "strapped": "2013",
               "id": "c609",
               "by": "Saybolt LP"
             }
@@ -8086,9 +8584,10 @@
           "tank": "81",
           "charts": [
             {
-              "label": "Chart \u00b7 gauge ht 47'-4 1/4\" \u00b7 strapped 2016",
+              "label": "Innage chart \u00b7 58.6 API \u00b7 gauge ht 47'-4 1/4\" \u00b7 strapped 2016",
               "files": 3,
-              "table": "Unspecified",
+              "table": "Innage",
+              "api": "58.6",
               "gaugeHt": "47'-4 1/4\"",
               "strapped": "2016",
               "id": "c625",
@@ -10416,8 +10915,8 @@
   ],
   "totals": {
     "terminals": 17,
-    "tanks": 614,
-    "charts": 826,
-    "files": 2550
+    "tanks": 613,
+    "charts": 824,
+    "files": 2546
   }
 }
