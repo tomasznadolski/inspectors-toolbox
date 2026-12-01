@@ -1123,8 +1123,25 @@
     var note = document.getElementById('wkContactsNote');
     if (WORK.contacts && WORK.contacts.note) note.textContent = WORK.contacts.note;
     var box = document.getElementById('wkContacts');
+    var SECTIONS = [['AmSpec — Main Contacts', 'Office', 'wkc-office'], ['Inspectors', 'Inspectors', 'wkc-inspectors'], ['Drivers', 'Drivers', 'wkc-drivers'], ['Operations', 'Operations', 'wkc-operations'], ['Terminals', 'Terminals', 'wkc-terminals'], ['Barge Companies', 'Barge Companies', 'wkc-barge'], ['Agents', 'Agents', 'wkc-agents']];
+    var secOf = function (title) { for (var i = 0; i < SECTIONS.length; i++) if (SECTIONS[i][0] === title) return SECTIONS[i]; return null; };
+    var chips = document.getElementById('wkChips');
+    if (chips) {
+      chips.innerHTML = SECTIONS.filter(function (s) { return ((WORK.contacts && WORK.contacts.groups) || []).some(function (g) { return g.title === s[0]; }); }).map(function (s) {
+        return '<button class="wk-chip" type="button" data-target="' + s[2] + '">' + s[1] + '</button>';
+      }).join('');
+      chips.querySelectorAll('.wk-chip').forEach(function (b) {
+        b.addEventListener('click', function () {
+          var cs2 = document.getElementById('wkContactSearch');
+          if (cs2 && cs2.value) { cs2.value = ''; cs2.dispatchEvent(new Event('input')); }
+          var t = document.getElementById(b.dataset.target);
+          if (t) t.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        });
+      });
+    }
     box.innerHTML = ((WORK.contacts && WORK.contacts.groups) || []).map(function (g) {
-      var html = '<div class="card"><h3>' + esc(g.title) + '</h3>';
+      var sec = secOf(g.title);
+      var html = '<div class="card"' + (sec ? ' id="' + sec[2] + '"' : '') + '><h3>' + esc(sec ? sec[1] : g.title) + '</h3>';
       if (g.note) html += '<p class="muted small">' + esc(g.note) + '</p>';
       html += g.entries.map(function (e) {
         return '<div class="contact-entry"><div class="contact-name">' + esc(e.name) + '</div>' +

@@ -390,3 +390,8 @@ td.tagcell { font-weight: 700; }
 .eq-name{ font-weight:700; margin-bottom:6px; }
 .eq-line{ display:flex; justify-content:space-between; gap:14px; padding:2px 0; }
 .eq-line span{ opacity:.62; }
+
+/* Contacts section chips (Dec 1, 2026) */
+.wk-chips{ display:flex; flex-wrap:wrap; gap:8px; margin:0 0 12px; }
+.wk-chip{ padding:9px 14px; border-radius:999px; border:1px solid rgba(128,128,128,.45); background:rgba(128,128,128,.14); color:inherit; font:inherit; font-weight:600; cursor:pointer; }
+.wk-chip:active{ background:rgba(128,128,128,.30); }
