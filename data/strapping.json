@@ -8105,10 +8105,13 @@
           "tank": "58",
           "charts": [
             {
-              "label": "Chart \u00b7 settings not recorded",
+              "label": "Innage chart \u00b7 FLOATING ROOF \u00b7 60 API \u00b7 gauge ht 62'-9 3/4\" \u00b7 strapped 01/05/2021",
               "files": 2,
-              "table": "Unspecified",
-              "settingsRecorded": false,
+              "table": "Innage",
+              "roof": "FLOATING ROOF",
+              "api": "60",
+              "gaugeHt": "62'-9 3/4\"",
+              "strapped": "01/05/2021",
               "id": "c578",
               "by": "Saybolt LP"
             }
