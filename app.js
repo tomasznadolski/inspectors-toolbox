@@ -890,22 +890,11 @@
         var panel = document.getElementById('gpanel-' + role.id);
         if (panel) panel.innerHTML = role.sections.map(gdSectionCard).join('');
       });
-      renderVerList('');
       var sn = document.getElementById('gdSheetNotes');
       if (sn) sn.innerHTML = (GUIDES.sheetNotes || []).map(function (n) {
         return '<div class="work-block"><div class="work-head">' + esc(n.title) + '</div>' +
           (n.text ? '<div class="work-line">' + esc(n.text) + '</div>' : '') +
           (n.items ? '<ul class="plain-list">' + n.items.map(function (i) { return '<li>' + esc(i) + '</li>'; }).join('') + '</ul>' : '') + '</div>';
-      }).join('');
-      var ref = document.getElementById('gdRefTables');
-      ref.innerHTML = (GUIDES.reference || []).map(function (t) {
-        var rows = t.rows.map(function (r) {
-          var parts = [];
-          for (var i = 1; i < t.head.length; i++) if (r[i]) parts.push(t.head[i] + ': ' + r[i]);
-          return '<div class="work-block"><div class="work-head">' + esc(r[0]) + '</div>' +
-            parts.map(function (pt) { return '<div class="work-line">' + esc(pt) + '</div>'; }).join('') + '</div>';
-        }).join('');
-        return '<div class="card"><h3>' + esc(t.title) + '</h3>' + rows + '</div>';
       }).join('');
     });
   }
@@ -923,7 +912,6 @@
     b.addEventListener('click', function () { setGuideMode(b.getAttribute('data-gmode')); });
   });
   setGuideMode('barge');
-  document.getElementById('gdVerSearch').addEventListener('input', function () { renderVerList(this.value); });
 
   /* ---------- work toolbox (data/work.json — from the Inspector's Toolbox) ----------
      Display-only data transcribed from the Inspector's Toolbox workbook
