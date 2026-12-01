@@ -9,7 +9,7 @@
   var TITLES = {
     strapping: 'Strapping Charts', inforef: 'Barge Info and Reference', vessel: 'Vessel Calculations', work: 'Work Toolbox',
     bargecalc: 'Reinauer Barge Calculations', vef: 'VEF', guides: 'Guides & Checklists',
-    instruments: 'Instruments', contacts: 'Contacts', draftmarks: 'Draft Marks', fieldbook: 'Field Book',
+    instruments: 'Instruments', equip: 'Equipment Inventory', contacts: 'Contacts', draftmarks: 'Draft Marks', fieldbook: 'Field Book',
     apichapters: 'API Chapters', vocab: 'Vocabulary', more: 'More'
   };
   var DOCK = ['strapping', 'inforef', 'bargecalc', 'instruments', 'more'];
@@ -41,6 +41,7 @@
     if (page === 'bargecalc') initBargeCalc();
     if (page === 'vef') initVef();
     if (page === 'instruments') initInstruments();
+    if (page === 'equip') initEquip();
     if (page === 'guides') initGuides();
     if (page === 'draftmarks') initDm();
     if (page === 'fieldbook') initFb();
@@ -1373,6 +1374,27 @@
 
   /* ---------- instruments (descriptions from data/work.json methodNotes) ---------- */
   var instInitDone = false;
+
+  var EQUIP = null;
+  function initEquip() {
+    var render = function () {
+      if (!EQUIP) return;
+      var head = '<table class="nx-table"><thead><tr><th>Unit</th><th>Serial #</th><th>Certified</th><th>Next cal.</th><th>Calibrated in</th><th>Product</th><th>Assigned to</th></tr></thead><tbody>';
+      var row = function (r) {
+        return '<tr><td>' + esc(r[0]) + '</td><td>' + esc(r[1]) + '</td><td>' + esc(r[2]) + '</td><td>' + esc(r[3]) + '</td><td>' + esc(r[4]) + '</td><td>' + esc(r[5]) + '</td><td>' + esc(r[6] || '—') + '</td></tr>';
+      };
+      var el;
+      el = document.getElementById('eqHerm');
+      if (el) el.innerHTML = head + EQUIP.hermetic.map(row).join('') + '</tbody></table>';
+      el = document.getElementById('eqMmc');
+      if (el) el.innerHTML = head + EQUIP.mmc.map(row).join('') + '</tbody></table>';
+      el = document.getElementById('eqNote');
+      if (el && EQUIP.note) el.textContent = EQUIP.note;
+    };
+    if (EQUIP) { render(); return; }
+    fetch('data/equip.json').then(function (r) { return r.json(); }).then(function (j) { EQUIP = j; render(); }).catch(function () {});
+  }
+
   function initInstruments() {
     if (instInitDone) return;
     instInitDone = true;

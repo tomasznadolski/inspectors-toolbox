@@ -30,6 +30,7 @@
         <button class="nav-item" data-nav="vessel">Vessel Calculations</button>
         <button class="nav-item" data-nav="work">Work Toolbox</button>
         <button class="nav-item" data-nav="instruments">Instruments</button>
+        <button class="nav-item" data-nav="equip">Equipment Inventory</button>
         <button class="nav-item" data-nav="contacts">Contacts</button>
         <button class="nav-item" data-nav="guides">Guides &amp; Checklists</button>
         <button class="nav-item" data-nav="draftmarks">Draft Marks</button>
@@ -593,6 +594,22 @@
       </div>
     </section>
 
+    <!-- EQUIPMENT INVENTORY -->
+    <section class="page" id="page-equip" hidden>
+      <div class="card">
+        <h2>Equipment Inventory</h2>
+        <p class="muted small" id="eqNote">Office inventory.</p>
+      </div>
+      <div class="card">
+        <h3>HERMetic UTI Units</h3>
+        <div class="table-scroll"><div id="eqHerm"></div></div>
+      </div>
+      <div class="card">
+        <h3>MMC Units</h3>
+        <div class="table-scroll"><div id="eqMmc"></div></div>
+      </div>
+    </section>
+
     <!-- GUIDES & CHECKLISTS -->
     <section class="page" id="page-contacts" hidden>
       <div class="card">
@@ -665,8 +682,24 @@
     <!-- FIELD BOOK -->
     <section class="page" id="page-fieldbook" hidden>
       <div class="card">
+        <h3>Gauge Tickets &amp; Paperwork — Current Admin Rules</h3>
+        <ul class="nx-list">
+          <li>Fill out the top of every gauge ticket. Nothing blank — write N/A where a field does not apply.</li>
+          <li>Job # — last 5 digits only. Circle the job type.</li>
+          <li>IM # — the 7-digit number from the job order, next to the barge or vessel name. Irving jobs require it; any other job, write N/A.</li>
+          <li>Full terminal name and state (NY / NJ) on all paperwork — never abbreviate. Full file number (110-26-00000).</li>
+          <li>Serial numbers — the FULL number, exactly as on the calibration certificate: PET, gauge tape, NIST thermometer, MMC, HERMetic. Never just the last four digits.</li>
+          <li>PET / NIST comparison — write the actual temps shown.</li>
+          <li>Time logs complete, in the book and the workbook, open to close, for every move: loads, discharges, pump overs, tank transfers.</li>
+          <li>Every inspector on the job is named in the book and the workbook. Not on the move — your name does not go on the paperwork. Opener and closer both named when they differ.</li>
+          <li>Samples drawn per the job order. Handing samples to someone else — fill out the COC.</li>
+          <li>All books and samples into the office after every job. Complete the folders in the bins; leave finished folders on Kelly's desk.</li>
+          <li>Don't know how to fill out the books — see Kelly or Lenny.</li>
+        </ul>
+      </div>
+      <div class="card">
         <h2>Field Book — How to Fill It Out</h2>
-        <p class="muted small">2023 Field Book and COC Guideline. Scroll and pinch to zoom.</p>
+        <p class="muted small">New York Harbor's new gauge tickets — the ticket, field by field. Scroll and pinch to zoom.</p>
         <iframe id="fbFrame" class="nx-doc-frame" title="Field Book guideline"></iframe>
       </div>
     </section>
@@ -721,6 +754,7 @@
         <button class="card tool-link" data-nav="vessel"><div class="tool-name">Vessel Calculations</div><div class="muted small">Prepare a vessel calculation request from a photo of the table.</div></button>
         <button class="card tool-link" data-nav="work"><div class="tool-name">Work Toolbox</div><div class="muted small">Converters, tags &amp; samples.</div></button>
         <button class="card tool-link" data-nav="instruments"><div class="tool-name">Instruments</div><div class="muted small">MMC, HERMetic, TankTech — photos and notes.</div></button>
+        <button class="card tool-link" data-nav="equip"><div class="tool-name">Equipment Inventory</div><div class="muted small">HERMetic UTI and MMC units — serials and calibration dates.</div></button>
         <button class="card tool-link" data-nav="contacts"><div class="tool-name">Contacts</div><div class="muted small">Dispatch, terminals, barge companies.</div></button>
         <button class="card tool-link" data-nav="guides"><div class="tool-name">Guides &amp; Checklists</div><div class="muted small">Barge, ship and sampler guidelines, checklists, discrepancy steps.</div></button>
         <button class="card tool-link" data-nav="draftmarks"><div class="tool-name">Draft Marks</div><div class="muted small">Draft mark reading lessons.</div></button>
