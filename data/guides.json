@@ -5,34 +5,6 @@
       "title": "Barge Inspectors",
       "sections": [
         {
-          "title": "Start of job — minimum guidelines",
-          "lines": [
-            "Read orders in email and make sure to understand them before doing anything else",
-            "Call your training supervisor with any questions",
-            "Make sure you know where you are going and give yourself more time if this is a new location for you",
-            "Make sure you have all gear and PPE needed for the job (refer to Trainee Gear Checklist and Job Orders)",
-            "Pick up needed gear from the office (for example: Jet Bucket or Close System Sampler)",
-            "Sign in at the terminal as soon as you enter",
-            "Call or meet the terminal operator to announce your arrival and verify your orders and confirm that shore tank is ready and safe to climb",
-            "Locate shore tank strapping charts and record all necessary information",
-            "Do temperature comparison between PET and STD",
-            "Prepare Fieldbook, Tags and COC",
-            "When arrived to the tank, put on all necessary PPE",
-            "Minimum kit for a barge or vessel sampling operation:",
-            "Sufficient amount of sample bags for all samples",
-            "Bucket with lid",
-            "Appropriate color bottles",
-            "Spare bottles for flashing and/or breakage",
-            "Product designated sample cage and rope of designated closed system sampler",
-            "Sufficient amount of rags",
-            "Fieldbook and pen",
-            "Thick rubber gloves",
-            "REMEMBER: Hand over all your gear before embarking or disembarking barge or vessel",
-            "Ask chief of the vessel or barge tankerman for permission to start sampling operation and obtain vessel ullage report",
-            "Prepared tags for tagging of samples as soon as sampling is finished"
-          ]
-        },
-        {
           "title": "Key meeting with the terminal (verify orders)",
           "lines": [
             "Request LD (to Terminal and Barge)",
@@ -99,44 +71,6 @@
             "1 x Shore Report (for Terminal)",
             "1 x Generic Calculation (for Terminal)"
           ]
-        },
-        {
-          "title": "Gear checklist — personal attire and PPE",
-          "lines": [
-            "TWIC card",
-            "FRC coveralls",
-            "Steel toe boots",
-            "Hardhat",
-            "Safety glasses",
-            "H2S monitor",
-            "Head light",
-            "Inflatable Life Jacket",
-            "Thick rubber gloves (Blue), plus one spare",
-            "Cotton glove inserts, plus two spares",
-            "Well fitted rain gear",
-            "Warming layers (during colder seasons)",
-            "Extra sucks and undershirts (suggestion)"
-          ]
-        },
-        {
-          "title": "Gear checklist — gear",
-          "lines": [
-            "Gas Bucket with stainless steel sample cage",
-            "Diesel Bucket with stainless steel sample cage",
-            "6 Oil Bucket with stainless steel sample cage",
-            "2 Sample transportation bags prepped for ice (top insert cut out)",
-            "2 different water paste, plus one spare",
-            "1 gauge paste, plus one spare",
-            "Clean rope for each bucket, plus one spare",
-            "Rags for each bucket, plus plenty spare",
-            "1 Box of Amber Bottles",
-            "1 Box of Clear Bottles",
-            "Sample tags for each product",
-            "COC, sufficient supply for a week",
-            "Field workbook, sufficient supply for a week",
-            "Black or blue Pens and permanent marker",
-            "Spare batteries (AAA)"
-          ]
         }
       ]
     },
@@ -144,34 +78,6 @@
       "id": "ship",
       "title": "Ship Inspectors",
       "sections": [
-        {
-          "title": "Start of job — minimum guidelines",
-          "lines": [
-            "Read orders in email and make sure to understand them before doing anything else",
-            "Call your training supervisor with any questions",
-            "Make sure you know where you are going and give yourself more time if this is a new location for you",
-            "Make sure you have all gear and PPE needed for the job (refer to Trainee Gear Checklist and Job Orders)",
-            "Pick up needed gear from the office (for example: Jet Bucket or Close System Sampler)",
-            "Sign in at the terminal as soon as you enter",
-            "Call or meet the terminal operator to announce your arrival and verify your orders and confirm that shore tank is ready and safe to climb",
-            "Locate shore tank strapping charts and record all necessary information",
-            "Do temperature comparison between PET and STD",
-            "Prepare Fieldbook, Tags and COC",
-            "When arrived to the tank, put on all necessary PPE",
-            "Minimum kit for a barge or vessel sampling operation:",
-            "Sufficient amount of sample bags for all samples",
-            "Bucket with lid",
-            "Appropriate color bottles",
-            "Spare bottles for flashing and/or breakage",
-            "Product designated sample cage and rope of designated closed system sampler",
-            "Sufficient amount of rags",
-            "Fieldbook and pen",
-            "Thick rubber gloves",
-            "REMEMBER: Hand over all your gear before embarking or disembarking barge or vessel",
-            "Ask chief of the vessel or barge tankerman for permission to start sampling operation and obtain vessel ullage report",
-            "Prepared tags for tagging of samples as soon as sampling is finished"
-          ]
-        },
         {
           "title": "Documents for the surveyor — before loading / discharge",
           "lines": [
@@ -208,7 +114,7 @@
           ]
         },
         {
-          "title": "Bunker surveys — documents",
+          "title": "Documents for the surveyor — bunker surveys",
           "lines": [
             "BEFORE: Last 3 Bunker Delivery Notes (per grade)",
             "BEFORE: Last 3 Sludge Certificates",
@@ -230,44 +136,6 @@
             "Take the OPENING TOV from your opening gauge, work the desired GSV through the VCF to the closing TOV.",
             "Look the closing TOV up on the tank's strapping chart — that gauge is your stop gauge.",
             "Product VCF constants for benzene, cumene, cyclohexane, ethylbenzene, styrene, toluene and the xylenes are on the Stop Gauge sheet in the trainee folder."
-          ]
-        },
-        {
-          "title": "Gear checklist — personal attire and PPE",
-          "lines": [
-            "TWIC card",
-            "FRC coveralls",
-            "Steel toe boots",
-            "Hardhat",
-            "Safety glasses",
-            "H2S monitor",
-            "Head light",
-            "Inflatable Life Jacket",
-            "Thick rubber gloves (Blue), plus one spare",
-            "Cotton glove inserts, plus two spares",
-            "Well fitted rain gear",
-            "Warming layers (during colder seasons)",
-            "Extra sucks and undershirts (suggestion)"
-          ]
-        },
-        {
-          "title": "Gear checklist — gear",
-          "lines": [
-            "Gas Bucket with stainless steel sample cage",
-            "Diesel Bucket with stainless steel sample cage",
-            "6 Oil Bucket with stainless steel sample cage",
-            "2 Sample transportation bags prepped for ice (top insert cut out)",
-            "2 different water paste, plus one spare",
-            "1 gauge paste, plus one spare",
-            "Clean rope for each bucket, plus one spare",
-            "Rags for each bucket, plus plenty spare",
-            "1 Box of Amber Bottles",
-            "1 Box of Clear Bottles",
-            "Sample tags for each product",
-            "COC, sufficient supply for a week",
-            "Field workbook, sufficient supply for a week",
-            "Black or blue Pens and permanent marker",
-            "Spare batteries (AAA)"
           ]
         }
       ]

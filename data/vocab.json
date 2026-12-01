@@ -1,34 +1,53 @@
 {
- "title": "05.2021 Terminology ie T.O.V., G.O.V., G.S.V., N.S.V., T.C.V",
- "lines": [
-  "INSPECTION TRAINING #21-05",
-  "Topic:\t\t\tTerminology ie T.O.V., G.O.V., G.S.V., N.S.V., T.C.V",
-  "Date Issued:\t\tMay 2021",
-  "Volume",
-  "Definition: The amount of space occupied by a fluid at certain conditions of temperature and pressure.\u00a0 As measurement is related to volumes, we should be certain that we are all familiar with the definitions of volume.",
-  "Various types of VOLUMES used in marine custody transfer are defined as follows:",
-  "T.O.V. Total Observed Volume",
-  "The total measured volume of all petroleum liquids, sediment and water, and free water at observed temperature and pressure, that is, \u201ceverything in a tank\u201d.",
-  "G.O.V. Gross Observed Volume",
-  "The total volume of all petroleum liquids and sediment and water, excluding free water, at observed temperature and pressure.",
-  "G.S.V. Gross Standard Volume",
-  "The total volume of all petroleum liquids and sediment and water, excluding free water, corrected by the appropriate volume correction factor (VCF) for the observed temperature and API gravity, relative density, or density to a standard temperature such as 15\u00b0C or 60\u00b0F (United States) and also corrected by the applicable pressure correction factor and meter factor.",
-  "N.S.V. Net Standard Volume",
-  "This is the previous one (GSV) with S&W deducted, corrected to the standard temperature which is 15\u00baC or 60\u2109 (United States).",
-  "T.C.V. Total Calculated Volume",
-  "The total volume of all  petroleum liquids and sediment and water, corrected by the appropriate volume correction factor (VCF) for the observed temperature and API gravity, relative density, or density to a standard temperature such as 15\u00b0C or 60\u00b0F (United States) and also corrected by the applicable pressure factor and meter factor, and all free water measured at observed temperature and pressure (GSV + Free Water). Primarily, this is a loss control tool.",
-  "ADDITIONAL USEFUL TERMINOLOGY",
-  "Free Water",
-  "The water that exists in a separate layer (It typically lies beneath the oil)",
-  "V.C.F. Volume Correction Factor",
-  "The numerical value determined by laboratory analysis or by standardized computer arithmetic that when multiplied by the Gross Observed Volume at tank temperature results in the volume of the product at its standard temperature (15C or 60F).",
-  "Sediment",
-  "Suspended Sediment: Non-hydrocarbon solids present within the oil but not in solution.",
-  "Bottom Sediment: Non-hydrocarbon solids present in a tank as a separate layer at the bottom.",
-  "Total Sediment: The total of the suspended and bottom sediment.",
-  "OBQ (On Board Quantity)",
-  "The material remaining in vessel tanks, void spaces, and/or pipelines prior to loading. On-board quantity includes water, oil, slops, oil residue, oil/water emulsions, sludge, and sediment.",
-  "ROB (Remain on Board)",
-  "The material remaining in vessel tanks, void spaces, and/or pipelines after discharge. Remaining on board quantity includes water, oil, slops, oil residue, oil/water emulsions, sludge, and sediment."
- ]
+  "title": "05.2021 Terminology ie T.O.V., G.O.V., G.S.V., N.S.V., T.C.V",
+  "blocks": [
+    {
+      "term": "Volume",
+      "def": "The amount of space occupied by a fluid at certain conditions of temperature and pressure.  As measurement is related to volumes, we should be certain that we are all familiar with the definitions of volume."
+    },
+    {
+      "term": "",
+      "def": "Various types of VOLUMES used in marine custody transfer are defined as follows:"
+    },
+    {
+      "term": "T.O.V. Total Observed Volume",
+      "def": "The total measured volume of all petroleum liquids, sediment and water, and free water at observed temperature and pressure, that is, “everything in a tank”."
+    },
+    {
+      "term": "G.O.V. Gross Observed Volume",
+      "def": "The total volume of all petroleum liquids and sediment and water, excluding free water, at observed temperature and pressure."
+    },
+    {
+      "term": "G.S.V. Gross Standard Volume",
+      "def": "The total volume of all petroleum liquids and sediment and water, excluding free water, corrected by the appropriate volume correction factor (VCF) for the observed temperature and API gravity, relative density, or density to a standard temperature such as 15°C or 60°F (United States) and also corrected by the applicable pressure correction factor and meter factor."
+    },
+    {
+      "term": "N.S.V. Net Standard Volume",
+      "def": "This is the previous one (GSV) with S&W deducted, corrected to the standard temperature which is 15ºC or 60℉ (United States)."
+    },
+    {
+      "term": "T.C.V. Total Calculated Volume",
+      "def": "The total volume of all  petroleum liquids and sediment and water, corrected by the appropriate volume correction factor (VCF) for the observed temperature and API gravity, relative density, or density to a standard temperature such as 15°C or 60°F (United States) and also corrected by the applicable pressure factor and meter factor, and all free water measured at observed temperature and pressure (GSV + Free Water). Primarily, this is a loss control tool."
+    },
+    {
+      "term": "Free Water",
+      "def": "The water that exists in a separate layer (It typically lies beneath the oil)"
+    },
+    {
+      "term": "V.C.F. Volume Correction Factor",
+      "def": "The numerical value determined by laboratory analysis or by standardized computer arithmetic that when multiplied by the Gross Observed Volume at tank temperature results in the volume of the product at its standard temperature (15C or 60F)."
+    },
+    {
+      "term": "Sediment",
+      "def": "Suspended Sediment: Non-hydrocarbon solids present within the oil but not in solution. Bottom Sediment: Non-hydrocarbon solids present in a tank as a separate layer at the bottom. Total Sediment: The total of the suspended and bottom sediment."
+    },
+    {
+      "term": "OBQ (On Board Quantity)",
+      "def": "The material remaining in vessel tanks, void spaces, and/or pipelines prior to loading. On-board quantity includes water, oil, slops, oil residue, oil/water emulsions, sludge, and sediment."
+    },
+    {
+      "term": "ROB (Remain on Board)",
+      "def": "The material remaining in vessel tanks, void spaces, and/or pipelines after discharge. Remaining on board quantity includes water, oil, slops, oil residue, oil/water emulsions, sludge, and sediment."
+    }
+  ]
 }
