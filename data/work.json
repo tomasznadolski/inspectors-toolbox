@@ -1,32 +1,32 @@
 {
   "meta": {
-    "source": "Petroleum Inspector's Toolbox by TN — rev4 (Revision 4, 2025-06-16)",
-    "note": "Transcribed from the workbook as-is. Phone numbers are known to be partly outdated — dispatch roster update pending."
+    "source": "Petroleum Inspector's Toolbox by TN \u2014 rev4 (Revision 4, 2025-06-16)",
+    "note": "Transcribed from the workbook as-is. Phone numbers are known to be partly outdated \u2014 dispatch roster update pending."
   },
   "rhNote": "THESE REFERENCE HEIGHTS ARE FOR YOUR REFERENCE ONLY AND SHOULD BE VERIFIED WHEN ON THE BARGE",
   "methodNotes": [
     [
-      "MMC — the yellow square unit (gas tight).",
+      "MMC \u2014 the yellow square unit (gas tight).",
       "Black unit: the tape is exposed (restricted).",
-      "Green unit: \"Japanese MMC\" — ship inspectors may see it."
+      "Green unit: \"Japanese MMC\" \u2014 ship inspectors may see it."
     ],
     [
-      "HERMetic — the blue round unit (gas tight).",
+      "HERMetic \u2014 the blue round unit (gas tight).",
       "Slip-on female connection.",
-      "One unit measures in feet — it is grey, not blue."
+      "One unit measures in feet \u2014 it is grey, not blue."
     ],
     [
-      "TankTech — the black round unit some ships have.",
+      "TankTech \u2014 the black round unit some ships have.",
       "We do not own this unit.",
-      "Do not mark \"HERMetic\" in your paperwork — write TankTech.",
+      "Do not mark \"HERMetic\" in your paperwork \u2014 write TankTech.",
       "In the workbook: choose \"Other\" and write \"TankTech\" in the comments."
     ],
     [
-      "UTI on HERMetic instruments — Honeywell's abbreviation:",
-      "U — Ullage",
-      "T — Temperature",
-      "I — Interface (water)",
-      "MMC does the same three — it calls it \"TRI mode\".",
+      "UTI on HERMetic instruments \u2014 Honeywell's abbreviation:",
+      "U \u2014 Ullage",
+      "T \u2014 Temperature",
+      "I \u2014 Interface (water)",
+      "MMC does the same three \u2014 it calls it \"TRI mode\".",
       "Mark the instrument as such in field books and workbooks: MMC or HERMetic."
     ]
   ],
@@ -10563,7 +10563,7 @@
               "27-3 9/16"
             ]
           ],
-          "note": "Tank 3S is an anomaly tank (bottom pipe near the manifold) — a low 3S reading is real, not an error."
+          "note": "Tank 3S is an anomaly tank (bottom pipe near the manifold) \u2014 a low 3S reading is real, not an error."
         }
       ],
       "method": "MMC"
@@ -11811,7 +11811,7 @@
       "family": "RTC",
       "sets": [
         {
-          "label": "Reference heights — lower gauging point",
+          "label": "Reference heights \u2014 lower gauging point",
           "observed": false,
           "rows": [
             [
@@ -11857,7 +11857,7 @@
           ]
         },
         {
-          "label": "Reference heights — standpipe point",
+          "label": "Reference heights \u2014 standpipe point",
           "observed": false,
           "observedRows": [
             [
@@ -12333,7 +12333,7 @@
             ],
             [
               "5P",
-              "33-7 1/4"
+              "33-0 1/2"
             ],
             [
               "5S",
@@ -13791,7 +13791,7 @@
             ],
             [
               "Additional note",
-              "Sample by closed system — even if the chief allows open hatches. From an open hatch the cage will not reach bottom (ladder)."
+              "Sample by closed system \u2014 even if the chief allows open hatches. From an open hatch the cage will not reach bottom (ladder)."
             ]
           ]
         }
@@ -18882,7 +18882,7 @@
     "note": "Inspector & Ops Phone List, revision 10-5-2026. Terminals, Barge Companies and Agents groups are from their own sheets.",
     "groups": [
       {
-        "title": "AmSpec — Main Contacts",
+        "title": "AmSpec \u2014 Main Contacts",
         "entries": [
           {
             "name": "AmSpec LLC",
@@ -19001,7 +19001,7 @@
             ]
           },
           {
-            "name": "Borgoño, Edgar",
+            "name": "Borgo\u00f1o, Edgar",
             "lines": [
               "Cell: 908-413-0427",
               "IS phone: 908-842-9073"
@@ -19803,7 +19803,7 @@
             "lines": [
               "201-437-1017",
               "Alt: 848-200-8143 (Scheduler)",
-              "Address: 420 Hook Rd Bayonne, NJ 07002"
+              "Address: 420 Hook Rd\u00a0Bayonne,\u00a0NJ\u00a007002"
             ]
           },
           {
@@ -19984,7 +19984,7 @@
             "lines": [
               "908-352-0994 / 908-956-4364",
               "Alt: 908-352-0542",
-              "Address: 450 South Front Street, Elizabeth NJ 07202"
+              "Address: 450 South Front Street,\u00a0Elizabeth NJ\u00a007202"
             ]
           },
           {
@@ -20103,7 +20103,7 @@
             "lines": [
               "201-339-4712",
               "Alt: 201-823-5407 (Fax)",
-              "Address: 250 E. 22nd St. Bayonne, NJ 07002"
+              "Address: 250 E. 22nd St.\u00a0Bayonne, NJ 07002"
             ]
           },
           {
@@ -20534,101 +20534,101 @@
           {
             "name": "American Petroluem",
             "lines": [
-              "631-331-7451 — \"John Blanche\"",
+              "631-331-7451 \u2014 \"John Blanche\"",
               "Source: Barges sheet"
             ]
           },
           {
             "name": "Boston Marine Transport",
             "lines": [
-              "617-567-6869 — \"Bunker Portland\"",
+              "617-567-6869 \u2014 \"Bunker Portland\"",
               "Source: Barges sheet"
             ]
           },
           {
             "name": "Bouchard",
             "lines": [
-              "631-390-4900 — \"B-\" Barges",
+              "631-390-4900 \u2014 \"B-\" Barges",
               "Source: Barges sheet"
             ]
           },
           {
             "name": "Gellatly",
             "lines": [
-              "732-295-5900 — \"GCS-\" Barges",
+              "732-295-5900 \u2014 \"GCS-\" Barges",
               "Source: Barges sheet"
             ]
           },
           {
             "name": "Greater New York",
             "lines": [
-              "631-760-2020 — \"Fire Island\", \"Port Chester\"",
+              "631-760-2020 \u2014 \"Fire Island\", \"Port Chester\"",
               "Source: Barges sheet"
             ]
           },
           {
             "name": "Harley Marine",
             "lines": [
-              "718-875-7000 — \"Chabria Sea\", \"Chrestensen Sea\", \"Richardson Sea\", \"Stoddard Sea\"",
+              "718-875-7000 \u2014 \"Chabria Sea\", \"Chrestensen Sea\", \"Richardson Sea\", \"Stoddard Sea\"",
               "Source: Barges sheet"
             ]
           },
           {
             "name": "Genesis",
             "lines": [
-              "718-625-0743 — \"Energy-\" Barges — E barges / 832-280-3060",
+              "718-625-0743 \u2014 \"Energy-\" Barges \u2014 E barges / 832-280-3060",
               "Source: Barges sheet"
             ]
           },
           {
             "name": "Kirby Offshore",
             "lines": [
-              "718-720-7207 — \"DBL-\" Barges — penn / Chesapeake / pacific / delaware / Colombia",
-              "713-435-1330 — kirby dispatch",
+              "718-720-7207 \u2014 \"DBL-\" Barges \u2014 penn / Chesapeake / pacific / delaware / Colombia",
+              "713-435-1330 \u2014 kirby dispatch",
               "Source: Barges sheet"
             ]
           },
           {
             "name": "Miller's Launch",
             "lines": [
-              "718-727-7303 — Launch Boats out to Stapleton / Ambrose",
+              "718-727-7303 \u2014 Launch Boats out to Stapleton / Ambrose",
               "Source: Barges sheet"
             ]
           },
           {
             "name": "Moran Tugs",
             "lines": [
-              "203-442-2825 — Charleston — Georgia",
+              "203-442-2825 \u2014 Charleston \u2014 Georgia",
               "Source: Barges sheet"
             ]
           },
           {
             "name": "Poling & Cutler",
             "lines": [
-              "732-780-7882 — Patricia Poling",
-              "732-792-8400 (Rick) — \"Edwin Poling\"",
+              "732-780-7882 \u2014 Patricia Poling",
+              "732-792-8400 (Rick) \u2014 \"Edwin Poling\"",
               "Source: Barges sheet"
             ]
           },
           {
             "name": "Reinauer",
             "lines": [
-              "800-782-8847 x401 — \"RTC-\" Barges",
+              "800-782-8847 x401 \u2014 \"RTC-\" Barges",
               "Source: Barges sheet"
             ]
           },
           {
             "name": "Seaboats",
             "lines": [
-              "508-677-2700 — \"The Freedom\", \"The Liberty\", \"The Patriot\"",
+              "508-677-2700 \u2014 \"The Freedom\", \"The Liberty\", \"The Patriot\"",
               "Source: Barges sheet"
             ]
           },
           {
             "name": "Vane Bros.",
             "lines": [
-              "410-631-5096 (Main) — \"DS-\" Barges",
-              "410-735-8240 (Dispatch) — Some Penn / GCS Barges for Bunker Moves",
+              "410-631-5096 (Main) \u2014 \"DS-\" Barges",
+              "410-735-8240 (Dispatch) \u2014 Some Penn / GCS Barges for Bunker Moves",
               "Source: Barges sheet"
             ]
           }
@@ -20648,8 +20648,8 @@
             "lines": [
               "ops.newyork@biehlco.com",
               "732-404-9813 (24 hrs)",
-              "Jeff Williams — jeff.williams@biehlco.com · Mobile: 908-202-0874",
-              "Joe Maranzani — Mobile: 732-379-9894"
+              "Jeff Williams \u2014 jeff.williams@biehlco.com \u00b7 Mobile: 908-202-0874",
+              "Joe Maranzani \u2014 Mobile: 732-379-9894"
             ]
           },
           {
@@ -20657,16 +20657,16 @@
             "lines": [
               "newyork@gac.com",
               "732-855-1611",
-              "Chris Baez — chris.baez@gac.com · Mobile: 646-327-0485",
-              "Dean Case — dean.case@gac.com · Mobile: 646-623-4874",
-              "Lisa Doherty — lisa.doherty@gac.com · Mobile: 917-440-3074"
+              "Chris Baez \u2014 chris.baez@gac.com \u00b7 Mobile: 646-327-0485",
+              "Dean Case \u2014 dean.case@gac.com \u00b7 Mobile: 646-623-4874",
+              "Lisa Doherty \u2014 lisa.doherty@gac.com \u00b7 Mobile: 917-440-3074"
             ]
           },
           {
             "name": "Gulf Harbor",
             "lines": [
               "newyork@gulfharbor.com",
-              "Ruben Arroyo — Mobile: 732-570-9981 (24 hrs)"
+              "Ruben Arroyo \u2014 Mobile: 732-570-9981 (24 hrs)"
             ]
           },
           {
@@ -20674,11 +20674,11 @@
             "lines": [
               "ISS.Secaucus@ISS-Shipping.com",
               "732-636-7778",
-              "Thomas Greenan — Port Manager · Main: 732-602-2988 · Mobile: 201-993-4062",
-              "Fatos Pilkati — Operations · Main: 732-602-2986 · Mobile: 201-993-4807",
-              "Javier Sanclemente — Operations · Javier.Sanclemente@ISS-Shipping.com · Main: 732-602-2981 · Mobile: 201-993-4576",
-              "John Kol — Operations · Main: 732-602-2983 · Mobile: 201-993-4764",
-              "Ryan Stiles — Operations · Main: 732-602-2984 · Mobile: 201-993-4635"
+              "Thomas Greenan \u2014 Port Manager \u00b7 Main: 732-602-2988 \u00b7 Mobile: 201-993-4062",
+              "Fatos Pilkati \u2014 Operations \u00b7 Main: 732-602-2986 \u00b7 Mobile: 201-993-4807",
+              "Javier Sanclemente \u2014 Operations \u00b7 Javier.Sanclemente@ISS-Shipping.com \u00b7 Main: 732-602-2981 \u00b7 Mobile: 201-993-4576",
+              "John Kol \u2014 Operations \u00b7 Main: 732-602-2983 \u00b7 Mobile: 201-993-4764",
+              "Ryan Stiles \u2014 Operations \u00b7 Main: 732-602-2984 \u00b7 Mobile: 201-993-4635"
             ]
           },
           {
@@ -20686,9 +20686,9 @@
             "lines": [
               "operations@k3maritime.com",
               "732-400-7900",
-              "John Kyle — Vice President · Mobile: 732-713-1886",
-              "John Innella — Director Atlantic · Mobile: 732-503-2293",
-              "William O'Boyle — Mobile: 732-609-1134"
+              "John Kyle \u2014 Vice President \u00b7 Mobile: 732-713-1886",
+              "John Innella \u2014 Director Atlantic \u00b7 Mobile: 732-503-2293",
+              "William O'Boyle \u2014 Mobile: 732-609-1134"
             ]
           },
           {
@@ -20696,16 +20696,16 @@
             "lines": [
               "nynj@moranshipping.com",
               "732-602-1551",
-              "Robert R. Ryke — Vice President · rryke@moranshipping.com · Mobile: 732-496-4120",
-              "Jeffrey J. Milstein — Director of Operations · jmilstein@moranshipping.com · Mobile: 732-496-4121",
-              "Andrew Black — Senior Manager · ablack@moranshipping.com · Mobile: 732-644-1529",
-              "Alfonso Araos — Operations Manager · Mobile: 732-585-7138",
-              "David Wollet — Vessel Manager · Mobile: 732-877-6695",
-              "Raul Hernando — Agent · Mobile: 732-558-1181",
-              "Jobill Rama — Agent · Mobile: 732-558-7184",
-              "Mark Almario — Agent · Mobile: 732-801-1344",
-              "David Shrum — Agent · Mobile: 732-720-4868",
-              "Michael DiGiorgio — Agent · Mobile: 732-754-3736"
+              "Robert R. Ryke \u2014 Vice President \u00b7 rryke@moranshipping.com \u00b7 Mobile: 732-496-4120",
+              "Jeffrey J. Milstein \u2014 Director of Operations \u00b7 jmilstein@moranshipping.com \u00b7 Mobile: 732-496-4121",
+              "Andrew Black \u2014 Senior Manager \u00b7 ablack@moranshipping.com \u00b7 Mobile: 732-644-1529",
+              "Alfonso Araos \u2014 Operations Manager \u00b7 Mobile: 732-585-7138",
+              "David Wollet \u2014 Vessel Manager \u00b7 Mobile: 732-877-6695",
+              "Raul Hernando \u2014 Agent \u00b7 Mobile: 732-558-1181",
+              "Jobill Rama \u2014 Agent \u00b7 Mobile: 732-558-7184",
+              "Mark Almario \u2014 Agent \u00b7 Mobile: 732-801-1344",
+              "David Shrum \u2014 Agent \u00b7 Mobile: 732-720-4868",
+              "Michael DiGiorgio \u2014 Agent \u00b7 Mobile: 732-754-3736"
             ]
           },
           {
@@ -20713,19 +20713,19 @@
             "lines": [
               "nynjops@nli.nortonlilly.com",
               "908-353-8400",
-              "Desmond Michael — Port Manager · dmichael@nortonlilly.com · Mobile: 973-417-6439",
-              "Kline Sack — Manager East Coast · ksack@nortonlilly.com · Mobile: 201-595-9729",
-              "Ben Sotto — Marine Agent · bsotto@nortonlilly.com · Mobile: 973-390-9726",
-              "Christopher Gannon — Marine Agent · cgannon@nortonlilly.com · Mobile: 917-403-5084",
-              "Kenny Wong — kwong@nortonlilly.com · Mobile: 973-417-6434",
-              "Jason Enriquez — jenriquez@nortonlilly.com · Mobile: 917-213-2703",
-              "Jessica Goodheart — Marine Agent · jgoodheart@nortonlilly.com · Mobile: 908-472-9350",
-              "Joseph Nochella — jnochella@nortonlilly.com · Mobile: 917-559-5902",
-              "Raj Sheonarain — Marine Agent · rsheonarain@nortonlilly.com · Mobile: 908-344-0063",
-              "Randy Herbert — Marine Agent · rherbert@nortonlilly.com · Mobile: 973-417-6440",
-              "Marlon B. Dickerson — Marine Agent",
-              "Mathew Dietsch — Marine Agent · Mobile: 908-472-4456",
-              "Rui Campos — Marine Agent · rcampos@nortonlilly.com · Mobile: 973-417-6441"
+              "Desmond Michael \u2014 Port Manager \u00b7 dmichael@nortonlilly.com \u00b7 Mobile: 973-417-6439",
+              "Kline Sack \u2014 Manager East Coast \u00b7 ksack@nortonlilly.com \u00b7 Mobile: 201-595-9729",
+              "Ben Sotto \u2014 Marine Agent \u00b7 bsotto@nortonlilly.com \u00b7 Mobile: 973-390-9726",
+              "Christopher Gannon \u2014 Marine Agent \u00b7 cgannon@nortonlilly.com \u00b7 Mobile: 917-403-5084",
+              "Kenny Wong \u2014 kwong@nortonlilly.com \u00b7 Mobile: 973-417-6434",
+              "Jason Enriquez \u2014 jenriquez@nortonlilly.com \u00b7 Mobile: 917-213-2703",
+              "Jessica Goodheart \u2014 Marine Agent \u00b7 jgoodheart@nortonlilly.com \u00b7 Mobile: 908-472-9350",
+              "Joseph Nochella \u2014 jnochella@nortonlilly.com \u00b7 Mobile: 917-559-5902",
+              "Raj Sheonarain \u2014 Marine Agent \u00b7 rsheonarain@nortonlilly.com \u00b7 Mobile: 908-344-0063",
+              "Randy Herbert \u2014 Marine Agent \u00b7 rherbert@nortonlilly.com \u00b7 Mobile: 973-417-6440",
+              "Marlon B. Dickerson \u2014 Marine Agent",
+              "Mathew Dietsch \u2014 Marine Agent \u00b7 Mobile: 908-472-4456",
+              "Rui Campos \u2014 Marine Agent \u00b7 rcampos@nortonlilly.com \u00b7 Mobile: 973-417-6441"
             ]
           },
           {
@@ -20739,8 +20739,8 @@
             "lines": [
               "marine@tfmarine.com",
               "908-351-1939",
-              "Walter Penney — Mobile: 201-538-7522",
-              "908-351-2762 — alternate number TF marine"
+              "Walter Penney \u2014 Mobile: 201-538-7522",
+              "908-351-2762 \u2014 alternate number TF marine"
             ]
           },
           {
@@ -20757,7 +20757,7 @@
               "wss-nyc-shipsagency@wilhelmsen.com",
               "718-815-1310",
               "718-815-1312",
-              "John McHugh — john.mchugh@wilhelmsen.com · Mobile: 732-369-3870"
+              "John McHugh \u2014 john.mchugh@wilhelmsen.com \u00b7 Mobile: 732-369-3870"
             ]
           },
           {
@@ -20796,11 +20796,11 @@
     },
     {
       "title": "GM-6506",
-      "text": "Barge UTI is broken — must bring AmSpec equipment."
+      "text": "Barge UTI is broken \u2014 must bring AmSpec equipment."
     },
     {
       "title": "Large DBL barges",
-      "text": "Sample by closed system — even if the chief allows open hatches.",
+      "text": "Sample by closed system \u2014 even if the chief allows open hatches.",
       "items": [
         "From an open hatch the cage will not reach bottom (ladder)."
       ]
@@ -20813,21 +20813,21 @@
       "title": "Dispatch & launch",
       "text": "",
       "items": [
-        "DS Dispatch — 410 735 8240",
-        "RTC Dispatch — 1 718 816 8167",
-        "DBL Dispatch — 713 435 1330",
-        "Miller Launch — 1 718 727 7303"
+        "DS Dispatch \u2014 410 735 8240",
+        "RTC Dispatch \u2014 1 718 816 8167",
+        "DBL Dispatch \u2014 713 435 1330",
+        "Miller Launch \u2014 1 718 727 7303"
       ]
     },
     {
       "title": "Rose Cay Marine / RCM renames",
       "text": "Bouchard barges now run under Rose Cay Marine (RCM). Renames, by current name:",
       "items": [
-        "Double Skin 550 — was RCM 250, B 250",
-        "RCM 252 — was B 252",
-        "Marc N — was B 284, UMS 284",
-        "HMS 2606 — was TB 222",
-        "Fight Multiple Myeloma — was ATB 852"
+        "Double Skin 550 \u2014 was RCM 250, B 250",
+        "RCM 252 \u2014 was B 252",
+        "Marc N \u2014 was B 284, UMS 284",
+        "HMS 2606 \u2014 was TB 222",
+        "Fight Multiple Myeloma \u2014 was ATB 852"
       ]
     }
   ]
