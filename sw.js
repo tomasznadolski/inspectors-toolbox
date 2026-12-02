@@ -18,7 +18,7 @@
  */
 'use strict';
 
-var VERSION = 'it-v42';
+var VERSION = 'it-v43';
 var CACHE = VERSION;
 
 var PRECACHE = [
@@ -78,6 +78,24 @@ self.addEventListener('fetch', function (event) {
 
   var isNav = req.mode === 'navigate' && req.destination !== 'iframe' && !/\.pdf($|\?)/i.test(url.pathname);
   var matchReq = isNav ? 'index.html' : req;
+
+  var isData = /\/data\/[^/]+\.json$/.test(url.pathname);
+  if (isData) {
+    // Network-first for data files: height/VEF updates must show on the open
+    // that has signal, not a later one. Cache remains the offline fallback.
+    event.respondWith(
+      fetch(req, { cache: 'no-store' }).then(function (res) {
+        if (res && res.status === 200) {
+          var copy = res.clone();
+          caches.open(CACHE).then(function (cache) { cache.put(req, copy); });
+        }
+        return res;
+      }).catch(function () {
+        return caches.match(req, { ignoreSearch: true });
+      })
+    );
+    return;
+  }
 
   event.respondWith(
     caches.match(matchReq, { ignoreSearch: true }).then(function (cached) {
