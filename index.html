@@ -793,6 +793,11 @@
     <label>First name<input id="gFirst" type="text" autocomplete="given-name" required></label>
     <label>Last name<input id="gLast" type="text" autocomplete="family-name" required></label>
     <label>Work phone<input id="gPhone" type="tel" autocomplete="tel" required></label>
+    <div class="gate-kind" role="radiogroup" aria-label="Device type">
+      <span class="gate-kind-label">This device is a:</span>
+      <label class="gate-radio"><input type="radio" name="gKind" value="Cell phone" checked> Cell phone</label>
+      <label class="gate-radio"><input type="radio" name="gKind" value="Laptop"> Laptop</label>
+    </div>
     <button type="submit" class="gate-btn">Activate</button>
     <p class="gate-note">Your name and work phone go to Tomasz Nadolski for activation. The app does not track how you use it.</p>
   </form>
@@ -817,6 +822,10 @@
 .gate-btn{background:#d9a441;color:#14100a;border:none;padding:12px;border-radius:8px;font-weight:700;text-align:center;text-decoration:none;cursor:pointer;font-size:15px}
 .gate-btn.alt{background:#22345c;color:#e8edf7}
 .gate-note{font-size:12px;color:#9fb0cc;margin:0}
+.gate-kind{display:flex;flex-direction:column;gap:6px}
+.gate-kind-label{font-size:13px;color:#9fb0cc}
+.gate-radio{flex-direction:row !important;align-items:center;gap:8px !important;font-size:15px !important;color:#e8edf7 !important;cursor:pointer}
+.gate-radio input{width:18px;height:18px;accent-color:#d9a441}
 </style>
 <script src="js/interp.js"></script>
 <script src="app.js"></script>

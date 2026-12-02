@@ -1743,7 +1743,7 @@
     return 'Unknown device';
   }
   function mailtoLink(idt) {
-    var body = encodeURIComponent('Inspector\'s Toolbox registration\n\nFirst name: ' + idt.first + '\nLast name: ' + idt.last + '\nWork phone: ' + idt.phone + '\nDevice code: ' + deviceId() + '\nDevice: ' + deviceLabel() + '\n\nPlease activate my access.');
+    var body = encodeURIComponent('Inspector\'s Toolbox registration\n\nFirst name: ' + idt.first + '\nLast name: ' + idt.last + '\nWork phone: ' + idt.phone + '\nDevice code: ' + deviceId() + '\nDevice type: ' + (idt.kind || deviceLabel()) + '\nDetected: ' + deviceLabel() + '\n\nPlease activate my access.');
     return 'mailto:tomasznadolski@live.com?subject=' + encodeURIComponent('Toolbox registration - ' + idt.first + ' ' + idt.last) + '&body=' + body;
   }
   async function check() {
@@ -1778,7 +1778,7 @@
     }
     if (status === 'allowed') { lock.style.display = 'none'; return; }
     document.getElementById('gateName').textContent = idt.first + ' ' + idt.last + ' · ' + idt.phone;
-    document.getElementById('gateDev').textContent = 'Device code: ' + deviceId() + ' (' + deviceLabel() + ')';
+    document.getElementById('gateDev').textContent = 'Device code: ' + deviceId() + ' (' + (idt.kind || deviceLabel()) + ')';
     document.getElementById('gateStatus').textContent = status === 'denied' ? 'Access denied' : 'Awaiting activation';
     document.getElementById('gateMsg').textContent = status === 'denied'
       ? 'Your access is switched off. Contact Tomasz Nadolski.'
@@ -1790,7 +1790,8 @@
     var form = document.getElementById('gateForm');
     if (form) form.addEventListener('submit', function (e) {
       e.preventDefault();
-      var idt = { first: document.getElementById('gFirst').value.trim(), last: document.getElementById('gLast').value.trim(), phone: document.getElementById('gPhone').value.trim() };
+      var kindEl = document.querySelector('input[name="gKind"]:checked');
+      var idt = { first: document.getElementById('gFirst').value.trim(), last: document.getElementById('gLast').value.trim(), phone: document.getElementById('gPhone').value.trim(), kind: kindEl ? kindEl.value : '' };
       if (!idt.first || !idt.last || !idt.phone) return;
       try { localStorage.setItem('itUser', JSON.stringify(idt)); } catch (err) {}
       window.location.href = mailtoLink(idt);
