@@ -9239,12 +9239,7 @@
               "table": "Innage",
               "strapped": "2020",
               "id": "c662"
-            }
-          ]
-        },
-        {
-          "tank": "202 index",
-          "charts": [
+            },
             {
               "label": "Chart \u00b7 settings not recorded",
               "files": 1,
@@ -9905,12 +9900,7 @@
               "strapped": "04/21/2017",
               "id": "c723",
               "by": "Saybolt LP"
-            }
-          ]
-        },
-        {
-          "tank": "225 h",
-          "charts": [
+            },
             {
               "label": "Innage chart \u00b7 settings not recorded",
               "files": 1,
@@ -9971,12 +9961,7 @@
               "gaugeHt": "57'-0 1/2\"",
               "strapped": "2022",
               "id": "c729"
-            }
-          ]
-        },
-        {
-          "tank": "A-15 h",
-          "charts": [
+            },
             {
               "label": "Innage chart \u00b7 strapped 2022",
               "files": 1,
@@ -9998,12 +9983,7 @@
               "strapped": "08/03/2022",
               "id": "c731",
               "by": "Saybolt LP"
-            }
-          ]
-        },
-        {
-          "tank": "A-17 h",
-          "charts": [
+            },
             {
               "label": "Innage chart \u00b7 strapped 2022",
               "files": 1,
@@ -10134,7 +10114,7 @@
           ]
         },
         {
-          "tank": "CH 17",
+          "tank": "CH-17",
           "charts": [
             {
               "label": "Innage chart \u00b7 32 API \u00b7 gauge ht 38'-9\" \u00b7 strapped 04/17/2014",
@@ -10145,43 +10125,13 @@
               "strapped": "04/17/2014",
               "id": "c742",
               "by": "Saybolt LP"
-            }
-          ]
-        },
-        {
-          "tank": "CH 17 h",
-          "charts": [
+            },
             {
               "label": "Innage chart \u00b7 settings not recorded",
               "files": 1,
               "table": "Innage",
               "settingsRecorded": false,
               "id": "c743"
-            }
-          ]
-        },
-        {
-          "tank": "CH 18 h",
-          "charts": [
-            {
-              "label": "Innage chart \u00b7 LOW ROOF \u00b7 strapped 2016",
-              "files": 1,
-              "table": "Innage",
-              "roof": "LOW ROOF",
-              "strapped": "2016",
-              "id": "c745"
-            }
-          ]
-        },
-        {
-          "tank": "CH 19 h",
-          "charts": [
-            {
-              "label": "Innage chart \u00b7 LOW ROOF",
-              "files": 1,
-              "table": "Innage",
-              "roof": "LOW ROOF",
-              "id": "c747"
             }
           ]
         },
@@ -10206,6 +10156,14 @@
               "strapped": "07/27/2016",
               "id": "c744",
               "by": "Saybolt LP"
+            },
+            {
+              "label": "Innage chart \u00b7 LOW ROOF \u00b7 strapped 2016",
+              "files": 1,
+              "table": "Innage",
+              "roof": "LOW ROOF",
+              "strapped": "2016",
+              "id": "c745"
             }
           ]
         },
@@ -10230,6 +10188,13 @@
               "strapped": "11/20/2015",
               "id": "c746",
               "by": "Saybolt LP"
+            },
+            {
+              "label": "Innage chart \u00b7 LOW ROOF",
+              "files": 1,
+              "table": "Innage",
+              "roof": "LOW ROOF",
+              "id": "c747"
             }
           ]
         },
@@ -10962,7 +10927,7 @@
           ]
         },
         {
-          "tank": "900 Inn a",
+          "tank": "900 Inn",
           "charts": [
             {
               "label": "Innage chart \u00b7 settings not recorded",
@@ -10970,12 +10935,7 @@
               "table": "Innage",
               "settingsRecorded": false,
               "id": "c811"
-            }
-          ]
-        },
-        {
-          "tank": "900 Inn b",
-          "charts": [
+            },
             {
               "label": "Innage chart \u00b7 settings not recorded",
               "files": 1,
