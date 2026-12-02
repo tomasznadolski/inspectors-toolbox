@@ -1,0 +1,768 @@
+{
+  "updated": "December 1, 2026",
+  "users": [
+    {
+      "first": "Tomasz",
+      "last": "Nadolski",
+      "phones": [
+        "9089410188",
+        "7329564696"
+      ],
+      "status": "allowed",
+      "registered": "2026-12-01",
+      "note": "Owner"
+    }
+  ],
+  "roster": [
+    {
+      "first": "AmSpec",
+      "last": "LLC",
+      "phone": "",
+      "group": "Office"
+    },
+    {
+      "first": "Main",
+      "last": "office",
+      "phone": "9088627272",
+      "group": "Office"
+    },
+    {
+      "first": "Main",
+      "last": "fax",
+      "phone": "9088627297",
+      "group": "Office"
+    },
+    {
+      "first": "Main",
+      "last": "lab",
+      "phone": "9089255527",
+      "group": "Office"
+    },
+    {
+      "first": "Dispatch",
+      "last": "phone line",
+      "phone": "9082750117",
+      "group": "Office"
+    },
+    {
+      "first": "Corporate",
+      "last": "/ Human Resources",
+      "phone": "9089257333",
+      "group": "Office"
+    },
+    {
+      "first": "Mahmoud",
+      "last": "Abdelhady",
+      "phone": "9084193015",
+      "group": "Inspectors"
+    },
+    {
+      "first": "John",
+      "last": "Abdelnoor",
+      "phone": "7324273011",
+      "group": "Inspectors"
+    },
+    {
+      "first": "Gamal",
+      "last": "Abdelsamed",
+      "phone": "7323406120",
+      "group": "Inspectors"
+    },
+    {
+      "first": "Rahman",
+      "last": "Adili",
+      "phone": "9088732078",
+      "group": "Inspectors"
+    },
+    {
+      "first": "Ahmed",
+      "last": "Ahmed",
+      "phone": "9084107504",
+      "group": "Inspectors"
+    },
+    {
+      "first": "Nawaf",
+      "last": "Akab",
+      "phone": "9083582159",
+      "group": "Inspectors"
+    },
+    {
+      "first": "Lincoln",
+      "last": "Albert",
+      "phone": "7324273023",
+      "group": "Inspectors"
+    },
+    {
+      "first": "Ronnie",
+      "last": "Alday",
+      "phone": "7329477128",
+      "group": "Inspectors"
+    },
+    {
+      "first": "Ahmed",
+      "last": "Ali",
+      "phone": "9084724320",
+      "group": "Inspectors"
+    },
+    {
+      "first": "Ali",
+      "last": "Allani",
+      "phone": "7323971360",
+      "group": "Inspectors"
+    },
+    {
+      "first": "Yacer",
+      "last": "Baaziz",
+      "phone": "9083915960",
+      "group": "Inspectors"
+    },
+    {
+      "first": "Zakarya",
+      "last": "Baaziz",
+      "phone": "7323970374",
+      "group": "Inspectors"
+    },
+    {
+      "first": "Edgar",
+      "last": "Borgoño",
+      "phone": "9084130427",
+      "group": "Inspectors"
+    },
+    {
+      "first": "Walid",
+      "last": "Boudjadi",
+      "phone": "9086667568",
+      "group": "Inspectors"
+    },
+    {
+      "first": "Omurcan",
+      "last": "Boz",
+      "phone": "9084726226",
+      "group": "Inspectors"
+    },
+    {
+      "first": "Manuel",
+      "last": "Cabahug",
+      "phone": "9086257406",
+      "group": "Inspectors"
+    },
+    {
+      "first": "John",
+      "last": "Cantelmi",
+      "phone": "9083709716",
+      "group": "Inspectors"
+    },
+    {
+      "first": "Paul",
+      "last": "Castillo",
+      "phone": "9088737448",
+      "group": "Inspectors"
+    },
+    {
+      "first": "Jose",
+      "last": "Cevallos",
+      "phone": "7322156659",
+      "group": "Inspectors"
+    },
+    {
+      "first": "Frank",
+      "last": "Cipriano",
+      "phone": "9084874928",
+      "group": "Inspectors"
+    },
+    {
+      "first": "Juan",
+      "last": "Cruz",
+      "phone": "7322946537",
+      "group": "Inspectors"
+    },
+    {
+      "first": "Gary",
+      "last": "Cupas",
+      "phone": "7323061359",
+      "group": "Inspectors"
+    },
+    {
+      "first": "Jude",
+      "last": "Egbunonwo",
+      "phone": "7324436447",
+      "group": "Inspectors"
+    },
+    {
+      "first": "Mohamed",
+      "last": "Elsawah",
+      "phone": "9086424810",
+      "group": "Inspectors"
+    },
+    {
+      "first": "Eric",
+      "last": "Eschenbrenner",
+      "phone": "7329566405",
+      "group": "Inspectors"
+    },
+    {
+      "first": "Elmo",
+      "last": "Escobar",
+      "phone": "7323979649",
+      "group": "Inspectors"
+    },
+    {
+      "first": "Manuel",
+      "last": "Esmoris",
+      "phone": "9089562030",
+      "group": "Inspectors"
+    },
+    {
+      "first": "Alan",
+      "last": "Estrada Castro",
+      "phone": "9088725045",
+      "group": "Inspectors"
+    },
+    {
+      "first": "Awad",
+      "last": "Fakhry",
+      "phone": "9084473038",
+      "group": "Inspectors"
+    },
+    {
+      "first": "Claudio",
+      "last": "Ferretto",
+      "phone": "9089671241",
+      "group": "Inspectors"
+    },
+    {
+      "first": "Mathew",
+      "last": "Garcia",
+      "phone": "9084720302",
+      "group": "Inspectors"
+    },
+    {
+      "first": "Jaime",
+      "last": "Geraldizo",
+      "phone": "7327102291",
+      "group": "Inspectors"
+    },
+    {
+      "first": "Abderrhmana",
+      "last": "Guira",
+      "phone": "9083915962",
+      "group": "Inspectors"
+    },
+    {
+      "first": "Constancio",
+      "last": "Ira",
+      "phone": "9085876391",
+      "group": "Inspectors"
+    },
+    {
+      "first": "MD",
+      "last": "Islam",
+      "phone": "7327420569",
+      "group": "Inspectors"
+    },
+    {
+      "first": "Mohamed",
+      "last": "Ismael",
+      "phone": "9082669499",
+      "group": "Inspectors"
+    },
+    {
+      "first": "Hany",
+      "last": "Ismail",
+      "phone": "7329979453",
+      "group": "Inspectors"
+    },
+    {
+      "first": "Rafik",
+      "last": "Jaouhar",
+      "phone": "7323317371",
+      "group": "Inspectors"
+    },
+    {
+      "first": "Mina",
+      "last": "Kaldas",
+      "phone": "6099175664",
+      "group": "Inspectors"
+    },
+    {
+      "first": "Kreshnik",
+      "last": "Kofsha",
+      "phone": "9086321541",
+      "group": "Inspectors"
+    },
+    {
+      "first": "Lahorra.",
+      "last": "Enrico",
+      "phone": "9084721471",
+      "group": "Inspectors"
+    },
+    {
+      "first": "Alvin",
+      "last": "Lewis",
+      "phone": "9084250196",
+      "group": "Inspectors"
+    },
+    {
+      "first": "Edward",
+      "last": "Liabach",
+      "phone": "9084130425",
+      "group": "Inspectors"
+    },
+    {
+      "first": "Medhat",
+      "last": "Mahgoub",
+      "phone": "9085003563",
+      "group": "Inspectors"
+    },
+    {
+      "first": "Baftjar",
+      "last": "Mahmutaj",
+      "phone": "7322885248",
+      "group": "Inspectors"
+    },
+    {
+      "first": "Eltinor",
+      "last": "Mahmutaj",
+      "phone": "7323974383",
+      "group": "Inspectors"
+    },
+    {
+      "first": "Charles",
+      "last": "Makowicz",
+      "phone": "9086720402",
+      "group": "Inspectors"
+    },
+    {
+      "first": "Jayson",
+      "last": "Manalo",
+      "phone": "9086321482",
+      "group": "Inspectors"
+    },
+    {
+      "first": "Santiago",
+      "last": "Manzano",
+      "phone": "9085833091",
+      "group": "Inspectors"
+    },
+    {
+      "first": "Juan",
+      "last": "Marine",
+      "phone": "9089670348",
+      "group": "Inspectors"
+    },
+    {
+      "first": "Mikhail",
+      "last": "Medvedev",
+      "phone": "9084874627",
+      "group": "Inspectors"
+    },
+    {
+      "first": "Roger",
+      "last": "Mendoza",
+      "phone": "7323976440",
+      "group": "Inspectors"
+    },
+    {
+      "first": "Kamber",
+      "last": "Metani",
+      "phone": "9084721381",
+      "group": "Inspectors"
+    },
+    {
+      "first": "Jiray",
+      "last": "Miller",
+      "phone": "9088012731",
+      "group": "Inspectors"
+    },
+    {
+      "first": "Karim",
+      "last": "Mohamed",
+      "phone": "7324348083",
+      "group": "Inspectors"
+    },
+    {
+      "first": "Mohamed",
+      "last": "Mohamed",
+      "phone": "9086662027",
+      "group": "Inspectors"
+    },
+    {
+      "first": "Moustafa",
+      "last": "Mohamed",
+      "phone": "9085140209",
+      "group": "Inspectors"
+    },
+    {
+      "first": "Tomasz",
+      "last": "Nadolski",
+      "phone": "7329564696",
+      "group": "Inspectors"
+    },
+    {
+      "first": "Paul",
+      "last": "Navarro",
+      "phone": "9086320946",
+      "group": "Inspectors"
+    },
+    {
+      "first": "Sean",
+      "last": "Noone",
+      "phone": "9082907152",
+      "group": "Inspectors"
+    },
+    {
+      "first": "Alexis",
+      "last": "Perez",
+      "phone": "9085654901",
+      "group": "Inspectors"
+    },
+    {
+      "first": "Louis",
+      "last": "Petrone",
+      "phone": "9082209779",
+      "group": "Inspectors"
+    },
+    {
+      "first": "Phillip",
+      "last": "Pinto",
+      "phone": "9082428144",
+      "group": "Inspectors"
+    },
+    {
+      "first": "Jeisson",
+      "last": "Prett - Gomez",
+      "phone": "7329567112",
+      "group": "Inspectors"
+    },
+    {
+      "first": "Justin",
+      "last": "Quinones",
+      "phone": "7326663290",
+      "group": "Inspectors"
+    },
+    {
+      "first": "Oscar",
+      "last": "Rojas",
+      "phone": "9089476199",
+      "group": "Inspectors"
+    },
+    {
+      "first": "Elton",
+      "last": "Ruda",
+      "phone": "9086257408",
+      "group": "Inspectors"
+    },
+    {
+      "first": "Arsen",
+      "last": "Sadikllari",
+      "phone": "9084193042",
+      "group": "Inspectors"
+    },
+    {
+      "first": "Abdelhakim",
+      "last": "Salama",
+      "phone": "7324253234",
+      "group": "Inspectors"
+    },
+    {
+      "first": "Roland",
+      "last": "Shuli",
+      "phone": "7326476837",
+      "group": "Inspectors"
+    },
+    {
+      "first": "Roger",
+      "last": "Soares",
+      "phone": "9083473703",
+      "group": "Inspectors"
+    },
+    {
+      "first": "CJ",
+      "last": "Stahlhut",
+      "phone": "9087977820",
+      "group": "Inspectors"
+    },
+    {
+      "first": "Glenn",
+      "last": "Temple",
+      "phone": "9082476344",
+      "group": "Inspectors"
+    },
+    {
+      "first": "Efren",
+      "last": "Udarbe",
+      "phone": "7323060190",
+      "group": "Inspectors"
+    },
+    {
+      "first": "Julio",
+      "last": "Valladares",
+      "phone": "9084474139",
+      "group": "Inspectors"
+    },
+    {
+      "first": "Mina",
+      "last": "Wadid",
+      "phone": "9086619797",
+      "group": "Inspectors"
+    },
+    {
+      "first": "Rageb",
+      "last": "Waer",
+      "phone": "9084776483",
+      "group": "Inspectors"
+    },
+    {
+      "first": "Jonathan",
+      "last": "Wheeler",
+      "phone": "7327816309",
+      "group": "Inspectors"
+    },
+    {
+      "first": "Lenny",
+      "last": "Acosta",
+      "phone": "7323091623",
+      "group": "Operations"
+    },
+    {
+      "first": "Kevin",
+      "last": "Alushllari",
+      "phone": "9084873705",
+      "group": "Operations"
+    },
+    {
+      "first": "Nick",
+      "last": "Benz",
+      "phone": "9089673510",
+      "group": "Operations"
+    },
+    {
+      "first": "Kevin",
+      "last": "Chalk",
+      "phone": "9084874291",
+      "group": "Operations"
+    },
+    {
+      "first": "Daniel",
+      "last": "D'Ambrosi",
+      "phone": "9082669228",
+      "group": "Operations"
+    },
+    {
+      "first": "Nicolas",
+      "last": "Escudero",
+      "phone": "9084635449",
+      "group": "Operations"
+    },
+    {
+      "first": "David",
+      "last": "Figueiredo",
+      "phone": "2017761468",
+      "group": "Operations"
+    },
+    {
+      "first": "James",
+      "last": "Ford",
+      "phone": "9086619795",
+      "group": "Operations"
+    },
+    {
+      "first": "Aubrielle",
+      "last": "Giumarra",
+      "phone": "2018356053",
+      "group": "Operations"
+    },
+    {
+      "first": "Kelly",
+      "last": "Grogan",
+      "phone": "2014810289",
+      "group": "Operations"
+    },
+    {
+      "first": "Chris",
+      "last": "Guenther",
+      "phone": "7329086633",
+      "group": "Operations"
+    },
+    {
+      "first": "Ahmed",
+      "last": "Hegazi",
+      "phone": "7328741858",
+      "group": "Operations"
+    },
+    {
+      "first": "Ana",
+      "last": "Hughes",
+      "phone": "9083356299",
+      "group": "Operations"
+    },
+    {
+      "first": "Armindo",
+      "last": "Janela",
+      "phone": "9088587836",
+      "group": "Operations"
+    },
+    {
+      "first": "Chris",
+      "last": "Koeck",
+      "phone": "9084633077",
+      "group": "Operations"
+    },
+    {
+      "first": "Nick",
+      "last": "Lang",
+      "phone": "7324255173",
+      "group": "Operations"
+    },
+    {
+      "first": "Amit (IT)",
+      "last": "Macwan",
+      "phone": "2017795676",
+      "group": "Operations"
+    },
+    {
+      "first": "Kevin",
+      "last": "Martin",
+      "phone": "7323978851",
+      "group": "Operations"
+    },
+    {
+      "first": "Vincent",
+      "last": "Millan",
+      "phone": "9084729667",
+      "group": "Operations"
+    },
+    {
+      "first": "Brittney",
+      "last": "Miller",
+      "phone": "9084200516",
+      "group": "Operations"
+    },
+    {
+      "first": "Daniel",
+      "last": "Milstein",
+      "phone": "7329566159",
+      "group": "Operations"
+    },
+    {
+      "first": "Brian",
+      "last": "Nixon",
+      "phone": "9082024877",
+      "group": "Operations"
+    },
+    {
+      "first": "Steve",
+      "last": "O'Donnell",
+      "phone": "9082203999",
+      "group": "Operations"
+    },
+    {
+      "first": "Brian",
+      "last": "Olivera",
+      "phone": "9089562476",
+      "group": "Operations"
+    },
+    {
+      "first": "Justin",
+      "last": "Oxley",
+      "phone": "9088737496",
+      "group": "Operations"
+    },
+    {
+      "first": "Dorukhan",
+      "last": "Ozbey",
+      "phone": "7327426756",
+      "group": "Operations"
+    },
+    {
+      "first": "Jhonatan (IT)",
+      "last": "Perez",
+      "phone": "7327597230",
+      "group": "Operations"
+    },
+    {
+      "first": "Ken",
+      "last": "Rothmund",
+      "phone": "9084631780",
+      "group": "Operations"
+    },
+    {
+      "first": "John",
+      "last": "Rutowski",
+      "phone": "9082427229",
+      "group": "Operations"
+    },
+    {
+      "first": "Denise",
+      "last": "Salotti",
+      "phone": "9084877646",
+      "group": "Operations"
+    },
+    {
+      "first": "Maxwell",
+      "last": "Schmitt",
+      "phone": "9084510500",
+      "group": "Operations"
+    },
+    {
+      "first": "Mahmoud",
+      "last": "Shahin",
+      "phone": "7324273009",
+      "group": "Operations"
+    },
+    {
+      "first": "Vladimir",
+      "last": "Shumeev",
+      "phone": "9082907372",
+      "group": "Operations"
+    },
+    {
+      "first": "Andrew",
+      "last": "Skelly",
+      "phone": "7323069034",
+      "group": "Operations"
+    },
+    {
+      "first": "Sam",
+      "last": "Soliman",
+      "phone": "9083131836",
+      "group": "Operations"
+    },
+    {
+      "first": "Andres",
+      "last": "Sosa",
+      "phone": "9084877198",
+      "group": "Operations"
+    },
+    {
+      "first": "Danny",
+      "last": "Stolba",
+      "phone": "9084870189",
+      "group": "Operations"
+    },
+    {
+      "first": "Roger",
+      "last": "Stolba",
+      "phone": "9084130431",
+      "group": "Operations"
+    },
+    {
+      "first": "Mario",
+      "last": "Sulla",
+      "phone": "9087981331",
+      "group": "Operations"
+    },
+    {
+      "first": "Jarrod",
+      "last": "Tasnady",
+      "phone": "7323729439",
+      "group": "Operations"
+    },
+    {
+      "first": "Rich",
+      "last": "Traver",
+      "phone": "9084131123",
+      "group": "Operations"
+    }
+  ]
+}
