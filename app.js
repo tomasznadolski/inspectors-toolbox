@@ -1720,8 +1720,30 @@
   var norm = function (s) { return (s || '').toLowerCase().replace(/[^a-z0-9 ]/g, '').replace(/\s+/g, ' ').trim(); };
   var digits = function (s) { return (s || '').replace(/\D/g, '').replace(/^1(\d{10})$/, '$1'); };
   function identity() { try { return JSON.parse(localStorage.getItem('itUser') || 'null'); } catch (e) { return null; } }
+  function deviceId() {
+    try {
+      var d = localStorage.getItem('itDeviceId');
+      if (!d) {
+        var chars = 'ABCDEFGHJKMNPQRSTUVWXYZ23456789', s = '';
+        for (var i = 0; i < 8; i++) s += chars.charAt(Math.floor(Math.random() * chars.length));
+        d = 'D-' + s;
+        localStorage.setItem('itDeviceId', d);
+      }
+      return d;
+    } catch (e) { return 'D-UNKNOWN'; }
+  }
+  function deviceLabel() {
+    var ua = navigator.userAgent || '';
+    if (/iPhone/.test(ua)) return 'iPhone';
+    if (/iPad/.test(ua)) return 'iPad';
+    if (/Android/.test(ua)) return 'Android phone';
+    if (/Windows/.test(ua)) return 'Windows laptop/desktop';
+    if (/Macintosh/.test(ua)) return 'Mac';
+    if (/Linux/.test(ua)) return 'Linux computer';
+    return 'Unknown device';
+  }
   function mailtoLink(idt) {
-    var body = encodeURIComponent('Inspector\'s Toolbox registration\n\nFirst name: ' + idt.first + '\nLast name: ' + idt.last + '\nWork phone: ' + idt.phone + '\n\nPlease activate my access.');
+    var body = encodeURIComponent('Inspector\'s Toolbox registration\n\nFirst name: ' + idt.first + '\nLast name: ' + idt.last + '\nWork phone: ' + idt.phone + '\nDevice code: ' + deviceId() + '\nDevice: ' + deviceLabel() + '\n\nPlease activate my access.');
     return 'mailto:tomasznadolski@live.com?subject=' + encodeURIComponent('Toolbox registration - ' + idt.first + ' ' + idt.last) + '&body=' + body;
   }
   async function check() {
@@ -1739,7 +1761,14 @@
         var u = lic.users[i];
         if (norm(u.first) === norm(idt.first) && norm(u.last) === norm(idt.last)) {
           var ph = (u.phones || []).map(digits);
-          if (!ph.length || ph.indexOf(digits(idt.phone)) >= 0) status = u.status;
+          if (!ph.length || ph.indexOf(digits(idt.phone)) >= 0) {
+            status = u.status;
+            if (u.deviceLock && u.devices && u.devices.length) {
+              var mine = deviceId(), ok = false;
+              for (var k = 0; k < u.devices.length; k++) if (u.devices[k].id === mine) ok = true;
+              if (!ok) status = 'pending';
+            }
+          }
         }
       }
       try { localStorage.setItem('itGateStatus', status); } catch (e) {}
@@ -1749,6 +1778,7 @@
     }
     if (status === 'allowed') { lock.style.display = 'none'; return; }
     document.getElementById('gateName').textContent = idt.first + ' ' + idt.last + ' · ' + idt.phone;
+    document.getElementById('gateDev').textContent = 'Device code: ' + deviceId() + ' (' + deviceLabel() + ')';
     document.getElementById('gateStatus').textContent = status === 'denied' ? 'Access denied' : 'Awaiting activation';
     document.getElementById('gateMsg').textContent = status === 'denied'
       ? 'Your access is switched off. Contact Tomasz Nadolski.'
