@@ -786,6 +786,37 @@
   <button class="dock-item" data-nav="more">More</button>
 </nav>
 
+<div id="gateReg" class="gate" style="display:none">
+  <form id="gateForm" class="gate-card">
+    <h2>Inspector's Toolbox</h2>
+    <p class="gate-sub">Register this device to use the app.</p>
+    <label>First name<input id="gFirst" type="text" autocomplete="given-name" required></label>
+    <label>Last name<input id="gLast" type="text" autocomplete="family-name" required></label>
+    <label>Work phone<input id="gPhone" type="tel" autocomplete="tel" required></label>
+    <button type="submit" class="gate-btn">Activate</button>
+    <p class="gate-note">Your name and work phone go to Tomasz Nadolski for activation. The app does not track how you use it.</p>
+  </form>
+</div>
+<div id="gateLock" class="gate" style="display:none">
+  <div class="gate-card">
+    <h2 id="gateStatus">Awaiting activation</h2>
+    <p class="gate-sub" id="gateName"></p>
+    <p id="gateMsg"></p>
+    <a id="gateReq" class="gate-btn" href="#">Send activation request</a>
+    <button id="gateRecheck" class="gate-btn alt" type="button">Re-check status</button>
+  </div>
+</div>
+<style>
+.gate{position:fixed;inset:0;z-index:9999;background:#0b1220;align-items:center;justify-content:center;padding:18px}
+.gate-card{background:#131f38;border:1px solid #2a3a5f;border-radius:14px;padding:22px;max-width:380px;width:100%;color:#e8edf7;display:flex;flex-direction:column;gap:10px}
+.gate-card h2{margin:0;font-size:20px}
+.gate-sub{color:#9fb0cc;margin:0}
+.gate-card label{display:flex;flex-direction:column;gap:4px;font-size:13px;color:#9fb0cc}
+.gate-card input{padding:10px;border-radius:8px;border:1px solid #2a3a5f;background:#0b1220;color:#e8edf7;font-size:16px}
+.gate-btn{background:#d9a441;color:#14100a;border:none;padding:12px;border-radius:8px;font-weight:700;text-align:center;text-decoration:none;cursor:pointer;font-size:15px}
+.gate-btn.alt{background:#22345c;color:#e8edf7}
+.gate-note{font-size:12px;color:#9fb0cc;margin:0}
+</style>
 <script src="js/interp.js"></script>
 <script src="app.js"></script>
 <script>

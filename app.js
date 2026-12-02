@@ -1714,3 +1714,60 @@
 
   show(HOME);
 })();
+
+// ---------- Access gate: registration + license status ----------
+(function () {
+  var norm = function (s) { return (s || '').toLowerCase().replace(/[^a-z0-9 ]/g, '').replace(/\s+/g, ' ').trim(); };
+  var digits = function (s) { return (s || '').replace(/\D/g, '').replace(/^1(\d{10})$/, '$1'); };
+  function identity() { try { return JSON.parse(localStorage.getItem('itUser') || 'null'); } catch (e) { return null; } }
+  function mailtoLink(idt) {
+    var body = encodeURIComponent('Inspector\'s Toolbox registration\n\nFirst name: ' + idt.first + '\nLast name: ' + idt.last + '\nWork phone: ' + idt.phone + '\n\nPlease activate my access.');
+    return 'mailto:tomasznadolski@live.com?subject=' + encodeURIComponent('Toolbox registration - ' + idt.first + ' ' + idt.last) + '&body=' + body;
+  }
+  async function check() {
+    var reg = document.getElementById('gateReg'), lock = document.getElementById('gateLock');
+    if (!reg || !lock) return;
+    var idt = identity();
+    if (!idt) { reg.style.display = 'flex'; lock.style.display = 'none'; return; }
+    reg.style.display = 'none';
+    var lic = null;
+    try { var r = await fetch('data/licenses.json', { cache: 'no-store' }); if (r.ok) lic = await r.json(); } catch (e) {}
+    var status = null;
+    if (lic && lic.users) {
+      status = 'pending';
+      for (var i = 0; i < lic.users.length; i++) {
+        var u = lic.users[i];
+        if (norm(u.first) === norm(idt.first) && norm(u.last) === norm(idt.last)) {
+          var ph = (u.phones || []).map(digits);
+          if (!ph.length || ph.indexOf(digits(idt.phone)) >= 0) status = u.status;
+        }
+      }
+      try { localStorage.setItem('itGateStatus', status); } catch (e) {}
+    } else {
+      try { status = localStorage.getItem('itGateStatus'); } catch (e) {}
+      if (!status) status = 'pending';
+    }
+    if (status === 'allowed') { lock.style.display = 'none'; return; }
+    document.getElementById('gateName').textContent = idt.first + ' ' + idt.last + ' · ' + idt.phone;
+    document.getElementById('gateStatus').textContent = status === 'denied' ? 'Access denied' : 'Awaiting activation';
+    document.getElementById('gateMsg').textContent = status === 'denied'
+      ? 'Your access is switched off. Contact Tomasz Nadolski.'
+      : 'Your registration is in. The app unlocks as soon as Tomasz switches you on.';
+    document.getElementById('gateReq').href = mailtoLink(idt);
+    lock.style.display = 'flex';
+  }
+  document.addEventListener('DOMContentLoaded', function () {
+    var form = document.getElementById('gateForm');
+    if (form) form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var idt = { first: document.getElementById('gFirst').value.trim(), last: document.getElementById('gLast').value.trim(), phone: document.getElementById('gPhone').value.trim() };
+      if (!idt.first || !idt.last || !idt.phone) return;
+      try { localStorage.setItem('itUser', JSON.stringify(idt)); } catch (err) {}
+      window.location.href = mailtoLink(idt);
+      setTimeout(check, 600);
+    });
+    var rc = document.getElementById('gateRecheck');
+    if (rc) rc.addEventListener('click', check);
+    check();
+  });
+})();
