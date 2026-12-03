@@ -334,6 +334,12 @@ button.card.tool-link:hover{border-color:rgba(224,164,88,.45)}
 .rh-table th, .rh-table td { border: 1px solid var(--border); padding: 6px 8px; text-align: left; font-size: 15px; }
 .rh-table th { background: var(--surface2)); }
 .rh-copy { display: flex; gap: 8px; margin-top: 10px; flex-wrap: wrap; }
+.rh-cols{ display:flex; gap:12px; flex-wrap:wrap; margin-top:8px; }
+.rh-col{ flex:1 1 170px; border:1px solid var(--border); border-radius:8px; padding:8px 10px; }
+.rh-col-head{ display:flex; justify-content:space-between; align-items:center; gap:8px; font-weight:700; margin-bottom:6px; }
+.rh-val{ padding:2px 0; font-size:15px; }
+.rh-tank{ user-select:none; -webkit-user-select:none; color:var(--muted); margin-right:10px; font-size:13px; }
+
 
 /* ---------- hero banner (front page) ---------- */
 .front { position: relative; border-radius: 14px; overflow: hidden; margin-bottom: 14px; border: 1px solid rgba(224,164,88,.25); }
@@ -386,16 +392,16 @@ td.tagcell { font-weight: 700; }
 /* Tags chart sections + equipment inventory cards (Dec 1, 2026) */
 .nx-tagsec td{ font-weight:700; letter-spacing:.06em; padding:9px 10px; background:rgba(128,128,128,.20); }
 .nx-tagsec-all td{ background:transparent; border-top:16px solid rgba(128,128,128,.28); }
-.eq-unit{ border:1px solid rgba(128,128,128,.38); border-radius:10px; padding:10px 12px; margin:0 0 10px; }
-.eq-unit.eq-out{ background:#fdf0f0; border-color:rgba(180,40,40,.5); }
-.eq-unit.eq-in{ background:#f0f8f1; }
+.eq-unit{ border:1px solid rgba(128,128,128,.38); border-radius:10px; padding:10px 12px; margin:0 0 10px; color:#0d0d0d; }
+.eq-unit.eq-out{ background:#f4a7a7; border-color:#b03030; }
+.eq-unit.eq-in{ background:#a3d9ae; border-color:#3d8b4f; }
 .eq-legend{ display:flex; gap:8px; flex-wrap:wrap; margin-top:8px; }
 .eq-chip{ display:inline-block; padding:3px 10px; border-radius:999px; font-size:13px; font-weight:700; }
-.eq-chip.eq-in{ background:#dff2e3; color:#1d5c2e; }
-.eq-chip.eq-out{ background:#fbdcdc; color:#7a1f1f; }
-.eq-name{ font-weight:700; margin-bottom:6px; }
-.eq-line{ display:flex; justify-content:space-between; gap:14px; padding:2px 0; }
-.eq-line span{ opacity:.62; }
+.eq-chip.eq-in{ background:#a3d9ae; color:#0d3d1a; }
+.eq-chip.eq-out{ background:#f4a7a7; color:#5f1414; }
+.eq-name{ font-weight:700; margin-bottom:6px; color:#000; }
+.eq-line{ display:flex; justify-content:space-between; gap:14px; padding:2px 0; color:#000; font-weight:600; }
+.eq-line span{ opacity:1; color:#242424; font-weight:400; }
 
 /* Contacts section chips (Dec 1, 2026) */
 .wk-chips{ display:flex; flex-wrap:wrap; gap:8px; margin:0 0 12px; }
