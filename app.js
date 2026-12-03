@@ -1754,7 +1754,7 @@
     return 'Unknown device';
   }
   function mailtoLink(idt) {
-    var body = encodeURIComponent('Inspector\'s Toolbox registration\n\nFirst name: ' + idt.first + '\nLast name: ' + idt.last + '\nWork phone: ' + idt.phone + '\nDevice code: ' + deviceId() + '\nDevice type: ' + (idt.kind || deviceLabel()) + '\nDetected: ' + deviceLabel() + '\n\nPlease activate my access.');
+    var body = encodeURIComponent('Inspector\'s Toolbox registration\n\nFirst name: ' + idt.first + '\nLast name: ' + idt.last + '\nWork phone: ' + idt.phone + '\nDevice code: ' + deviceId() + '\nDevice type: ' + (idt.kind || deviceLabel()) + '\nDetected: ' + deviceLabel() + '\nDisclaimer acknowledged: Yes\n\nPlease activate my access.');
     return 'mailto:tomasznadolski@live.com?subject=' + encodeURIComponent('Toolbox registration - ' + idt.first + ' ' + idt.last) + '&body=' + body;
   }
   async function check() {
