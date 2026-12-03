@@ -34,7 +34,7 @@
         <button class="nav-item" data-nav="contacts">Contacts</button>
         <button class="nav-item" data-nav="guides">Guides &amp; Checklists</button>
         <button class="nav-item" data-nav="draftmarks">Draft Marks</button>
-        <button class="nav-item" data-nav="fieldbook">Field Book</button>
+        <button class="nav-item" data-nav="guides" data-gmode-link="fieldbook">Field Book</button>
         <button class="nav-item" data-nav="apichapters">API Chapters</button>
         <button class="nav-item" data-nav="vocab">Vocabulary</button>
       </div>
@@ -636,34 +636,48 @@
           <button class="seg-btn" data-gmode="barge" type="button">Barge Inspectors</button>
           <button class="seg-btn" data-gmode="ship" type="button">Ship Inspectors</button>
           <button class="seg-btn" data-gmode="sampler" type="button">Samplers</button>
+          <button class="seg-btn" data-gmode="fieldbook" type="button">Field Book</button>
         </div>
       </div>
       <div class="hub-panel" id="gpanel-barge"></div>
       <div class="hub-panel" id="gpanel-ship" hidden></div>
       <div class="hub-panel" id="gpanel-sampler" hidden></div>
+      <div class="hub-panel" id="gpanel-fieldbook" hidden>
+        <div class="card">
+          <h3>Field Book Instructions</h3>
+          <p class="muted small">The full field book — New York Harbor's new gauge tickets, the COC and every instruction page. All 9 pages are below — scroll down, pinch to zoom.</p>
+          <img class="fb-page" src="docs/fieldbook-p1.jpg" alt="Field Book page 1">
+          <img class="fb-page" src="docs/fieldbook-p2.jpg" alt="Field Book page 2" loading="lazy">
+          <img class="fb-page" src="docs/fieldbook-p3.jpg" alt="Field Book page 3" loading="lazy">
+          <img class="fb-page" src="docs/fieldbook-p4.jpg" alt="Field Book page 4" loading="lazy">
+          <img class="fb-page" src="docs/fieldbook-p5.jpg" alt="Field Book page 5" loading="lazy">
+          <img class="fb-page" src="docs/fieldbook-p6.jpg" alt="Field Book page 6" loading="lazy">
+          <img class="fb-page" src="docs/fieldbook-p7.jpg" alt="Field Book page 7" loading="lazy">
+          <img class="fb-page" src="docs/fieldbook-p8.jpg" alt="Field Book page 8" loading="lazy">
+          <img class="fb-page" src="docs/fieldbook-p9.jpg" alt="Field Book page 9" loading="lazy">
+          <p class="muted small">Prefer the file itself? <a href="docs/fieldbook.pdf" target="_blank" rel="noopener">Open the Field Book PDF</a></p>
+        </div>
+        <div class="card">
+          <h3>Gauge Tickets &amp; Paperwork — Current Admin Rules</h3>
+          <ul class="nx-list">
+            <li>Fill out the top of every gauge ticket. Nothing blank — write N/A where a field does not apply.</li>
+            <li>Job # — last 5 digits only. Circle the job type.</li>
+            <li>IM # — the 7-digit number from the job order, next to the barge or vessel name. Irving jobs require it; any other job, write N/A.</li>
+            <li>Full terminal name and state (NY / NJ) on all paperwork — never abbreviate. Full file number (110-26-00000).</li>
+            <li>Serial numbers — the FULL number, exactly as on the calibration certificate: PET, gauge tape, NIST thermometer, MMC, HERMetic. Never just the last four digits.</li>
+            <li>PET / NIST comparison — write the actual temps shown.</li>
+            <li>Time logs complete, in the book and the workbook, open to close, for every move: loads, discharges, pump overs, tank transfers.</li>
+            <li>Every inspector on the job is named in the book and the workbook. Not on the move — your name does not go on the paperwork. Opener and closer both named when they differ.</li>
+            <li>Samples drawn per the job order. Handing samples to someone else — fill out the COC.</li>
+            <li>All books and samples into the office after every job. Complete the folders in the bins; leave finished folders on Kelly's desk.</li>
+            <li>Don't know how to fill out the books — see Kelly or Lenny.</li>
+          </ul>
+        </div>
+      </div>
       <div class="hub-panel" id="gpanel-extra">
         <div class="card">
           <h3>Important information</h3>
           <div id="gdSheetNotes"></div>
-        </div>
-        <div class="card">
-          <h3>Field Book Instructions</h3>
-          <p class="muted small">The full field book — New York Harbor's new gauge tickets, the COC and every instruction page. Scroll and pinch to zoom. The admin rules are below the document.</p>
-          <iframe class="nx-doc-frame" src="docs/fieldbook.pdf" title="Field Book Instructions"></iframe>
-        <h4>Gauge Tickets &amp; Paperwork — Current Admin Rules</h4>
-        <ul class="nx-list">
-          <li>Fill out the top of every gauge ticket. Nothing blank — write N/A where a field does not apply.</li>
-          <li>Job # — last 5 digits only. Circle the job type.</li>
-          <li>IM # — the 7-digit number from the job order, next to the barge or vessel name. Irving jobs require it; any other job, write N/A.</li>
-          <li>Full terminal name and state (NY / NJ) on all paperwork — never abbreviate. Full file number (110-26-00000).</li>
-          <li>Serial numbers — the FULL number, exactly as on the calibration certificate: PET, gauge tape, NIST thermometer, MMC, HERMetic. Never just the last four digits.</li>
-          <li>PET / NIST comparison — write the actual temps shown.</li>
-          <li>Time logs complete, in the book and the workbook, open to close, for every move: loads, discharges, pump overs, tank transfers.</li>
-          <li>Every inspector on the job is named in the book and the workbook. Not on the move — your name does not go on the paperwork. Opener and closer both named when they differ.</li>
-          <li>Samples drawn per the job order. Handing samples to someone else — fill out the COC.</li>
-          <li>All books and samples into the office after every job. Complete the folders in the bins; leave finished folders on Kelly's desk.</li>
-          <li>Don't know how to fill out the books — see Kelly or Lenny.</li>
-        </ul>
         </div>
       </div>
     </section>
@@ -688,31 +702,6 @@
           <h4 class="nx-doc-h">Test — questions &amp; answers</h4>
           <div id="dmQa" class="nx-qa"></div>
         </div>
-      </div>
-    </section>
-
-    <!-- FIELD BOOK -->
-    <section class="page" id="page-fieldbook" hidden>
-      <div class="card">
-        <h2>Field Book Instructions</h2>
-        <p class="muted small">The full field book — New York Harbor's new gauge tickets, the COC and every instruction page. Scroll and pinch to zoom. The admin rules are below the document.</p>
-        <iframe id="fbFrame" class="nx-doc-frame" title="Field Book Instructions"></iframe>
-      </div>
-      <div class="card">
-        <h3>Gauge Tickets &amp; Paperwork — Current Admin Rules</h3>
-        <ul class="nx-list">
-          <li>Fill out the top of every gauge ticket. Nothing blank — write N/A where a field does not apply.</li>
-          <li>Job # — last 5 digits only. Circle the job type.</li>
-          <li>IM # — the 7-digit number from the job order, next to the barge or vessel name. Irving jobs require it; any other job, write N/A.</li>
-          <li>Full terminal name and state (NY / NJ) on all paperwork — never abbreviate. Full file number (110-26-00000).</li>
-          <li>Serial numbers — the FULL number, exactly as on the calibration certificate: PET, gauge tape, NIST thermometer, MMC, HERMetic. Never just the last four digits.</li>
-          <li>PET / NIST comparison — write the actual temps shown.</li>
-          <li>Time logs complete, in the book and the workbook, open to close, for every move: loads, discharges, pump overs, tank transfers.</li>
-          <li>Every inspector on the job is named in the book and the workbook. Not on the move — your name does not go on the paperwork. Opener and closer both named when they differ.</li>
-          <li>Samples drawn per the job order. Handing samples to someone else — fill out the COC.</li>
-          <li>All books and samples into the office after every job. Complete the folders in the bins; leave finished folders on Kelly's desk.</li>
-          <li>Don't know how to fill out the books — see Kelly or Lenny.</li>
-        </ul>
       </div>
     </section>
 
@@ -771,7 +760,7 @@
         <button class="card tool-link" data-nav="contacts"><div class="tool-name">Contacts</div><div class="muted small">Dispatch, terminals, barge companies.</div></button>
         <button class="card tool-link" data-nav="guides"><div class="tool-name">Guides &amp; Checklists</div><div class="muted small">Barge, ship and sampler guidelines, checklists, discrepancy steps.</div></button>
         <button class="card tool-link" data-nav="draftmarks"><div class="tool-name">Draft Marks</div><div class="muted small">Draft mark reading lessons.</div></button>
-        <button class="card tool-link" data-nav="fieldbook"><div class="tool-name">Field Book</div><div class="muted small">Reference pages from the field book.</div></button>
+        <button class="card tool-link" data-nav="guides" data-gmode-link="fieldbook"><div class="tool-name">Field Book</div><div class="muted small">The field book and the paperwork admin rules — in Guides &amp; Checklists.</div></button>
         <button class="card tool-link" data-nav="apichapters"><div class="tool-name">API Chapters</div><div class="muted small">API MPMS chapter summaries.</div></button>
         <button class="card tool-link" data-nav="vocab"><div class="tool-name">Vocabulary</div><div class="muted small">Terms and definitions.</div></button>
       </div>
