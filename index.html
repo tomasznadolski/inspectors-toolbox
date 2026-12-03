@@ -28,7 +28,7 @@
         <button class="nav-item" data-nav="bargecalc">Reinauer Barge Calculations</button>
         <button class="nav-item" data-nav="vef">VEF</button>
         <button class="nav-item" data-nav="vessel">Vessel Calculations</button>
-        <button class="nav-item" data-nav="work">Work Toolbox</button>
+        <button class="nav-item" data-nav="work">Converters</button>
         <button class="nav-item" data-nav="instruments">Instruments</button>
         <button class="nav-item" data-nav="equip">Equipment Inventory</button>
         <button class="nav-item" data-nav="contacts">Contacts</button>
@@ -339,26 +339,12 @@
 
     <section class="page" id="page-work" hidden>
       <div class="card hero">
-        <h2>Work Toolbox</h2>
+        <h2>Converters</h2>
         <p class="muted">From the Inspector's Toolbox workbook (rev4) — transcribed as-is. Display only.</p>
-        <div class="segmented" id="workModes">
-          <button class="seg-btn" data-wmode="convert" type="button">Converters</button>
-          <button class="seg-btn" data-wmode="tags" type="button">Tags &amp; Samples</button>
-        </div>
       </div>
 
 
-
-            <div class="hub-panel" id="wpanel-tags" hidden>
-        <div class="card">
-          <h3>Sample tags — color chart</h3>
-          <p class="muted small">From the Sample Transportation sheet and the back-of-COC card (AmSpec NYH).<br>Tag color = the color of the tag to use for that product.<br>Bottle type and typical API come from the COC card where it lists them.</p>
-          <div id="nxTagsTable"></div>
-          <p class="muted small">Methanol: the transportation sheet shows a <strong>manilla</strong> tag; the COC card shows white — check the tag rack for the job.</p>
-        </div>
-      </div>
-
-      <div class="hub-panel" id="wpanel-convert" hidden>
+      <div class="hub-panel" id="wpanel-convert">
         
         <div class="card">
         <label class="field">
@@ -637,6 +623,7 @@
           <button class="seg-btn" data-gmode="ship" type="button">Ship Inspectors</button>
           <button class="seg-btn" data-gmode="sampler" type="button">Samplers</button>
           <button class="seg-btn" data-gmode="fieldbook" type="button">Field Book</button>
+          <button class="seg-btn" data-gmode="tags" type="button">Tags &amp; Samples</button>
         </div>
       </div>
       <div class="hub-panel" id="gpanel-barge"></div>
@@ -672,6 +659,14 @@
             <li>All books and samples into the office after every job. Complete the folders in the bins; leave finished folders on Kelly's desk.</li>
             <li>Don't know how to fill out the books — see Kelly or Lenny.</li>
           </ul>
+        </div>
+      </div>
+      <div class="hub-panel" id="gpanel-tags" hidden>
+        <div class="card">
+          <h3>Sample tags — color chart</h3>
+          <p class="muted small">From the Sample Transportation sheet and the back-of-COC card (AmSpec NYH).<br>Tag color = the color of the tag to use for that product.<br>Bottle type and typical API come from the COC card where it lists them.</p>
+          <div id="nxTagsTable"></div>
+          <p class="muted small">Methanol: the transportation sheet shows a <strong>manilla</strong> tag; the COC card shows white — check the tag rack for the job.</p>
         </div>
       </div>
       <div class="hub-panel" id="gpanel-extra">
@@ -754,7 +749,7 @@
         <button class="card tool-link" data-nav="bargecalc"><div class="tool-name">Reinauer Barge Calculations</div><div class="muted small">RTC ullage tables: all tanks at once, drafts, corrections, TOVs.</div></button>
         <button class="card tool-link" data-nav="vef"><div class="tool-name">VEF</div><div class="muted small">AIMS vessel experience factor by barge — loading or discharge.</div></button>
         <button class="card tool-link" data-nav="vessel"><div class="tool-name">Vessel Calculations</div><div class="muted small">Prepare a vessel calculation request from a photo of the table.</div></button>
-        <button class="card tool-link" data-nav="work"><div class="tool-name">Work Toolbox</div><div class="muted small">Converters, tags &amp; samples.</div></button>
+        <button class="card tool-link" data-nav="work"><div class="tool-name">Converters</div><div class="muted small">Unit converters.</div></button>
         <button class="card tool-link" data-nav="instruments"><div class="tool-name">Instruments</div><div class="muted small">MMC, HERMetic, TankTech — photos and notes.</div></button>
         <button class="card tool-link" data-nav="equip"><div class="tool-name">Equipment Inventory</div><div class="muted small">HERMetic UTI and MMC units — serials and calibration dates.</div></button>
         <button class="card tool-link" data-nav="contacts"><div class="tool-name">Contacts</div><div class="muted small">Dispatch, terminals, barge companies.</div></button>
