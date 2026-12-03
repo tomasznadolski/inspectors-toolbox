@@ -799,6 +799,11 @@
       <label class="gate-radio"><input type="radio" name="gKind" value="Cell phone" checked> Cell phone</label>
       <label class="gate-radio"><input type="radio" name="gKind" value="Laptop"> Laptop</label>
     </div>
+    <div class="gate-disclaimer">
+      <p class="gate-disc-title">Verify against the hard copy</p>
+      <p class="gate-disc-body">This app is a field aid only. All strapping chart information, reference data, and calculations must be verified against the official hard copies before use. If there is any difference, the hard copy governs.</p>
+      <label class="gate-check"><input id="gDisclaimer" type="checkbox" required> I have read and acknowledge this disclaimer.</label>
+    </div>
     <button type="submit" class="gate-btn">Activate</button>
     <p class="gate-note">Your name and work phone go to Tomasz Nadolski for activation. The app does not track how you use it.</p>
   </form>
@@ -827,6 +832,11 @@
 .gate-kind-label{font-size:13px;color:#9fb0cc}
 .gate-radio{flex-direction:row !important;align-items:center;gap:8px !important;font-size:15px !important;color:#e8edf7 !important;cursor:pointer}
 .gate-radio input{width:18px;height:18px;accent-color:#d9a441}
+.gate-disclaimer{border:1px solid #d9a441;border-radius:10px;padding:12px;background:#0b1220}
+.gate-disc-title{margin:0 0 6px;font-weight:700;font-size:14px;color:#d9a441}
+.gate-disc-body{margin:0 0 10px;font-size:13px;line-height:1.45;color:#e8edf7}
+.gate-check{flex-direction:row !important;align-items:flex-start;gap:8px !important;font-size:14px !important;color:#e8edf7 !important;cursor:pointer}
+.gate-check input{width:18px;height:18px;accent-color:#d9a441;flex:none;margin:0}
 </style>
 <script src="js/interp.js"></script>
 <script src="app.js"></script>
