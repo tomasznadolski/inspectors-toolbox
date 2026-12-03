@@ -7,7 +7,7 @@
   'use strict';
 
   var TITLES = {
-    strapping: 'Strapping Charts', inforef: 'Barge Info and Reference', vessel: 'Vessel Calculations', work: 'Converters',
+    strapping: 'Strapping Charts', inforef: 'Barge Info and Reference', vessel: 'Vessel Calculations', vesseldocs: 'Vessel Document Checklist', work: 'Converters',
     bargecalc: 'Reinauer Barge Calculations', vef: 'VEF', guides: 'Guides & Checklists',
     instruments: 'Instruments', equip: 'Equipment Inventory', contacts: 'Contacts', draftmarks: 'Draft Marks',
     apichapters: 'API Chapters', vocab: 'Vocabulary', more: 'More'
@@ -1581,6 +1581,57 @@
     nxRenderTags();
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', initNx); else initNx();
+
+  /* --- Favorites: star any menu entry to pin it to the top of its menu
+     group. Stored on this device only (localStorage 'tbFavorites').
+     Starred entries keep their original relative order; the rest follow
+     in their original order. Nothing leaves the device. --- */
+  var FAV_KEY = 'tbFavorites';
+  function favLoad() { try { return JSON.parse(localStorage.getItem(FAV_KEY) || '[]'); } catch (e) { return []; } }
+  function favSave(list) { try { localStorage.setItem(FAV_KEY, JSON.stringify(list)); } catch (e) {} }
+  function favKey(el) { return el.getAttribute('data-nav') + (el.getAttribute('data-gmode-link') ? ':' + el.getAttribute('data-gmode-link') : ''); }
+  function favApply() {
+    var favs = favLoad();
+    var items = document.querySelectorAll('.nav-item, .tool-link');
+    items.forEach(function (el) {
+      var on = favs.indexOf(favKey(el)) !== -1;
+      el.classList.toggle('is-fav', on);
+      var star = el.querySelector('.fav-star');
+      if (star) { star.textContent = on ? '\u2605' : '\u2606'; star.classList.toggle('on', on); }
+    });
+    var parents = [];
+    items.forEach(function (el) { if (parents.indexOf(el.parentNode) === -1) parents.push(el.parentNode); });
+    parents.forEach(function (p) {
+      var kids = Array.prototype.slice.call(p.children).filter(function (c) {
+        return c.classList && (c.classList.contains('nav-item') || c.classList.contains('tool-link'));
+      });
+      if (kids.length < 2) return;
+      var starred = kids.filter(function (c) { return favs.indexOf(favKey(c)) !== -1; });
+      var rest = kids.filter(function (c) { return favs.indexOf(favKey(c)) === -1; });
+      starred.concat(rest).forEach(function (c) { p.appendChild(c); });
+    });
+  }
+  function favInit() {
+    document.querySelectorAll('.nav-item, .tool-link').forEach(function (el) {
+      if (el.querySelector('.fav-star')) return;
+      var s = document.createElement('span');
+      s.className = 'fav-star';
+      s.setAttribute('role', 'button');
+      s.setAttribute('aria-label', 'Pin to top');
+      s.textContent = '\u2606';
+      s.addEventListener('click', function (ev) {
+        ev.stopPropagation(); ev.preventDefault();
+        var favs = favLoad(); var k = favKey(el);
+        var i = favs.indexOf(k);
+        if (i === -1) favs.push(k); else favs.splice(i, 1);
+        favSave(favs); favApply();
+      });
+      el.appendChild(s);
+    });
+    favApply();
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', favInit); else favInit();
+
 
   // ================= NX DOCS (Draft Marks / Field Book / API / Vocab) =================
   var NXDOCS = null;
