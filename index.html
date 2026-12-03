@@ -28,6 +28,7 @@
         <button class="nav-item" data-nav="bargecalc">Reinauer Barge Calculations</button>
         <button class="nav-item" data-nav="vef">VEF</button>
         <button class="nav-item" data-nav="vessel">Vessel Calculations</button>
+        <button class="nav-item" data-nav="vesseldocs">Vessel Document Checklist</button>
         <button class="nav-item" data-nav="work">Converters</button>
         <button class="nav-item" data-nav="instruments">Instruments</button>
         <button class="nav-item" data-nav="equip">Equipment Inventory</button>
@@ -147,7 +148,7 @@
     <section class="page" id="page-vessel" hidden>
       <div class="card">
         <h2>Vessel Calculations</h2>
-        <p class="muted small">A vessel's table lives on the vessel — this app has no chart for it.<br>Enter the gauge.<br>Take a photo of the vessel's strapping chart.<br>The app writes the request text for you.<br>Send the photo and the text to an AI chat — Muse, ChatGPT, Gemini, whichever you use.<br>The interpolation is worked from the chart: photo plus gauge in, number out.<br>No AI chat? The Documents checklist below is the paper half of the job.</p>
+        <p class="muted small">A vessel's table lives on the vessel — this app has no chart for it.<br>Enter the gauge.<br>Take a photo of the vessel's strapping chart.<br>The app writes the request text for you.<br>Send the photo and the text to an AI chat — Muse, ChatGPT, Gemini, whichever you use.<br>The interpolation is worked from the chart: photo plus gauge in, number out.<br>No AI chat? The Vessel Document Checklist tab is the paper half of the job.</p>
         <label class="field">
           <span>System</span>
           <select id="vcSystem">
@@ -216,13 +217,16 @@
         <button class="secondary-btn" id="vcCopy" type="button">Copy request</button>
         <div id="vcCopyNote" class="muted small" style="margin-top:8px"></div>
       </div>
+
+      
+    </section>
+    <section class="page" id="page-vesseldocs" hidden>
       <div class="card">
         <h3>Documents checklist</h3>
         <p class="muted small">From DOCUMENTS FOR THE SURVEYOR. Tick items off as you collect them — the ticks stay on this device. Clear when the job is done.</p>
         <div id="nxDocCheck"></div>
         <button class="primary-btn" id="nxDocClear" type="button">Clear checklist</button>
       </div>
-      
     </section>
 
     <!-- BARGE CALCULATIONS -->
@@ -749,6 +753,7 @@
         <button class="card tool-link" data-nav="bargecalc"><div class="tool-name">Reinauer Barge Calculations</div><div class="muted small">RTC ullage tables: all tanks at once, drafts, corrections, TOVs.</div></button>
         <button class="card tool-link" data-nav="vef"><div class="tool-name">VEF</div><div class="muted small">AIMS vessel experience factor by barge — loading or discharge.</div></button>
         <button class="card tool-link" data-nav="vessel"><div class="tool-name">Vessel Calculations</div><div class="muted small">Prepare a vessel calculation request from a photo of the table.</div></button>
+        <button class="card tool-link" data-nav="vesseldocs"><div class="tool-name">Vessel Document Checklist</div><div class="muted small">The surveyor's document list — tick items off as you collect them.</div></button>
         <button class="card tool-link" data-nav="work"><div class="tool-name">Converters</div><div class="muted small">Unit converters.</div></button>
         <button class="card tool-link" data-nav="instruments"><div class="tool-name">Instruments</div><div class="muted small">MMC, HERMetic, TankTech — photos and notes.</div></button>
         <button class="card tool-link" data-nav="equip"><div class="tool-name">Equipment Inventory</div><div class="muted small">HERMetic UTI and MMC units — serials and calibration dates.</div></button>
