@@ -371,6 +371,7 @@ td.tagcell { font-weight: 700; }
 .nx-blend-row .nx-blend-n { flex: none; width: 52px; font-size: 13px; opacity: 0.8; }
 .nx-blend-row input { flex: 1; min-width: 0; }
 .nx-doc-frame { width: 100%; height: 70vh; border: 1px solid var(--line, #2a3644); background: #fff; }
+.fb-page { width: 100%; height: auto; display: block; margin: 0 0 10px; border: 1px solid var(--line, #2a3644); background: #fff; }
 .nx-doc-list { display: flex; flex-direction: column; gap: 8px; }
 .nx-doc-btn { text-align: left; padding: 12px; border: 1px solid var(--line, #2a3644); background: var(--panel, #111a26); color: inherit; border-radius: 8px; cursor: pointer; font-size: 15px; }
 .nx-doc-btn.active { outline: 2px solid #e0a458; }
