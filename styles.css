@@ -419,3 +419,18 @@ td.tagcell { font-weight: 700; }
 .fav-arrow { cursor: pointer; font-size: 11px; line-height: 1; color: var(--muted, #8a97a5); padding: 4px 5px; border: 1px solid var(--border, #3a4652); border-radius: 6px; }
 .fav-arrow:active { color: #e6b93d; }
 #dock .dock-item { font-size: 11px; line-height: 1.15; white-space: normal; text-align: center; padding-left: 2px; padding-right: 2px; }
+
+/* Terminal Maps + Shore Tank Examples */
+.term-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; }
+.tm-star { background: none; border: none; font-size: 22px; line-height: 1; color: #d9a441; cursor: pointer; padding: 2px 4px; }
+.term-sec { margin-top: 8px; }
+.term-sec-t { font-weight: 600; font-size: 13px; text-transform: uppercase; letter-spacing: .04em; opacity: .75; margin-bottom: 2px; }
+.term-notes { margin: 4px 0 0 18px; padding: 0; }
+.term-map { margin: 10px 0 0; }
+.term-map img { width: 100%; height: auto; display: block; border-radius: 6px; }
+#tmSearch { width: 100%; margin-top: 8px; padding: 8px; font-size: 16px; box-sizing: border-box; }
+#imgOverlay { position: fixed; inset: 0; background: rgba(0,0,0,.92); z-index: 999; overflow: auto; }
+#imgOverlay img { width: 100%; height: auto; display: block; }
+.te-stage img { width: 100%; height: auto; display: block; border-radius: 6px; }
+.te-title { font-weight: 600; margin-top: 8px; }
+.te-nav { display: flex; justify-content: space-between; align-items: center; margin-top: 8px; }
