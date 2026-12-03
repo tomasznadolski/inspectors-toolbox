@@ -561,14 +561,14 @@
     var arr = tc[dir]; // index 0..5 = trim 1..6 ft
     var trimFt = trimIn / 12, clamped = false;
     if (trimFt > 6) { trimFt = 6; clamped = true; }
-    var lo = Math.floor(trimFt), hi = Math.ceil(trimFt);
-    var cLo = lo === 0 ? 0 : arr[lo - 1];
-    var cHi = hi === 0 ? 0 : arr[hi - 1];
-    out.corr = hi === lo ? cLo : cLo + (trimFt - lo) * (cHi - cLo);
+    /* Printed-table practice (Tomasz, Dec 3 2026): NO interpolation between
+       columns. Use the single column for the trim rounded to the nearest
+       whole foot (halves round up); the correction is the printed eighth. */
+    var col = Math.round(trimFt);
+    out.corr = col === 0 ? 0 : arr[col - 1];
     out.applied = true;
     out.lines.push('Correction from the printed table (' + dir + '): ' +
-      (lo >= 1 ? fmtInchesVal(arr[lo - 1]) + '″ at ' + lo + ' ft' : '0″ at 0 ft') +
-      (hi !== lo ? ' · ' + fmtInchesVal(arr[hi - 1]) + '″ at ' + hi + ' ft' : '') +
+      (col >= 1 ? fmtInchesVal(arr[col - 1]) + '″ at ' + col + ' ft' : '0″ at 0 ft') +
       ' → ' + (out.corr >= 0 ? '+' : '−') + fmtInchesVal(Math.abs(out.corr)) + '″' +
       (clamped ? ' (table ends at 6 ft — 6 ft value used)' : ''));
     return out;
@@ -968,8 +968,9 @@
     }
     var refSets = sets.filter(function (s) { return !s.observed; });
     var obsSets = sets.filter(function (s) { return s.observed; });
-    // Every barge presents the same way (owner's rule, Nov 30, 2026): a table
-    // with the reference height and the observed height side by side. Which
+    // Every barge presents the same way (owner's rule, Dec 3, 2026): reference
+    // and observed heights as two separate copyable columns — never tank +
+    // ref + obs together. Which
     // reference sets show: the picked one, the first when an observed set was
     // picked, or all of them on 'all'.
     var show = [];
@@ -1000,20 +1001,20 @@
       if (!Array.isArray(refSet.observedRows) && obsSets.length === 1 && obsSets[0].note) {
         html += '<div class="work-line">' + esc(obsSets[0].note) + '</div>';
       }
-      if (fullObs) {
-        html += '<table class="rh-table"><thead><tr><th>Tank</th><th>Reference Height</th><th>Observed Height</th></tr></thead><tbody>' +
+      var colHtml = function (title, btnId, map) {
+        return '<div class="rh-col"><div class="rh-col-head">' + title +
+          '<button type="button" class="btn" id="' + btnId + '">Copy</button></div>' +
           order.map(function (t) {
-            return '<tr><td>' + esc(t) + '</td><td>' + esc(refMap[t] || '') + '</td><td>' + esc(obsMap[t] || '') + '</td></tr>';
-          }).join('') + '</tbody></table>' +
-          '<div class="rh-copy"><button type="button" class="btn" id="wkRhCopyBoth' + blockIdx + '">Copy for Excel</button>' +
-          '<button type="button" class="btn" id="wkRhCopyObs' + blockIdx + '">Copy observed only</button></div>';
+            return '<div class="rh-val"><span class="rh-tank">' + esc(t) + '</span>' + esc(map[t] || '') + '</div>';
+          }).join('') + '</div>';
+      };
+      if (fullObs) {
+        html += '<div class="rh-cols">' +
+          colHtml('Reference Heights', 'wkRhCopyRef' + blockIdx, refMap) +
+          colHtml('Observed Heights', 'wkRhCopyObs' + blockIdx, obsMap) + '</div>';
         wireList.push({ n: blockIdx, order: order, refMap: refMap, obsMap: obsMap });
       } else {
-        html += '<table class="rh-table"><thead><tr><th>Tank</th><th>Reference Height</th></tr></thead><tbody>' +
-          order.map(function (t) {
-            return '<tr><td>' + esc(t) + '</td><td>' + esc(refMap[t] || '') + '</td></tr>';
-          }).join('') + '</tbody></table>' +
-          '<div class="rh-copy"><button type="button" class="btn" id="wkRhCopyRef' + blockIdx + '">Copy for Excel</button></div>' +
+        html += '<div class="rh-cols">' + colHtml('Reference Heights', 'wkRhCopyRef' + blockIdx, refMap) + '</div>' +
           '<div class="work-line"><strong>Data not available</strong> — the full observed heights for this barge are not on file yet.</div>' +
           '<div class="work-line">If you have documents or information for this barge, send them to Tomasz Nadolski and they will be uploaded right away. If you spot an error, report it to Tomasz and it will be fixed.</div>';
         wireList.push({ n: blockIdx, order: order, refMap: refMap, obsMap: obsMap, refOnly: true });
@@ -1023,10 +1024,10 @@
     box.innerHTML = html;
     wireList.forEach(function (w) {
       var mkTsv = function (mode) {
+        // One column, one value per line — no tank labels, no tabs. Pastes
+        // straight down a single workbook column, in workbook format.
         return w.order.map(function (t) {
-          if (mode === 'both') return t + '\t' + (w.refMap[t] || '') + '\t' + (w.obsMap[t] || '');
-          if (mode === 'ref') return t + '\t' + (w.refMap[t] || '');
-          return t + '\t' + (w.obsMap[t] || '');
+          return mode === 'ref' ? (w.refMap[t] || '') : (w.obsMap[t] || '');
         }).join('\n');
       };
       var wireCopy = function (id, mode) {
@@ -1045,8 +1046,8 @@
           else fallback();
         });
       };
-      if (w.refOnly) wireCopy('wkRhCopyRef' + w.n, 'ref');
-      else { wireCopy('wkRhCopyBoth' + w.n, 'both'); wireCopy('wkRhCopyObs' + w.n, 'obs'); }
+      wireCopy('wkRhCopyRef' + w.n, 'ref');
+      if (!w.refOnly) wireCopy('wkRhCopyObs' + w.n, 'obs');
     });
   }
 
