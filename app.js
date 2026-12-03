@@ -10,7 +10,7 @@
     strapping: 'Strapping Charts', inforef: 'Barge Info and Reference', vessel: 'Vessel Calculations', vesseldocs: 'Vessel Document Checklist', work: 'Converters',
     bargecalc: 'Reinauer Barge Calculations', vef: 'VEF', guides: 'Guides & Checklists',
     instruments: 'Instruments', equip: 'Equipment Inventory', contacts: 'Contacts', draftmarks: 'Draft Marks',
-    apichapters: 'API Chapters', vocab: 'Vocabulary', more: 'More'
+    apichapters: 'API Chapters', vocab: 'Vocabulary', more: 'More', termmaps: 'Terminal Maps', tankexamples: 'Shore Tank Examples'
   };
   var DOCK = ['strapping', 'inforef', 'bargecalc', 'instruments', 'more'];
   var HOME = 'strapping';
@@ -47,6 +47,8 @@
     if (page === 'apichapters') initApi();
     if (page === 'vocab') initVocab();
     if (page === 'contacts') initWork();
+    if (page === 'termmaps') initTermMaps();
+    if (page === 'tankexamples') initTankExamples();
   }
 
   function navigate(page) {
@@ -1706,6 +1708,95 @@
     var dp = slots.some(function (s) { return s.page === current; }) ? current : 'more';
     dock.querySelectorAll('.dock-item').forEach(function (b) { b.classList.toggle('active', b.getAttribute('data-nav') === dp); });
   }
+
+  /* ---------- Terminal Maps + Shore Tank Examples ---------- */
+  function openOverlay(src) {
+    var o = document.getElementById('imgOverlay'), im = document.getElementById('imgOverlayImg');
+    if (!o || !im) return;
+    im.src = src; o.hidden = false;
+  }
+  (function () {
+    var o = document.getElementById('imgOverlay');
+    if (o) o.addEventListener('click', function () { o.hidden = true; var im = document.getElementById('imgOverlayImg'); if (im) im.removeAttribute('src'); });
+  })();
+
+  var TERMS = null, termFavs = [];
+  try { termFavs = JSON.parse(localStorage.getItem('tbTermFavs') || '[]'); } catch (e) { termFavs = []; }
+  function saveTermFavs() { try { localStorage.setItem('tbTermFavs', JSON.stringify(termFavs)); } catch (e) {} }
+  function escT(s) { return String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;'); }
+
+  function initTermMaps() {
+    var s = document.getElementById('tmSearch');
+    if (s && !s._wired) { s._wired = true; s.addEventListener('input', renderTerms); }
+    if (TERMS) { renderTerms(); return; }
+    fetch('data/terminals.json').then(function (r) { return r.json(); }).then(function (j) { TERMS = j; renderTerms(); }).catch(function () {});
+  }
+  function renderTerms() {
+    var list = document.getElementById('tmList'); if (!list || !TERMS) return;
+    var q = ((document.getElementById('tmSearch') || {}).value || '').toLowerCase();
+    var items = TERMS.filter(function (t) { return !q || (t.name + ' ' + t.state).toLowerCase().indexOf(q) >= 0; });
+    items.sort(function (a, b) {
+      var fa = termFavs.indexOf(a.name), fb = termFavs.indexOf(b.name);
+      if (fa >= 0 && fb >= 0) return fa - fb;
+      if (fa >= 0) return -1;
+      if (fb >= 0) return 1;
+      return a.name.toLowerCase() < b.name.toLowerCase() ? -1 : 1;
+    });
+    list.innerHTML = items.map(function (t) {
+      var fav = termFavs.indexOf(t.name) >= 0;
+      var h = '<div class="card term-card"><div class="term-head"><h3>' + escT(t.name) + ' \u2014 ' + escT(t.state) + '</h3>' +
+        '<button type="button" class="tm-star" data-term="' + escT(t.name) + '" aria-label="Pin terminal">' + (fav ? '\u2605' : '\u2606') + '</button></div>';
+      if (t.phones && t.phones.length) h += '<div class="term-sec"><div class="term-sec-t">Phone</div>' + t.phones.map(function (p) { return '<div>' + escT(p) + '</div>'; }).join('') + '</div>';
+      if (t.pins && t.pins.length) h += '<div class="term-sec"><div class="term-sec-t">Gate PIN</div>' + t.pins.map(function (p) { return '<div>' + escT(p) + '</div>'; }).join('') + '</div>';
+      if (t.notes && t.notes.length) h += '<div class="term-sec"><div class="term-sec-t">Notes</div><ul class="term-notes">' + t.notes.map(function (n) { return '<li>' + escT(n) + '</li>'; }).join('') + '</ul></div>';
+      if (t.maps && t.maps.length) h += t.maps.map(function (m) {
+        return '<figure class="term-map"><img loading="lazy" src="docs/maps/' + m.f + '" alt="' + escT(t.name + ' - ' + m.label) + '"><figcaption class="muted small">' + escT(m.label) + '</figcaption></figure>';
+      }).join('');
+      return h + '</div>';
+    }).join('') || '<p class="muted">No terminals match.</p>';
+    list.querySelectorAll('.tm-star').forEach(function (b) {
+      b.addEventListener('click', function () {
+        var name = b.getAttribute('data-term'), i = termFavs.indexOf(name);
+        if (i >= 0) termFavs.splice(i, 1); else termFavs.push(name);
+        saveTermFavs(); renderTerms();
+      });
+    });
+    list.querySelectorAll('.term-map img').forEach(function (im) {
+      im.addEventListener('click', function () { openOverlay(im.getAttribute('src')); });
+    });
+  }
+
+  var TEX = null, teIdx = 0, teSwipeAt = 0;
+  function initTankExamples() {
+    if (TEX) { renderTe(); return; }
+    fetch('data/tankexamples.json').then(function (r) { return r.json(); }).then(function (j) { TEX = j; teIdx = 0; wireTe(); renderTe(); }).catch(function () {});
+  }
+  function renderTe() {
+    if (!TEX || !TEX.length) return;
+    if (teIdx < 0) teIdx = 0; if (teIdx >= TEX.length) teIdx = TEX.length - 1;
+    var it = TEX[teIdx];
+    var img = document.getElementById('teImg');
+    img.src = 'docs/examples/' + it.f;
+    document.getElementById('teTitle').textContent = it.title;
+    document.getElementById('teCount').textContent = (teIdx + 1) + ' / ' + TEX.length;
+  }
+  function wireTe() {
+    var p = document.getElementById('tePrev'), n = document.getElementById('teNext'), img = document.getElementById('teImg');
+    if (p && !p._wired) { p._wired = true; p.addEventListener('click', function () { teIdx--; renderTe(); }); }
+    if (n && !n._wired) { n._wired = true; n.addEventListener('click', function () { teIdx++; renderTe(); }); }
+    if (img && !img._wired) { img._wired = true;
+      img.addEventListener('click', function () { if (Date.now() - teSwipeAt < 350) return; openOverlay(img.getAttribute('src')); });
+      var x0 = null;
+      img.addEventListener('touchstart', function (e) { x0 = e.touches[0].clientX; }, { passive: true });
+      img.addEventListener('touchend', function (e) {
+        if (x0 == null) return;
+        var dx = e.changedTouches[0].clientX - x0; x0 = null;
+        if (dx < -40) { teSwipeAt = Date.now(); teIdx++; renderTe(); }
+        else if (dx > 40) { teSwipeAt = Date.now(); teIdx--; renderTe(); }
+      }, { passive: true });
+    }
+  }
+
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', favInit); else favInit();
 
 
