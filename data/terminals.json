@@ -1,0 +1,703 @@
+[
+ {
+  "name": "Bayonne Energy Center",
+  "state": "New Jersey",
+  "phones": [],
+  "pins": [],
+  "notes": [],
+  "maps": [
+   {
+    "f": "bayonne-energy-center-1.jpg",
+    "label": "Aerial"
+   }
+  ]
+ },
+ {
+  "name": "Buckeye Bayonne",
+  "state": "New Jersey",
+  "phones": [
+   "201-437-1017",
+   "Scheduler \u2014 848-200-8143"
+  ],
+  "pins": [
+   "432 \u2014 gates"
+  ],
+  "notes": [
+   "Most tanks are connected by bridge: tk 2610 to 2620, 2603 to 2627, tk 2628 to 2633, 2605 to 2606",
+   "All barge/vessel ops have multiple line pushes added to each job"
+  ],
+  "maps": [
+   {
+    "f": "buckeye-bayonne-1.jpg",
+    "label": "Aerial"
+   }
+  ]
+ },
+ {
+  "name": "Buckeye Bronx",
+  "state": "New York",
+  "phones": [
+   "718-304-1100",
+   "718-585-0296"
+  ],
+  "pins": [],
+  "notes": [],
+  "maps": [
+   {
+    "f": "buckeye-bronx-1.jpg",
+    "label": "Aerial"
+   }
+  ]
+ },
+ {
+  "name": "Buckeye Linden",
+  "state": "New Jersey",
+  "phones": [
+   "Ops \u2014 908-862-6060"
+  ],
+  "pins": [],
+  "notes": [
+   "Mostly just tank samplings, inventory or tank transfers",
+   "A lot of Jet sampling",
+   "Monday-Friday 0700-1600 use the track rack gate to enter and sign in at the office"
+  ],
+  "maps": [
+   {
+    "f": "buckeye-linden-1.jpg",
+    "label": "Aerial"
+   },
+   {
+    "f": "buckeye-linden-2.jpg",
+    "label": "Aerial"
+   }
+  ]
+ },
+ {
+  "name": "Buckeye Perth Amboy",
+  "state": "New Jersey",
+  "phones": [
+   "Tower \u2014 732-738-2002",
+   "Scheduler \u2014 732-439-7683",
+   "Ops \u2014 732-738-2256"
+  ],
+  "pins": [],
+  "notes": [
+   "Terminal might want you to take a sample for them"
+  ],
+  "maps": [
+   {
+    "f": "buckeye-perth-amboy-1.jpg",
+    "label": "Aerial"
+   },
+   {
+    "f": "buckeye-perth-amboy-2.jpg",
+    "label": "Aerial"
+   },
+   {
+    "f": "buckeye-perth-amboy-3.jpg",
+    "label": "Aerial"
+   },
+   {
+    "f": "buckeye-perth-amboy-4.jpg",
+    "label": "Aerial"
+   },
+   {
+    "f": "buckeye-perth-amboy-5.jpg",
+    "label": "Aerial"
+   },
+   {
+    "f": "buckeye-perth-amboy-6.jpg",
+    "label": "Aerial, waterfront"
+   },
+   {
+    "f": "buckeye-perth-amboy-7.jpg",
+    "label": "Aerial, waterfront"
+   }
+  ]
+ },
+ {
+  "name": "Buckeye Port Reading",
+  "state": "New Jersey",
+  "phones": [
+   "Dock \u2014 732-750-7872",
+   "Main \u2014 732-750-7863",
+   "TC1 \u2014 732-692-5265",
+   "Control Room \u2014 732-750-7865",
+   "Directory \u2014 732-750-6000"
+  ],
+  "pins": [],
+  "notes": [
+   "Send info about your arrival and key meeting info by email to the pump house, and a PDF of the paperwork at each stage of the job",
+   "At the end of all barge/vessel operations the terminal needs a VAR summary",
+   "Excel notes show the gate code as \u201c(1+2) 5\u201d \u2014 looks incomplete"
+  ],
+  "maps": [
+   {
+    "f": "buckeye-port-reading-1.jpg",
+    "label": "Aerial"
+   },
+   {
+    "f": "buckeye-port-reading-2.jpg",
+    "label": "Tankage summary"
+   },
+   {
+    "f": "buckeye-port-reading-3.jpg",
+    "label": "Tankfield map"
+   },
+   {
+    "f": "buckeye-port-reading-4.jpg",
+    "label": "Plot plan"
+   }
+  ]
+ },
+ {
+  "name": "Buckeye Raritan Bay",
+  "state": "New Jersey",
+  "phones": [
+   "732-826-3960",
+   "732-207-8551",
+   "732-750-6066",
+   "Gauger's Office \u2014 732-826-3768"
+  ],
+  "pins": [],
+  "notes": [],
+  "maps": [
+   {
+    "f": "buckeye-raritan-bay-1.jpg",
+    "label": "Aerial"
+   },
+   {
+    "f": "buckeye-raritan-bay-2.jpg",
+    "label": "Aerial"
+   },
+   {
+    "f": "buckeye-raritan-bay-3.jpg",
+    "label": "Aerial"
+   },
+   {
+    "f": "buckeye-raritan-bay-4.jpg",
+    "label": "Aerial"
+   },
+   {
+    "f": "buckeye-raritan-bay-5.jpg",
+    "label": "Aerial"
+   }
+  ]
+ },
+ {
+  "name": "Castle Port Morris",
+  "state": "New York",
+  "phones": [
+   "718-579-3450"
+  ],
+  "pins": [],
+  "notes": [],
+  "maps": [
+   {
+    "f": "castle-port-morris-1.jpg",
+    "label": "Fire protection plan"
+   },
+   {
+    "f": "castle-port-morris-2.jpg",
+    "label": "General plan (1989)"
+   }
+  ]
+ },
+ {
+  "name": "Citgo Linden",
+  "state": "New Jersey",
+  "phones": [
+   "Ops Tremley \u2014 732-599-1251",
+   "Dock cell \u2014 908-487-7964",
+   "Main \u2014 908-862-9494",
+   "Dock \u2014 908-862-3332",
+   "Scheduler (Linda) \u2014 908-523-2301",
+   "Scheduler (Greg) \u2014 908-523-2314",
+   "Supervisor cell \u2014 908-881-7935"
+  ],
+  "pins": [],
+  "notes": [
+   "Terminal might want you to take a sample for them",
+   "Close shore before vessel",
+   "Many shore tanks could be at Citgo Linden Terminal while loading at their dock. Go to vessel after tank is closed. Collect papers from tank house",
+   "If there is a need for line samples before finish, make sure that last task is dispatched to the sampler"
+  ],
+  "maps": []
+ },
+ {
+  "name": "Colonial Pipeline, Linden",
+  "state": "New Jersey",
+  "phones": [
+   "IHT Primary \u2014 732-734-2035",
+   "IHT Alternate \u2014 732-734-2036",
+   "After hours \u2014 732-887-5835",
+   "Linden \u2014 732-750-9727",
+   "Woodbridge \u2014 732-750-0572"
+  ],
+  "pins": [],
+  "notes": [
+   "IHT email: CPL_IHT@colpipe.com"
+  ],
+  "maps": [
+   {
+    "f": "colonial-pipeline-linden-1.jpg",
+    "label": "IHT Linden Junction schematic"
+   }
+  ]
+ },
+ {
+  "name": "Global Newburgh",
+  "state": "New York",
+  "phones": [
+   "Ops Cargo \u2014 845-222-1368",
+   "FSO \u2014 914-760-6526",
+   "Main \u2014 845-562-1164 ext 13",
+   "South \u2014 845-222-1330",
+   "North \u2014 845-222-1378"
+  ],
+  "pins": [],
+  "notes": [
+   "Cargo terminal has a very long pier, use a trolly for transport",
+   "Take a sample for the terminal",
+   "Take temps every 5 feet on shore tanks",
+   "Tanks need to be gauged Ullage and Innage. You can use Innage tape for both"
+  ],
+  "maps": []
+ },
+ {
+  "name": "Gordon's Terminal, Bayonne",
+  "state": "New Jersey",
+  "phones": [
+   "201-437-8300",
+   "Cell \u2014 201-686-3387"
+  ],
+  "pins": [],
+  "notes": [],
+  "maps": [
+   {
+    "f": "gordons-terminal-bayonne-1.jpg",
+    "label": "Aerial"
+   },
+   {
+    "f": "gordons-terminal-bayonne-2.jpg",
+    "label": "Aerial"
+   },
+   {
+    "f": "gordons-terminal-bayonne-3.jpg",
+    "label": "Plot plan"
+   }
+  ]
+ },
+ {
+  "name": "Hess Woodbridge",
+  "state": "New Jersey",
+  "phones": [],
+  "pins": [],
+  "notes": [],
+  "maps": [
+   {
+    "f": "hess-woodbridge-1.jpg",
+    "label": "Plot plan"
+   },
+   {
+    "f": "hess-woodbridge-2.jpg",
+    "label": "Plot plan"
+   },
+   {
+    "f": "hess-woodbridge-3.jpg",
+    "label": "Tank table"
+   }
+  ]
+ },
+ {
+  "name": "IMTT Bayonne",
+  "state": "New Jersey",
+  "phones": [
+   "Traffic \u2014 201-823-5315",
+   "Guard \u2014 201-823-5369",
+   "Main \u2014 201-339-4712",
+   "201-437-2200"
+  ],
+  "pins": [],
+  "notes": [
+   "Does not do Line Displacements for most barges. Does allow Line Displacements for most Vessels",
+   "Can't use cell and laptop anytime inside the terminal except on vessels/barge",
+   "When loading barges other than bunkers, pick up product transfer documents (PTD) from guard before going to the barge for closing",
+   "Prefers to have barges closed out and released before closing of last tank"
+  ],
+  "maps": [
+   {
+    "f": "imtt-bayonne-1.jpg",
+    "label": "Aerial"
+   },
+   {
+    "f": "imtt-bayonne-2.jpg",
+    "label": "Pier 5B area close up"
+   },
+   {
+    "f": "imtt-bayonne-3.jpg",
+    "label": "5th Street"
+   },
+   {
+    "f": "imtt-bayonne-4.jpg",
+    "label": "Site plan"
+   },
+   {
+    "f": "imtt-bayonne-5.jpg",
+    "label": "Overall aerial site plan"
+   },
+   {
+    "f": "imtt-bayonne-6.jpg",
+    "label": "Site plan"
+   },
+   {
+    "f": "imtt-bayonne-7.png",
+    "label": "Harbor plan"
+   },
+   {
+    "f": "imtt-bayonne-8.jpg",
+    "label": "Aerial"
+   },
+   {
+    "f": "imtt-bayonne-9.jpg",
+    "label": "Aerial, west"
+   },
+   {
+    "f": "imtt-bayonne-10.jpg",
+    "label": "Aerial, east"
+   },
+   {
+    "f": "imtt-bayonne-11.jpg",
+    "label": "Aerial, east side"
+   }
+  ]
+ },
+ {
+  "name": "KMI Carteret",
+  "state": "New Jersey",
+  "phones": [
+   "Ops \u2014 732-969-5700",
+   "Docks \u2014 732-541-5161",
+   "Dock 1 ext \u2014 75287",
+   "Dock 2 ext \u2014 75266",
+   "Dock 3 ext \u2014 75281",
+   "Scheduler \u2014 732-969-5710",
+   "CTR \u2014 732-541-4795"
+  ],
+  "pins": [],
+  "notes": [
+   "Terminal usually arranges line pushes by specific quantities",
+   "For vessel operations, best contact is with Dock ops",
+   "Best not to open too many tanks at once as terminal often does internal pushes and requests regauges"
+  ],
+  "maps": [
+   {
+    "f": "kmi-carteret-1.jpg",
+    "label": "Aerial"
+   },
+   {
+    "f": "kmi-carteret-2.jpg",
+    "label": "Entrance area"
+   },
+   {
+    "f": "kmi-carteret-3.jpg",
+    "label": "Docks area"
+   },
+   {
+    "f": "kmi-carteret-4.jpg",
+    "label": "Rail racks"
+   },
+   {
+    "f": "kmi-carteret-5.jpg",
+    "label": "Evacuation plan"
+   },
+   {
+    "f": "kmi-carteret-6.jpg",
+    "label": "Evacuation plan"
+   },
+   {
+    "f": "kmi-carteret-7.jpg",
+    "label": "Aerial"
+   }
+  ]
+ },
+ {
+  "name": "KMI Perth Amboy",
+  "state": "New Jersey",
+  "phones": [
+   "Ops \u2014 732-826-1144",
+   "Dock A \u2014 732-826-0265",
+   "Dock B \u2014 732-934-2044",
+   "Supervisor cell \u2014 732-894-7061",
+   "Ship Dock \u2014 732-934-7031"
+  ],
+  "pins": [],
+  "notes": [
+   "Will give you a radio during all vessel ops"
+  ],
+  "maps": [
+   {
+    "f": "kmi-perth-amboy-1.jpg",
+    "label": "Aerial"
+   },
+   {
+    "f": "kmi-perth-amboy-2.jpg",
+    "label": "Site map"
+   }
+  ]
+ },
+ {
+  "name": "KMI Staten Island",
+  "state": "New York",
+  "phones": [
+   "Ops \u2014 718-966-2002"
+  ],
+  "pins": [],
+  "notes": [
+   "Line Displacements only for Vessels",
+   "Gauging and sampling of shore tanks is by closed system",
+   "Terminal might want you to take a sample for them"
+  ],
+  "maps": [
+   {
+    "f": "kmi-staten-island-1.jpg",
+    "label": "Aerial"
+   }
+  ]
+ },
+ {
+  "name": "Linden Terminals",
+  "state": "New Jersey",
+  "phones": [],
+  "pins": [],
+  "notes": [],
+  "maps": [
+   {
+    "f": "linden-terminals-1.jpg",
+    "label": "Aerial"
+   },
+   {
+    "f": "linden-terminals-2.jpg",
+    "label": "Aerial"
+   },
+   {
+    "f": "linden-terminals-3.jpg",
+    "label": "Aerial"
+   },
+   {
+    "f": "linden-terminals-4.jpg",
+    "label": "Aerial"
+   }
+  ]
+ },
+ {
+  "name": "New York Terminals, Elizabeth",
+  "state": "New Jersey",
+  "phones": [
+   "Office \u2014 908-353-8933",
+   "Yard cell (24 hr) \u2014 908-914-5465"
+  ],
+  "pins": [],
+  "notes": [],
+  "maps": [
+   {
+    "f": "new-york-terminals-elizabeth-1.jpg",
+    "label": "Emergency response plan"
+   },
+   {
+    "f": "new-york-terminals-elizabeth-2.jpg",
+    "label": "Emergency response plan, manufacturing zone"
+   }
+  ]
+ },
+ {
+  "name": "NuStar Linden",
+  "state": "New Jersey",
+  "phones": [
+   "Ops \u2014 908-986-5561",
+   "Supervisor \u2014 908-986-5562",
+   "Operator \u2014 908-986-5558"
+  ],
+  "pins": [],
+  "notes": [
+   "Sign in at main building before going to dock",
+   "Terminal wants you to take a sample for them for API",
+   "Look out for different gauge and sample points on top of shore tanks"
+  ],
+  "maps": []
+ },
+ {
+  "name": "NY/NJ Harbor",
+  "state": "New York / New Jersey",
+  "phones": [],
+  "pins": [],
+  "notes": [],
+  "maps": [
+   {
+    "f": "ny-nj-harbor-1.gif",
+    "label": "Harbor terminals map"
+   },
+   {
+    "f": "ny-nj-harbor-2.jpg",
+    "label": "Bulk / breakbulk project map"
+   }
+  ]
+ },
+ {
+  "name": "Phillips 66 Memorial Park",
+  "state": "New Jersey",
+  "phones": [],
+  "pins": [],
+  "notes": [],
+  "maps": [
+   {
+    "f": "phillips-66-memorial-park-1.jpg",
+    "label": "Aerial"
+   }
+  ]
+ },
+ {
+  "name": "Phillips 66 Tremley Point",
+  "state": "New Jersey",
+  "phones": [
+   "Ops Main \u2014 908-523-6528",
+   "Supervisor cell \u2014 908-463-5061",
+   "908-523-6521"
+  ],
+  "pins": [],
+  "notes": [
+   "Close shore before Barge"
+  ],
+  "maps": [
+   {
+    "f": "phillips-66-tremley-point-1.jpg",
+    "label": "Aerial"
+   }
+  ]
+ },
+ {
+  "name": "Port Newark",
+  "state": "New Jersey",
+  "phones": [],
+  "pins": [],
+  "notes": [],
+  "maps": [
+   {
+    "f": "port-newark-1.jpg",
+    "label": "Aerial"
+   }
+  ]
+ },
+ {
+  "name": "Shell Newark",
+  "state": "New Jersey",
+  "phones": [
+   "Ops \u2014 973-344-6815"
+  ],
+  "pins": [],
+  "notes": [
+   "Usually No Line Displacements. Tanks are often active. Barge figures",
+   "Terminal wants you to take a sample for them on shore tank and on the barge"
+  ],
+  "maps": [
+   {
+    "f": "shell-newark-1.jpg",
+    "label": "Evacuation diagram (Motiva Enterprises)"
+   }
+  ]
+ },
+ {
+  "name": "Shell Sewaren",
+  "state": "New Jersey",
+  "phones": [
+   "Area C \u2014 732-855-3267",
+   "Area D \u2014 732-855-3269",
+   "South Dock \u2014 732-855-3220",
+   "North Dock \u2014 732-855-3221",
+   "Marcelo \u2014 732-855-3245",
+   "Fernando \u2014 732-855-3242"
+  ],
+  "pins": [
+   "512 \u2014 doors, docks and gate access",
+   "3267 \u2014 Area C main gate (Excel notes: NO LONGER AVAILABLE, call Area C to open the gate)"
+  ],
+  "notes": [
+   "Area A has North dock. Area C uses North dock (Gases). Area D has South dock (ULSD, Jet, Ethanol)",
+   "Use of cell and electronics only inside tank house or vessel/barge",
+   "Center hatches are for water and temp only, side hatch for gauge and sampling on most tanks",
+   "Strappings for all tanks are in area C in the back of the building inside Inspector Room"
+  ],
+  "maps": [
+   {
+    "f": "shell-sewaren-1.jpg",
+    "label": "Site map"
+   },
+   {
+    "f": "shell-sewaren-2.jpg",
+    "label": "Aerial"
+   },
+   {
+    "f": "shell-sewaren-3.jpg",
+    "label": "Aerial"
+   },
+   {
+    "f": "shell-sewaren-4.jpg",
+    "label": "Aerial, T-tanks"
+   }
+  ]
+ },
+ {
+  "name": "Sprague Bronx",
+  "state": "New York",
+  "phones": [
+   "718-579-3450"
+  ],
+  "pins": [],
+  "notes": [],
+  "maps": [
+   {
+    "f": "sprague-bronx-1.jpg",
+    "label": "Aerial"
+   }
+  ]
+ },
+ {
+  "name": "United Riverhead",
+  "state": "New York",
+  "phones": [
+   "Ops Main \u2014 631-284-2000",
+   "Ops \u2014 631-284-2015",
+   "Ops cell \u2014 631-875-8149",
+   "Platform \u2014 631-284-2040"
+  ],
+  "pins": [
+   "#1379 \u2014 gates (Excel toolbox notes)",
+   "#2015 \u2014 gates (INFO sheet)",
+   "147 \u2014 cafeteria"
+  ],
+  "notes": [
+   "Terminal has docking platform a mile from the shore",
+   "Trollies are available at the pier",
+   "Can't use paper boxes for bottles transport to the dock. Best use wide metal buckets with lids",
+   "Terminal uses tank 5 to fill line leading to the platform",
+   "Terminal will always push product to tank 5 to push out the line fill product, around 4000 bbls",
+   "At the end of operation terminal will again push the line using tank 5, either pushing the product to the vessel or to the balance tank, depending on whether it is loading or discharging operation. Last push from tk 5 will be accounted for to total quantity",
+   "Take temps every 5 feet on shore tanks",
+   "Close shore before vessel"
+  ],
+  "maps": [
+   {
+    "f": "united-riverhead-1.jpg",
+    "label": "Aerial"
+   },
+   {
+    "f": "united-riverhead-2.jpg",
+    "label": "Aerial overview"
+   },
+   {
+    "f": "united-riverhead-3.jpg",
+    "label": "Northville drawing"
+   }
+  ]
+ }
+]
