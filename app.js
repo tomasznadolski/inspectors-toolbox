@@ -30,7 +30,7 @@
     document.querySelectorAll('.nav-item').forEach(function (b) {
       b.classList.toggle('active', b.getAttribute('data-nav') === page);
     });
-    var dockPage = DOCK.indexOf(page) >= 0 ? page : 'more';
+    var dockPage = favDockPages().indexOf(page) >= 0 ? page : 'more';
     document.querySelectorAll('.dock-item').forEach(function (b) {
       b.classList.toggle('active', b.getAttribute('data-nav') === dockPage);
     });
@@ -1606,7 +1606,7 @@
         return c.classList && (c.classList.contains('nav-item') || c.classList.contains('tool-link'));
       });
       if (kids.length < 2) return;
-      var starred = kids.filter(function (c) { return favs.indexOf(favKey(c)) !== -1; });
+      var starred = kids.filter(function (c) { return favs.indexOf(favKey(c)) !== -1; }).sort(function (a, b) { return favs.indexOf(favKey(a)) - favs.indexOf(favKey(b)); });
       var rest = kids.filter(function (c) { return favs.indexOf(favKey(c)) === -1; });
       starred.concat(rest).forEach(function (c) { p.appendChild(c); });
     });
@@ -1624,11 +1624,87 @@
         var favs = favLoad(); var k = favKey(el);
         var i = favs.indexOf(k);
         if (i === -1) favs.push(k); else favs.splice(i, 1);
-        favSave(favs); favApply();
+        favSave(favs); favApply(); renderDock();
       });
       el.appendChild(s);
+      var mv = document.createElement('span');
+      mv.className = 'fav-move';
+      [['\u25B2', -1], ['\u25BC', 1]].forEach(function (pair) {
+        var a = document.createElement('span');
+        a.className = 'fav-arrow'; a.textContent = pair[0];
+        a.setAttribute('role', 'button');
+        a.addEventListener('click', function (ev) {
+          ev.stopPropagation(); ev.preventDefault();
+          favMove(favKey(el), pair[1]);
+        });
+        mv.appendChild(a);
+      });
+      el.appendChild(mv);
     });
-    favApply();
+    favApply(); renderDock();
+  }
+  function favMove(key, dir) {
+    var favs = favLoad();
+    var i = favs.indexOf(key);
+    if (i === -1) return;
+    var j = i + dir;
+    if (j < 0 || j >= favs.length) return;
+    var t = favs[i]; favs[i] = favs[j]; favs[j] = t;
+    favSave(favs); favApply(); renderDock();
+  }
+  function favLabel(key, page) {
+    var found = '';
+    document.querySelectorAll('.nav-item, .tool-link').forEach(function (el) {
+      if (found || favKey(el) !== key) return;
+      var c = el.cloneNode(true);
+      c.querySelectorAll('.fav-star, .fav-move').forEach(function (n) { n.remove(); });
+      found = c.textContent.replace(/\s+/g, ' ').trim();
+    });
+    return found || (typeof TITLES !== 'undefined' && TITLES[page]) || page;
+  }
+  function favDockSlots() {
+    var slots = [], seen = {};
+    var existing = {};
+    document.querySelectorAll('.nav-item, .tool-link').forEach(function (el) { existing[favKey(el)] = 1; });
+    favLoad().forEach(function (k) {
+      if (!existing[k]) return;
+      var parts = k.split(':'); var page = parts[0]; var gmode = parts[1] || null;
+      if (page === 'more' || seen[k]) return;
+      seen[k] = 1;
+      slots.push({ key: k, page: page, gmode: gmode, label: favLabel(k, page) });
+    });
+    DOCK.forEach(function (p) {
+      if (p === 'more' || slots.length >= 4) return;
+      var has = slots.some(function (s) { return s.page === p && !s.gmode; });
+      if (!has) slots.push({ key: p, page: p, gmode: null, label: (renderDock._labels && renderDock._labels[p]) || favLabel(p, p) });
+    });
+    return slots.slice(0, 4);
+  }
+  function favDockPages() { return favDockSlots().map(function (s) { return s.page; }); }
+  function renderDock() {
+    var dock = document.getElementById('dock');
+    if (!dock) return;
+    if (!renderDock._labels) {
+      renderDock._labels = {};
+      dock.querySelectorAll('.dock-item').forEach(function (b) { renderDock._labels[b.getAttribute('data-nav')] = b.textContent.replace(/\s+/g, ' ').trim(); });
+    }
+    var slots = favDockSlots();
+    dock.innerHTML = '';
+    slots.forEach(function (s) {
+      var b = document.createElement('button');
+      b.className = 'dock-item';
+      b.setAttribute('data-nav', s.page);
+      if (s.gmode) b.setAttribute('data-gmode-link', s.gmode);
+      b.textContent = s.label;
+      b.addEventListener('click', function () { navigate(s.page); if (s.gmode) setGuideMode(s.gmode); });
+      dock.appendChild(b);
+    });
+    var m = document.createElement('button');
+    m.className = 'dock-item'; m.setAttribute('data-nav', 'more'); m.textContent = 'More';
+    m.addEventListener('click', function () { navigate('more'); });
+    dock.appendChild(m);
+    var dp = slots.some(function (s) { return s.page === current; }) ? current : 'more';
+    dock.querySelectorAll('.dock-item').forEach(function (b) { b.classList.toggle('active', b.getAttribute('data-nav') === dp); });
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', favInit); else favInit();
 
