@@ -408,3 +408,8 @@ td.tagcell { font-weight: 700; }
 .wk-chips{ display:flex; flex-wrap:wrap; gap:8px; margin:0 0 12px; }
 .wk-chip{ padding:9px 14px; border-radius:999px; border:1px solid rgba(128,128,128,.45); background:rgba(128,128,128,.14); color:inherit; font:inherit; font-weight:600; cursor:pointer; }
 .wk-chip:active{ background:rgba(128,128,128,.30); }
+
+.nav-item, .tool-link { position: relative; }
+.nav-item { padding-right: 30px; }
+.fav-star { position: absolute; top: 5px; right: 7px; font-size: 16px; line-height: 1; color: var(--muted, #8a97a5); cursor: pointer; padding: 3px; z-index: 2; }
+.fav-star.on { color: #e6b93d; }
