@@ -7,7 +7,7 @@
   'use strict';
 
   var TITLES = {
-    strapping: 'Strapping Charts', inforef: 'Barge Info and Reference', vessel: 'Vessel Calculations', work: 'Work Toolbox',
+    strapping: 'Strapping Charts', inforef: 'Barge Info and Reference', vessel: 'Vessel Calculations', work: 'Converters',
     bargecalc: 'Reinauer Barge Calculations', vef: 'VEF', guides: 'Guides & Checklists',
     instruments: 'Instruments', equip: 'Equipment Inventory', contacts: 'Contacts', draftmarks: 'Draft Marks',
     apichapters: 'API Chapters', vocab: 'Vocabulary', more: 'More'
@@ -902,7 +902,7 @@
     document.querySelectorAll('#guideModes .seg-btn').forEach(function (b) {
       b.classList.toggle('active', b.getAttribute('data-gmode') === mode);
     });
-    ['barge', 'ship', 'sampler', 'fieldbook'].forEach(function (m) {
+    ['barge', 'ship', 'sampler', 'fieldbook', 'tags'].forEach(function (m) {
       document.getElementById('gpanel-' + m).hidden = (m !== mode);
     });
     document.getElementById('gpanel-extra').hidden = (mode !== 'barge');
@@ -931,20 +931,6 @@
       });
   }
 
-  var workMode = 'convert';
-  function setWorkMode(mode) {
-    workMode = mode;
-    document.querySelectorAll('#workModes .seg-btn').forEach(function (b) {
-      b.classList.toggle('active', b.getAttribute('data-wmode') === mode);
-    });
-    ['convert', 'tags'].forEach(function (m) {
-      document.getElementById('wpanel-' + m).hidden = (m !== mode);
-    });
-  }
-  document.querySelectorAll('#workModes .seg-btn').forEach(function (b) {
-    b.addEventListener('click', function () { setWorkMode(b.getAttribute('data-wmode')); });
-  });
-  setWorkMode('convert');
 
   function compLabel(lab) {
     var m = /^(\d+)([PSC])$/.exec(lab || '');
