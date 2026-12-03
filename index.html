@@ -35,6 +35,8 @@
         <button class="nav-item" data-nav="contacts">Contacts</button>
         <button class="nav-item" data-nav="guides">Guides &amp; Checklists</button>
         <button class="nav-item" data-nav="guides" data-gmode-link="fieldbook">Field Book</button>
+        <button class="nav-item" data-nav="termmaps">Terminal Maps</button>
+        <button class="nav-item" data-nav="tankexamples">Shore Tank Examples</button>
         <button class="nav-item" data-nav="draftmarks">Draft Marks</button>
         <button class="nav-item" data-nav="apichapters">API Chapters</button>
         <button class="nav-item" data-nav="vocab">Vocabulary</button>
@@ -760,11 +762,42 @@
         <button class="card tool-link" data-nav="contacts"><div class="tool-name">Contacts</div><div class="muted small">Dispatch, terminals, barge companies.</div></button>
         <button class="card tool-link" data-nav="guides"><div class="tool-name">Guides &amp; Checklists</div><div class="muted small">Barge, ship and sampler guidelines, checklists, discrepancy steps.</div></button>
         <button class="card tool-link" data-nav="guides" data-gmode-link="fieldbook"><div class="tool-name">Field Book</div><div class="muted small">The field book and the paperwork admin rules — in Guides &amp; Checklists.</div></button>
+        <button class="card tool-link" data-nav="termmaps"><div class="tool-name">Terminal Maps</div><div class="muted small">One card per terminal: phone numbers, gate PINs, notes, and the maps at full size.</div></button>
+        <button class="card tool-link" data-nav="tankexamples"><div class="tool-name">Shore Tank Examples</div><div class="muted small">A slideshow of shore tanks — types, roofs, internals and instruments.</div></button>
         <button class="card tool-link" data-nav="draftmarks"><div class="tool-name">Draft Marks</div><div class="muted small">Draft mark reading lessons.</div></button>
         <button class="card tool-link" data-nav="apichapters"><div class="tool-name">API Chapters</div><div class="muted small">API MPMS chapter summaries.</div></button>
         <button class="card tool-link" data-nav="vocab"><div class="tool-name">Vocabulary</div><div class="muted small">Terms and definitions.</div></button>
       </div>
     </section>
+
+    <!-- TERMINAL MAPS -->
+    <section class="page" id="page-termmaps" hidden>
+      <div class="card">
+        <h2>Terminal Maps</h2>
+        <p class="muted small">One card per terminal — phone numbers, gate PINs, notes, and the maps at full size. Tap a map to see it full screen. Star a terminal to pin it to the top.</p>
+        <input id="tmSearch" type="search" placeholder="Search terminals..." autocomplete="off">
+      </div>
+      <div id="tmList"></div>
+    </section>
+
+    <!-- SHORE TANK EXAMPLES -->
+    <section class="page" id="page-tankexamples" hidden>
+      <div class="card">
+        <h2>Shore Tank Examples</h2>
+        <p class="muted small">One picture at a time, in lesson order. Tap the picture to see it full size.</p>
+        <div class="te-stage">
+          <img id="teImg" alt="Shore tank example">
+          <div class="te-title" id="teTitle"></div>
+          <div class="te-nav">
+            <button class="seg-btn" id="tePrev" type="button">&#8592; Prev</button>
+            <span class="muted small" id="teCount"></span>
+            <button class="seg-btn" id="teNext" type="button">Next &#8594;</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div id="imgOverlay" hidden><img id="imgOverlayImg" alt="Full size image"></div>
   </main>
 </div>
 
