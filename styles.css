@@ -387,6 +387,12 @@ td.tagcell { font-weight: 700; }
 .nx-tagsec td{ font-weight:700; letter-spacing:.06em; padding:9px 10px; background:rgba(128,128,128,.20); }
 .nx-tagsec-all td{ background:transparent; border-top:16px solid rgba(128,128,128,.28); }
 .eq-unit{ border:1px solid rgba(128,128,128,.38); border-radius:10px; padding:10px 12px; margin:0 0 10px; }
+.eq-unit.eq-out{ background:#fdf0f0; border-color:rgba(180,40,40,.5); }
+.eq-unit.eq-in{ background:#f0f8f1; }
+.eq-legend{ display:flex; gap:8px; flex-wrap:wrap; margin-top:8px; }
+.eq-chip{ display:inline-block; padding:3px 10px; border-radius:999px; font-size:13px; font-weight:700; }
+.eq-chip.eq-in{ background:#dff2e3; color:#1d5c2e; }
+.eq-chip.eq-out{ background:#fbdcdc; color:#7a1f1f; }
 .eq-name{ font-weight:700; margin-bottom:6px; }
 .eq-line{ display:flex; justify-content:space-between; gap:14px; padding:2px 0; }
 .eq-line span{ opacity:.62; }
