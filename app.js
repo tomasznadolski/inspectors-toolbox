@@ -1386,8 +1386,18 @@
       if (!EQUIP) return;
       var fields = ['Serial #', 'Certified', 'Next cal.', 'Calibrated in', 'Product', 'Assigned to'];
       var unit = function (r) {
-        var h = '<div class="eq-unit"><div class="eq-name">' + esc(r[0]) + '</div>';
+        var status = '', cls = '';
+        var m = String(r[3] || '').match(/^(\d{1,2})\/(\d{1,2})\/(\d{4})$/);
+        if (m) {
+          var due = new Date(+m[3], +m[1] - 1, +m[2]);
+          var today = new Date(); today.setHours(0, 0, 0, 0);
+          var days = Math.round((due - today) / 86400000);
+          if (days <= 7) { status = 'Out of service'; cls = ' eq-out'; }
+          else { status = 'In service'; cls = ' eq-in'; }
+        }
+        var h = '<div class="eq-unit' + cls + '"><div class="eq-name">' + esc(r[0]) + '</div>';
         for (var i = 0; i < fields.length; i++) h += '<div class="eq-line"><span>' + fields[i] + '</span><strong>' + esc(r[i + 1] || '—') + '</strong></div>';
+        if (status) h += '<div class="eq-line"><span>Status</span><strong>' + status + '</strong></div>';
         return h + '</div>';
       };
       var el;
