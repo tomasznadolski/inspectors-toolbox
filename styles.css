@@ -413,3 +413,9 @@ td.tagcell { font-weight: 700; }
 .nav-item { padding-right: 30px; }
 .fav-star { position: absolute; top: 5px; right: 7px; font-size: 16px; line-height: 1; color: var(--muted, #8a97a5); cursor: pointer; padding: 3px; z-index: 2; }
 .fav-star.on { color: #e6b93d; }
+
+.fav-move { display: none; position: absolute; top: 4px; right: 30px; z-index: 2; gap: 2px; }
+.is-fav .fav-move { display: inline-flex; }
+.fav-arrow { cursor: pointer; font-size: 11px; line-height: 1; color: var(--muted, #8a97a5); padding: 4px 5px; border: 1px solid var(--border, #3a4652); border-radius: 6px; }
+.fav-arrow:active { color: #e6b93d; }
+#dock .dock-item { font-size: 11px; line-height: 1.15; white-space: normal; text-align: center; padding-left: 2px; padding-right: 2px; }
