@@ -9,7 +9,7 @@
   var TITLES = {
     strapping: 'Strapping Charts', inforef: 'Barge Info and Reference', vessel: 'Vessel Calculations', work: 'Work Toolbox',
     bargecalc: 'Reinauer Barge Calculations', vef: 'VEF', guides: 'Guides & Checklists',
-    instruments: 'Instruments', equip: 'Equipment Inventory', contacts: 'Contacts', draftmarks: 'Draft Marks', fieldbook: 'Field Book',
+    instruments: 'Instruments', equip: 'Equipment Inventory', contacts: 'Contacts', draftmarks: 'Draft Marks',
     apichapters: 'API Chapters', vocab: 'Vocabulary', more: 'More'
   };
   var DOCK = ['strapping', 'inforef', 'bargecalc', 'instruments', 'more'];
@@ -44,7 +44,6 @@
     if (page === 'equip') initEquip();
     if (page === 'guides') initGuides();
     if (page === 'draftmarks') initDm();
-    if (page === 'fieldbook') initFb();
     if (page === 'apichapters') initApi();
     if (page === 'vocab') initVocab();
     if (page === 'contacts') initWork();
@@ -903,13 +902,16 @@
     document.querySelectorAll('#guideModes .seg-btn').forEach(function (b) {
       b.classList.toggle('active', b.getAttribute('data-gmode') === mode);
     });
-    ['barge', 'ship', 'sampler'].forEach(function (m) {
+    ['barge', 'ship', 'sampler', 'fieldbook'].forEach(function (m) {
       document.getElementById('gpanel-' + m).hidden = (m !== mode);
     });
     document.getElementById('gpanel-extra').hidden = (mode !== 'barge');
   }
   document.querySelectorAll('#guideModes .seg-btn').forEach(function (b) {
     b.addEventListener('click', function () { setGuideMode(b.getAttribute('data-gmode')); });
+  });
+  document.querySelectorAll('[data-gmode-link]').forEach(function (b) {
+    b.addEventListener('click', function () { setGuideMode(b.getAttribute('data-gmode-link')); });
   });
   setGuideMode('barge');
 
@@ -1652,11 +1654,6 @@
       });
     });
   }
-  var fbInit = false;
-  function initFb() {
-    if (fbInit) return; fbInit = true;
-    nxLoadDocs(function (d) { if (d.fieldbook) document.getElementById('fbFrame').src = d.fieldbook; });
-  }
   var apiInit = false;
   function initApi() {
     if (apiInit) return; apiInit = true;
@@ -1716,8 +1713,6 @@
   }
   var dmNav = document.querySelector('[data-nav="draftmarks"]');
   if (dmNav) dmNav.addEventListener('click', initDm);
-  var fbNav = document.querySelector('[data-nav="fieldbook"]');
-  if (fbNav) fbNav.addEventListener('click', initFb);
   var apiNav = document.querySelector('[data-nav="apichapters"]');
   if (apiNav) apiNav.addEventListener('click', initApi);
   var vocNav = document.querySelector('[data-nav="vocab"]');
