@@ -1,7 +1,7 @@
 {
- "source": "AIMS VEF — October 2026 Data, East Coast Barge (November 2026 edition)",
- "edition": "November 2026 edition",
- "updated": "December 1, 2026",
+ "source": "AIMS VEF — November 2026 Data, East Coast Barge (December 2026 edition)",
+ "edition": "December 2026 edition",
+ "updated": "December 4, 2026",
  "barges": [
   {
    "name": "406",
@@ -19,16 +19,16 @@
   },
   {
    "name": "550-4",
-   "loadUpdated": "2026-10-24",
+   "loadUpdated": "2026-11-23",
    "loadVef": "1.0004",
-   "dischargeUpdated": "2026-10-27",
-   "dischargeVef": "1.0017"
+   "dischargeUpdated": "2026-11-21",
+   "dischargeVef": "1.0015"
   },
   {
    "name": "650-4",
    "loadUpdated": "2022-12-03",
    "loadVef": "1.0015",
-   "dischargeUpdated": "2026-10-24",
+   "dischargeUpdated": "2026-11-19",
    "dischargeVef": "1.0006"
   },
   {
@@ -47,15 +47,15 @@
   },
   {
    "name": "650-9",
-   "loadUpdated": "2026-10-24",
+   "loadUpdated": "2026-11-03",
    "loadVef": "0.9983",
    "dischargeUpdated": "2026-09-12",
    "dischargeVef": "0.9998"
   },
   {
    "name": "A-87",
-   "loadUpdated": "2026-10-26",
-   "loadVef": "0.9986",
+   "loadUpdated": "2026-11-19",
+   "loadVef": "0.9985",
    "dischargeUpdated": "2024-01-14",
    "dischargeVef": "1.0015"
   },
@@ -82,7 +82,7 @@
   },
   {
    "name": "ASC 300",
-   "loadUpdated": "2025-11-09",
+   "loadUpdated": "2026-10-13",
    "loadVef": "1.0000",
    "dischargeUpdated": "2026-05-21",
    "dischargeVef": "1.0000"
@@ -91,43 +91,43 @@
    "name": "ATB Legend 750-2",
    "loadUpdated": "2026-07-25",
    "loadVef": "1.0013",
-   "dischargeUpdated": "2026-10-22",
-   "dischargeVef": "1.0006"
+   "dischargeUpdated": "2026-10-31",
+   "dischargeVef": "1.0004"
   },
   {
    "name": "ATB Millville 1964",
-   "loadUpdated": "2026-10-25",
-   "loadVef": "0.9997",
+   "loadUpdated": "2026-11-14",
+   "loadVef": "0.9995",
    "dischargeUpdated": "2026-10-11",
    "dischargeVef": "1.0005"
   },
   {
    "name": "ATB-119H",
-   "loadUpdated": "2026-03-01",
-   "loadVef": "1.0073",
-   "dischargeUpdated": "2026-10-25",
-   "dischargeVef": "1.0083"
+   "loadUpdated": "2026-11-07",
+   "loadVef": "1.0072",
+   "dischargeUpdated": "2026-11-18",
+   "dischargeVef": "1.0086"
   },
   {
    "name": "ATC 21",
-   "loadUpdated": "2026-10-26",
-   "loadVef": "1.0026",
-   "dischargeUpdated": "2026-10-28",
+   "loadUpdated": "2026-11-09",
+   "loadVef": "1.0024",
+   "dischargeUpdated": "2026-11-05",
    "dischargeVef": "1.0030"
   },
   {
    "name": "B 30",
-   "loadUpdated": "2026-09-20",
-   "loadVef": "0.9993",
-   "dischargeUpdated": "2026-09-21",
-   "dischargeVef": "1.0006"
+   "loadUpdated": "2026-11-24",
+   "loadVef": "0.9998",
+   "dischargeUpdated": "2026-11-25",
+   "dischargeVef": "1.0007"
   },
   {
    "name": "BALICO 100",
-   "loadUpdated": "2026-10-29",
-   "loadVef": "0.9990",
-   "dischargeUpdated": "2026-10-29",
-   "dischargeVef": "1.0015"
+   "loadUpdated": "2026-11-23",
+   "loadVef": "0.9992",
+   "dischargeUpdated": "2026-11-22",
+   "dischargeVef": "1.0011"
   },
   {
    "name": "Barge 3",
@@ -152,10 +152,10 @@
   },
   {
    "name": "CHESAPEAKE",
-   "loadUpdated": "2026-10-27",
-   "loadVef": "1.0117",
-   "dischargeUpdated": "2026-09-19",
-   "dischargeVef": "1.0115"
+   "loadUpdated": "2026-11-18",
+   "loadVef": "1.0114",
+   "dischargeUpdated": "2026-11-10",
+   "dischargeVef": "1.0112"
   },
   {
    "name": "Chrestensen Sea",
@@ -182,22 +182,22 @@
    "name": "CTOW 400",
    "loadUpdated": "2026-10-30",
    "loadVef": "0.9955",
-   "dischargeUpdated": "2026-10-30",
+   "dischargeUpdated": "2026-10-31",
    "dischargeVef": "1.0000"
   },
   {
    "name": "DBL 25",
-   "loadUpdated": "2026-10-21",
-   "loadVef": "1.0074",
+   "loadUpdated": "2026-11-21",
+   "loadVef": "1.0070",
    "dischargeUpdated": "2025-06-16",
    "dischargeVef": "1.0054"
   },
   {
    "name": "DBL 30",
-   "loadUpdated": "2026-10-14",
+   "loadUpdated": "2026-11-02",
    "loadVef": "1.0022",
-   "dischargeUpdated": "2026-09-17",
-   "dischargeVef": "1.0009"
+   "dischargeUpdated": "2026-11-03",
+   "dischargeVef": "1.0010"
   },
   {
    "name": "DBL 76",
@@ -208,43 +208,43 @@
   },
   {
    "name": "DBL 81",
-   "loadUpdated": "2026-08-28",
+   "loadUpdated": "2026-11-03",
    "loadVef": "1.0013",
-   "dischargeUpdated": "2026-10-26",
+   "dischargeUpdated": "2026-11-08",
    "dischargeVef": "1.0022"
   },
   {
    "name": "DBL 82",
-   "loadUpdated": "2026-10-18",
-   "loadVef": "1.0003",
-   "dischargeUpdated": "2026-10-28",
-   "dischargeVef": "1.0012"
+   "loadUpdated": "2026-11-20",
+   "loadVef": "1.0006",
+   "dischargeUpdated": "2026-11-01",
+   "dischargeVef": "1.0011"
   },
   {
    "name": "DBL 101",
-   "loadUpdated": "2026-10-29",
-   "loadVef": "1.0018",
-   "dischargeUpdated": "2026-10-16",
+   "loadUpdated": "2026-11-13",
+   "loadVef": "1.0021",
+   "dischargeUpdated": "2026-11-20",
    "dischargeVef": "1.0021"
   },
   {
    "name": "DBL 102",
-   "loadUpdated": "2026-10-14",
-   "loadVef": "0.9982",
-   "dischargeUpdated": "2026-10-13",
-   "dischargeVef": "0.9976"
+   "loadUpdated": "2026-11-20",
+   "loadVef": "0.9981",
+   "dischargeUpdated": "2026-11-24",
+   "dischargeVef": "0.9977"
   },
   {
    "name": "DBL 103",
-   "loadUpdated": "2026-10-29",
-   "loadVef": "0.9971",
-   "dischargeUpdated": "2026-10-27",
-   "dischargeVef": "0.9981"
+   "loadUpdated": "2026-11-16",
+   "loadVef": "0.9977",
+   "dischargeUpdated": "2026-11-10",
+   "dischargeVef": "0.9982"
   },
   {
    "name": "DBL 104",
-   "loadUpdated": "2026-10-14",
-   "loadVef": "0.9961",
+   "loadUpdated": "2026-11-18",
+   "loadVef": "0.9959",
    "dischargeUpdated": "2026-10-26",
    "dischargeVef": "0.9966"
   },
@@ -257,17 +257,17 @@
   },
   {
    "name": "DEFIANT",
-   "loadUpdated": "2025-10-05",
-   "loadVef": "1.0018",
-   "dischargeUpdated": "2025-10-09",
+   "loadUpdated": "2019-01-01",
+   "loadVef": "1.0000",
+   "dischargeUpdated": null,
    "dischargeVef": "1.0000"
   },
   {
    "name": "DMT 140",
    "loadUpdated": "2026-09-19",
    "loadVef": "1.0007",
-   "dischargeUpdated": "2026-09-23",
-   "dischargeVef": "1.0003"
+   "dischargeUpdated": "2026-11-16",
+   "dischargeVef": "1.0005"
   },
   {
    "name": "Dr. Robert J. Beall",
@@ -329,8 +329,8 @@
    "name": "DS 34",
    "loadUpdated": "2026-07-17",
    "loadVef": "1.0039",
-   "dischargeUpdated": "2026-04-28",
-   "dischargeVef": "1.0035"
+   "dischargeUpdated": "2026-11-23",
+   "dischargeVef": "1.0000"
   },
   {
    "name": "DS 35",
@@ -355,8 +355,8 @@
   },
   {
    "name": "DS 38",
-   "loadUpdated": "2026-07-29",
-   "loadVef": "0.9963",
+   "loadUpdated": "2026-11-19",
+   "loadVef": "0.9962",
    "dischargeUpdated": "2026-10-26",
    "dischargeVef": "0.9960"
   },
@@ -383,9 +383,9 @@
   },
   {
    "name": "DS 43",
-   "loadUpdated": "2026-10-28",
-   "loadVef": "1.0047",
-   "dischargeUpdated": "2026-08-05",
+   "loadUpdated": "2026-11-17",
+   "loadVef": "1.0050",
+   "dischargeUpdated": "2026-11-20",
    "dischargeVef": "1.0042"
   },
   {
@@ -397,30 +397,30 @@
   },
   {
    "name": "DS 51",
-   "loadUpdated": "2026-10-28",
+   "loadUpdated": "2026-11-13",
    "loadVef": "1.0000",
-   "dischargeUpdated": "2026-10-27",
-   "dischargeVef": "1.0026"
+   "dischargeUpdated": "2026-11-11",
+   "dischargeVef": "1.0033"
   },
   {
    "name": "DS 52",
-   "loadUpdated": "2026-10-24",
+   "loadUpdated": "2026-11-13",
    "loadVef": "1.0048",
-   "dischargeUpdated": "2026-10-22",
+   "dischargeUpdated": "2026-11-20",
    "dischargeVef": "1.0033"
   },
   {
    "name": "DS 53",
-   "loadUpdated": "2026-10-08",
-   "loadVef": "1.0019",
-   "dischargeUpdated": "2026-10-11",
-   "dischargeVef": "1.0018"
+   "loadUpdated": "2026-11-14",
+   "loadVef": "1.0026",
+   "dischargeUpdated": "2026-11-16",
+   "dischargeVef": "1.0016"
   },
   {
    "name": "DS 54",
-   "loadUpdated": "2026-10-29",
+   "loadUpdated": "2026-11-22",
    "loadVef": "0.9937",
-   "dischargeUpdated": "2026-10-10",
+   "dischargeUpdated": "2026-11-18",
    "dischargeVef": "0.9939"
   },
   {
@@ -432,10 +432,10 @@
   },
   {
    "name": "DS 56",
-   "loadUpdated": "2026-10-17",
-   "loadVef": "0.9953",
-   "dischargeUpdated": "2026-10-13",
-   "dischargeVef": "0.9953"
+   "loadUpdated": "2026-11-20",
+   "loadVef": "0.9954",
+   "dischargeUpdated": "2026-11-23",
+   "dischargeVef": "0.9957"
   },
   {
    "name": "DS 57",
@@ -446,17 +446,17 @@
   },
   {
    "name": "DS 58",
-   "loadUpdated": "2026-10-20",
+   "loadUpdated": "2026-11-20",
    "loadVef": "0.9917",
    "dischargeUpdated": "2027-02-15",
-   "dischargeVef": "0.9916"
+   "dischargeVef": "0.9919"
   },
   {
    "name": "DS 59",
-   "loadUpdated": "2026-08-21",
-   "loadVef": "1.0017",
-   "dischargeUpdated": "2026-08-23",
-   "dischargeVef": "1.0002"
+   "loadUpdated": "2026-11-16",
+   "loadVef": "1.0018",
+   "dischargeUpdated": "2026-11-24",
+   "dischargeVef": "0.9998"
   },
   {
    "name": "DS 143",
@@ -483,29 +483,29 @@
    "name": "DS 210",
    "loadUpdated": "2026-10-08",
    "loadVef": "1.0029",
-   "dischargeUpdated": "2026-10-09",
-   "dischargeVef": "0.9996"
+   "dischargeUpdated": "2026-11-25",
+   "dischargeVef": "0.9997"
   },
   {
    "name": "DS 212",
-   "loadUpdated": "2026-10-21",
-   "loadVef": "1.0013",
-   "dischargeUpdated": "2026-10-25",
-   "dischargeVef": "0.9999"
+   "loadUpdated": "2026-11-19",
+   "loadVef": "1.0014",
+   "dischargeUpdated": "2026-11-20",
+   "dischargeVef": "0.9998"
   },
   {
    "name": "DS 214",
-   "loadUpdated": "2026-01-13",
-   "loadVef": "1.0020",
-   "dischargeUpdated": "2026-09-20",
-   "dischargeVef": "1.0021"
+   "loadUpdated": "2026-11-21",
+   "loadVef": "1.0022",
+   "dischargeUpdated": "2026-11-24",
+   "dischargeVef": "1.0023"
   },
   {
    "name": "DS 216",
-   "loadUpdated": "2026-07-13",
-   "loadVef": "1.0016",
-   "dischargeUpdated": "2026-10-04",
-   "dischargeVef": "1.0034"
+   "loadUpdated": "2026-11-05",
+   "loadVef": "1.0017",
+   "dischargeUpdated": "2026-11-17",
+   "dischargeVef": "1.0030"
   },
   {
    "name": "DS 218",
@@ -516,10 +516,10 @@
   },
   {
    "name": "DS 301",
-   "loadUpdated": "2026-10-23",
-   "loadVef": "1.0049",
-   "dischargeUpdated": "2026-10-24",
-   "dischargeVef": "1.0056"
+   "loadUpdated": "2026-11-24",
+   "loadVef": "1.0046",
+   "dischargeUpdated": "2026-11-23",
+   "dischargeVef": "1.0057"
   },
   {
    "name": "DS 302",
@@ -530,15 +530,15 @@
   },
   {
    "name": "DS 304",
-   "loadUpdated": "2026-05-24",
-   "loadVef": "1.0020",
-   "dischargeUpdated": "2026-05-10",
+   "loadUpdated": "2026-11-12",
+   "loadVef": "1.0019",
+   "dischargeUpdated": "2026-11-14",
    "dischargeVef": "1.0020"
   },
   {
    "name": "DS 305",
-   "loadUpdated": "2026-09-06",
-   "loadVef": "0.9998",
+   "loadUpdated": "2026-11-19",
+   "loadVef": "1.0001",
    "dischargeUpdated": "2024-01-12",
    "dischargeVef": "1.0000"
   },
@@ -572,8 +572,8 @@
   },
   {
    "name": "DS 317",
-   "loadUpdated": "2026-08-24",
-   "loadVef": "0.9993",
+   "loadUpdated": "2026-11-10",
+   "loadVef": "0.9994",
    "dischargeUpdated": "2026-10-12",
    "dischargeVef": "0.9983"
   },
@@ -593,16 +593,16 @@
   },
   {
    "name": "DS 504",
-   "loadUpdated": "2026-10-28",
-   "loadVef": "0.9933",
+   "loadUpdated": "2026-11-24",
+   "loadVef": "0.9932",
    "dischargeUpdated": "2025-03-13",
    "dischargeVef": "0.9932"
   },
   {
    "name": "DS 506",
-   "loadUpdated": "2026-10-24",
-   "loadVef": "0.9916",
-   "dischargeUpdated": "2026-10-25",
+   "loadUpdated": "2026-11-22",
+   "loadVef": "0.9919",
+   "dischargeUpdated": "2026-11-23",
    "dischargeVef": "0.9929"
   },
   {
@@ -614,10 +614,10 @@
   },
   {
    "name": "DS 508",
-   "loadUpdated": "2026-10-28",
+   "loadUpdated": "2026-11-19",
    "loadVef": "0.9903",
-   "dischargeUpdated": "2026-10-22",
-   "dischargeVef": "0.9913"
+   "dischargeUpdated": "2026-11-23",
+   "dischargeVef": "0.9916"
   },
   {
    "name": "DS 509A",
@@ -630,22 +630,22 @@
    "name": "DS 510A",
    "loadUpdated": "2026-07-30",
    "loadVef": "0.9926",
-   "dischargeUpdated": "2026-10-06",
-   "dischargeVef": "0.9930"
+   "dischargeUpdated": "2026-11-13",
+   "dischargeVef": "0.9928"
   },
   {
    "name": "DS 550",
-   "loadUpdated": "2026-10-27",
-   "loadVef": "1.0013",
-   "dischargeUpdated": "2026-10-08",
-   "dischargeVef": "1.0006"
+   "loadUpdated": "2026-11-12",
+   "loadVef": "1.0012",
+   "dischargeUpdated": "2026-11-23",
+   "dischargeVef": "1.0003"
   },
   {
    "name": "DS 552",
-   "loadUpdated": "2026-10-28",
-   "loadVef": "1.0016",
-   "dischargeUpdated": "2026-10-16",
-   "dischargeVef": "1.0015"
+   "loadUpdated": "2026-11-24",
+   "loadVef": "1.0017",
+   "dischargeUpdated": "2026-11-23",
+   "dischargeVef": "1.0014"
   },
   {
    "name": "DS 601",
@@ -658,36 +658,36 @@
    "name": "DS 602",
    "loadUpdated": "2026-09-08",
    "loadVef": "1.0000",
-   "dischargeUpdated": "2026-09-09",
-   "dischargeVef": "1.0016"
+   "dischargeUpdated": "2026-11-22",
+   "dischargeVef": "1.0012"
   },
   {
    "name": "DS 801",
-   "loadUpdated": "2026-10-17",
+   "loadUpdated": "2026-11-15",
    "loadVef": "1.0027",
-   "dischargeUpdated": "2026-10-20",
+   "dischargeUpdated": "2026-11-07",
    "dischargeVef": "1.0035"
   },
   {
    "name": "DS 802",
    "loadUpdated": "2026-10-12",
    "loadVef": "1.0006",
-   "dischargeUpdated": "2026-10-14",
+   "dischargeUpdated": "2026-10-31",
    "dischargeVef": "1.0009"
   },
   {
    "name": "DS 803",
    "loadUpdated": "2026-10-11",
    "loadVef": "0.9999",
-   "dischargeUpdated": "2026-10-29",
-   "dischargeVef": "0.9979"
+   "dischargeUpdated": "2026-10-30",
+   "dischargeVef": "0.9982"
   },
   {
    "name": "Edwin A Poling",
-   "loadUpdated": "2026-10-24",
-   "loadVef": "1.0038",
-   "dischargeUpdated": "2026-10-25",
-   "dischargeVef": "1.0037"
+   "loadUpdated": "2026-11-24",
+   "loadVef": "1.0033",
+   "dischargeUpdated": "2026-11-23",
+   "dischargeVef": "1.0031"
   },
   {
    "name": "ENDURANCE",
@@ -705,17 +705,17 @@
   },
   {
    "name": "Eva Leigh Cutler",
-   "loadUpdated": "2026-10-27",
-   "loadVef": "1.0066",
-   "dischargeUpdated": "2026-10-21",
-   "dischargeVef": "1.0060"
+   "loadUpdated": "2026-11-22",
+   "loadVef": "1.0064",
+   "dischargeUpdated": "2026-11-22",
+   "dischargeVef": "1.0058"
   },
   {
    "name": "FIGHT ALS",
-   "loadUpdated": "2026-10-27",
-   "loadVef": "1.0008",
-   "dischargeUpdated": "2026-09-05",
-   "dischargeVef": "1.0032"
+   "loadUpdated": "2026-11-08",
+   "loadVef": "1.0000",
+   "dischargeUpdated": "2026-11-12",
+   "dischargeVef": "1.0033"
   },
   {
    "name": "FIGHT MULTIPLE MYELOMA",
@@ -756,29 +756,29 @@
    "name": "GM-6506",
    "loadUpdated": "2026-09-22",
    "loadVef": "1.0015",
-   "dischargeUpdated": "2026-10-03",
+   "dischargeUpdated": "2026-11-13",
    "dischargeVef": "1.0017"
   },
   {
    "name": "GM-6507",
-   "loadUpdated": "2026-10-04",
+   "loadUpdated": "2026-11-15",
    "loadVef": "1.0007",
-   "dischargeUpdated": "2026-09-14",
+   "dischargeUpdated": "2026-11-17",
    "dischargeVef": "1.0012"
   },
   {
    "name": "GM-6508",
-   "loadUpdated": "2026-09-20",
+   "loadUpdated": "2026-11-23",
    "loadVef": "1.0012",
-   "dischargeUpdated": "2026-10-27",
-   "dischargeVef": "1.0009"
+   "dischargeUpdated": "2026-11-24",
+   "dischargeVef": "1.0010"
   },
   {
    "name": "GM-8001",
-   "loadUpdated": "2026-10-05",
+   "loadUpdated": "2026-11-21",
    "loadVef": "0.9981",
-   "dischargeUpdated": "2026-10-13",
-   "dischargeVef": "0.9957"
+   "dischargeUpdated": "2026-11-19",
+   "dischargeVef": "0.9959"
   },
   {
    "name": "GM-11103",
@@ -789,29 +789,29 @@
   },
   {
    "name": "GM-11104",
-   "loadUpdated": "2026-10-20",
-   "loadVef": "1.0018",
+   "loadUpdated": "2026-10-30",
+   "loadVef": "1.0028",
    "dischargeUpdated": "2026-10-09",
    "dischargeVef": "1.0023"
   },
   {
    "name": "GM-11105",
-   "loadUpdated": "2026-10-11",
+   "loadUpdated": "2026-11-18",
    "loadVef": "1.0003",
-   "dischargeUpdated": "2026-10-18",
-   "dischargeVef": "1.0004"
+   "dischargeUpdated": "2026-11-06",
+   "dischargeVef": "1.0003"
   },
   {
    "name": "GM-13501",
-   "loadUpdated": "2026-09-27",
+   "loadUpdated": "2026-11-20",
    "loadVef": "0.9992",
-   "dischargeUpdated": "2026-10-01",
+   "dischargeUpdated": "2026-11-13",
    "dischargeVef": "0.9984"
   },
   {
    "name": "HMS 2605",
-   "loadUpdated": "2026-08-12",
-   "loadVef": "0.9991",
+   "loadUpdated": "2026-11-17",
+   "loadVef": "0.9992",
    "dischargeUpdated": "2023-11-26",
    "dischargeVef": "0.9988"
   },
@@ -838,17 +838,17 @@
   },
   {
    "name": "JAMES JOSEPH",
-   "loadUpdated": "2026-10-28",
-   "loadVef": "1.0051",
+   "loadUpdated": "2026-11-21",
+   "loadVef": "1.0055",
    "dischargeUpdated": "2025-12-06",
    "dischargeVef": "1.0003"
   },
   {
    "name": "John Blanche",
-   "loadUpdated": "2026-10-22",
+   "loadUpdated": "2026-11-22",
    "loadVef": "1.0094",
-   "dischargeUpdated": "2026-10-24",
-   "dischargeVef": "1.0074"
+   "dischargeUpdated": "2026-11-20",
+   "dischargeVef": "1.0078"
   },
   {
    "name": "Kirby 155-01",
@@ -859,17 +859,17 @@
   },
   {
    "name": "KIRBY 185-01",
-   "loadUpdated": "2026-10-21",
-   "loadVef": "1.0037",
-   "dischargeUpdated": "2026-10-16",
+   "loadUpdated": "2026-11-15",
+   "loadVef": "1.0036",
+   "dischargeUpdated": "2026-11-09",
    "dischargeVef": "1.0044"
   },
   {
    "name": "KIRBY 185-02",
-   "loadUpdated": "2026-10-14",
-   "loadVef": "1.0029",
-   "dischargeUpdated": "2026-10-18",
-   "dischargeVef": "1.0032"
+   "loadUpdated": "2026-11-05",
+   "loadVef": "1.0030",
+   "dischargeUpdated": "2026-11-17",
+   "dischargeVef": "1.0031"
   },
   {
    "name": "KIRBY 401",
@@ -889,8 +889,8 @@
    "name": "Legacy 750-1",
    "loadUpdated": "2026-09-16",
    "loadVef": "1.0013",
-   "dischargeUpdated": "2026-10-27",
-   "dischargeVef": "1.0013"
+   "dischargeUpdated": "2026-11-06",
+   "dischargeVef": "1.0011"
   },
   {
    "name": "LOREN EADES",
@@ -910,15 +910,15 @@
    "name": "M 6000",
    "loadUpdated": "2026-09-17",
    "loadVef": "0.9972",
-   "dischargeUpdated": "2026-10-17",
+   "dischargeUpdated": "2026-11-22",
    "dischargeVef": "0.9973"
   },
   {
    "name": "MAM 80",
    "loadUpdated": "2026-08-22",
    "loadVef": "0.9995",
-   "dischargeUpdated": "2026-10-23",
-   "dischargeVef": "0.9987"
+   "dischargeUpdated": "2026-11-04",
+   "dischargeVef": "0.9985"
   },
   {
    "name": "MARC N",
@@ -931,7 +931,7 @@
    "name": "Margaret",
    "loadUpdated": "2020-12-14",
    "loadVef": "1.0026",
-   "dischargeUpdated": "2026-10-24",
+   "dischargeUpdated": "2026-11-16",
    "dischargeVef": "1.0014"
   },
   {
@@ -943,24 +943,24 @@
   },
   {
    "name": "New England 29",
-   "loadUpdated": "2026-10-24",
-   "loadVef": "1.0037",
-   "dischargeUpdated": "2026-10-27",
+   "loadUpdated": "2026-11-20",
+   "loadVef": "1.0038",
+   "dischargeUpdated": "2026-11-21",
    "dischargeVef": "1.0047"
   },
   {
    "name": "New York 30",
-   "loadUpdated": "2026-10-25",
-   "loadVef": "1.0061",
-   "dischargeUpdated": "2026-10-26",
+   "loadUpdated": "2026-11-23",
+   "loadVef": "1.0063",
+   "dischargeUpdated": "2026-11-24",
    "dischargeVef": "1.0053"
   },
   {
    "name": "Noelle Cutler",
-   "loadUpdated": "2026-10-26",
-   "loadVef": "1.0018",
-   "dischargeUpdated": "2026-10-27",
-   "dischargeVef": "1.0013"
+   "loadUpdated": "2026-11-19",
+   "loadVef": "1.0019",
+   "dischargeUpdated": "2026-11-20",
+   "dischargeVef": "1.0012"
   },
   {
    "name": "NORMAN MCLEOD",
@@ -978,7 +978,7 @@
   },
   {
    "name": "OMS 101",
-   "loadUpdated": "2026-10-17",
+   "loadUpdated": "2026-11-23",
    "loadVef": "1.0000",
    "dischargeUpdated": "2026-10-18",
    "dischargeVef": "1.0000"
@@ -1001,22 +1001,22 @@
    "name": "OSG 351",
    "loadUpdated": "2023-10-26",
    "loadVef": "1.0000",
-   "dischargeUpdated": "2026-10-07",
-   "dischargeVef": "0.9972"
+   "dischargeUpdated": "2026-11-13",
+   "dischargeVef": "0.9971"
   },
   {
    "name": "PATRICIA E POLING",
-   "loadUpdated": "2026-10-24",
-   "loadVef": "1.0005",
-   "dischargeUpdated": "2026-10-25",
-   "dischargeVef": "0.9995"
+   "loadUpdated": "2026-11-20",
+   "loadVef": "1.0001",
+   "dischargeUpdated": "2026-11-21",
+   "dischargeVef": "0.9994"
   },
   {
    "name": "Patriot",
-   "loadUpdated": "2026-10-23",
-   "loadVef": "1.0030",
-   "dischargeUpdated": "2026-10-23",
-   "dischargeVef": "1.0028"
+   "loadUpdated": "2026-11-23",
+   "loadVef": "1.0025",
+   "dischargeUpdated": "2026-11-17",
+   "dischargeVef": "1.0027"
   },
   {
    "name": "PATSY PAULIE",
@@ -1034,23 +1034,23 @@
   },
   {
    "name": "PENN 91",
-   "loadUpdated": "2026-10-20",
+   "loadUpdated": "2026-11-13",
    "loadVef": "0.9973",
-   "dischargeUpdated": "2026-09-19",
-   "dischargeVef": "0.9997"
+   "dischargeUpdated": "2026-11-15",
+   "dischargeVef": "0.9993"
   },
   {
    "name": "PENN 80",
-   "loadUpdated": "2026-10-14",
-   "loadVef": "1.0101",
-   "dischargeUpdated": "2026-10-19",
-   "dischargeVef": "1.0129"
+   "loadUpdated": "2026-11-09",
+   "loadVef": "1.0108",
+   "dischargeUpdated": "2026-11-14",
+   "dischargeVef": "1.0131"
   },
   {
    "name": "PENN 92",
    "loadUpdated": "2026-10-21",
    "loadVef": "1.0049",
-   "dischargeUpdated": "2026-10-30",
+   "dischargeUpdated": "2026-11-24",
    "dischargeVef": "1.0022"
   },
   {
@@ -1090,10 +1090,10 @@
   },
   {
    "name": "RCM 225",
-   "loadUpdated": "2026-10-22",
-   "loadVef": "1.0006",
-   "dischargeUpdated": "2026-10-25",
-   "dischargeVef": "0.9996"
+   "loadUpdated": "2026-11-11",
+   "loadVef": "1.0002",
+   "dischargeUpdated": "2026-11-01",
+   "dischargeVef": "0.9995"
   },
   {
    "name": "RCM 245",
@@ -1118,8 +1118,8 @@
   },
   {
    "name": "RCM 270",
-   "loadUpdated": "2026-09-05",
-   "loadVef": "1.0016",
+   "loadUpdated": "2026-11-03",
+   "loadVef": "1.0017",
    "dischargeUpdated": "2026-10-02",
    "dischargeVef": "1.0015"
   },
@@ -1132,10 +1132,10 @@
   },
   {
    "name": "RTC 26",
-   "loadUpdated": "2026-10-28",
-   "loadVef": "1.0007",
-   "dischargeUpdated": "2026-10-25",
-   "dischargeVef": "1.0019"
+   "loadUpdated": "2026-11-24",
+   "loadVef": "1.0009",
+   "dischargeUpdated": "2026-11-22",
+   "dischargeVef": "1.0022"
   },
   {
    "name": "RTC 27",
@@ -1146,10 +1146,10 @@
   },
   {
    "name": "RTC 28",
-   "loadUpdated": "2026-10-29",
+   "loadUpdated": "2026-11-20",
    "loadVef": "1.0046",
-   "dischargeUpdated": "2026-10-31",
-   "dischargeVef": "1.0055"
+   "dischargeUpdated": "2026-11-21",
+   "dischargeVef": "1.0062"
   },
   {
    "name": "RTC 42",
@@ -1162,50 +1162,50 @@
    "name": "RTC 60",
    "loadUpdated": "2026-10-26",
    "loadVef": "0.9952",
-   "dischargeUpdated": "2026-10-26",
-   "dischargeVef": "0.9950"
+   "dischargeUpdated": "2026-11-13",
+   "dischargeVef": "0.9949"
   },
   {
    "name": "RTC 61",
-   "loadUpdated": "2026-10-11",
-   "loadVef": "0.9988",
-   "dischargeUpdated": "2026-10-21",
-   "dischargeVef": "0.9990"
+   "loadUpdated": "2026-11-19",
+   "loadVef": "0.9985",
+   "dischargeUpdated": "2026-11-12",
+   "dischargeVef": "0.9988"
   },
   {
    "name": "RTC 62",
-   "loadUpdated": "2026-10-25",
-   "loadVef": "0.9976",
+   "loadUpdated": "2026-11-03",
+   "loadVef": "0.9977",
    "dischargeUpdated": "2026-10-10",
    "dischargeVef": "0.9969"
   },
   {
    "name": "RTC 80",
-   "loadUpdated": "2026-10-29",
-   "loadVef": "1.0022",
-   "dischargeUpdated": "2026-10-14",
+   "loadUpdated": "2026-11-22",
+   "loadVef": "1.0019",
+   "dischargeUpdated": "2026-11-21",
    "dischargeVef": "1.0026"
   },
   {
    "name": "RTC 81",
-   "loadUpdated": "2026-10-17",
-   "loadVef": "1.0046",
-   "dischargeUpdated": "2026-10-19",
+   "loadUpdated": "2026-11-16",
+   "loadVef": "1.0048",
+   "dischargeUpdated": "2026-11-13",
    "dischargeVef": "1.0061"
   },
   {
    "name": "RTC 82",
-   "loadUpdated": "2026-10-27",
-   "loadVef": "1.0008",
-   "dischargeUpdated": "2026-10-23",
-   "dischargeVef": "1.0009"
+   "loadUpdated": "2026-11-21",
+   "loadVef": "1.0005",
+   "dischargeUpdated": "2026-11-24",
+   "dischargeVef": "1.0007"
   },
   {
    "name": "RTC 83",
-   "loadUpdated": "2026-10-29",
-   "loadVef": "1.0012",
-   "dischargeUpdated": "2026-10-27",
-   "dischargeVef": "1.0014"
+   "loadUpdated": "2026-11-16",
+   "loadVef": "1.0011",
+   "dischargeUpdated": "2026-11-22",
+   "dischargeVef": "1.0016"
   },
   {
    "name": "RTC 84",
@@ -1223,24 +1223,24 @@
   },
   {
    "name": "RTC 100",
-   "loadUpdated": "2026-09-14",
-   "loadVef": "1.0019",
-   "dischargeUpdated": "2026-08-01",
-   "dischargeVef": "1.0017"
+   "loadUpdated": "2026-11-07",
+   "loadVef": "1.0021",
+   "dischargeUpdated": "2026-11-13",
+   "dischargeVef": "1.0020"
   },
   {
    "name": "RTC 102",
-   "loadUpdated": "2026-10-26",
-   "loadVef": "0.9986",
-   "dischargeUpdated": "2026-10-28",
-   "dischargeVef": "0.9990"
+   "loadUpdated": "2026-11-14",
+   "loadVef": "0.9987",
+   "dischargeUpdated": "2026-11-27",
+   "dischargeVef": "0.9987"
   },
   {
    "name": "RTC 103",
-   "loadUpdated": "2026-10-16",
-   "loadVef": "0.9987",
-   "dischargeUpdated": "2026-10-25",
-   "dischargeVef": "0.9992"
+   "loadUpdated": "2026-11-15",
+   "loadVef": "0.9989",
+   "dischargeUpdated": "2026-11-24",
+   "dischargeVef": "0.9990"
   },
   {
    "name": "RTC 104",
@@ -1251,45 +1251,45 @@
   },
   {
    "name": "RTC 106",
-   "loadUpdated": "2026-10-28",
+   "loadUpdated": "2026-11-18",
    "loadVef": "0.9990",
-   "dischargeUpdated": "2026-10-23",
-   "dischargeVef": "0.9992"
+   "dischargeUpdated": "2026-11-23",
+   "dischargeVef": "0.9991"
   },
   {
    "name": "RTC 107",
-   "loadUpdated": "2026-09-14",
-   "loadVef": "0.9976",
+   "loadUpdated": "2026-11-22",
+   "loadVef": "0.9977",
    "dischargeUpdated": "2026-09-05",
    "dischargeVef": "0.9977"
   },
   {
    "name": "RTC 108",
-   "loadUpdated": "2026-10-27",
-   "loadVef": "1.0001",
+   "loadUpdated": "2026-11-20",
+   "loadVef": "0.9994",
    "dischargeUpdated": "2026-10-28",
    "dischargeVef": "1.0005"
   },
   {
    "name": "RTC 109",
-   "loadUpdated": "2026-10-28",
-   "loadVef": "0.9998",
-   "dischargeUpdated": "2026-10-26",
-   "dischargeVef": "1.0000"
+   "loadUpdated": "2026-11-17",
+   "loadVef": "0.9996",
+   "dischargeUpdated": "2026-11-18",
+   "dischargeVef": "1.0001"
   },
   {
    "name": "RTC 135",
-   "loadUpdated": "2026-10-21",
-   "loadVef": "1.0031",
-   "dischargeUpdated": "2026-10-24",
-   "dischargeVef": "1.0026"
+   "loadUpdated": "2026-11-18",
+   "loadVef": "1.0029",
+   "dischargeUpdated": "2026-11-22",
+   "dischargeVef": "1.0024"
   },
   {
    "name": "RTC 145",
-   "loadUpdated": "2026-09-20",
+   "loadUpdated": "2026-11-14",
    "loadVef": "0.9993",
-   "dischargeUpdated": "2026-10-22",
-   "dischargeVef": "0.9988"
+   "dischargeUpdated": "2026-11-20",
+   "dischargeVef": "0.9989"
   },
   {
    "name": "RTC 150",
@@ -1300,9 +1300,9 @@
   },
   {
    "name": "RTC 165",
-   "loadUpdated": "2026-10-14",
-   "loadVef": "1.0009",
-   "dischargeUpdated": "2026-09-04",
+   "loadUpdated": "2026-11-13",
+   "loadVef": "1.0008",
+   "dischargeUpdated": "2026-11-17",
    "dischargeVef": "1.0015"
   },
   {
@@ -1314,10 +1314,10 @@
   },
   {
    "name": "SIXTY FIVE ROSES",
-   "loadUpdated": "2026-10-22",
-   "loadVef": "0.9977",
-   "dischargeUpdated": "2026-10-29",
-   "dischargeVef": "0.9963"
+   "loadUpdated": "2026-11-11",
+   "loadVef": "0.9974",
+   "dischargeUpdated": "2026-11-11",
+   "dischargeVef": "0.9958"
   },
   {
    "name": "Stoddard Sea",
@@ -1330,20 +1330,20 @@
    "name": "TB-601H",
    "loadUpdated": "2026-10-09",
    "loadVef": "1.0035",
-   "dischargeUpdated": "2026-10-28",
-   "dischargeVef": "1.0014"
+   "dischargeUpdated": "2026-11-06",
+   "dischargeVef": "1.0008"
   },
   {
    "name": "TB-602",
-   "loadUpdated": "2026-09-13",
-   "loadVef": "0.9953",
-   "dischargeUpdated": "2026-09-20",
+   "loadUpdated": "2026-11-18",
+   "loadVef": "0.9952",
+   "dischargeUpdated": "2026-11-20",
    "dischargeVef": "0.9954"
   },
   {
    "name": "TEXAS",
-   "loadUpdated": "2025-08-18",
-   "loadVef": "1.0027",
+   "loadUpdated": "2026-10-30",
+   "loadVef": "1.0026",
    "dischargeUpdated": "2026-06-20",
    "dischargeVef": "1.0027"
   },
@@ -1363,10 +1363,24 @@
   },
   {
    "name": "DS 662",
-   "loadUpdated": "2026-10-17",
-   "loadVef": "0.9947",
-   "dischargeUpdated": "2026-10-19",
-   "dischargeVef": "0.9953"
+   "loadUpdated": "2026-11-23",
+   "loadVef": "0.9946",
+   "dischargeUpdated": "2026-11-24",
+   "dischargeVef": "0.9958"
+  },
+  {
+   "name": "ATB 852",
+   "loadUpdated": "2026-11-22",
+   "loadVef": "0.9999",
+   "dischargeUpdated": "2026-11-19",
+   "dischargeVef": "0.9984"
+  },
+  {
+   "name": "TB 222",
+   "loadUpdated": "2026-11-21",
+   "loadVef": "1.0018",
+   "dischargeUpdated": "2026-11-22",
+   "dischargeVef": "1.0028"
   }
  ]
 }
