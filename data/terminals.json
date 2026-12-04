@@ -130,7 +130,8 @@
   ],
   "notes": [
    "Send info about your arrival and key meeting info by email to the pump house, and a PDF of the paperwork at each stage of the job",
-   "At the end of all barge/vessel operations the terminal needs a VAR summary"
+   "At the end of all barge/vessel operations the terminal needs a VAR summary",
+   "Includes the Hess-era Woodbridge plot plan and tank table \u2014 same terminal; Hess sold its terminals to Buckeye, so the old Hess Woodbridge drawings belong to this entry."
   ],
   "maps": [
    {
@@ -148,6 +149,18 @@
    {
     "f": "buckeye-port-reading-4.jpg",
     "label": "Plot plan"
+   },
+   {
+    "f": "hess-woodbridge-1.jpg",
+    "label": "Plot plan (Hess era)"
+   },
+   {
+    "f": "hess-woodbridge-2.jpg",
+    "label": "Plot plan (Hess era)"
+   },
+   {
+    "f": "hess-woodbridge-3.jpg",
+    "label": "Tank table (Hess era)"
    }
   ]
  },
@@ -286,27 +299,6 @@
    {
     "f": "gordons-terminal-bayonne-3.jpg",
     "label": "Plot plan"
-   }
-  ]
- },
- {
-  "name": "Hess Woodbridge",
-  "state": "New Jersey",
-  "phones": [],
-  "pins": [],
-  "notes": [],
-  "maps": [
-   {
-    "f": "hess-woodbridge-1.jpg",
-    "label": "Plot plan"
-   },
-   {
-    "f": "hess-woodbridge-2.jpg",
-    "label": "Plot plan"
-   },
-   {
-    "f": "hess-woodbridge-3.jpg",
-    "label": "Tank table"
    }
   ]
  },
@@ -492,6 +484,23 @@
   ]
  },
  {
+  "name": "NY/NJ Harbor",
+  "state": "New York / New Jersey",
+  "phones": [],
+  "pins": [],
+  "notes": [],
+  "maps": [
+   {
+    "f": "ny-nj-harbor-1.gif",
+    "label": "Harbor terminals map"
+   },
+   {
+    "f": "ny-nj-harbor-2.jpg",
+    "label": "Bulk / breakbulk project map"
+   }
+  ]
+ },
+ {
   "name": "New York Terminals, Elizabeth",
   "state": "New Jersey",
   "phones": [
@@ -526,23 +535,6 @@
    "Look out for different gauge and sample points on top of shore tanks"
   ],
   "maps": []
- },
- {
-  "name": "NY/NJ Harbor",
-  "state": "New York / New Jersey",
-  "phones": [],
-  "pins": [],
-  "notes": [],
-  "maps": [
-   {
-    "f": "ny-nj-harbor-1.gif",
-    "label": "Harbor terminals map"
-   },
-   {
-    "f": "ny-nj-harbor-2.jpg",
-    "label": "Bulk / breakbulk project map"
-   }
-  ]
  },
  {
   "name": "Phillips 66 Memorial Park",
