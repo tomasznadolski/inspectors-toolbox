@@ -125,11 +125,12 @@
    "Control Room \u2014 732-750-7865",
    "Directory \u2014 732-750-6000"
   ],
-  "pins": [],
+  "pins": [
+   "Gate PIN: press 1 and 2 together, then 5"
+  ],
   "notes": [
    "Send info about your arrival and key meeting info by email to the pump house, and a PDF of the paperwork at each stage of the job",
-   "At the end of all barge/vessel operations the terminal needs a VAR summary",
-   "Excel notes show the gate code as \u201c(1+2) 5\u201d \u2014 looks incomplete"
+   "At the end of all barge/vessel operations the terminal needs a VAR summary"
   ],
   "maps": [
    {
