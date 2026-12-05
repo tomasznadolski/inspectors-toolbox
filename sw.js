@@ -18,7 +18,7 @@
  */
 'use strict';
 
-var VERSION = 'it-v57';
+var VERSION = 'it-v58';
 var CACHE = VERSION;
 
 var PRECACHE = [
@@ -35,6 +35,7 @@ var PRECACHE = [
     'data/tags.json',
   'data/work.json',
   'data/licenses.json',
+  'data/timelog.json',
   'img/banner.jpg',
   'img/mmc.jpg',
   'img/mmc-black.jpg',
