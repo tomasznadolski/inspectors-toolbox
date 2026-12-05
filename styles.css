@@ -358,6 +358,10 @@ button.card.tool-link:hover{border-color:rgba(224,164,88,.45)}
 
 /* NX additions (Nov 29 late round) */
 .nx-doc-h { margin: 14px 0 6px; font-size: 15px; }
+.tl-actions { display: flex; gap: 8px; flex-wrap: wrap; margin: 10px 0 4px; }
+.tl-item { display: flex; align-items: center; gap: 10px; padding: 8px 6px; border-bottom: 1px solid var(--line, #2a3644); cursor: pointer; }
+.tl-item input[type="checkbox"] { width: 22px; height: 22px; flex: none; accent-color: #e0a458; }
+.tl-lop-line { padding: 6px 6px; border-bottom: 1px solid var(--line, #2a3644); }
 .nx-doc-item { display: flex; align-items: center; gap: 10px; padding: 8px 6px; border-bottom: 1px solid var(--line, #2a3644); cursor: pointer; }
 .nx-doc-item input[type="checkbox"] { width: 22px; height: 22px; flex: none; accent-color: #e0a458; }
 .nx-doc-item input[type="checkbox"]:checked + span { opacity: 0.55; text-decoration: line-through; }
