@@ -10,7 +10,7 @@
     strapping: 'Strapping Charts', inforef: 'Barge Info and Reference', vessel: 'Vessel Calculations', vesseldocs: 'Vessel Document Checklist', work: 'Converters',
     bargecalc: 'Reinauer Barge Calculations', vef: 'VEF', guides: 'Guides & Checklists',
     instruments: 'Instruments', equip: 'Equipment Inventory', contacts: 'Contacts', draftmarks: 'Draft Marks',
-    apichapters: 'API Chapters', vocab: 'Vocabulary', more: 'More', termmaps: 'Terminal Maps', tankexamples: 'Shore Tank Examples'
+    apichapters: 'API Chapters', vocab: 'Vocabulary', more: 'More', termmaps: 'Terminal Maps', tankexamples: 'Shore Tank Examples', timelog: 'Time Log'
   };
   var DOCK = ['strapping', 'inforef', 'bargecalc', 'instruments', 'more'];
   var HOME = 'strapping';
@@ -49,6 +49,7 @@
     if (page === 'contacts') initWork();
     if (page === 'termmaps') initTermMaps();
     if (page === 'tankexamples') initTankExamples();
+    if (page === 'timelog') initTimelog();
   }
 
   function navigate(page) {
@@ -1912,6 +1913,47 @@
         vb.querySelectorAll('.vocab-block').forEach(function (b) {
           b.style.display = (!q || b.textContent.toUpperCase().indexOf(q) !== -1) ? '' : 'none';
         });
+      });
+    }).catch(function () {});
+  }
+  var tlInit = false;
+  function initTimelog() {
+    if (tlInit) return; tlInit = true;
+    fetch('data/timelog.json').then(function (r) { return r.json(); }).then(function (j) {
+      var body = document.getElementById('tlBody');
+      if (!body) return;
+      var status = document.getElementById('tlStatus');
+      var entries = j.entries || [];
+      body.innerHTML = entries.map(function (e, i) {
+        return '<label class="tl-item"><input type="checkbox" class="tl-check" value="' + i + '"><span>' + esc(e) + '</span></label>';
+      }).join('');
+      var lop = document.getElementById('tlLop');
+      if (lop) lop.innerHTML = (j.lop || []).map(function (l) { return '<div class="tl-lop-line">' + esc(l) + '</div>'; }).join('');
+      function selected() {
+        var out = [];
+        body.querySelectorAll('.tl-check').forEach(function (c) { if (c.checked) out.push(entries[Number(c.value)]); });
+        return out;
+      }
+      function upd() { if (status) status.textContent = selected().length + ' selected'; }
+      body.addEventListener('change', upd);
+      upd();
+      function wire(id, fn) { var b = document.getElementById(id); if (b) b.addEventListener('click', fn); }
+      wire('tlSelectAll', function () { body.querySelectorAll('.tl-check').forEach(function (c) { c.checked = true; }); upd(); });
+      wire('tlClear', function () { body.querySelectorAll('.tl-check').forEach(function (c) { c.checked = false; }); upd(); });
+      wire('tlCopy', function () {
+        var sel = selected();
+        if (!sel.length) { if (status) status.textContent = 'Nothing selected — tick at least one entry first.'; return; }
+        var text = sel.join('\n');
+        function done() { if (status) status.textContent = 'Copied ' + sel.length + ' entries — paste into the workbook, one entry per row.'; }
+        function fallback() {
+          var ta = document.createElement('textarea');
+          ta.value = text; ta.style.position = 'fixed'; ta.style.opacity = '0';
+          document.body.appendChild(ta); ta.select();
+          try { document.execCommand('copy'); } catch (e) {}
+          document.body.removeChild(ta); done();
+        }
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).then(done, fallback);
+        else fallback();
       });
     }).catch(function () {});
   }
