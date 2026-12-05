@@ -29,6 +29,7 @@
         <button class="nav-item" data-nav="vef">VEF</button>
         <button class="nav-item" data-nav="vessel">Vessel Calculations</button>
         <button class="nav-item" data-nav="vesseldocs">Vessel Document Checklist</button>
+        <button class="nav-item" data-nav="timelog">Time Log</button>
         <button class="nav-item" data-nav="work">Converters</button>
         <button class="nav-item" data-nav="instruments">Instruments</button>
         <button class="nav-item" data-nav="equip">Equipment Inventory</button>
@@ -228,6 +229,26 @@
         <p class="muted small">From DOCUMENTS FOR THE SURVEYOR. Tick items off as you collect them — the ticks stay on this device. Clear when the job is done.</p>
         <div id="nxDocCheck"></div>
         <button class="primary-btn" id="nxDocClear" type="button">Clear checklist</button>
+      </div>
+    </section>
+
+    <!-- TIME LOG -->
+    <section class="page" id="page-timelog" hidden>
+      <div class="card">
+        <h3>Time Log</h3>
+        <p class="muted small">Standard time log entries, from the Timelog file. Tick the entries you need, press Copy, then paste into the workbook — each entry lands on its own row.</p>
+        <div class="tl-actions">
+          <button class="primary-btn" id="tlCopy" type="button">Copy selected</button>
+          <button id="tlSelectAll" type="button">Select all</button>
+          <button id="tlClear" type="button">Clear</button>
+        </div>
+        <p class="muted small" id="tlStatus"></p>
+        <div id="tlBody"></div>
+      </div>
+      <div class="card">
+        <h3>LOP examples</h3>
+        <p class="muted small">Letter of Protest wording from the same file.</p>
+        <div id="tlLop"></div>
       </div>
     </section>
 
@@ -756,6 +777,7 @@
         <button class="card tool-link" data-nav="vef"><div class="tool-name">VEF</div><div class="muted small">AIMS vessel experience factor by barge — loading or discharge.</div></button>
         <button class="card tool-link" data-nav="vessel"><div class="tool-name">Vessel Calculations</div><div class="muted small">Prepare a vessel calculation request from a photo of the table.</div></button>
         <button class="card tool-link" data-nav="vesseldocs"><div class="tool-name">Vessel Document Checklist</div><div class="muted small">The surveyor's document list — tick items off as you collect them.</div></button>
+        <button class="card tool-link" data-nav="timelog"><div class="tool-name">Time Log</div><div class="muted small">Standard time log entries — tick the ones you need, copy, and paste them into the workbook.</div></button>
         <button class="card tool-link" data-nav="work"><div class="tool-name">Converters</div><div class="muted small">Unit converters.</div></button>
         <button class="card tool-link" data-nav="instruments"><div class="tool-name">Instruments</div><div class="muted small">MMC, HERMetic, TankTech — photos and notes.</div></button>
         <button class="card tool-link" data-nav="equip"><div class="tool-name">Equipment Inventory</div><div class="muted small">HERMetic UTI and MMC units — serials and calibration dates.</div></button>
