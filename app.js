@@ -235,29 +235,10 @@
       rows.push(['Critical zone', tbl.critZones.map(function (z) { return bgFmtGauge(z[0]) + ' to ' + bgFmtGauge(z[1]); }).join(' · ')]);
       if (tbl.critCorr) rows.push(['Critical zone correction', tbl.critCorr]);
     }
-    if (tbl && tbl.points && tbl.points.length > 1) {
-      // Volume of 1/8" of level on this tank — the quick size reference.
-      // The chart's printed fractions-box increment when the box is on
-      // file; otherwise the table's own slope at mid-height.
-      var per8 = null, per8Note = '';
-      if (tbl.fractions && tbl.fractions.increments && tbl.fractions.increments['0.125'] != null) {
-        per8 = Math.abs(tbl.fractions.increments['0.125']);
-        per8Note = 'printed fractions box';
-      } else {
-        var sPts = tbl.points.slice().sort(function (a, b) { return a[0] - b[0]; });
-        var lo = sPts[0][0], hi = sPts[sPts.length - 1][0];
-        var zones = tbl.critZones || [];
-        var cands = [0.5, 0.6, 0.4, 0.7, 0.3, 0.8, 0.2];
-        for (var ci = 0; ci < cands.length && per8 === null; ci++) {
-          var h = lo + (hi - lo) * cands[ci];
-          var inZ = zones.some(function (z) { return h >= z[0] - 0.125 && h <= z[1]; });
-          if (inZ) continue;
-          var ra = Interp.interpolate(tbl.points, h), rb = Interp.interpolate(tbl.points, h + 0.125);
-          if (ra && rb) per8 = Math.abs(rb.volume - ra.volume);
-        }
-        per8Note = 'at mid-height';
-      }
-      if (per8 !== null) rows.push(['Volume per 1/8″', fmtInc(per8, tbl.unit || '') + ' ' + esc(shortUnit(tbl.unit || '')) + ' (' + per8Note + ')']);
+    if (tbl && tbl.fractions && tbl.fractions.increments && tbl.fractions.increments['0.125'] != null) {
+      // Volume of 1/8" of level on this tank — straight from the chart's
+      // printed fractions table, never derived from the table's slope.
+      rows.push(['Volume per 1/8″', fmtInc(Math.abs(tbl.fractions.increments['0.125']), tbl.unit || '') + ' ' + esc(shortUnit(tbl.unit || '')) + ' (fractions table)']);
     }
     rows.push(['Interpolation table', tbl ? 'On file — calculator live' : 'Not present']);
     document.getElementById('stDetailList').innerHTML = rows.map(function (r) {
@@ -515,14 +496,15 @@
       else html += breakdownHTML('TOV', g, r, unit);
       html += methodHTML(r);
       html += bigFigure('TOV', r.volume, unit);
-      // Value of 1/4" and 1/8" of level at this height, from the chart's
-      // local slope through the same volume rule — the line-displacement
-      // tolerance basis (1/4" on a shore tank = 1/8" open + 1/8" close;
-      // 1/8" per vessel/barge compartment, open and close).
-      var vQ = tovVolume(tbl, g + 0.25), vE = tovVolume(tbl, g + 0.125);
-      if (vQ && vE) {
-        html += '<div class="calc-note">At this height: 1/4″ = ' + fmtInc(Math.abs(vQ.volume - r.volume), unit) + ' ' + esc(shortUnit(unit)) +
-          ' · 1/8″ = ' + fmtInc(Math.abs(vE.volume - r.volume), unit) + ' ' + esc(shortUnit(unit)) +
+      // Value of 1/4" and 1/8" of level, taken straight from the chart's
+      // printed fractions table — the line-displacement tolerance basis
+      // (1/4" on a shore tank = 1/8" open + 1/8" close; 1/8" per
+      // vessel/barge compartment, open and close). No fractions table on
+      // file, no figure shown — never derived from the table's slope.
+      var frInc = tbl.fractions && tbl.fractions.increments;
+      if (frInc && frInc['0.25'] != null && frInc['0.125'] != null) {
+        html += '<div class="calc-note">From the fractions table: 1/4″ = ' + fmtInc(Math.abs(frInc['0.25']), unit) + ' ' + esc(shortUnit(unit)) +
+          ' · 1/8″ = ' + fmtInc(Math.abs(frInc['0.125']), unit) + ' ' + esc(shortUnit(unit)) +
           ' — line-displacement tolerance basis.</div>';
       }
       if (r.extrapolated) html += '<div class="calc-note">Gauge runs past the chart\'s printed rows — extended on the chart\'s own end rate.</div>';
