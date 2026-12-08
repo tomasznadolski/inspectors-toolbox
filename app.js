@@ -235,6 +235,30 @@
       rows.push(['Critical zone', tbl.critZones.map(function (z) { return bgFmtGauge(z[0]) + ' to ' + bgFmtGauge(z[1]); }).join(' · ')]);
       if (tbl.critCorr) rows.push(['Critical zone correction', tbl.critCorr]);
     }
+    if (tbl && tbl.points && tbl.points.length > 1) {
+      // Volume of 1/8" of level on this tank — the quick size reference.
+      // The chart's printed fractions-box increment when the box is on
+      // file; otherwise the table's own slope at mid-height.
+      var per8 = null, per8Note = '';
+      if (tbl.fractions && tbl.fractions.increments && tbl.fractions.increments['0.125'] != null) {
+        per8 = Math.abs(tbl.fractions.increments['0.125']);
+        per8Note = 'printed fractions box';
+      } else {
+        var sPts = tbl.points.slice().sort(function (a, b) { return a[0] - b[0]; });
+        var lo = sPts[0][0], hi = sPts[sPts.length - 1][0];
+        var zones = tbl.critZones || [];
+        var cands = [0.5, 0.6, 0.4, 0.7, 0.3, 0.8, 0.2];
+        for (var ci = 0; ci < cands.length && per8 === null; ci++) {
+          var h = lo + (hi - lo) * cands[ci];
+          var inZ = zones.some(function (z) { return h >= z[0] - 0.125 && h <= z[1]; });
+          if (inZ) continue;
+          var ra = Interp.interpolate(tbl.points, h), rb = Interp.interpolate(tbl.points, h + 0.125);
+          if (ra && rb) per8 = Math.abs(rb.volume - ra.volume);
+        }
+        per8Note = 'at mid-height';
+      }
+      if (per8 !== null) rows.push(['Volume per 1/8″', fmtInc(per8, tbl.unit || '') + ' ' + esc(shortUnit(tbl.unit || '')) + ' (' + per8Note + ')']);
+    }
     rows.push(['Interpolation table', tbl ? 'On file — calculator live' : 'Not present']);
     document.getElementById('stDetailList').innerHTML = rows.map(function (r) {
       return '<dt>' + esc(r[0]) + '</dt><dd>' + esc(r[1]) + '</dd>';
