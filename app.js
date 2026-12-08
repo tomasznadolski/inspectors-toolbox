@@ -238,7 +238,7 @@
     if (tbl && tbl.fractions && tbl.fractions.increments && tbl.fractions.increments['0.125'] != null) {
       // Volume of 1/8" of level on this tank — straight from the chart's
       // printed fractions table, never derived from the table's slope.
-      rows.push(['Volume per 1/8″', fmtInc(Math.abs(tbl.fractions.increments['0.125']), tbl.unit || '') + ' ' + esc(shortUnit(tbl.unit || '')) + ' (fractions table)']);
+      rows.push(['Volume per 1/8″', fmtPer8(tbl.fractions.increments['0.125'], tbl.unit || '') + ' (fractions table)']);
     }
     rows.push(['Interpolation table', tbl ? 'On file — calculator live' : 'Not present']);
     document.getElementById('stDetailList').innerHTML = rows.map(function (r) {
@@ -320,6 +320,19 @@
   function fmtInc(inc, unit) {
     if (unit === 'barrels') return (Math.round(inc * 100) / 100).toLocaleString('en-US', { maximumFractionDigits: 2 });
     return Math.round(inc).toLocaleString('en-US');
+  }
+  // A fractions-table increment shown his way: barrels first, gallons in
+  // parentheses — "21 bbl (882 gal)". The printed value stays exact in its
+  // own unit; the converted figure is rounded to whole gallons / 2dp bbl.
+  function fmtPer8(inc, unit) {
+    var LITERS_PER_BBL = 158.987294928, LITERS_PER_GAL = 3.785411784;
+    var liters = null;
+    if (unit === 'barrels') liters = Math.abs(inc) * LITERS_PER_BBL;
+    else if (unit === 'gallons') liters = Math.abs(inc) * LITERS_PER_GAL;
+    else if (unit === 'liters') liters = Math.abs(inc);
+    if (liters === null) return fmtInc(Math.abs(inc), unit) + ' ' + shortUnit(unit);
+    var bbl = liters / LITERS_PER_BBL, gal = liters / LITERS_PER_GAL;
+    return fmtInc(bbl, 'barrels') + ' bbl (' + Math.round(gal).toLocaleString('en-US') + ' gal)';
   }
   // Breakdown block for one figure: the chart points the interpolation used,
   // then the step gain. Rendered above the figure's big number.
@@ -496,15 +509,14 @@
       else html += breakdownHTML('TOV', g, r, unit);
       html += methodHTML(r);
       html += bigFigure('TOV', r.volume, unit);
-      // Value of 1/4" and 1/8" of level, taken straight from the chart's
-      // printed fractions table — the line-displacement tolerance basis
-      // (1/4" on a shore tank = 1/8" open + 1/8" close; 1/8" per
-      // vessel/barge compartment, open and close). No fractions table on
-      // file, no figure shown — never derived from the table's slope.
+      // Value of 1/8" of level, taken straight from the chart's printed
+      // fractions table — the line-displacement tolerance basis (1/4" on a
+      // shore tank = 1/8" open + 1/8" close; 1/8" per vessel/barge
+      // compartment, open and close). No fractions table on file, no
+      // figure shown — never derived from the table's slope.
       var frInc = tbl.fractions && tbl.fractions.increments;
-      if (frInc && frInc['0.25'] != null && frInc['0.125'] != null) {
-        html += '<div class="calc-note">From the fractions table: 1/4″ = ' + fmtInc(Math.abs(frInc['0.25']), unit) + ' ' + esc(shortUnit(unit)) +
-          ' · 1/8″ = ' + fmtInc(Math.abs(frInc['0.125']), unit) + ' ' + esc(shortUnit(unit)) +
+      if (frInc && frInc['0.125'] != null) {
+        html += '<div class="calc-note">From the fractions table: 1/8″ = ' + fmtPer8(frInc['0.125'], unit) +
           ' — line-displacement tolerance basis.</div>';
       }
       if (r.extrapolated) html += '<div class="calc-note">Gauge runs past the chart\'s printed rows — extended on the chart\'s own end rate.</div>';
