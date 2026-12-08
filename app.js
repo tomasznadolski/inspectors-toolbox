@@ -229,6 +229,7 @@
     if (ch.product) rows.push(['Product', ch.product]);
     if (ch.gaugeHt) rows.push(['Gauge height', ch.gaugeHt]);
     if (ch.strapped || ch.by) rows.push(['Strapped', (ch.strapped || '') + (ch.by ? (ch.strapped ? ' by ' : 'by ') + ch.by : '')]);
+    if (ch.corrections) rows.push(['Corrections', ch.corrections]);
     var tbl = TABLES && TABLES.tables ? TABLES.tables[ch.id] : null;
     if (tbl && tbl.critZones && tbl.critZones.length) {
       rows.push(['Critical zone', tbl.critZones.map(function (z) { return bgFmtGauge(z[0]) + ' to ' + bgFmtGauge(z[1]); }).join(' · ')]);
@@ -349,6 +350,105 @@
       fmtBig(v, unit) + ' ' + esc(unit || '') + '</div>';
   }
 
+  /* --- fractions-table volumes (owner's ruling, Dec 8 2026) ---
+     A chart that prints a FRACTIONS box (stored as tbl.fractions) is worked
+     the way the sheet is worked by hand: whole-inch chart point at
+     floor(gauge) PLUS the box's printed signed increment for the fractional
+     part. No interpolation in the main range. Interpolation stays in force
+     inside the chart's critical zones and in the bottom-panel region — the
+     fine sub-inch point runs at the ends of the point list, which are the
+     chart's own printed bottom rows already merged into points (on an
+     innage chart that run sits at the low gauges; on an ullage chart the
+     bottom panel sits at the high gauges, so both ends are checked).
+     A fractional part between printed box steps takes the largest printed
+     step not exceeding it, plus the leftover fraction of an inch at the
+     chart's whole-inch step rate (next whole-inch point minus base point,
+     per inch) — the box's own steps are that same rate in 1/16 slices on a
+     printed chart, so the remainder follows the chart rather than a
+     bracket interpolation between whole-inch points. */
+  function fineRunTop(pts) {
+    var i = 0;
+    while (i + 1 < pts.length && pts[i + 1][0] - pts[i][0] < 0.999) i++;
+    return pts[i][0];
+  }
+  function fineRunBase(pts) {
+    var j = pts.length - 1;
+    while (j - 1 >= 0 && pts[j][0] - pts[j - 1][0] < 0.999) j--;
+    return pts[j][0];
+  }
+  function fmtFracIn(v) {
+    var e16 = Math.round(v * 16);
+    var whole = Math.floor(e16 / 16), rem = e16 - whole * 16;
+    if (rem === 0) return String(whole);
+    var num = rem, den = 16;
+    while (num % 2 === 0) { num /= 2; den /= 2; }
+    return (whole ? whole + ' ' : '') + num + '/' + den;
+  }
+  // Volume at gauge g honouring the fractions ruling. Returns the
+  // interpolate() result shape plus .method: 'fractions', 'interp-zone'
+  // (fractions on file but a critical/bottom zone forced interpolation) or
+  // 'interp-none' (no fractions table on file). The fractions path also
+  // sets .base/.fracIn/.stepKey/.stepInc/.remIn/.remVol for the breakdown.
+  function tovVolume(tbl, g) {
+    var r = Interp.interpolate(tbl.points, g);
+    if (!r) return null;
+    var fr = tbl.fractions;
+    r.method = fr ? 'interp-zone' : 'interp-none';
+    if (!fr || !fr.increments) return r;
+    var inZone = (tbl.critZones || []).some(function (z) { return g >= z[0] && g <= z[1]; });
+    if (inZone) return r;
+    var pts = tbl.points.slice().sort(function (a, b) { return a[0] - b[0]; });
+    if (g <= fineRunTop(pts) || g >= fineRunBase(pts)) return r; // bottom-panel region
+    var whole = Math.floor(g + 1e-9);
+    var frac = g - whole;
+    var base = null, next = null, i, p;
+    for (i = 0; i < pts.length; i++) {
+      p = pts[i];
+      if (Math.abs(p[0] - whole) < 1e-9) base = p;
+      if (Math.abs(p[0] - (whole + 1)) < 1e-9) next = p;
+    }
+    if (!base) return r; // no whole-inch point to hang the box on — interpolate
+    var steps = Object.keys(fr.increments).map(function (k) {
+      return { f: parseFloat(k), v: fr.increments[k] };
+    }).filter(function (s) { return s.f > 0 && s.f < 1; })
+      .sort(function (a, b) { return a.f - b.f; });
+    var stepKey = 0, stepInc = 0;
+    steps.forEach(function (s) { if (s.f <= frac + 1e-9) { stepKey = s.f; stepInc = s.v; } });
+    var rem = frac - stepKey, remVol = 0;
+    if (rem > 1e-9) {
+      var rate = next ? (next[1] - base[1]) : (stepKey > 0 ? stepInc / stepKey : 0);
+      remVol = rem * rate;
+    }
+    r.volume = base[1] + stepInc + remVol;
+    r.method = 'fractions';
+    r.base = base; r.fracIn = frac; r.stepKey = stepKey; r.stepInc = stepInc;
+    r.remIn = rem; r.remVol = remVol;
+    r.extrapolated = null;
+    return r;
+  }
+  function signedInc(v, unit) {
+    return (v < 0 ? '-' : '+') + fmtInc(Math.abs(v), unit);
+  }
+  function fractionsBreakdownHTML(label, gaugeIn, r, unit) {
+    var h = '<div class="work-block"><div class="work-head">' + esc(label) + ' — gauge ' +
+      esc(fmtGauge(gaugeIn)) + '</div>';
+    h += '<div class="work-line">' + esc(fmtGauge(r.base[0])) + ' → ' + fmtExact(r.base[1]) + ' ' +
+      esc(shortUnit(unit)) + ' (chart point)</div>';
+    if (r.fracIn > 1e-9) {
+      var parts = [];
+      if (r.stepKey > 0) parts.push('+' + fmtFracIn(r.stepKey) + '″ per fractions table → ' + signedInc(r.stepInc, unit) + ' ' + esc(shortUnit(unit)));
+      if (r.remIn > 1e-9) parts.push('+' + fmtFracIn(r.remIn) + '″ remainder at the whole-inch step rate → ' + signedInc(r.remVol, unit) + ' ' + esc(shortUnit(unit)));
+      if (parts.length) h += '<div class="work-line">' + parts.join(' · ') + '</div>';
+    }
+    return h + '</div>';
+  }
+  function methodHTML(r) {
+    var m = r.method === 'fractions' ? 'Fractions table'
+      : r.method === 'interp-zone' ? 'Interpolated (critical/bottom zone)'
+      : 'Interpolated (no fractions table on file)';
+    return '<div class="calc-note">Method: ' + m + '</div>';
+  }
+
   var stCopyBtn = document.getElementById('stCopyBtn');
   if (stCopyBtn) stCopyBtn.addEventListener('click', function () {
     var figs = document.querySelectorAll('#stResult .tov');
@@ -374,7 +474,7 @@
       var unit = tbl.unit || '';
       var g = Interp.parseGauge(document.getElementById('stGauge').value);
       if (g === null) { nd.textContent = 'Could not read that gauge. Use feet-inches, e.g. 12-6 1/2.'; nd.hidden = false; return; }
-      var r = Interp.interpolate(tbl.points, g);
+      var r = tovVolume(tbl, g);
       if (!r) { nd.textContent = 'That gauge could not be worked from this chart\'s table.'; nd.hidden = false; return; }
       var wRaw = document.getElementById('stWater').value.trim();
       var w = null;
@@ -387,8 +487,20 @@
       var inZone = !!zoneHit;
       var html = '';
       if (inZone) html += '<div class="crit-flag">IN CRITICAL ZONE</div>';
-      html += breakdownHTML('TOV', g, r, unit);
+      if (r.method === 'fractions') html += fractionsBreakdownHTML('TOV', g, r, unit);
+      else html += breakdownHTML('TOV', g, r, unit);
+      html += methodHTML(r);
       html += bigFigure('TOV', r.volume, unit);
+      // Value of 1/4" and 1/8" of level at this height, from the chart's
+      // local slope through the same volume rule — the line-displacement
+      // tolerance basis (1/4" on a shore tank = 1/8" open + 1/8" close;
+      // 1/8" per vessel/barge compartment, open and close).
+      var vQ = tovVolume(tbl, g + 0.25), vE = tovVolume(tbl, g + 0.125);
+      if (vQ && vE) {
+        html += '<div class="calc-note">At this height: 1/4″ = ' + fmtInc(Math.abs(vQ.volume - r.volume), unit) + ' ' + esc(shortUnit(unit)) +
+          ' · 1/8″ = ' + fmtInc(Math.abs(vE.volume - r.volume), unit) + ' ' + esc(shortUnit(unit)) +
+          ' — line-displacement tolerance basis.</div>';
+      }
       if (r.extrapolated) html += '<div class="calc-note">Gauge runs past the chart\'s printed rows — extended on the chart\'s own end rate.</div>';
       // The two figures are shown separately and are NEVER combined into a
       // single total — the owner's downstream system takes them separately
