@@ -645,7 +645,9 @@
   "phones": [
    "718-579-3450"
   ],
-  "pins": [],
+  "pins": [
+   "Gate PIN (dock): press 2 and 4 together, then 3"
+  ],
   "notes": [],
   "maps": [
    {
