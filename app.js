@@ -2021,6 +2021,7 @@
       var fav = termFavs.indexOf(t.name) >= 0;
       var h = '<div class="card term-card"><div class="term-head"><h3>' + escT(t.name) + ' \u2014 ' + escT(t.state) + '</h3>' +
         '<button type="button" class="tm-star" data-term="' + escT(t.name) + '" aria-label="Pin terminal">' + (fav ? '\u2605' : '\u2606') + '</button></div>';
+      if (t.address) h += '<div class="term-sec"><div class="term-sec-t">Address</div><div>' + escT(t.address) + '</div></div>';
       if (t.phones && t.phones.length) h += '<div class="term-sec"><div class="term-sec-t">Phone</div>' + t.phones.map(function (p) { return '<div>' + escT(p) + '</div>'; }).join('') + '</div>';
       if (t.pins && t.pins.length) h += '<div class="term-sec"><div class="term-sec-t">Gate PIN</div>' + t.pins.map(function (p) { return '<div>' + escT(p) + '</div>'; }).join('') + '</div>';
       if (t.notes && t.notes.length) h += '<div class="term-sec"><div class="term-sec-t">Notes</div><ul class="term-notes">' + t.notes.map(function (n) { return '<li>' + escT(n) + '</li>'; }).join('') + '</ul></div>';
