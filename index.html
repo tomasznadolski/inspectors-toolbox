@@ -151,7 +151,7 @@
     <section class="page" id="page-vessel" hidden>
       <div class="card">
         <h2>Vessel Calculations</h2>
-        <p class="muted small">A vessel's table lives on the vessel — this app has no chart for it.<br>Enter the sounding, add the corrections, take a photo of the vessel's strapping chart.<br>Calculate gives you the corrected gauge and writes the request text.<br>Send the photos and the text to an AI chat — Muse, ChatGPT, Gemini, whichever you use.<br>The gross volume is worked from the chart: photos plus corrected gauge in, number out.<br>Gross only — no temperature, no density. The net figures belong to the workbook.</p>
+        <p class="muted small"><strong>How this works.</strong><br>1. The app corrects your gauge — that part is inside the app and works offline.<br>2. A vessel's strapping chart is not in this app, so the volume is read off your chart photos by an AI: press Calculate, copy the request text, and paste it into an AI chat — Muse, ChatGPT, Gemini, any AI that can see photos — together with the photos.<br>3. The AI reads the chart and gives you the gross volume.<br>No AI chat? Then this page gives you the corrected gauge only, and the volume you look up in the vessel's book yourself.<br>Gross only — no temperature, no density. The net figures belong to the workbook.</p>
         <label class="field">
           <span>System</span>
           <select id="vcSystem">
@@ -229,10 +229,18 @@
         </div>
         <img id="vcPhotoPreview" class="photo-preview" alt="Strapping chart photo preview" hidden>
         <p class="muted small">Take each photo right here, or pick one from the gallery. The previews stay on this device — you send the actual photos together with the request text below.</p>
+        <label class="field">
+          <span>Special instructions (optional)</span>
+          <div class="input-row">
+            <textarea id="vcNotes" rows="2"></textarea>
+            <button class="voice-btn" data-voice="vcNotes" type="button">Voice</button>
+          </div>
+        </label>
+        <p class="muted small">Anything you type here is added to the request text — the AI reads it and calculates the way you ask. Leave it empty for the standard calculation.</p>
         <button class="primary-btn" id="vcPrepare" type="button">Calculate</button>
         <div id="vcCorrected" style="margin-top:8px"></div>
         <label class="field">
-          <span>Request text — copy it, then paste it in the chat together with the photos</span>
+          <span>Request text — copy it, then paste it into your AI chat together with the photos</span>
           <textarea id="vcOutput" rows="11" readonly></textarea>
         </label>
         <button class="secondary-btn" id="vcCopy" type="button">Copy request</button>
@@ -264,9 +272,17 @@
           <input id="vcWaterPhoto" type="file" accept="image/*" hidden>
         </div>
         <img id="vcWaterPreview" class="photo-preview" alt="Water table photo preview" hidden>
+        <label class="field">
+          <span>Special instructions (optional)</span>
+          <div class="input-row">
+            <textarea id="vcWaterNotes" rows="2"></textarea>
+            <button class="voice-btn" data-voice="vcWaterNotes" type="button">Voice</button>
+          </div>
+        </label>
+        <p class="muted small">Anything you type here is added to the free water request text — the AI reads it and follows it.</p>
         <button class="primary-btn" id="vcWaterCalc" type="button">Calculate free water</button>
         <label class="field">
-          <span>Free water request text — copy it, then paste it in the chat together with the water photo</span>
+          <span>Free water request text — copy it, then paste it into your AI chat together with the water photo</span>
           <textarea id="vcWaterOutput" rows="7" readonly></textarea>
         </label>
         <button class="secondary-btn" id="vcWaterCopy" type="button">Copy request</button>

@@ -740,6 +740,8 @@
       vcPhotoLine('List correction page', vcPhotos.list),
       'Interpolate the GROSS volume for the corrected gauge above from the strapping chart in the photo. Show the two bracketing chart rows and the interpolated result. A gauge almost never lands exactly on a printed row — always interpolate between the bracketing rows, to sixteenths of an inch or to millimeters as the gauge requires. If the gauge falls just outside the printed rows, extend the nearest step\'s rate and say that you did. Gross volume only — no temperature or density correction.'
     ];
+    var vcNotesTxt = document.getElementById('vcNotes').value.trim();
+    if (vcNotesTxt) lines.push('Special instructions from the inspector — follow these: ' + vcNotesTxt);
     document.getElementById('vcOutput').value = lines.join('\n');
     note.textContent = 'Corrected gauge calculated. Copy the request text, then paste it into your AI chat together with the photos.';
   });
@@ -765,6 +767,8 @@
       vcPhotoLine('Water table', vcPhotos.water),
       'Find the free water volume for the ' + type + ' gauge above from the table in the photo. Show the two bracketing rows and the interpolated result. If the gauge falls just outside the printed rows, extend the nearest step\'s rate and say that you did.'
     ];
+    var vcWaterNotesTxt = document.getElementById('vcWaterNotes').value.trim();
+    if (vcWaterNotesTxt) lines.push('Special instructions from the inspector — follow these: ' + vcWaterNotesTxt);
     document.getElementById('vcWaterOutput').value = lines.join('\n');
     note.textContent = 'Copy the request text, then paste it into your AI chat together with the water table photo.';
   });
