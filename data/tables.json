@@ -1,6 +1,6 @@
 {
  "meta": {
-  "note": "Transcribed chart tables keyed by chart id from data/strapping.json. points = [gaugeInches, volume] in the chart unit (see unit). critZone/critZones = floating-roof critical zone(s) in inches where the chart prints them. Transcription batch 1: Citgo Linden. Transcription batch 2: Buckeye Perth Amboy (see transcription LOG.md). Transcription batch 3: Bronx Terminals (see transcription LOG.md). Transcription batch 4: Buckeye Bayonne (see transcription LOG.md). Transcription batch 5: Buckeye Linden, Buckeye Raritan Bay, Global Glenwood Landing, Gordon Bayonne, Shell Inwood (see transcription LOG.md). Transcription batch 6: KMI Perth Amboy (see transcription LOG.md). Transcription batch 7: P66 Linden and Riverhead NY (see transcription LOG.md). Transcription batch 8: KMI Carteret (see transcription LOG.md). Transcription batch 9: IMTT Bayonne (see transcription LOG.md). Transcription batch 10 (PARTIAL \u2014 66 of 145 Shell Sewaren charts merged Nov 28; remainder still in transcription, see transcription LOG.md). Transcription batch 10 completion + batch 11: Buckeye Port Reading. Batch 12: Charts to sort (see transcription LOG.md). Shell Newark Tank 4 added Dec 3, 2026 (photographed on job 110-26-18721; see c834 backup). Shell Newark Tanks 1, 2, 3, 5 (2022), 6 (2018), 7, 8, 10, 11 added Dec 4, 2026 (c835\u2013c843; see transcription LOG.md). Tank 9011, Bronx Terminals (c844) added Dec 9, 2026 from Tomasz's chart photos on job 110-26-18887. Bronx 149th St batch (Dec 9, 2026): Tank 9011 c844; Tanks 9001 c845, 9005 c848, 9006 c849, 9007 c850 transcribed in full; Tank 9002 APS innage bottom table c846 and Tanks 9008 c851 / 9009 c852 whole-inch rows; Tanks 9002 (c15) and 9004 (c16) spot-verified against the terminal's posted charts and their printed fractions boxes added. Tank 9004 innage bottom table c853 added Dec 9, 2026 (whole-inch rows, 0-15 in, 110,384 gal max).",
+  "note": "Transcribed chart tables keyed by chart id from data/strapping.json. points = [gaugeInches, volume] in the chart unit (see unit). critZone/critZones = floating-roof critical zone(s) in inches where the chart prints them. Transcription batch 1: Citgo Linden. Transcription batch 2: Buckeye Perth Amboy (see transcription LOG.md). Transcription batch 3: Bronx Terminals (see transcription LOG.md). Transcription batch 4: Buckeye Bayonne (see transcription LOG.md). Transcription batch 5: Buckeye Linden, Buckeye Raritan Bay, Global Glenwood Landing, Gordon Bayonne, Shell Inwood (see transcription LOG.md). Transcription batch 6: KMI Perth Amboy (see transcription LOG.md). Transcription batch 7: P66 Linden and Riverhead NY (see transcription LOG.md). Transcription batch 8: KMI Carteret (see transcription LOG.md). Transcription batch 9: IMTT Bayonne (see transcription LOG.md). Transcription batch 10 (PARTIAL — 66 of 145 Shell Sewaren charts merged Nov 28; remainder still in transcription, see transcription LOG.md). Transcription batch 10 completion + batch 11: Buckeye Port Reading. Batch 12: Charts to sort (see transcription LOG.md). Shell Newark Tank 4 added Dec 3, 2026 (photographed on job 110-26-18721; see c834 backup). Shell Newark Tanks 1, 2, 3, 5 (2022), 6 (2018), 7, 8, 10, 11 added Dec 4, 2026 (c835–c843; see transcription LOG.md). Tank 9011, Bronx Terminals (c844) added Dec 9, 2026 from Tomasz's chart photos on job 110-26-18887. Bronx 149th St batch (Dec 9, 2026): Tank 9011 c844; Tanks 9001 c845, 9005 c848, 9006 c849, 9007 c850 transcribed in full; Tank 9002 APS innage bottom table c846 and Tanks 9008 c851 / 9009 c852 whole-inch rows; Tanks 9002 (c15) and 9004 (c16) spot-verified against the terminal's posted charts and their printed fractions boxes added. Tank 9004 innage bottom table c853 added Dec 9, 2026 (whole-inch rows, 0-15 in, 110,384 gal max).",
   "tablesLive": 730
  },
  "tables": {
@@ -724115,8 +724115,8 @@
    ],
    "critZones": [
     [
-     31,
-     35
+     29,
+     37
     ]
    ]
   },
@@ -734123,8 +734123,8 @@
    ],
    "critZones": [
     [
-     27,
-     28
+     25,
+     30
     ]
    ]
   },
@@ -741976,8 +741976,8 @@
    ],
    "critZones": [
     [
-     46,
-     52
+     44,
+     54
     ]
    ]
   },
@@ -747218,8 +747218,8 @@
    ],
    "critZones": [
     [
-     40,
-     45
+     36,
+     47
     ]
    ]
   },
@@ -752040,8 +752040,8 @@
    ],
    "critZones": [
     [
-     30,
-     36
+     28,
+     38
     ]
    ]
   },
@@ -754367,8 +754367,8 @@
    ],
    "critZones": [
     [
-     33,
-     34
+     31,
+     35
     ]
    ]
   },
@@ -756434,8 +756434,8 @@
    ],
    "critZones": [
     [
-     33,
-     38
+     31,
+     40
     ]
    ]
   },
@@ -758977,8 +758977,8 @@
    ],
    "critZones": [
     [
-     40,
-     45
+     38,
+     47
     ]
    ]
   },
@@ -761320,7 +761320,7 @@
    ],
    "critZones": [
     [
-     42,
+     40,
      47
     ]
    ]
@@ -831082,8 +831082,8 @@
    ],
    "critZones": [
     [
-     57,
-     62
+     55,
+     64
     ]
    ]
   },
