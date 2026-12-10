@@ -214,10 +214,11 @@
   "name": "KMI Carteret",
   "state": "New Jersey",
   "phones": [
-   "732-969-5700",
-   "Alt — 732-969-5713",
+   "Supervisor (confirm orders) — 732-969-5700",
+   "Screens — 732-969-5713",
    "Scheduler — 732-969-5710",
    "CTR — 732-541-4795",
+   "Amoco CRT — 732-850-6328",
    "Field Cell / Super — 732-522-2601",
    "Dock — 732-934-2243",
    "Dock alt — 732-934-2049",
@@ -265,11 +266,11 @@
   "name": "KMI Perth Amboy",
   "state": "New Jersey",
   "phones": [
-   "732-934-2016",
+   "Pump house — 732-934-2016",
    "Alt — 732-934-2029",
    "Dock A — 732-826-0265",
    "Dock B — 732-934-2044",
-   "Super cell — 732-894-7061",
+   "Ops cell / Supervisor — 732-894-7061",
    "Ship Dock — 732-894-7031"
   ],
   "pins": [],
@@ -337,7 +338,7 @@
   "phones": [
    "Main — 908-523-6521",
    "Alt — 908-523-6528",
-   "Supervisor — 908-463-5061"
+   "Supervisor cell — 908-463-5061 (text for APIs / info)"
   ],
   "pins": [],
   "notes": [
@@ -368,7 +369,8 @@
   "state": "New Jersey",
   "phones": [
    "973-344-6815 ext. 101 or 102",
-   "Alt (Tito) — 732-855-3227"
+   "Alt (Tito) — 732-855-3227",
+   "Cell — 973-725-9553"
   ],
   "pins": [],
   "notes": [
@@ -391,8 +393,9 @@
   "name": "Shell Sewaren",
   "state": "New Jersey",
   "phones": [
-   "Area D — 732-855-3269",
-   "Area C — 732-855-3267"
+   "Area A gate — 732-855-3210",
+   "Area C — 732-855-3267",
+   "Area D — 732-855-3269"
   ],
   "pins": [
    "512 — doors, docks and gate access"
@@ -415,7 +418,7 @@
   "name": "Sprague Bronx, 138th Street",
   "state": "New York",
   "phones": [
-   "718-579-3450"
+   "914-267-6187"
   ],
   "pins": [],
   "notes": [],
@@ -435,8 +438,7 @@
   "name": "Sprague Bronx, 149th Street",
   "state": "New York",
   "phones": [
-   "718-579-3450",
-   "718-304-1100"
+   "718-304-1103"
   ],
   "pins": [
    "Gate PIN (dock): press 2 and 4 together, then 3"
