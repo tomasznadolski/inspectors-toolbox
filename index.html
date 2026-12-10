@@ -151,7 +151,7 @@
     <section class="page" id="page-vessel" hidden>
       <div class="card">
         <h2>Vessel Calculations</h2>
-        <p class="muted small">A vessel's table lives on the vessel — this app has no chart for it.<br>Enter the gauge.<br>Take a photo of the vessel's strapping chart.<br>The app writes the request text for you.<br>Send the photo and the text to an AI chat — Muse, ChatGPT, Gemini, whichever you use.<br>The interpolation is worked from the chart: photo plus gauge in, number out.<br>No AI chat? The Vessel Document Checklist tab is the paper half of the job.</p>
+        <p class="muted small">A vessel's table lives on the vessel — this app has no chart for it.<br>Enter the sounding, add the corrections, take a photo of the vessel's strapping chart.<br>Calculate gives you the corrected gauge and writes the request text.<br>Send the photos and the text to an AI chat — Muse, ChatGPT, Gemini, whichever you use.<br>The gross volume is worked from the chart: photos plus corrected gauge in, number out.<br>Gross only — no temperature, no density. The net figures belong to the workbook.</p>
         <label class="field">
           <span>System</span>
           <select id="vcSystem">
@@ -166,6 +166,58 @@
             <button class="voice-btn" data-voice="vcGauge" type="button">Voice</button>
           </div>
         </label>
+        <label class="field">
+          <span id="vcUtiLabel">UTI / standpipe correction (m)</span>
+          <div class="input-row">
+            <input id="vcUti" type="text" autocomplete="off">
+            <button class="voice-btn" data-voice="vcUti" type="button">Voice</button>
+          </div>
+        </label>
+        <p class="muted small">The HERMetic / MMC reading-point offset — commonly 0.474 m (474 mm), ADDED to the gauge. It is printed on the correction page at the front of the vessel's book; some vessels don't print one — then type the correction in.</p>
+        <div class="field">
+          <span>UTI correction page photo</span>
+          <div class="input-row">
+            <button class="secondary-btn" id="vcUtiTake" type="button">Take photo</button>
+            <button class="secondary-btn" id="vcUtiChoose" type="button">Choose photo</button>
+          </div>
+          <input id="vcUtiPhotoCam" type="file" accept="image/*" capture="environment" hidden>
+          <input id="vcUtiPhoto" type="file" accept="image/*" hidden>
+        </div>
+        <img id="vcUtiPreview" class="photo-preview" alt="UTI correction page preview" hidden>
+        <label class="field">
+          <span id="vcTrimLabel">Trim correction (m)</span>
+          <div class="input-row">
+            <input id="vcTrimCorr" type="text" autocomplete="off">
+            <button class="voice-btn" data-voice="vcTrimCorr" type="button">Voice</button>
+          </div>
+        </label>
+        <div class="field">
+          <span>Trim correction page photo</span>
+          <div class="input-row">
+            <button class="secondary-btn" id="vcTrimTake" type="button">Take photo</button>
+            <button class="secondary-btn" id="vcTrimChoose" type="button">Choose photo</button>
+          </div>
+          <input id="vcTrimPhotoCam" type="file" accept="image/*" capture="environment" hidden>
+          <input id="vcTrimPhoto" type="file" accept="image/*" hidden>
+        </div>
+        <img id="vcTrimPreview" class="photo-preview" alt="Trim correction page preview" hidden>
+        <label class="field">
+          <span id="vcListLabel">List correction (m)</span>
+          <div class="input-row">
+            <input id="vcListCorr" type="text" autocomplete="off">
+            <button class="voice-btn" data-voice="vcListCorr" type="button">Voice</button>
+          </div>
+        </label>
+        <div class="field">
+          <span>List correction page photo</span>
+          <div class="input-row">
+            <button class="secondary-btn" id="vcListTake" type="button">Take photo</button>
+            <button class="secondary-btn" id="vcListChoose" type="button">Choose photo</button>
+          </div>
+          <input id="vcListPhotoCam" type="file" accept="image/*" capture="environment" hidden>
+          <input id="vcListPhoto" type="file" accept="image/*" hidden>
+        </div>
+        <img id="vcListPreview" class="photo-preview" alt="List correction page preview" hidden>
         <div class="field">
           <span>Strapping chart photo</span>
           <div class="input-row">
@@ -176,52 +228,50 @@
           <input id="vcPhoto" type="file" accept="image/*" hidden>
         </div>
         <img id="vcPhotoPreview" class="photo-preview" alt="Strapping chart photo preview" hidden>
-        <p class="muted small">Take the photo right here, or pick one from the gallery. The preview stays on this device — you send the actual photo together with the request text below.</p>
+        <p class="muted small">Take each photo right here, or pick one from the gallery. The previews stay on this device — you send the actual photos together with the request text below.</p>
+        <button class="primary-btn" id="vcPrepare" type="button">Calculate</button>
+        <div id="vcCorrected" style="margin-top:8px"></div>
         <label class="field">
-          <span id="vcWaterLabel">Free water</span>
+          <span>Request text — copy it, then paste it in the chat together with the photos</span>
+          <textarea id="vcOutput" rows="11" readonly></textarea>
+        </label>
+        <button class="secondary-btn" id="vcCopy" type="button">Copy request</button>
+        <div id="vcCopyNote" class="muted small" style="margin-top:8px"></div>
+      </div>
+      <div class="card">
+        <h3>Free water</h3>
+        <label class="field">
+          <span id="vcWaterLabel">Free water (mm)</span>
           <div class="input-row">
             <input id="vcWater" type="text" autocomplete="off">
             <button class="voice-btn" data-voice="vcWater" type="button">Voice</button>
           </div>
         </label>
         <label class="field">
-          <span id="vcTrimLabel">Trim</span>
+          <span>Measured as</span>
+          <select id="vcWaterType">
+            <option value="innage">Innage</option>
+            <option value="ullage">Ullage</option>
+          </select>
+        </label>
+        <div class="field">
+          <span>Water table photo</span>
           <div class="input-row">
-            <input id="vcTrim" type="text" autocomplete="off">
-            <button class="voice-btn" data-voice="vcTrim" type="button">Voice</button>
+            <button class="secondary-btn" id="vcWaterTake" type="button">Take photo</button>
+            <button class="secondary-btn" id="vcWaterChoose" type="button">Choose photo</button>
           </div>
-        </label>
+          <input id="vcWaterPhotoCam" type="file" accept="image/*" capture="environment" hidden>
+          <input id="vcWaterPhoto" type="file" accept="image/*" hidden>
+        </div>
+        <img id="vcWaterPreview" class="photo-preview" alt="Water table photo preview" hidden>
+        <button class="primary-btn" id="vcWaterCalc" type="button">Calculate free water</button>
         <label class="field">
-          <span id="vcListLabel">List</span>
-          <div class="input-row">
-            <input id="vcList" type="text" autocomplete="off">
-            <button class="voice-btn" data-voice="vcList" type="button">Voice</button>
-          </div>
+          <span>Free water request text — copy it, then paste it in the chat together with the water photo</span>
+          <textarea id="vcWaterOutput" rows="7" readonly></textarea>
         </label>
-        <label class="field">
-          <span id="vcTempLabel">Temperature</span>
-          <div class="input-row">
-            <input id="vcTemp" type="text" autocomplete="off">
-            <button class="voice-btn" data-voice="vcTemp" type="button">Voice</button>
-          </div>
-        </label>
-        <label class="field">
-          <span id="vcDensityLabel">Density / API</span>
-          <div class="input-row">
-            <input id="vcDensity" type="text" autocomplete="off">
-            <button class="voice-btn" data-voice="vcDensity" type="button">Voice</button>
-          </div>
-        </label>
-        <button class="primary-btn" id="vcPrepare" type="button">Write the request text</button>
-        <label class="field">
-          <span>Request text — copy it, then paste it in the chat together with the photo</span>
-          <textarea id="vcOutput" rows="9" readonly></textarea>
-        </label>
-        <button class="secondary-btn" id="vcCopy" type="button">Copy request</button>
-        <div id="vcCopyNote" class="muted small" style="margin-top:8px"></div>
+        <button class="secondary-btn" id="vcWaterCopy" type="button">Copy request</button>
+        <div id="vcWaterNote" class="muted small" style="margin-top:8px"></div>
       </div>
-
-      
     </section>
     <section class="page" id="page-vesseldocs" hidden>
       <div class="card">
