@@ -587,74 +587,102 @@
     });
   });
 
-  /* ---------- vessel calculations (intake — interpolation runs from the prepared request) ---------- */
+  /* ---------- vessel calculations (intake — interpolation runs from the prepared request) ----------
+     Owner's redesign (Dec 10, 2026, prompted by Mohamed Elsawah's field feedback):
+     sounding + UTI/standpipe correction + trim correction + list correction,
+     each correction with its own photo of the book page it came from; Calculate
+     produces the corrected gauge and the request text. Gross only — temperature
+     and density are GONE on purpose: the net figures belong to the workbook.
+     Free water is its own block below: value, innage/ullage, photo, calculate. */
   var VC_LABELS = {
     vessel: {
       system: 'Vessel — meters & cubic meters',
-      gauge: 'Sounding / gauge (m)', water: 'Free water (mm)', trim: 'Trim (m)',
-      list: 'List (°)', temp: 'Temperature (°C)', density: 'Density (kg/L)'
+      gauge: 'Sounding / gauge (m)', uti: 'UTI / standpipe correction (m)',
+      trim: 'Trim correction (m)', list: 'List correction (m)', water: 'Free water (mm)'
     },
     barge: {
       system: 'Barge — feet & barrels',
-      gauge: 'Gauge (ft-in)', water: 'Water cut (ft-in)', trim: 'Trim (ft-in)',
-      list: 'List (°)', temp: 'Temperature (°F)', density: 'API gravity'
+      gauge: 'Gauge (ft-in)', uti: 'UTI / standpipe correction (in)',
+      trim: 'Trim correction (in)', list: 'List correction (in)', water: 'Free water (ft-in)'
     }
   };
   function vcApplyLabels() {
-    var sys = document.getElementById('vcSystem').value;
-    var L = VC_LABELS[sys];
+    var L = VC_LABELS[document.getElementById('vcSystem').value];
     document.getElementById('vcGaugeLabel').textContent = L.gauge;
-    document.getElementById('vcWaterLabel').textContent = L.water;
+    document.getElementById('vcUtiLabel').textContent = L.uti;
     document.getElementById('vcTrimLabel').textContent = L.trim;
     document.getElementById('vcListLabel').textContent = L.list;
-    document.getElementById('vcTempLabel').textContent = L.temp;
-    document.getElementById('vcDensityLabel').textContent = L.density;
+    document.getElementById('vcWaterLabel').textContent = L.water;
   }
   document.getElementById('vcSystem').addEventListener('change', vcApplyLabels);
   vcApplyLabels();
 
-  var vcPhotoTaken = false;
-  function vcShowPhoto(input) {
-    var img = document.getElementById('vcPhotoPreview');
-    var f = input.files && input.files[0];
-    if (!f) { vcPhotoTaken = false; img.hidden = true; return; }
-    vcPhotoTaken = true;
-    var reader = new FileReader();
-    reader.onload = function () { img.src = reader.result; img.hidden = false; };
-    reader.readAsDataURL(f);
+  /* photo slots: chart, uti, trim, list, water — preview only, photo stays on device */
+  var vcPhotos = { chart: false, uti: false, trim: false, list: false, water: false };
+  function vcWirePhoto(slot, takeId, chooseId, camId, fileId, previewId) {
+    function show(input) {
+      var img = document.getElementById(previewId);
+      var f = input.files && input.files[0];
+      if (!f) { vcPhotos[slot] = false; img.hidden = true; return; }
+      vcPhotos[slot] = true;
+      var reader = new FileReader();
+      reader.onload = function () { img.src = reader.result; img.hidden = false; };
+      reader.readAsDataURL(f);
+    }
+    document.getElementById(fileId).addEventListener('change', function () { show(this); });
+    document.getElementById(camId).addEventListener('change', function () { show(this); });
+    document.getElementById(takeId).addEventListener('click', function () { document.getElementById(camId).click(); });
+    document.getElementById(chooseId).addEventListener('click', function () { document.getElementById(fileId).click(); });
   }
-  document.getElementById('vcPhoto').addEventListener('change', function () { vcShowPhoto(this); });
-  document.getElementById('vcPhotoCam').addEventListener('change', function () { vcShowPhoto(this); });
-  document.getElementById('vcTakePhoto').addEventListener('click', function () { document.getElementById('vcPhotoCam').click(); });
-  document.getElementById('vcChoosePhoto').addEventListener('click', function () { document.getElementById('vcPhoto').click(); });
+  vcWirePhoto('chart', 'vcTakePhoto', 'vcChoosePhoto', 'vcPhotoCam', 'vcPhoto', 'vcPhotoPreview');
+  vcWirePhoto('uti', 'vcUtiTake', 'vcUtiChoose', 'vcUtiPhotoCam', 'vcUtiPhoto', 'vcUtiPreview');
+  vcWirePhoto('trim', 'vcTrimTake', 'vcTrimChoose', 'vcTrimPhotoCam', 'vcTrimPhoto', 'vcTrimPreview');
+  vcWirePhoto('list', 'vcListTake', 'vcListChoose', 'vcListPhotoCam', 'vcListPhoto', 'vcListPreview');
+  vcWirePhoto('water', 'vcWaterTake', 'vcWaterChoose', 'vcWaterPhotoCam', 'vcWaterPhoto', 'vcWaterPreview');
 
-  document.getElementById('vcPrepare').addEventListener('click', function () {
-    var sys = document.getElementById('vcSystem').value;
-    var L = VC_LABELS[sys];
-    function val(id) { return document.getElementById(id).value.trim() || '—'; }
-    var lines = [
-      'VESSEL CALCULATION REQUEST',
-      'System: ' + L.system,
-      L.gauge + ': ' + val('vcGauge'),
-      L.water + ': ' + val('vcWater'),
-      L.trim + ': ' + val('vcTrim'),
-      L.list + ': ' + val('vcList'),
-      L.temp + ': ' + val('vcTemp'),
-      L.density + ': ' + val('vcDensity'),
-      vcPhotoTaken
-        ? 'Photo: taken — send it together with this text.'
-        : 'Photo: NOT attached yet — take a photo of the strapping chart and send it together with this text.',
-      'Interpolate the volume for the gauge above from the strapping chart in the photo. Show the two bracketing chart rows and the interpolated result. A gauge almost never lands exactly on a printed row — always interpolate between the bracketing rows, to sixteenths of an inch or to millimeters as the gauge requires. If the gauge falls just outside the printed rows, extend the nearest step\'s rate and say that you did.'
-    ];
-    document.getElementById('vcOutput').value = lines.join('\n');
-    document.getElementById('vcCopyNote').textContent = 'Request text is below — copy it, then paste it into your AI chat together with the chart photo.';
-  });
-
-  document.getElementById('vcCopy').addEventListener('click', function () {
-    var out = document.getElementById('vcOutput');
-    var note = document.getElementById('vcCopyNote');
-    if (!out.value) { note.textContent = 'Prepare the request first.'; return; }
-    function done() { note.textContent = 'Copied. Paste it into your AI chat and attach the chart photo — the interpolated number comes back there.'; }
+  function vcNum(s) {
+    if (s == null) return null;
+    s = ('' + s).trim().replace(',', '.');
+    if (!/^[+-]?(\d+\.?\d*|\.\d+)$/.test(s)) return null;
+    var n = parseFloat(s);
+    return isNaN(n) ? null : n;
+  }
+  function vcFtIn(s) {
+    /* house gauge format "12-6 1/2" (or "12-6", or plain decimal feet) -> decimal feet */
+    if (s == null) return null;
+    s = ('' + s).trim();
+    if (!s) return null;
+    var plain = vcNum(s);
+    if (plain != null && s.indexOf('-') < 0 && s.indexOf(' ') < 0) return plain;
+    var m = s.match(/^([+-]?\d+)\s*-\s*(\d+(?:\.\d+)?)?\s*(?:(\d+)\s*\/\s*(\d+))?$/);
+    if (!m) return null;
+    var ft = parseFloat(m[1]), inch = m[2] ? parseFloat(m[2]) : 0;
+    if (m[3] && m[4]) inch += parseFloat(m[3]) / parseFloat(m[4]);
+    var sign = ft < 0 ? -1 : 1;
+    return sign * (Math.abs(ft) + inch / 12);
+  }
+  function vcFmtFtIn(dec) {
+    var sign = dec < 0 ? '-' : '';
+    var totalIn = Math.round(Math.abs(dec) * 12 * 8) / 8;
+    var ft = Math.floor(totalIn / 12);
+    var inch = totalIn - ft * 12;
+    var whole = Math.floor(inch), frac = inch - whole;
+    var fr = '';
+    if (frac > 0) {
+      var e = Math.round(frac * 8), n = e, d = 8;
+      while (n % 2 === 0 && d > 1) { n /= 2; d /= 2; }
+      fr = ' ' + n + '/' + d;
+    }
+    return sign + ft + '-' + whole + fr;
+  }
+  function vcPhotoLine(label, taken) {
+    return label + ': ' + (taken ? 'photo taken — send it together with this text.' : 'no photo — value typed in by hand.');
+  }
+  function vcCopyTo(outId, noteId, emptyMsg, doneMsg) {
+    var out = document.getElementById(outId);
+    var note = document.getElementById(noteId);
+    if (!out.value) { note.textContent = emptyMsg; return; }
+    function done() { note.textContent = doneMsg; }
     if (navigator.clipboard && navigator.clipboard.writeText) {
       navigator.clipboard.writeText(out.value).then(done, function () {
         out.select(); document.execCommand('copy'); done();
@@ -662,6 +690,86 @@
     } else {
       out.select(); document.execCommand('copy'); done();
     }
+  }
+
+  document.getElementById('vcPrepare').addEventListener('click', function () {
+    var sys = document.getElementById('vcSystem').value;
+    var L = VC_LABELS[sys];
+    var note = document.getElementById('vcCopyNote');
+    var corrEl = document.getElementById('vcCorrected');
+    function raw(id) { return document.getElementById(id).value.trim(); }
+    var gaugeTxt = raw('vcGauge'), utiTxt = raw('vcUti'), trimTxt = raw('vcTrimCorr'), listTxt = raw('vcListCorr');
+    var g, u = 0, t = 0, li = 0, corrUnit;
+    if (sys === 'vessel') {
+      g = vcNum(gaugeTxt);
+      u = vcNum(utiTxt) || 0; t = vcNum(trimTxt) || 0; li = vcNum(listTxt) || 0;
+      corrUnit = ' m';
+    } else {
+      g = vcFtIn(gaugeTxt);
+      u = (vcNum(utiTxt) || 0) / 12; t = (vcNum(trimTxt) || 0) / 12; li = (vcNum(listTxt) || 0) / 12;
+      corrUnit = ' in';
+    }
+    if (g == null) {
+      corrEl.textContent = '';
+      document.getElementById('vcOutput').value = '';
+      note.textContent = 'Enter the ' + (sys === 'vessel' ? 'sounding' : 'gauge') + ' first.';
+      return;
+    }
+    var corrected = g + u + t + li;
+    var corrDisp, gaugeDisp;
+    if (sys === 'vessel') {
+      corrDisp = corrected.toFixed(3) + ' m';
+      gaugeDisp = gaugeTxt + ' m';
+    } else {
+      corrDisp = vcFmtFtIn(corrected) + ' (' + corrected.toFixed(3) + ' ft)';
+      gaugeDisp = gaugeTxt;
+    }
+    corrEl.innerHTML = '<strong>Corrected gauge: ' + corrDisp + '</strong>';
+    function sgn(v) { return (v > 0 ? '+' : '') + (sys === 'vessel' ? v.toFixed(3) : (v * 12).toFixed(3).replace(/\.0+$/, '')); }
+    var lines = [
+      'VESSEL CALCULATION REQUEST',
+      'System: ' + L.system,
+      L.gauge + ': ' + gaugeDisp,
+      L.uti + ': ' + (utiTxt ? sgn(u) + corrUnit : '—'),
+      L.trim + ': ' + (trimTxt ? sgn(t) + corrUnit : '—'),
+      L.list + ': ' + (listTxt ? sgn(li) + corrUnit : '—'),
+      'Corrected gauge: ' + corrDisp,
+      vcPhotos.chart ? 'Strapping chart: photo taken — send it together with this text.' : 'Strapping chart: NOT attached yet — take a photo of the strapping chart and send it together with this text.',
+      vcPhotoLine('UTI correction page', vcPhotos.uti),
+      vcPhotoLine('Trim correction page', vcPhotos.trim),
+      vcPhotoLine('List correction page', vcPhotos.list),
+      'Interpolate the GROSS volume for the corrected gauge above from the strapping chart in the photo. Show the two bracketing chart rows and the interpolated result. A gauge almost never lands exactly on a printed row — always interpolate between the bracketing rows, to sixteenths of an inch or to millimeters as the gauge requires. If the gauge falls just outside the printed rows, extend the nearest step\'s rate and say that you did. Gross volume only — no temperature or density correction.'
+    ];
+    document.getElementById('vcOutput').value = lines.join('\n');
+    note.textContent = 'Corrected gauge calculated. Copy the request text, then paste it into your AI chat together with the photos.';
+  });
+  document.getElementById('vcCopy').addEventListener('click', function () {
+    vcCopyTo('vcOutput', 'vcCopyNote', 'Calculate first.', 'Copied. Paste it into your AI chat and attach the photos — the interpolated number comes back there.');
+  });
+
+  document.getElementById('vcWaterCalc').addEventListener('click', function () {
+    var sys = document.getElementById('vcSystem').value;
+    var L = VC_LABELS[sys];
+    var note = document.getElementById('vcWaterNote');
+    var w = document.getElementById('vcWater').value.trim();
+    if (!w) {
+      document.getElementById('vcWaterOutput').value = '';
+      note.textContent = 'Enter the free water first.';
+      return;
+    }
+    var type = document.getElementById('vcWaterType').value;
+    var lines = [
+      'FREE WATER CALCULATION REQUEST',
+      'System: ' + L.system,
+      L.water + ': ' + w + ', measured as ' + type,
+      vcPhotoLine('Water table', vcPhotos.water),
+      'Find the free water volume for the ' + type + ' gauge above from the table in the photo. Show the two bracketing rows and the interpolated result. If the gauge falls just outside the printed rows, extend the nearest step\'s rate and say that you did.'
+    ];
+    document.getElementById('vcWaterOutput').value = lines.join('\n');
+    note.textContent = 'Copy the request text, then paste it into your AI chat together with the water table photo.';
+  });
+  document.getElementById('vcWaterCopy').addEventListener('click', function () {
+    vcCopyTo('vcWaterOutput', 'vcWaterNote', 'Calculate the free water first.', 'Copied. Paste it into your AI chat and attach the water table photo.');
   });
 
   /* ---------- barge calculations (data/barges.json — RTC ullage books) ----------
