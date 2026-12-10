@@ -850,7 +850,12 @@
       <div class="card">
         <h2>Terminal Maps</h2>
         <p class="muted small">One card per terminal — phone numbers, gate PINs, notes, and the maps at full size. Tap a map to see it full screen. Star a terminal to pin it to the top.</p>
-        <input id="tmSearch" type="search" placeholder="Search terminals..." autocomplete="off">
+        <label class="field">
+          <span>Terminal</span>
+          <select id="tmPick">
+            <option value="">All terminals</option>
+          </select>
+        </label>
       </div>
       <div id="tmList"></div>
     </section>

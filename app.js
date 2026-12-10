@@ -812,12 +812,16 @@
       return out;
     }
     var arr = tc[dir]; // index 0..5 = trim 1..6 ft
-    var trimFt = trimIn / 12, clamped = false;
-    if (trimFt > 6) { trimFt = 6; clamped = true; }
-    /* Printed-table practice (Tomasz, Dec 3 2026): NO interpolation between
-       columns. Use the single column for the trim rounded to the nearest
-       whole foot (halves round up); the correction is the printed eighth. */
-    var col = Math.round(trimFt);
+    /* Printed-table practice (Tomasz, Dec 3 2026; restated Dec 10 2026):
+       NO interpolation between columns — the single printed column for the
+       trim, rounded the bargeman's way: look at the inches past the whole
+       foot; 0–4 in stays down, 5 in and over rounds UP to the next foot.
+       His examples: trim 2-4 → 2 ft column; trim 2-5 → 3 ft; trim 2-6 → 3 ft.
+       (Plain nearest-foot rounding would put 2-5 in the 2 ft column — wrong.) */
+    var wholeFt = Math.floor(trimIn / 12);
+    var remIn = trimIn - wholeFt * 12;
+    var col = wholeFt + (remIn >= 5 ? 1 : 0), clamped = false;
+    if (col > 6) { col = 6; clamped = true; }
     out.corr = col === 0 ? 0 : arr[col - 1];
     out.applied = true;
     out.lines.push('Correction from the printed table (' + dir + '): ' +
@@ -1989,16 +1993,23 @@
   function saveTermFavs() { try { localStorage.setItem('tbTermFavs', JSON.stringify(termFavs)); } catch (e) {} }
   function escT(s) { return String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;'); }
 
+  function tmFillPick() {
+    var s = document.getElementById('tmPick'); if (!s || !TERMS) return;
+    var cur = s.value;
+    var names = TERMS.map(function (t) { return t.name; }).sort(function (a, b) { return a.toLowerCase() < b.toLowerCase() ? -1 : 1; });
+    s.innerHTML = '<option value="">All terminals</option>' + names.map(function (n) { return '<option value="' + escT(n) + '">' + escT(n) + '</option>'; }).join('');
+    s.value = cur;
+  }
   function initTermMaps() {
-    var s = document.getElementById('tmSearch');
-    if (s && !s._wired) { s._wired = true; s.addEventListener('input', renderTerms); }
-    if (TERMS) { renderTerms(); return; }
-    fetch('data/terminals.json').then(function (r) { return r.json(); }).then(function (j) { TERMS = j; renderTerms(); }).catch(function () {});
+    var s = document.getElementById('tmPick');
+    if (s && !s._wired) { s._wired = true; s.addEventListener('change', renderTerms); }
+    if (TERMS) { tmFillPick(); renderTerms(); return; }
+    fetch('data/terminals.json').then(function (r) { return r.json(); }).then(function (j) { TERMS = j; tmFillPick(); renderTerms(); }).catch(function () {});
   }
   function renderTerms() {
     var list = document.getElementById('tmList'); if (!list || !TERMS) return;
-    var q = ((document.getElementById('tmSearch') || {}).value || '').toLowerCase();
-    var items = TERMS.filter(function (t) { return !q || (t.name + ' ' + t.state).toLowerCase().indexOf(q) >= 0; });
+    var pick = ((document.getElementById('tmPick') || {}).value || '');
+    var items = TERMS.filter(function (t) { return !pick || t.name === pick; });
     items.sort(function (a, b) {
       var fa = termFavs.indexOf(a.name), fb = termFavs.indexOf(b.name);
       if (fa >= 0 && fb >= 0) return fa - fb;
