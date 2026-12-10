@@ -1,13 +1,5 @@
 [
  {
-  "name": "Bayonne Energy Center",
-  "state": "New Jersey",
-  "phones": [],
-  "pins": [],
-  "notes": [],
-  "maps": []
- },
- {
   "name": "Buckeye Bayonne",
   "state": "New Jersey",
   "phones": [
@@ -33,15 +25,25 @@
   ]
  },
  {
-  "name": "Buckeye Bronx",
+  "name": "Buckeye Bronx, 138th Street",
   "state": "New York",
   "phones": [
    "718-304-1100",
-   "718-585-0296"
+   "718-585-0296",
+   "718-579-3450"
   ],
   "pins": [],
   "notes": [],
-  "maps": []
+  "maps": [
+   {
+    "f": "castle-port-morris-1.jpg",
+    "label": "Buckeye Bronx, 138th Street"
+   },
+   {
+    "f": "castle-port-morris-2.jpg",
+    "label": "Buckeye Bronx, 138th Street 2"
+   }
+  ]
  },
  {
   "name": "Buckeye Linden",
@@ -123,50 +125,6 @@
   ]
  },
  {
-  "name": "Buckeye Raritan Bay",
-  "state": "New Jersey",
-  "phones": [
-   "732-826-3960",
-   "732-207-8551",
-   "732-750-6066",
-   "Gauger's Office — 732-826-3768"
-  ],
-  "pins": [],
-  "notes": [],
-  "maps": []
- },
- {
-  "name": "Castle Port Morris",
-  "state": "New York",
-  "phones": [
-   "718-579-3450"
-  ],
-  "pins": [],
-  "notes": [],
-  "maps": []
- },
- {
-  "name": "Citgo Linden",
-  "state": "New Jersey",
-  "phones": [
-   "Ops Tremley — 732-599-1251",
-   "Dock cell — 908-487-7964",
-   "Main — 908-862-9494",
-   "Dock — 908-862-3332",
-   "Scheduler (Linda) — 908-523-2301",
-   "Scheduler (Greg) — 908-523-2314",
-   "Supervisor cell — 908-881-7935"
-  ],
-  "pins": [],
-  "notes": [
-   "Terminal might want you to take a sample for them",
-   "Close shore before vessel",
-   "Many shore tanks could be at Citgo Linden Terminal while loading at their dock. Go to vessel after tank is closed. Collect papers from tank house",
-   "If there is a need for line samples before finish, make sure that last task is dispatched to the sampler"
-  ],
-  "maps": []
- },
- {
   "name": "Colonial Pipeline, Linden",
   "state": "New Jersey",
   "phones": [
@@ -186,25 +144,6 @@
     "label": "Colonial Pipeline"
    }
   ]
- },
- {
-  "name": "Global Newburgh",
-  "state": "New York",
-  "phones": [
-   "Ops Cargo — 845-222-1368",
-   "FSO — 914-760-6526",
-   "Main — 845-562-1164 ext 13",
-   "South — 845-222-1330",
-   "North — 845-222-1378"
-  ],
-  "pins": [],
-  "notes": [
-   "Cargo terminal has a very long pier, use a trolly for transport",
-   "Take a sample for the terminal",
-   "Take temps every 5 feet on shore tanks",
-   "Tanks need to be gauged Ullage and Innage. You can use Innage tape for both"
-  ],
-  "maps": []
  },
  {
   "name": "Gordon's Terminal, Bayonne",
@@ -344,28 +283,6 @@
   ]
  },
  {
-  "name": "KMI Staten Island",
-  "state": "New York",
-  "phones": [
-   "Ops — 718-966-2002"
-  ],
-  "pins": [],
-  "notes": [
-   "Line Displacements only for Vessels",
-   "Gauging and sampling of shore tanks is by closed system",
-   "Terminal might want you to take a sample for them"
-  ],
-  "maps": []
- },
- {
-  "name": "Linden Terminals",
-  "state": "New Jersey",
-  "phones": [],
-  "pins": [],
-  "notes": [],
-  "maps": []
- },
- {
   "name": "NY/NJ Harbor",
   "state": "New York / New Jersey",
   "phones": [],
@@ -379,7 +296,7 @@
   ]
  },
  {
-  "name": "New York Terminals, Elizabeth",
+  "name": "NYT New York Terminal, Elizabeth",
   "state": "New Jersey",
   "phones": [
    "Office — 908-353-8933",
@@ -390,29 +307,13 @@
   "maps": [
    {
     "f": "new-york-terminals-elizabeth-1.jpg",
-    "label": "New York Terminals, Elizabeth 1"
+    "label": "NYT New York Terminal, Elizabeth 1"
    },
    {
     "f": "new-york-terminals-elizabeth-2.jpg",
-    "label": "New York Terminals, Elizabeth 2"
+    "label": "NYT New York Terminal, Elizabeth 2"
    }
   ]
- },
- {
-  "name": "NuStar Linden",
-  "state": "New Jersey",
-  "phones": [
-   "Ops — 908-986-5561",
-   "Supervisor — 908-986-5562",
-   "Operator — 908-986-5558"
-  ],
-  "pins": [],
-  "notes": [
-   "Sign in at main building before going to dock",
-   "Terminal wants you to take a sample for them for API",
-   "Look out for different gauge and sample points on top of shore tanks"
-  ],
-  "maps": []
  },
  {
   "name": "Phillips 66 Memorial Park",
@@ -488,13 +389,10 @@
    "Area C — 732-855-3267",
    "Area D — 732-855-3269",
    "South Dock — 732-855-3220",
-   "North Dock — 732-855-3221",
-   "Marcelo — 732-855-3245",
-   "Fernando — 732-855-3242"
+   "North Dock — 732-855-3221"
   ],
   "pins": [
-   "512 — doors, docks and gate access",
-   "3267 — Area C main gate (Excel notes: NO LONGER AVAILABLE, call Area C to open the gate)"
+   "512 — doors, docks and gate access"
   ],
   "notes": [
    "Area A has North dock. Area C uses North dock (Gases). Area D has South dock (ULSD, Jet, Ethanol)",
@@ -510,7 +408,26 @@
   ]
  },
  {
-  "name": "Sprague Bronx",
+  "name": "Sprague Bronx, 138th Street",
+  "state": "New York",
+  "phones": [
+   "718-579-3450"
+  ],
+  "pins": [],
+  "notes": [],
+  "maps": [
+   {
+    "f": "sprague-bronx-1.jpg",
+    "label": "Sprague Bronx 138th"
+   },
+   {
+    "f": "sprague-bronx-2.jpg",
+    "label": "Sprague Bronx 138th 2"
+   }
+  ]
+ },
+ {
+  "name": "Sprague Bronx, 149th Street",
   "state": "New York",
   "phones": [
    "718-579-3450"
@@ -520,14 +437,6 @@
   ],
   "notes": [],
   "maps": [
-   {
-    "f": "sprague-bronx-1.jpg",
-    "label": "Sprague Bronx 139th"
-   },
-   {
-    "f": "sprague-bronx-2.jpg",
-    "label": "Sprague Bronx 139th 2"
-   },
    {
     "f": "sprague-bronx-3.jpg",
     "label": "Sprague Bronx 149th St. (old Buckeye)"
@@ -544,8 +453,8 @@
    "Platform — 631-284-2040"
   ],
   "pins": [
-   "#1379 — gates (Excel toolbox notes)",
-   "#2015 — gates (INFO sheet)",
+   "#1379 — gates (might be expired)",
+   "#2015 — gates (might be expired)",
    "147 — cafeteria"
   ],
   "notes": [
