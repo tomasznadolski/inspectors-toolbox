@@ -232,13 +232,26 @@
     if (ch.corrections) rows.push(['Corrections', ch.corrections]);
     var tbl = TABLES && TABLES.tables ? TABLES.tables[ch.id] : null;
     if (tbl && tbl.critZones && tbl.critZones.length) {
-      rows.push(['Critical zone', tbl.critZones.map(function (z) { return bgFmtGauge(z[0]) + ' to ' + bgFmtGauge(z[1]); }).join(' · ')]);
+      rows.push(['Critical zone', tbl.critZones.map(function (z, zi) {
+        var lbl = tbl.critZones.length === 2 ? (zi === 0 ? 'Low ' : 'High ') : '';
+        return lbl + bgFmtGauge(z[0]) + ' to ' + bgFmtGauge(z[1]);
+      }).join(' · ')]);
       if (tbl.critCorr) rows.push(['Critical zone correction', tbl.critCorr]);
     }
     if (tbl && tbl.fractions && tbl.fractions.increments && tbl.fractions.increments['0.125'] != null) {
       // Volume of 1/8" of level on this tank — straight from the chart's
       // printed fractions table, never derived from the table's slope.
       rows.push(['Volume per 1/8″', fmtPer8(tbl.fractions.increments['0.125'], tbl.unit || '') + ' (fractions table)']);
+    }
+    var wh = stSel.tank.waterHistory;
+    if (wh && wh.length) {
+      var wSorted = wh.slice().sort(function (a, b) { return (b.date || '') < (a.date || '') ? -1 : 1; });
+      wSorted.forEach(function (w, wi) {
+        rows.push([wi === 0 ? 'History of Water' : (w.date || ''),
+          (w.gauge || 'Unknown') + (w.date ? ' · ' + w.date : '') + (w.job ? ' · Job ' + w.job : '')]);
+      });
+    } else {
+      rows.push(['History of Water', 'Unknown']);
     }
     rows.push(['Interpolation table', tbl ? 'On file — calculator live' : 'Not present']);
     document.getElementById('stDetailList').innerHTML = rows.map(function (r) {
@@ -1079,8 +1092,6 @@
   function renderRh() {
     var box = document.getElementById('wkRhResult');
     if (!wkRhEntry) { box.innerHTML = ''; return; }
-    var setSel = document.getElementById('wkRhSet');
-    var choice = setSel.value || '0';
     var sets = wkRhEntry.sets || [];
     var html = '';
     if (wkRhEntry.method) {
@@ -1091,16 +1102,9 @@
     var obsSets = sets.filter(function (s) { return s.observed; });
     // Every barge presents the same way (owner's rule, Dec 3, 2026): reference
     // and observed heights as two separate copyable columns — never tank +
-    // ref + obs together. Which
-    // reference sets show: the picked one, the first when an observed set was
-    // picked, or all of them on 'all'.
-    var show = [];
-    if (choice === 'all') show = refSets;
-    else {
-      var chosen = sets[Number(choice) || 0];
-      if (chosen && !chosen.observed) show = [chosen];
-      else if (refSets.length) show = [refSets[0]];
-    }
+    // ref + obs together. All reference sets show (owner's rule, Dec 10,
+    // 2026: the height-set dropdown is gone — both heights always show).
+    var show = refSets;
     var wireList = [];
     show.forEach(function (refSet, blockIdx) {
       // Observed values for this set: its own observedRows first, else the
@@ -1142,7 +1146,37 @@
       }
       html += '</div>';
     });
+    // VEF block (owner's rule, Dec 10, 2026): below the heights, the barge's
+    // VEF for the direction picked in the VEF dropdown that replaced the
+    // height-set dropdown.
+    var vefDirSel = document.getElementById('wkVefDir');
+    var vefDir = vefDirSel ? vefDirSel.value : 'load';
+    var vb = null;
+    if (VEF && VEF.barges) {
+      var want = String(wkRhEntry.name || '').toUpperCase();
+      vb = VEF.barges.filter(function (b) { return String(b.name).toUpperCase() === want; })[0] || null;
+    }
+    html += '<div class="work-block"><div class="work-head">VEF — ' + (vefDir === 'load' ? 'Loading' : 'Discharge') + '</div>';
+    if (vb) {
+      var vv = vefDir === 'load' ? vb.loadVef : vb.dischargeVef;
+      var vu = vefDir === 'load' ? vb.loadUpdated : vb.dischargeUpdated;
+      html += '<div class="rh-col"><div class="rh-col-head"><span>' + esc(vv || '—') + '</span>' +
+        '<button type="button" class="btn" id="wkVefCopy">Copy</button></div>' +
+        (vu ? '<div class="work-line">Updated ' + esc(vu) + '</div>' : '') + '</div>';
+    } else {
+      html += '<div class="work-line"><strong>Data not available</strong> — no VEF on file for this barge.</div>';
+    }
+    html += '</div>';
     box.innerHTML = html;
+    var vefCopyBtn = document.getElementById('wkVefCopy');
+    if (vefCopyBtn && vb) {
+      var vefVal = vefDir === 'load' ? vb.loadVef : vb.dischargeVef;
+      vefCopyBtn.addEventListener('click', function () {
+        var done = function () { var old = vefCopyBtn.textContent; vefCopyBtn.textContent = 'Copied'; setTimeout(function () { vefCopyBtn.textContent = old; }, 1500); };
+        if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(vefVal || '').then(done, done);
+        else done();
+      });
+    }
     wireList.forEach(function (w) {
       var mkTsv = function (mode) {
         // One column, one value per line — no tank labels, no tabs. Pastes
@@ -1206,24 +1240,15 @@
     fillSelect(sel, names.map(function (n) { return { value: n, label: n }; }), 'Pick a barge…');
     if (names.length === 1) { sel.value = names[0]; onInfoBarge(); }
     else if (wkRefName && names.indexOf(wkRefName) >= 0) { sel.value = wkRefName; }
-    else { wkRefName = null; wkInfoCard = null; wkRhEntry = null; document.getElementById('wkRhSetField').hidden = true; renderInfo(); renderRh(); }
+    else { wkRefName = null; wkInfoCard = null; wkRhEntry = null; document.getElementById('wkVefField').hidden = true; renderInfo(); renderRh(); }
   }
   function onInfoBarge() {
     var name = document.getElementById('wkInfoBarge').value;
     wkRefName = name;
     wkInfoCard = (WORK.bargeInfo || []).filter(function (c) { return c.name === name; })[0] || null;
     wkRhEntry = (WORK.refHeights || []).filter(function (e) { return e.name === name; })[0] || null;
-    var field = document.getElementById('wkRhSetField');
-    var setSel = document.getElementById('wkRhSet');
-    if (wkRhEntry && wkRhEntry.sets.length > 1) {
-      var items = wkRhEntry.sets.map(function (s, i) { return { value: String(i), label: s.label }; });
-      items.push({ value: 'all', label: 'All sets' });
-      fillSelect(setSel, items, 'Pick a set…');
-      setSel.value = '0';
-      field.hidden = false;
-    } else {
-      field.hidden = true;
-    }
+    document.getElementById('wkVefField').hidden = !name;
+    loadVef().then(function () { renderRh(); });
     renderInfo();
     renderRh();
   }
@@ -1297,7 +1322,7 @@
       cvPopulate();
     });
   }
-  document.getElementById('wkRhSet').addEventListener('change', renderRh);
+  document.getElementById('wkVefDir').addEventListener('change', renderRh);
   document.getElementById('wkInfoBarge').addEventListener('change', onInfoBarge);
   document.getElementById('wkInfoSearch').addEventListener('input', function () {
     if (WORK) fillInfoSelect(this.value);
