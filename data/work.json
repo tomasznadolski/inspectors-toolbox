@@ -6570,7 +6570,7 @@
    "method": "HERMetic"
   },
   {
-   "name": "FIGHT MULTIPLE MYELOMA",
+   "name": "ATB 852",
    "family": "SEA",
    "sets": [
     {
@@ -15972,7 +15972,7 @@
    ]
   },
   {
-   "name": "FIGHT MULTIPLE MYELOMA",
+   "name": "ATB 852",
    "entries": [
     {
      "fields": [
@@ -15982,7 +15982,7 @@
       ],
       [
        "Sample method",
-       "OPEN HATCH"
+       "CLOSED SYSTEM"
       ],
       [
        "Product",
@@ -15994,7 +15994,7 @@
       ],
       [
        "Former name",
-       "ATB 852"
+       "FIGHT MULTIPLE MYELOMA"
       ]
      ]
     }
@@ -20777,7 +20777,7 @@
     "RCM 252 — was B 252",
     "Marc N — was B 284, UMS 284",
     "HMS 2606 — was TB 222",
-    "Fight Multiple Myeloma — was ATB 852"
+    "ATB 852 — was Fight Multiple Myeloma"
    ]
   }
  ]
