@@ -1150,6 +1150,13 @@
        "by": "Saybolt LP",
        "corrections": "Floating roof data: 65.89 barrels deducted between 4'-9\" and 5'-2\" for roof displacement (roof weight 18,477 lbs at 45 API); gauged levels above 5'-2\" reflect the deduction; add 0.37 bbl per degree below 45 API observed above 5'-2\"."
       }
+     ],
+     "waterHistory": [
+      {
+       "date": "2026-03-31",
+       "gauge": "0-0-0",
+       "job": "Inventory Mar 26"
+      }
      ]
     },
     {
@@ -1166,6 +1173,13 @@
        "id": "c78",
        "by": "Saybolt LP",
        "corrections": "Floating roof data: 59.87 barrels deducted between 4'-2\" and 4'-7\" for roof displacement (roof weight 15,475 lbs at 60 API); levels above 4'-7\" reflect the deduction; add/subtract 0.31 bbl per degree below/above 60 API observed above 4'-7\"."
+      }
+     ],
+     "waterHistory": [
+      {
+       "date": "2026-09-30",
+       "gauge": "0-1-1/8",
+       "job": "Inventory Sep 26"
       }
      ]
     },
@@ -1184,6 +1198,13 @@
        "by": "Saybolt LP",
        "corrections": "Floating roof data: 60.37 barrels deducted between 4'-7\" and 5'-0\" for roof displacement (roof weight 15,603 lbs at 60.0 API); levels above 5'-0\" reflect the deduction; add/subtract 0.32 bbl per degree below/above 60.0 API observed above 5'-0\"."
       }
+     ],
+     "waterHistory": [
+      {
+       "date": "2026-11-30",
+       "gauge": "0-1-0",
+       "job": "Inventory Nov 26"
+      }
      ]
     },
     {
@@ -1200,6 +1221,13 @@
        "id": "c80",
        "by": "AmSpec",
        "corrections": "Floating roof data: a total of 59.90 barrels has been deducted from this table between 4'01\" and 4'06\" for roof displacement based upon a floating roof weight of 15,475 lbs and an observed API gravity of 60.0; gauged level above 4'06\" reflects this deduction; add 0.31 barrels per degree below 60.0 API observed, subtract 0.31 barrels per degree above 60.0 API observed."
+      }
+     ],
+     "waterHistory": [
+      {
+       "date": "2026-10-31",
+       "gauge": "0-0-0",
+       "job": "Inventory Oct 26"
       }
      ]
     },
@@ -1224,6 +1252,11 @@
        "date": "2026-11-30",
        "gauge": "0-0-3/8",
        "job": "110-26-18776"
+      },
+      {
+       "date": "2026-11-30",
+       "gauge": "0-0-3/8",
+       "job": "Inventory Nov 26"
       }
      ]
     },
@@ -1270,6 +1303,11 @@
        "date": "2026-11-30",
        "gauge": "0-0-0",
        "job": "110-26-18776"
+      },
+      {
+       "date": "2026-03-31",
+       "gauge": "0-0-3/8",
+       "job": "Inventory Mar 26"
       }
      ]
     },
@@ -1326,6 +1364,13 @@
        "by": "Saybolt LP",
        "corrections": "FLOATING ROOF DATA: a total of 476.24 barrels has been deducted from this table between 3'-5\" and 3'-10\" for a roof displacement based upon a floating roof weight of 144,168 lbs at observed gravity 32 API; gauged levels above 3'-10\" reflect this deduction; for gravities other than 32 API adjust quantities above 3'-10\" by 2.91 bbl per degree (add below 32, subtract above 32)."
       }
+     ],
+     "waterHistory": [
+      {
+       "date": "2026-03-31",
+       "gauge": "0-0-0",
+       "job": "Inventory Mar 26"
+      }
      ]
     },
     {
@@ -1342,6 +1387,13 @@
        "id": "c89",
        "by": "Saybolt LP",
        "corrections": "FLOATING ROOF DATA: a total of 46.23 barrels has been deducted from this table between 2'-9\" and 3'-1\" for a roof displacement based upon a floating roof weight of 13,994 lbs at observed gravity 32.0 API; gauged levels above 3'-1\" reflect this deduction; for gravities other than 32.0 API adjust quantities above 3'-1\" by 0.28 bbl per degree (add below 32, subtract above 32)."
+      }
+     ],
+     "waterHistory": [
+      {
+       "date": "2026-03-31",
+       "gauge": "0-0-0",
+       "job": "Inventory Mar 26"
       }
      ]
     },
@@ -1534,6 +1586,11 @@
        "date": "2026-11-21",
        "gauge": "0-0-0",
        "job": "110-26-18097"
+      },
+      {
+       "date": "2025-02-28",
+       "gauge": "0-0-0",
+       "job": "Inventory Feb 25"
       }
      ]
     },
@@ -1564,6 +1621,11 @@
        "date": "2026-11-21",
        "gauge": "0-0-0",
        "job": "110-26-18097"
+      },
+      {
+       "date": "2025-02-28",
+       "gauge": "0-0-0",
+       "job": "Inventory Feb 25"
       }
      ]
     },
@@ -1594,6 +1656,11 @@
        "date": "2026-11-21",
        "gauge": "0-0-0",
        "job": "110-26-18097"
+      },
+      {
+       "date": "2025-02-28",
+       "gauge": "0-0-0",
+       "job": "Inventory Feb 25"
       }
      ]
     },
@@ -1618,6 +1685,13 @@
        "id": "c108",
        "by": "Saybolt LP"
       }
+     ],
+     "waterHistory": [
+      {
+       "date": "2025-02-28",
+       "gauge": "0-0-0",
+       "job": "Inventory Feb 25"
+      }
      ]
     },
     {
@@ -1640,6 +1714,13 @@
        "strapped": "07/14/2016",
        "id": "c110",
        "by": "Saybolt LP"
+      }
+     ],
+     "waterHistory": [
+      {
+       "date": "2025-02-28",
+       "gauge": "0-0-0",
+       "job": "Inventory Feb 25"
       }
      ]
     },
@@ -1664,6 +1745,13 @@
        "id": "c112",
        "by": "Saybolt LP"
       }
+     ],
+     "waterHistory": [
+      {
+       "date": "2025-02-28",
+       "gauge": "0-0-0",
+       "job": "Inventory Feb 25"
+      }
      ]
     },
     {
@@ -1686,6 +1774,13 @@
        "strapped": "10/12/2016",
        "id": "c114",
        "by": "Saybolt LP"
+      }
+     ],
+     "waterHistory": [
+      {
+       "date": "2025-02-28",
+       "gauge": "0-0-0",
+       "job": "Inventory Feb 25"
       }
      ]
     },
@@ -1750,6 +1845,13 @@
        "strapped": "2013",
        "id": "c119"
       }
+     ],
+     "waterHistory": [
+      {
+       "date": "2026-09-30",
+       "gauge": "0-0-0",
+       "job": "Inventory Sep 26"
+      }
      ]
     },
     {
@@ -1774,6 +1876,13 @@
        "id": "c121",
        "by": "Saybolt LP"
       }
+     ],
+     "waterHistory": [
+      {
+       "date": "2026-08-31",
+       "gauge": "0-0-0",
+       "job": "Inventory Aug 26"
+      }
      ]
     },
     {
@@ -1790,6 +1899,13 @@
        "id": "c122",
        "by": "Saybolt LP"
       }
+     ],
+     "waterHistory": [
+      {
+       "date": "2026-10-31",
+       "gauge": "0-0-0",
+       "job": "Inventory Oct 26"
+      }
      ]
     },
     {
@@ -1805,6 +1921,13 @@
        "strapped": "10/10/2025",
        "id": "c123",
        "by": "Saybolt LP"
+      }
+     ],
+     "waterHistory": [
+      {
+       "date": "2026-10-31",
+       "gauge": "0-0-0",
+       "job": "Inventory Oct 26"
       }
      ]
     },
@@ -1831,6 +1954,13 @@
        "id": "c125",
        "by": "Saybolt LP"
       }
+     ],
+     "waterHistory": [
+      {
+       "date": "2025-02-28",
+       "gauge": "0-0-0",
+       "job": "Inventory Feb 25"
+      }
      ]
     },
     {
@@ -1845,6 +1975,13 @@
        "strapped": "10/01/2013",
        "id": "c126",
        "by": "Saybolt LP"
+      }
+     ],
+     "waterHistory": [
+      {
+       "date": "2026-09-30",
+       "gauge": "0-0-0",
+       "job": "Inventory Sep 26"
       }
      ]
     },
@@ -1901,6 +2038,13 @@
        "id": "c130",
        "by": "Saybolt LP",
        "corrections": "FLOATING ROOF DATA: a total of 30.57 barrels was deducted from this table between 3'-0\" and 3'-5\" for roof displacement based upon a floating roof weight of 7,900 lbs at an observed gravity of 60 API; gauged levels above 3'-5\" reflect this deduction; adjust quantities above 3'-5\" by 0.16 barrels per degree for observed gravities other than 60 API (add above, subtract below)."
+      }
+     ],
+     "waterHistory": [
+      {
+       "date": "2026-11-30",
+       "gauge": "0-1-1/2",
+       "job": "Inventory Nov 26"
       }
      ]
     },
@@ -2010,6 +2154,13 @@
        "id": "c138",
        "by": "Saybolt LP"
       }
+     ],
+     "waterHistory": [
+      {
+       "date": "2026-03-31",
+       "gauge": "0-0-0",
+       "job": "Inventory Mar 26"
+      }
      ]
     },
     {
@@ -2026,6 +2177,13 @@
        "id": "c139",
        "by": "Saybolt LP"
       }
+     ],
+     "waterHistory": [
+      {
+       "date": "2026-03-31",
+       "gauge": "0-0-0",
+       "job": "Inventory Mar 26"
+      }
      ]
     },
     {
@@ -2041,6 +2199,13 @@
        "strapped": "08/27/2020",
        "id": "c140",
        "by": "Saybolt LP"
+      }
+     ],
+     "waterHistory": [
+      {
+       "date": "2026-10-31",
+       "gauge": "0-0-0",
+       "job": "Inventory Oct 26"
       }
      ]
     },
@@ -2069,6 +2234,13 @@
        "id": "c142",
        "by": "AmSpec"
       }
+     ],
+     "waterHistory": [
+      {
+       "date": "2026-07-31",
+       "gauge": "0-1-7/8",
+       "job": "Inventory Jul 26"
+      }
      ]
     },
     {
@@ -2085,6 +2257,13 @@
        "id": "c143",
        "by": "Saybolt LP"
       }
+     ],
+     "waterHistory": [
+      {
+       "date": "2026-10-31",
+       "gauge": "0-0-0",
+       "job": "Inventory Oct 26"
+      }
      ]
     },
     {
@@ -2100,6 +2279,13 @@
        "strapped": "08/24/2020",
        "id": "c144",
        "by": "Saybolt LP"
+      }
+     ],
+     "waterHistory": [
+      {
+       "date": "2026-11-30",
+       "gauge": "0-0-1/8",
+       "job": "Inventory Nov 26"
       }
      ]
     },
@@ -2126,6 +2312,13 @@
        "strapped": "06/24/2022",
        "id": "c146",
        "by": "Saybolt LP"
+      }
+     ],
+     "waterHistory": [
+      {
+       "date": "2026-10-31",
+       "gauge": "0-0-0",
+       "job": "Inventory Oct 26"
       }
      ]
     },
@@ -2154,6 +2347,13 @@
        "by": "Saybolt LP",
        "corrections": "The header does not print an API figure; API 60 is taken from the footer (floating-roof displacement computed at an observed gravity of 60 API; liquid head stress applied at 60 API; gravity adjustment of 5.34 bbl per degree below/above 60 API)."
       }
+     ],
+     "waterHistory": [
+      {
+       "date": "2026-11-30",
+       "gauge": "0-0-1/4",
+       "job": "Inventory Nov 26"
+      }
      ]
     },
     {
@@ -2170,6 +2370,13 @@
        "id": "c149",
        "by": "Saybolt LP"
       }
+     ],
+     "waterHistory": [
+      {
+       "date": "2026-10-31",
+       "gauge": "0-0-0",
+       "job": "Inventory Oct 26"
+      }
      ]
     },
     {
@@ -2184,6 +2391,13 @@
        "strapped": "10/03/2013",
        "id": "c150",
        "by": "Saybolt LP"
+      }
+     ],
+     "waterHistory": [
+      {
+       "date": "2026-09-30",
+       "gauge": "0-0-0",
+       "job": "Inventory Sep 26"
       }
      ]
     },
@@ -2547,6 +2761,13 @@
        "by": "Saybolt LP",
        "corrections": "A total of 84.4 Barrels has been deducted from this table between 46'-10\" and 46'-4\" for a roof displacement based upon a floating roof weight of 21,815 Lbs. and an observed gravity of 60 API. Gauged levels above 46'-4\" reflect this deduction. For observed gravities other than 60 API, adjust quantities above 46'-4\" as follows: Add 0.44 Barrels per degree below 60 API observed / Subtract 0.44 Barrels per degree above 60 API observed."
       }
+     ],
+     "waterHistory": [
+      {
+       "date": "2026-08-31",
+       "gauge": "0-0-1/2",
+       "job": "Inventory Aug 26"
+      }
      ]
     },
     {
@@ -2903,6 +3124,13 @@
        "by": "Saybolt LP",
        "corrections": "For observed gravities other than 60 API, adjust quantities above 46'-11\" as follows: Add 0.12 Barrels per degree below 60 API observed; Subtract 0.12 Barrels per degree above 60 API observed.' The deduction is body-verified: per-inch steps dip across ullage 563-569 in (67.68, 63.18, 65.03, 66.87, 68.71, 70.21 vs normal ~70.79), totalling ~23.06 bbl -"
       }
+     ],
+     "waterHistory": [
+      {
+       "date": "2026-08-31",
+       "gauge": "0-0-0",
+       "job": "Inventory Aug 26"
+      }
      ]
     },
     {
@@ -2970,6 +3198,13 @@
        "strapped": "03/03/2017",
        "id": "c204b",
        "by": "Saybolt LP"
+      }
+     ],
+     "waterHistory": [
+      {
+       "date": "2026-08-31",
+       "gauge": "0-0-7/8",
+       "job": "Inventory Aug 26"
       }
      ]
     },
@@ -3051,6 +3286,13 @@
        "id": "c210",
        "by": "Saybolt LP"
       }
+     ],
+     "waterHistory": [
+      {
+       "date": "2026-08-31",
+       "gauge": "0-0-0",
+       "job": "Inventory Aug 26"
+      }
      ]
     },
     {
@@ -3065,6 +3307,13 @@
        "strapped": "09/11/2017",
        "id": "c211",
        "by": "Saybolt LP"
+      }
+     ],
+     "waterHistory": [
+      {
+       "date": "2026-08-31",
+       "gauge": "0-0-0",
+       "job": "Inventory Aug 26"
       }
      ]
     },
@@ -3324,6 +3573,13 @@
        "id": "c228",
        "by": "SGS",
        "corrections": "Displacement for floating roof NOT deducted (displacement volume 17,277 pounds/gallon as printed)."
+      }
+     ],
+     "waterHistory": [
+      {
+       "date": "2026-10-31",
+       "gauge": "0-2-0",
+       "job": "Inventory Oct 26"
       }
      ]
     },
@@ -3687,6 +3943,13 @@
        "id": "c255",
        "by": "Intertek"
       }
+     ],
+     "waterHistory": [
+      {
+       "date": "2026-09-30",
+       "gauge": "0-0-5/8",
+       "job": "Inventory Sep 26"
+      }
      ]
     },
     {
@@ -3713,6 +3976,13 @@
        "strapped": "11/12/2013",
        "id": "c257",
        "by": "SGS"
+      }
+     ],
+     "waterHistory": [
+      {
+       "date": "2026-11-30",
+       "gauge": "0-0-1/4",
+       "job": "Inventory Nov 26"
       }
      ]
     },
@@ -3748,6 +4018,11 @@
        "date": "2026-12-01",
        "gauge": "0-1-0",
        "job": "110-26-18788"
+      },
+      {
+       "date": "2026-11-30",
+       "gauge": "0-0-7/8",
+       "job": "Inventory Nov 26"
       }
      ]
     },
@@ -3818,6 +4093,13 @@
        "by": "SGS",
        "corrections": "Displacement volume 17,465 POUNDS, NOT deducted; liquid head at 60.0 API."
       }
+     ],
+     "waterHistory": [
+      {
+       "date": "2026-10-31",
+       "gauge": "0-0-0",
+       "job": "Inventory Oct 26"
+      }
      ]
     },
     {
@@ -3861,6 +4143,13 @@
        "id": "c267",
        "by": "Intertek"
       }
+     ],
+     "waterHistory": [
+      {
+       "date": "2026-09-30",
+       "gauge": "0-0-0",
+       "job": "Inventory Sep 26"
+      }
      ]
     },
     {
@@ -3887,6 +4176,13 @@
        "strapped": "05/02/2014",
        "id": "c269",
        "by": "Intertek"
+      }
+     ],
+     "waterHistory": [
+      {
+       "date": "2026-09-30",
+       "gauge": "0-0-3/4",
+       "job": "Inventory Sep 26"
       }
      ]
     },
@@ -3918,6 +4214,13 @@
        "id": "c271",
        "by": "Intertek"
       }
+     ],
+     "waterHistory": [
+      {
+       "date": "2026-09-30",
+       "gauge": "0-0-0",
+       "job": "Inventory Sep 26"
+      }
      ]
     },
     {
@@ -3932,6 +4235,13 @@
        "strapped": "06/24/2015",
        "id": "c272",
        "by": "SGS"
+      }
+     ],
+     "waterHistory": [
+      {
+       "date": "2026-09-30",
+       "gauge": "0-0-3/4",
+       "job": "Inventory Sep 26"
       }
      ]
     },
@@ -3959,6 +4269,13 @@
        "gaugeHt": "48'-3 1/8\"",
        "strapped": "2016",
        "id": "c274"
+      }
+     ],
+     "waterHistory": [
+      {
+       "date": "2026-10-31",
+       "gauge": "0-0-1/2",
+       "job": "Inventory Oct 26"
       }
      ]
     },
@@ -4068,6 +4385,13 @@
        "by": "SGS",
        "corrections": "Displacement for floating roof NOT deducted (displacement volume 179,600.00 lb)."
       }
+     ],
+     "waterHistory": [
+      {
+       "date": "2026-09-30",
+       "gauge": "0-0-7/8",
+       "job": "Inventory Sep 26"
+      }
      ]
     },
     {
@@ -4091,6 +4415,11 @@
        "date": "2026-12-08",
        "gauge": "0-0-0",
        "job": "110-26-19274"
+      },
+      {
+       "date": "2026-11-30",
+       "gauge": "0-1-0",
+       "job": "Inventory Nov 26"
       }
      ]
     },
@@ -4117,6 +4446,13 @@
        "strapped": "03/21/2014",
        "id": "c285",
        "by": "Intertek"
+      }
+     ],
+     "waterHistory": [
+      {
+       "date": "2026-10-31",
+       "gauge": "0-0-0",
+       "job": "Inventory Oct 26"
       }
      ]
     }
@@ -4331,6 +4667,13 @@
        "id": "c298",
        "by": "Intertek"
       }
+     ],
+     "waterHistory": [
+      {
+       "date": "2026-10-31",
+       "gauge": "0-0-0",
+       "job": "Inventory Oct 26"
+      }
      ]
     },
     {
@@ -4375,6 +4718,13 @@
        "id": "c301",
        "by": "Intertek"
       }
+     ],
+     "waterHistory": [
+      {
+       "date": "2025-07-31",
+       "gauge": "0-0-0",
+       "job": "Inventory Jul 25"
+      }
      ]
     },
     {
@@ -4388,6 +4738,13 @@
        "strapped": "01/11/2006",
        "id": "c302",
        "by": "Intertek"
+      }
+     ],
+     "waterHistory": [
+      {
+       "date": "2025-07-31",
+       "gauge": "0-0-0",
+       "job": "Inventory Jul 25"
       }
      ]
     },
@@ -4418,6 +4775,13 @@
        "strapped": "01/09/2001",
        "id": "c304",
        "by": "Saybolt Inc."
+      }
+     ],
+     "waterHistory": [
+      {
+       "date": "2026-11-30",
+       "gauge": "0-0-3/8",
+       "job": "Inventory Nov 26"
       }
      ]
     },
@@ -4511,6 +4875,13 @@
        "id": "c310",
        "by": "Intertek"
       }
+     ],
+     "waterHistory": [
+      {
+       "date": "2026-10-31",
+       "gauge": "0-0-0",
+       "job": "Inventory Oct 26"
+      }
      ]
     },
     {
@@ -4526,6 +4897,13 @@
        "id": "c311",
        "by": "Saybolt Inc."
       }
+     ],
+     "waterHistory": [
+      {
+       "date": "2026-10-31",
+       "gauge": "0-0-0",
+       "job": "Inventory Oct 26"
+      }
      ]
     },
     {
@@ -4540,6 +4918,13 @@
        "strapped": "09/08/2000",
        "id": "c312",
        "by": "Saybolt Inc."
+      }
+     ],
+     "waterHistory": [
+      {
+       "date": "2026-10-31",
+       "gauge": "0-0-0",
+       "job": "Inventory Oct 26"
       }
      ]
     },
@@ -4908,6 +5293,13 @@
        "by": "AmSpec",
        "corrections": "Chart notes: tank strapped and computed per MPMS Chapter 2.2C; liquid head stress applied at API gravity 60.0; a 3 7/8\" crown bottom has been applied to the table below 0' 03\"; fractional table not applicable below 0' 03\" (use bottom table) and not applicable between 2' 09\" and 3' 02\" (interpolate); adjust quantities above 3' 02\": subtract 0.22 bbl per degree above 60.0 API/observed, add 0.22 per degree below; next calibration date per API MPMS Chapter 2.2A will be 07/15/2045."
       }
+     ],
+     "waterHistory": [
+      {
+       "date": "2026-10-31",
+       "gauge": "0-3-0",
+       "job": "Inventory Oct 26"
+      }
      ]
     },
     {
@@ -4924,6 +5316,13 @@
        "id": "c337",
        "by": "AmSpec",
        "corrections": "Chart notes: tank strapped and computed per MPMS Chapter 2.2C; liquid head stress applied at API gravity 60.0; a 3 7/8\" sloping cone bottom has been applied to the table below 0' 04\"; fractional table not applicable below 0' 04\" (use bottom table) and not applicable between 3' 06\" and 4' 00\" (interpolate); capacity table reflects an operating temperature of 60 deg F; adjust quantities above 4' 00\": subtract 0.26 bbl per degree above 60.0 API/observed, add 0.26 per degree below; next calibration date as per API Chapter 2.2A, 2nd edition Annex A, will be 01/21/2033."
+      }
+     ],
+     "waterHistory": [
+      {
+       "date": "2025-01-31",
+       "gauge": "0-1-1/8",
+       "job": "Inventory Jan 25"
       }
      ]
     },
@@ -4971,6 +5370,13 @@
        "by": "Precision Measurements",
        "corrections": "Chart notes: tank strapped and computed in accordance with API Standard MPMS Chapter 2.2.D; liquid head stress has been applied to capacity table at API gravity of 60.0; gauge point at bull's eye, located 42\" from tank shell; a 6 3/8\" irregular crown up bottom has been sighted [below the gauge point]; nominal tank diameter = 114'-09\"; shell height = 34'-10\"; adjust quantities above 4'-04\": add 0.32 bbl per degree below 60.0 API/observed, subtract 0.32 per degree above."
       }
+     ],
+     "waterHistory": [
+      {
+       "date": "2025-01-31",
+       "gauge": "0-0-1/2",
+       "job": "Inventory Jan 25"
+      }
      ]
     },
     {
@@ -4986,6 +5392,13 @@
        "strapped": "04/10/2017",
        "id": "c341",
        "by": "AmSpec"
+      }
+     ],
+     "waterHistory": [
+      {
+       "date": "2026-10-31",
+       "gauge": "0-0-0",
+       "job": "Inventory Oct 26"
       }
      ]
     },
@@ -5018,6 +5431,13 @@
        "strapped": "01/02/2020",
        "id": "c343",
        "by": "AmSpec"
+      }
+     ],
+     "waterHistory": [
+      {
+       "date": "2025-01-31",
+       "gauge": "0-0-0",
+       "job": "Inventory Jan 25"
       }
      ]
     },
@@ -5101,6 +5521,13 @@
        "id": "c347",
        "by": "AmSpec"
       }
+     ],
+     "waterHistory": [
+      {
+       "date": "2025-01-31",
+       "gauge": "0-0-0",
+       "job": "Inventory Jan 25"
+      }
      ]
     },
     {
@@ -5133,6 +5560,13 @@
        "id": "c349",
        "by": "AmSpec"
       }
+     ],
+     "waterHistory": [
+      {
+       "date": "2025-01-31",
+       "gauge": "0-1-0",
+       "job": "Inventory Jan 25"
+      }
      ]
     },
     {
@@ -5148,6 +5582,13 @@
        "strapped": "01/04/2012",
        "id": "c350",
        "by": "Precision Measurements"
+      }
+     ],
+     "waterHistory": [
+      {
+       "date": "2025-01-31",
+       "gauge": "0-1-0",
+       "job": "Inventory Jan 25"
       }
      ]
     },
@@ -5198,6 +5639,13 @@
        "by": "AmSpec",
        "corrections": "FLOATING ROOF DATA: a total of 57.32 barrels deducted from this table between 3'-05\" and 3'-11\" for roof displacement based upon a floating weight of 14,807 lbs and an observed API gravity of 60.0; gauged levels above 3'-11\" reflect this deduction; adjust 0.30 barrels per degree above 3'-11\" (subtract per degree below 60.0 API / add per degree above, as printed)."
       }
+     ],
+     "waterHistory": [
+      {
+       "date": "2025-01-31",
+       "gauge": "0-0-0",
+       "job": "Inventory Jan 25"
+      }
      ]
     },
     {
@@ -5214,6 +5662,13 @@
        "id": "c354",
        "by": "AmSpec",
        "corrections": "FLOATING ROOF DATA: a total of 64.20 barrels deducted from this table between 4'-00\" and 4'-02\" for roof displacement based upon a floating weight of 16,585 lbs and an observed API gravity of 60.0; gauged levels above 4'-02\" reflect this deduction; adjust 0.34 barrels per degree (add per degree below 60.0 API / subtract per degree above, as printed)."
+      }
+     ],
+     "waterHistory": [
+      {
+       "date": "2026-10-31",
+       "gauge": "0-0-0",
+       "job": "Inventory Oct 26"
       }
      ]
     },
@@ -5278,6 +5733,13 @@
        "by": "AmSpec",
        "corrections": "FLOATING ROOF DATA: a total of 66.08 barrels deducted from this table between 3'-01\" and 3'-07\" for roof displacement based upon a floating weight of 17,071 lbs and an observed API gravity of 60.0; gauged levels above 3'-07\" reflect this deduction; adjust 0.35 barrels per degree (subtract per degree above 60.0 API / add per degree below, as printed)."
       }
+     ],
+     "waterHistory": [
+      {
+       "date": "2025-01-31",
+       "gauge": "0-0-1/4",
+       "job": "Inventory Jan 25"
+      }
      ]
     },
     {
@@ -5294,6 +5756,13 @@
        "id": "c359",
        "by": "AmSpec",
        "corrections": "FLOATING ROOF DATA: a total of 61.91 barrels has been deducted from this table between 4' 09\" and 5' 03\" for roof displacement based upon a floating weight of 17,285 lbs and an observed API gravity of 60.0; gauged level above 5' 03\" reflects this deduction; for gravities other than 60.0 degrees API/observed, adjust quantities above 5' 03\" as follows: subtract 0.35 barrels per degree above 60.0 API gravity/observed, add 0.32 barrels per degree below 60.0 API gravity/observed (asymmetric factors as printed)."
+      }
+     ],
+     "waterHistory": [
+      {
+       "date": "2025-01-31",
+       "gauge": "0-2-3/4",
+       "job": "Inventory Jan 25"
       }
      ]
     },
@@ -5357,6 +5826,13 @@
        "id": "c362",
        "by": "Precision Measurements"
       }
+     ],
+     "waterHistory": [
+      {
+       "date": "2026-08-31",
+       "gauge": "0-0-0",
+       "job": "Inventory Aug 26"
+      }
      ]
     },
     {
@@ -5383,6 +5859,13 @@
        "strapped": "06/21/2013",
        "id": "c364",
        "by": "Precision Measurements"
+      }
+     ],
+     "waterHistory": [
+      {
+       "date": "2026-09-30",
+       "gauge": "0-1-3/8",
+       "job": "Inventory Sep 26"
       }
      ]
     },
@@ -6326,6 +6809,13 @@
        "id": "c421",
        "by": "AmSpec"
       }
+     ],
+     "waterHistory": [
+      {
+       "date": "2025-01-31",
+       "gauge": "0-3-1/2",
+       "job": "Inventory Jan 25"
+      }
      ]
     },
     {
@@ -6728,6 +7218,13 @@
        "by": "Intertek",
        "corrections": "FLOATING ROOF DATA box: a total of 108.74 barrels has been deducted from this table between 67' 03\" and 66' 11\" for roof displacement, based upon a floating weight of 22,320 lbs and an observed API gravity of 30.0; gauged levels below 66' 11\" reflect this deduction; add .67 barrels per degree below 30.0 API / subtract .67 barrels per degree above 30.0 API."
       }
+     ],
+     "waterHistory": [
+      {
+       "date": "2025-07-31",
+       "gauge": "0-0-0",
+       "job": "Inventory Jul 25"
+      }
      ]
     },
     {
@@ -7035,6 +7532,13 @@
        "by": "Saybolt LP",
        "corrections": "±0.11 bbl per degree from 60 API"
       }
+     ],
+     "waterHistory": [
+      {
+       "date": "2026-10-31",
+       "gauge": "0-0-1/4",
+       "job": "Inventory Oct 26"
+      }
      ]
     },
     {
@@ -7120,6 +7624,13 @@
        "by": "Saybolt LP",
        "corrections": "±0.24 bbl per degree from 89.6 API"
       }
+     ],
+     "waterHistory": [
+      {
+       "date": "2026-10-31",
+       "gauge": "0-0-1/4",
+       "job": "Inventory Oct 26"
+      }
      ]
     },
     {
@@ -7196,6 +7707,13 @@
        "by": "Saybolt LP",
        "corrections": "±0.30 bbl per degree from 60 API"
       }
+     ],
+     "waterHistory": [
+      {
+       "date": "2026-11-30",
+       "gauge": "0-0-1/2",
+       "job": "Inventory Nov 26"
+      }
      ]
     },
     {
@@ -7212,6 +7730,13 @@
        "id": "c483",
        "by": "Saybolt LP",
        "corrections": "±0.32 bbl per degree from 60 API"
+      }
+     ],
+     "waterHistory": [
+      {
+       "date": "2026-11-30",
+       "gauge": "0-0-0",
+       "job": "Inventory Nov 26"
       }
      ]
     },
@@ -7258,6 +7783,13 @@
        "id": "c486",
        "by": "Saybolt LP",
        "corrections": "±0.42 bbl per degree from 60 API"
+      }
+     ],
+     "waterHistory": [
+      {
+       "date": "2026-10-31",
+       "gauge": "0-0-3/8",
+       "job": "Inventory Oct 26"
       }
      ]
     },
@@ -7629,6 +8161,13 @@
        "id": "c506",
        "by": "Intertek"
       }
+     ],
+     "waterHistory": [
+      {
+       "date": "2026-10-31",
+       "gauge": "0-0-7/8",
+       "job": "Inventory Oct 26"
+      }
      ]
     },
     {
@@ -7644,6 +8183,13 @@
        "strapped": "08/06/2014",
        "id": "c507",
        "by": "Intertek"
+      }
+     ],
+     "waterHistory": [
+      {
+       "date": "2026-11-30",
+       "gauge": "0-0-0",
+       "job": "Inventory Nov 26"
       }
      ]
     },
@@ -7661,6 +8207,13 @@
        "id": "c508",
        "by": "Saybolt LP"
       }
+     ],
+     "waterHistory": [
+      {
+       "date": "2026-10-31",
+       "gauge": "0-0-5/8",
+       "job": "Inventory Oct 26"
+      }
      ]
     },
     {
@@ -7676,6 +8229,13 @@
        "strapped": "06/22/2022",
        "id": "c509",
        "by": "Saybolt LP"
+      }
+     ],
+     "waterHistory": [
+      {
+       "date": "2026-07-31",
+       "gauge": "0-0-1/8",
+       "job": "Inventory Jul 26"
       }
      ]
     },
@@ -7694,6 +8254,13 @@
        "by": "Saybolt LP",
        "corrections": "±0.42 bbl per degree from 60 API"
       }
+     ],
+     "waterHistory": [
+      {
+       "date": "2026-07-31",
+       "gauge": "0-0-0",
+       "job": "Inventory Jul 26"
+      }
      ]
     },
     {
@@ -7709,6 +8276,13 @@
        "strapped": "07/22/2022",
        "id": "c511",
        "by": "Saybolt LP"
+      }
+     ],
+     "waterHistory": [
+      {
+       "date": "2026-07-31",
+       "gauge": "0-1-7/8",
+       "job": "Inventory Jul 26"
       }
      ]
     },
@@ -7775,6 +8349,13 @@
        "id": "c515",
        "by": "Saybolt LP"
       }
+     ],
+     "waterHistory": [
+      {
+       "date": "2026-10-31",
+       "gauge": "0-0-0",
+       "job": "Inventory Oct 26"
+      }
      ]
     },
     {
@@ -7790,6 +8371,13 @@
        "strapped": "08/02/2023",
        "id": "c516",
        "by": "Saybolt LP"
+      }
+     ],
+     "waterHistory": [
+      {
+       "date": "2026-10-31",
+       "gauge": "0-0-0",
+       "job": "Inventory Oct 26"
       }
      ]
     },
@@ -7822,6 +8410,13 @@
        "id": "c518",
        "by": "Saybolt LP",
        "corrections": "±0.1 bbl per degree from 47.5 API"
+      }
+     ],
+     "waterHistory": [
+      {
+       "date": "2026-07-31",
+       "gauge": "0-0-1/8",
+       "job": "Inventory Jul 26"
       }
      ]
     },
@@ -7872,6 +8467,13 @@
        "by": "Saybolt LP",
        "corrections": "±0.56 bbl per degree from 60 API"
       }
+     ],
+     "waterHistory": [
+      {
+       "date": "2026-11-30",
+       "gauge": "0-0-0",
+       "job": "Inventory Nov 26"
+      }
      ]
     },
     {
@@ -7888,6 +8490,13 @@
        "id": "c522",
        "by": "Saybolt LP",
        "corrections": "±0.50 bbl per degree from 60 API"
+      }
+     ],
+     "waterHistory": [
+      {
+       "date": "2026-11-30",
+       "gauge": "0-0-0",
+       "job": "Inventory Nov 26"
       }
      ]
     },
@@ -7967,6 +8576,13 @@
        "by": "Saybolt LP",
        "corrections": "±0.37 bbl per degree from 65 API"
       }
+     ],
+     "waterHistory": [
+      {
+       "date": "2026-10-31",
+       "gauge": "0-0-3/8",
+       "job": "Inventory Oct 26"
+      }
      ]
     },
     {
@@ -7996,6 +8612,13 @@
        "by": "Intertek",
        "corrections": "±0.78 bbl per degree from 60 API"
       }
+     ],
+     "waterHistory": [
+      {
+       "date": "2026-10-31",
+       "gauge": "0-2-1/4",
+       "job": "Inventory Oct 26"
+      }
      ]
     },
     {
@@ -8024,6 +8647,13 @@
        "id": "c529b",
        "by": "Intertek",
        "corrections": "±0.78 bbl per degree from 60 API"
+      }
+     ],
+     "waterHistory": [
+      {
+       "date": "2026-11-30",
+       "gauge": "0-0-0",
+       "job": "Inventory Nov 26"
       }
      ]
     },
@@ -8107,6 +8737,13 @@
        "by": "Saybolt LP",
        "corrections": "FLOATING ROOF DATA: roof weight 154,400 lbs, density of displacement liquid 7.3504 lbs/gal at 60.0 API; a total of 500.16 barrels has been deducted from this table between 3'-09 5/16\" and 4'-07 3/8\" for roof displacement ("
       }
+     ],
+     "waterHistory": [
+      {
+       "date": "2026-11-30",
+       "gauge": "0-0-1/4",
+       "job": "Inventory Nov 26"
+      }
      ]
     },
     {
@@ -8124,6 +8761,13 @@
        "by": "Saybolt LP",
        "corrections": "±0.73 bbl per degree from 60 API"
       }
+     ],
+     "waterHistory": [
+      {
+       "date": "2026-11-30",
+       "gauge": "0-0-5/8",
+       "job": "Inventory Nov 26"
+      }
      ]
     },
     {
@@ -8140,6 +8784,13 @@
        "id": "c535",
        "by": "Saybolt LP"
       }
+     ],
+     "waterHistory": [
+      {
+       "date": "2026-11-30",
+       "gauge": "0-1-1/4",
+       "job": "Inventory Nov 26"
+      }
      ]
     },
     {
@@ -8154,6 +8805,13 @@
        "strapped": "12/08/2022",
        "id": "c536",
        "by": "Saybolt LP"
+      }
+     ],
+     "waterHistory": [
+      {
+       "date": "2026-10-31",
+       "gauge": "0-1-1/2",
+       "job": "Inventory Oct 26"
       }
      ]
     },
@@ -8245,6 +8903,13 @@
        "by": "Saybolt LP",
        "corrections": "±0.57 bbl per degree from 60 API"
       }
+     ],
+     "waterHistory": [
+      {
+       "date": "2026-11-30",
+       "gauge": "0-0-0",
+       "job": "Inventory Nov 26"
+      }
      ]
     },
     {
@@ -8262,6 +8927,13 @@
        "by": "Saybolt LP",
        "corrections": "±0.78 bbl per degree from 60 API"
       }
+     ],
+     "waterHistory": [
+      {
+       "date": "2026-10-31",
+       "gauge": "0-0-3/8",
+       "job": "Inventory Oct 26"
+      }
      ]
     },
     {
@@ -8278,6 +8950,13 @@
        "id": "c545",
        "by": "Saybolt LP",
        "corrections": "±0.77 bbl per degree from 60 API"
+      }
+     ],
+     "waterHistory": [
+      {
+       "date": "2026-10-31",
+       "gauge": "0-0-5/8",
+       "job": "Inventory Oct 26"
       }
      ]
     }
@@ -8335,6 +9014,13 @@
        "by": "Saybolt LP",
        "corrections": "FLOATING ROOF DATA: a total of 58.30 barrels has been deducted from this table between 2'-11\" and 3'-5\" for roof displacement based upon a floating roof weight of 15,035 lbs and an observed gravity of 60.0 API; gauged levels above 3'-5\" reflect this deduction; adjust 0.30 barrels per degree below/above 60.0 API observed."
       }
+     ],
+     "waterHistory": [
+      {
+       "date": "2026-10-31",
+       "gauge": "0-0-1/8",
+       "job": "Inventory Oct 26"
+      }
      ]
     },
     {
@@ -8369,6 +9055,13 @@
        "by": "Saybolt LP",
        "corrections": "Floating roof data: 25.73 barrels deducted for roof displacement based upon a floating roof weight of 6,651 lbs and an observed gravity of 60.0 API; adjust 0.13 barrels per degree below/above 60.0 API observed above the band."
       }
+     ],
+     "waterHistory": [
+      {
+       "date": "2026-07-31",
+       "gauge": "0-0-0",
+       "job": "Inventory Jul 26"
+      }
      ]
     },
     {
@@ -8385,6 +9078,13 @@
        "id": "c551",
        "by": "Saybolt LP",
        "corrections": "FLOATING ROOF DATA: a total of 40.43 barrels has been deducted from this table between 2'-9\" and 3'-2\" for a roof displacement based upon a floating roof weight of 10,449 Lbs. and an observed gravity of 60 API; gauged levels above 3'-2\" reflect this deduction; adjust 0.21 barrels per degree below/above 60 API observed."
+      }
+     ],
+     "waterHistory": [
+      {
+       "date": "2026-07-31",
+       "gauge": "0-0-0",
+       "job": "Inventory Jul 26"
       }
      ]
     },
@@ -8436,6 +9136,13 @@
        "by": "Saybolt LP",
        "corrections": "FLOATING ROOF DATA: a total of 29.66 barrels has been deducted from this table between 3'-5\" and 3'-10\" for a roof displacement based upon a floating roof weight of 7,666 Lbs. and an observed gravity of 60.0 API; gauged levels above 3'-10\" reflect this deduction; adjust 0.15 barrels per degree below/above 60.0 API observed."
       }
+     ],
+     "waterHistory": [
+      {
+       "date": "2026-11-30",
+       "gauge": "0-0-1/8",
+       "job": "Inventory Nov 26"
+      }
      ]
     },
     {
@@ -8452,6 +9159,13 @@
        "id": "c556",
        "by": "Saybolt LP",
        "corrections": "FLOATING ROOF DATA: a total of 22.07 barrels has been deducted from this table between 7'-9\" and 8'-2\" for a roof displacement based upon a floating roof weight of 5,705 Lbs. and an observed gravity of 60 API; gauged levels above 8'-2\" reflect this deduction; adjust 0.12 barrels per degree below/above 60 API observed."
+      }
+     ],
+     "waterHistory": [
+      {
+       "date": "2026-11-30",
+       "gauge": "0-0-1/8",
+       "job": "Inventory Nov 26"
       }
      ]
     },
@@ -8470,6 +9184,13 @@
        "by": "Saybolt LP",
        "corrections": "FLOATING ROOF DATA: a total of 49.12 barrels has been deducted from this table between 4'-4\" and 4'-9\" for a roof displacement based upon a floating roof weight of 12,690 Lbs. and an observed gravity of 60.0 API; gauged levels above 4'-9\" reflect this deduction; adjust 0.26 barrels per degree below/above 60.0 API observed."
       }
+     ],
+     "waterHistory": [
+      {
+       "date": "2026-07-31",
+       "gauge": "0-0-0",
+       "job": "Inventory Jul 26"
+      }
      ]
     },
     {
@@ -8486,6 +9207,13 @@
        "id": "c558",
        "by": "DTS",
        "corrections": "FLOATING ROOF DATA: 24.39 barrels deducted from the table between 3'-01\" and 3'-11\" for roof displacement (roof weight 6,314 lbs at API gravity 60.0); gauged levels above 3'-11\" reflect this deduction; for other API gravities adjust quantities above 3'-11\" by 0.13 bbl per degree below/above 60.0 API."
+      }
+     ],
+     "waterHistory": [
+      {
+       "date": "2026-11-30",
+       "gauge": "0-1-1/2",
+       "job": "Inventory Nov 26"
       }
      ]
     },
@@ -8567,6 +9295,13 @@
        "by": "Intertek",
        "corrections": "FLOATING ROOF DATA (crop-verified verbatim): a total of 11.32 barrels has been deducted from this table between 5' 00\" and 5' 06\" for roof displacement based upon a floating weight of 3,137 lbs and an observed API gravity of 47.0 degrees; adjust quantities above 5' 06\" as follows: add 0.06 barrels per degree below 47.0 API observed, subtract 0.06 barrels per degree above 47.0 API observed."
       }
+     ],
+     "waterHistory": [
+      {
+       "date": "2026-10-31",
+       "gauge": "0-0-0",
+       "job": "Inventory Oct 26"
+      }
      ]
     },
     {
@@ -8596,6 +9331,13 @@
        "id": "c567",
        "by": "Saybolt LP",
        "corrections": "FLOATING ROOF DATA: a total of 131.80 barrels has been deducted from this table between 2'-5\" and 2'-10\" for a roof displacement based upon a floating roof weight of 34,064 lbs and an observed gravity of 60 API; for observed gravities other than 60 API adjust quantities above 2'-10\" as follows: add 0.69 barrels per degree below 60 API observed, subtract 0.69 barrels per degree above 60 API observed."
+      }
+     ],
+     "waterHistory": [
+      {
+       "date": "2026-08-31",
+       "gauge": "0-0-0",
+       "job": "Inventory Aug 26"
       }
      ]
     },
@@ -8711,6 +9453,13 @@
        "by": "DTS",
        "corrections": "FLOATING ROOF DATA (printed): total of 747.53 barrels deducted from this table between 4'-0\" and 4'-9\" for roof displacement based on a floating roof weight of 252,480 lbs at 60.0 API gravity; adjust above 4'-9\" add/subtract 3.90 barrels per degree below/above 60.0 API."
       }
+     ],
+     "waterHistory": [
+      {
+       "date": "2026-11-30",
+       "gauge": "0-0-0",
+       "job": "Inventory Nov 26"
+      }
      ]
     },
     {
@@ -8757,6 +9506,13 @@
        "by": "Saybolt LP",
        "corrections": "FLOATING ROOF DATA (printed): a total of 481.51 barrels deducted from this table between 6'-6\" and 6'-10\" for roof displacement based on a floating roof weight of 124,450 lbs and an observed gravity of 60.0 API; adjust above 6'-10\": add/subtract 2.51 barrels per degree below/above 60.0 API observed."
       }
+     ],
+     "waterHistory": [
+      {
+       "date": "2026-11-30",
+       "gauge": "0-0-0",
+       "job": "Inventory Nov 26"
+      }
      ]
     },
     {
@@ -8786,6 +9542,13 @@
        "by": "Saybolt LP",
        "corrections": "FLOATING ROOF DATA (printed — crop-verified on page 1): a total of 481.51 barrels deducted from this table between 4'-2\" and 4'-7\" for roof displacement based on a floating roof weight of 124,450 lbs and an observed gravity of 60.0 API; adjust above 4'-7\": add/subtract 2.51 barrels per degree below/above 60.0 API observed."
       }
+     ],
+     "waterHistory": [
+      {
+       "date": "2026-11-30",
+       "gauge": "0-0-0",
+       "job": "Inventory Nov 26"
+      }
      ]
     },
     {
@@ -8809,6 +9572,11 @@
        "date": "2026-11-30",
        "gauge": "0-0-0",
        "job": "110-26-18762"
+      },
+      {
+       "date": "2026-07-31",
+       "gauge": "0-0-0",
+       "job": "Inventory Jul 26"
       }
      ]
     },
@@ -8826,6 +9594,13 @@
        "id": "c579",
        "by": "Saybolt LP"
       }
+     ],
+     "waterHistory": [
+      {
+       "date": "2026-11-30",
+       "gauge": "0-0-0",
+       "job": "Inventory Nov 26"
+      }
      ]
     },
     {
@@ -8842,6 +9617,13 @@
        "id": "c581",
        "by": "Saybolt LP",
        "corrections": "FLOATING ROOF DATA (printed — crop-verified on page 2): a total of 748.87 barrels deducted from this table between 4'-3\" and 4'-8\" for roof displacement based on a floating roof weight of 193,550 lbs and an observed gravity of 60.0 API; adjust above 4'-8\": add/subtract 3.91 barrels per degree below/above 60.0 API observed."
+      }
+     ],
+     "waterHistory": [
+      {
+       "date": "2026-07-31",
+       "gauge": "0-0-0",
+       "job": "Inventory Jul 26"
       }
      ]
     }
@@ -8881,6 +9663,13 @@
        "id": "c818",
        "by": "Saybolt LP"
       }
+     ],
+     "waterHistory": [
+      {
+       "date": "2026-08-31",
+       "gauge": "0-0-0",
+       "job": "Inventory Aug 26"
+      }
      ]
     },
     {
@@ -8894,6 +9683,13 @@
        "strapped": "10/30/2014",
        "id": "c819",
        "by": "Saybolt LP"
+      }
+     ],
+     "waterHistory": [
+      {
+       "date": "2026-08-31",
+       "gauge": "0-0-0",
+       "job": "Inventory Aug 26"
       }
      ]
     }
