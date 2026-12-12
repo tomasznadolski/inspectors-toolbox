@@ -250,7 +250,7 @@
           (w.gauge || 'Unknown') + (w.date ? ' · ' + w.date : '') + (w.job ? ' · Job ' + w.job : '')]);
       });
     } else {
-      rows.push(['History of Water', 'Unknown']);
+      rows.push(['History of Water', 'No record']);
     }
     rows.push(['Interpolation table', tbl ? 'On file — calculator live' : 'Not present']);
     document.getElementById('stDetailList').innerHTML = rows.map(function (r) {
