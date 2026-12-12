@@ -73,6 +73,16 @@
        "strapped": "04/11/2018",
        "id": "c4",
        "by": "Saybolt LP"
+      },
+      {
+       "label": "Ullage chart · 32.0 API · gauge ht 64'-10 1/2\" · strapped 05/21/2007",
+       "files": 2,
+       "table": "Ullage",
+       "api": "32.0",
+       "gaugeHt": "64'-10 1/2\"",
+       "strapped": "05/21/2007",
+       "id": "c772",
+       "by": "Saybolt LP"
       }
      ]
     },
@@ -103,6 +113,16 @@
        "strapped": "11/01/2024",
        "id": "c6",
        "by": "Saybolt LP"
+      },
+      {
+       "label": "Ullage chart · 17.5 API · gauge ht 48'-9\" · strapped 01/27/1964",
+       "files": 3,
+       "table": "Ullage",
+       "api": "17.5",
+       "gaugeHt": "48'-9\"",
+       "strapped": "01/27/1964",
+       "id": "c775",
+       "by": "E. W."
       }
      ]
     },
@@ -118,6 +138,16 @@
        "strapped": "06/10/2019",
        "id": "c7",
        "by": "Saybolt LP"
+      },
+      {
+       "label": "Ullage chart · 27 API · gauge ht 48'-7 1/2\" · strapped 06/26/1989",
+       "files": 3,
+       "table": "Ullage",
+       "api": "27",
+       "gaugeHt": "48'-7 1/2\"",
+       "strapped": "06/26/1989",
+       "id": "c777",
+       "by": "E. W."
       }
      ]
     },
@@ -133,6 +163,16 @@
        "strapped": "09/16/2022",
        "id": "c8",
        "by": "Saybolt LP"
+      },
+      {
+       "label": "Ullage chart · 21 API · gauge ht 48'-7\" · strapped 01/27/1964",
+       "files": 1,
+       "table": "Ullage",
+       "api": "21",
+       "gaugeHt": "48'-7\"",
+       "strapped": "01/27/1964",
+       "id": "c778",
+       "by": "E. W."
       }
      ]
     },
@@ -148,6 +188,16 @@
        "strapped": "08/19/2020",
        "id": "c9",
        "by": "Saybolt LP"
+      },
+      {
+       "label": "Ullage chart · 33.0 API · gauge ht 48'-9 7/8\" · strapped 11/20/90",
+       "files": 1,
+       "table": "Ullage",
+       "api": "33.0",
+       "gaugeHt": "48'-9 7/8\"",
+       "strapped": "11/20/90",
+       "id": "c780",
+       "by": "E.W. Saybolt"
       }
      ]
     },
@@ -163,6 +213,16 @@
        "strapped": "09/08/2021",
        "id": "c10",
        "by": "Saybolt LP"
+      },
+      {
+       "label": "Ullage chart · 33.0 API · gauge ht 48'-10 1/4\" · strapped 09/10/90",
+       "files": 1,
+       "table": "Ullage",
+       "api": "33.0",
+       "gaugeHt": "48'-10 1/4\"",
+       "strapped": "09/10/90",
+       "id": "c782",
+       "by": "E.W. Saybolt"
       }
      ]
     },
@@ -654,10 +714,10 @@
      "tank": "2612",
      "charts": [
       {
-       "label": "Ullage chart · DOME ROOF · gauge ht 57'-5 1/2\" · strapped 03/22/2011",
+       "label": "Ullage chart · FIXED · dome roof · DOME ROOF · gauge ht 57'-5 1/2\" · strapped 03/22/2011",
        "files": 2,
        "table": "Ullage",
-       "roof": "DOME ROOF",
+       "roof": "FIXED",
        "gaugeHt": "57'-5 1/2\"",
        "strapped": "03/22/2011",
        "id": "c41",
@@ -677,10 +737,10 @@
      "tank": "2613",
      "charts": [
       {
-       "label": "Ullage chart · DOME ROOF · gauge ht 57'-4\" · strapped 03/22/2011",
+       "label": "Ullage chart · FIXED · dome roof · DOME ROOF · gauge ht 57'-4\" · strapped 03/22/2011",
        "files": 2,
        "table": "Ullage",
-       "roof": "DOME ROOF",
+       "roof": "FIXED",
        "gaugeHt": "57'-4\"",
        "strapped": "03/22/2011",
        "id": "c43",
@@ -692,10 +752,10 @@
      "tank": "2614",
      "charts": [
       {
-       "label": "Ullage chart · DOME ROOF · gauge ht 57'-4 1/2\" · strapped 03/22/2011",
+       "label": "Ullage chart · FIXED · dome roof · DOME ROOF · gauge ht 57'-4 1/2\" · strapped 03/22/2011",
        "files": 2,
        "table": "Ullage",
-       "roof": "DOME ROOF",
+       "roof": "FIXED",
        "gaugeHt": "57'-4 1/2\"",
        "strapped": "03/22/2011",
        "id": "c44",
@@ -715,10 +775,10 @@
      "tank": "2615",
      "charts": [
       {
-       "label": "Ullage chart · DOME ROOF · gauge ht 57'-4 1/2\" · strapped 03/22/2011",
+       "label": "Ullage chart · FIXED · dome roof · DOME ROOF · gauge ht 57'-4 1/2\" · strapped 03/22/2011",
        "files": 2,
        "table": "Ullage",
-       "roof": "DOME ROOF",
+       "roof": "FIXED",
        "gaugeHt": "57'-4 1/2\"",
        "strapped": "03/22/2011",
        "id": "c46",
@@ -1073,7 +1133,7 @@
      "tank": "116",
      "charts": [
       {
-       "label": "Innage chart · INTERNAL · 60 API · gauge ht 55'-4 1/4\" · strapped 04/25/2014",
+       "label": "Innage chart · INTERNAL · low roof · 60 API · gauge ht 55'-4 1/4\" · strapped 04/25/2014",
        "files": 1,
        "table": "Innage",
        "roof": "INTERNAL",
@@ -1139,7 +1199,7 @@
      "tank": "11",
      "charts": [
       {
-       "label": "Innage chart · INTERNAL · 45 API · gauge ht 50'-11 3/8\" · strapped 07/26/2013",
+       "label": "Innage chart · INTERNAL · low roof · 45 API · gauge ht 50'-11 3/8\" · strapped 07/26/2013",
        "files": 3,
        "table": "Innage",
        "roof": "INTERNAL",
@@ -1162,7 +1222,7 @@
      "tank": "12",
      "charts": [
       {
-       "label": "Innage chart · INTERNAL · 60 API · gauge ht 50'-3 3/4\" · strapped 03/29/2023",
+       "label": "Innage chart · INTERNAL · low roof · 60 API · gauge ht 50'-3 3/4\" · strapped 03/29/2023",
        "files": 3,
        "table": "Innage",
        "roof": "INTERNAL",
@@ -1185,7 +1245,7 @@
      "tank": "13",
      "charts": [
       {
-       "label": "Innage chart · INTERNAL · 60 API · gauge ht 50'-5 3/8\" · strapped 07/22/2013",
+       "label": "Innage chart · INTERNAL · low roof · 60 API · gauge ht 50'-5 3/8\" · strapped 07/22/2013",
        "files": 3,
        "table": "Innage",
        "roof": "INTERNAL",
@@ -1208,7 +1268,7 @@
      "tank": "14",
      "charts": [
       {
-       "label": "Innage chart · INTERNAL · 60 API · gauge ht 51'-0 7/8\" · strapped 06/24/2015",
+       "label": "Innage chart · INTERNAL · low roof · 60 API · gauge ht 51'-0 7/8\" · strapped 06/24/2015",
        "files": 3,
        "table": "Innage",
        "roof": "INTERNAL",
@@ -1231,10 +1291,10 @@
      "tank": "15",
      "charts": [
       {
-       "label": "Innage chart · HIGH ROOF · 32 API · gauge ht 50'-5 1/8\" · strapped 10/29/2013",
+       "label": "Innage chart · INTERNAL · high roof · HIGH ROOF · 32 API · gauge ht 50'-5 1/8\" · strapped 10/29/2013",
        "files": 2,
        "table": "Innage",
-       "roof": "HIGH ROOF",
+       "roof": "INTERNAL",
        "api": "32",
        "gaugeHt": "50'-5 1/8\"",
        "strapped": "10/29/2013",
@@ -1259,10 +1319,10 @@
      "tank": "16",
      "charts": [
       {
-       "label": "Innage chart · HIGH ROOF · 32 API · gauge ht 50'-5 1/4\" · strapped 09/06/2013",
+       "label": "Innage chart · INTERNAL · high roof · HIGH ROOF · 32 API · gauge ht 50'-5 1/4\" · strapped 09/06/2013",
        "files": 1,
        "table": "Innage",
-       "roof": "HIGH ROOF",
+       "roof": "INTERNAL",
        "api": "32",
        "gaugeHt": "50'-5 1/4\"",
        "strapped": "09/06/2013",
@@ -1271,7 +1331,7 @@
        "corrections": "±0.31 bbl per degree from 32 API"
       },
       {
-       "label": "Innage chart · INTERNAL · 32 API · gauge ht 50'-5 1/4\" · strapped 2013",
+       "label": "Innage chart · INTERNAL · low roof · 32 API · gauge ht 50'-5 1/4\" · strapped 2013",
        "files": 1,
        "table": "Innage",
        "roof": "INTERNAL",
@@ -1281,7 +1341,7 @@
        "id": "c83"
       },
       {
-       "label": "Innage chart · INTERNAL · 60 API · gauge ht 50'-5 1/4\" · strapped 09/06/2013",
+       "label": "Innage chart · INTERNAL · low roof · 60 API · gauge ht 50'-5 1/4\" · strapped 09/06/2013",
        "files": 2,
        "table": "Innage",
        "roof": "INTERNAL",
@@ -1321,7 +1381,7 @@
        "corrections": "±3.26 bbl per degree from 60 API"
       },
       {
-       "label": "Innage chart · INTERNAL · gauge ht 58'-0\" · strapped 2013",
+       "label": "Innage chart · INTERNAL · low roof · gauge ht 58'-0\" · strapped 2013",
        "files": 1,
        "table": "Innage",
        "roof": "INTERNAL",
@@ -1335,10 +1395,10 @@
      "tank": "19",
      "charts": [
       {
-       "label": "Innage chart · HIGH ROOF · 32 API · gauge ht 59'-2 1/2\" · strapped 08/13/2016",
+       "label": "Innage chart · INTERNAL · high roof · HIGH ROOF · 32 API · gauge ht 59'-2 1/2\" · strapped 08/13/2016",
        "files": 1,
        "table": "Innage",
-       "roof": "HIGH ROOF",
+       "roof": "INTERNAL",
        "api": "32",
        "gaugeHt": "59'-2 1/2\"",
        "strapped": "08/13/2016",
@@ -1347,7 +1407,7 @@
        "corrections": "±2.91 bbl per degree from 32 API"
       },
       {
-       "label": "Innage chart · INTERNAL · 32 API · gauge ht 59'-2 1/2\" · strapped 08/13/2016",
+       "label": "Innage chart · INTERNAL · low roof · 32 API · gauge ht 59'-2 1/2\" · strapped 08/13/2016",
        "files": 2,
        "table": "Innage",
        "roof": "INTERNAL",
@@ -1370,7 +1430,7 @@
      "tank": "22",
      "charts": [
       {
-       "label": "Innage chart · INTERNAL · 32 API · gauge ht 53'-5 1/2\" · strapped 03/18/2014",
+       "label": "Innage chart · INTERNAL · low roof · 32 API · gauge ht 53'-5 1/2\" · strapped 03/18/2014",
        "files": 3,
        "table": "Innage",
        "roof": "INTERNAL",
@@ -1405,7 +1465,7 @@
        "corrections": "±0.59 bbl per degree from 60 API"
       },
       {
-       "label": "Innage chart · INTERNAL · gauge ht 55'-7 1/2\" · strapped 2013",
+       "label": "Innage chart · INTERNAL · low roof · gauge ht 55'-7 1/2\" · strapped 2013",
        "files": 1,
        "table": "Innage",
        "roof": "INTERNAL",
@@ -1428,7 +1488,7 @@
        "id": "c92"
       },
       {
-       "label": "Innage chart · INTERNAL · 60 API · gauge ht 49'-7 3/8\" · strapped 10/27/2013",
+       "label": "Innage chart · INTERNAL · low roof · 60 API · gauge ht 49'-7 3/8\" · strapped 10/27/2013",
        "files": 1,
        "table": "Innage",
        "roof": "INTERNAL",
@@ -1460,7 +1520,7 @@
      "tank": "199",
      "charts": [
       {
-       "label": "Innage chart · INTERNAL · 32 API · gauge ht 43'-5\" · strapped 11/12/2014",
+       "label": "Innage chart · INTERNAL · low roof · 32 API · gauge ht 43'-5\" · strapped 11/12/2014",
        "files": 2,
        "table": "Innage",
        "roof": "INTERNAL",
@@ -1477,7 +1537,7 @@
      "tank": "306",
      "charts": [
       {
-       "label": "Ullage chart · INTERNAL · 47 API · gauge ht 51'-3 1/4\" · strapped 03/12/2025",
+       "label": "Ullage chart · INTERNAL · low roof · 47 API · gauge ht 51'-3 1/4\" · strapped 03/12/2025",
        "files": 2,
        "table": "Ullage",
        "roof": "INTERNAL",
@@ -1784,7 +1844,7 @@
        "by": "Saybolt LP"
       },
       {
-       "label": "Innage chart · INTERNAL · 32 API · gauge ht 53'-11\" · strapped 09/03/2013",
+       "label": "Innage chart · INTERNAL · low roof · 32 API · gauge ht 53'-11\" · strapped 09/03/2013",
        "files": 1,
        "table": "Innage",
        "roof": "INTERNAL",
@@ -1795,7 +1855,7 @@
        "by": "Saybolt LP"
       },
       {
-       "label": "Innage chart · INTERNAL · 60 API · gauge ht 53'-11\" · strapped 2013",
+       "label": "Innage chart · INTERNAL · low roof · 60 API · gauge ht 53'-11\" · strapped 2013",
        "files": 1,
        "table": "Innage",
        "roof": "INTERNAL",
@@ -1821,7 +1881,7 @@
        "by": "Saybolt LP"
       },
       {
-       "label": "Innage chart · INTERNAL · 32 API · gauge ht 53'-9\" · strapped 2013",
+       "label": "Innage chart · INTERNAL · low roof · 32 API · gauge ht 53'-9\" · strapped 2013",
        "files": 2,
        "table": "Innage",
        "roof": "INTERNAL",
@@ -1872,7 +1932,7 @@
      "tank": "753",
      "charts": [
       {
-       "label": "Innage chart · INTERNAL · 60 API · gauge ht 50'-3 1/2\" · strapped 02/21/2014",
+       "label": "Innage chart · INTERNAL · low roof · 60 API · gauge ht 50'-3 1/2\" · strapped 02/21/2014",
        "files": 2,
        "table": "Innage",
        "roof": "INTERNAL",
@@ -1894,7 +1954,7 @@
      "tank": "754",
      "charts": [
       {
-       "label": "Innage chart · INTERNAL · 60 API · gauge ht 50'-10\" · strapped 10/10/2025",
+       "label": "Innage chart · INTERNAL · low roof · 60 API · gauge ht 50'-10\" · strapped 10/10/2025",
        "files": 2,
        "table": "Innage",
        "roof": "INTERNAL",
@@ -1968,7 +2028,7 @@
      "tank": "759",
      "charts": [
       {
-       "label": "Innage chart · INTERNAL · 32 API · gauge ht 51'-3 1/4\" · strapped 02/19/2014",
+       "label": "Innage chart · INTERNAL · low roof · 32 API · gauge ht 51'-3 1/4\" · strapped 02/19/2014",
        "files": 3,
        "table": "Innage",
        "roof": "INTERNAL",
@@ -1997,7 +2057,7 @@
        "corrections": "±0.16 bbl per degree from 32 API"
       },
       {
-       "label": "Innage chart · INTERNAL · 60 API · gauge ht 42'-3 1/8\" · strapped 2024",
+       "label": "Innage chart · INTERNAL · low roof · 60 API · gauge ht 42'-3 1/8\" · strapped 2024",
        "files": 1,
        "table": "Innage",
        "roof": "INTERNAL",
@@ -2007,7 +2067,7 @@
        "id": "c129"
       },
       {
-       "label": "Innage chart · INTERNAL · 60 API · gauge ht 42'-3 1/2\" · strapped 07/24/2024",
+       "label": "Innage chart · INTERNAL · low roof · 60 API · gauge ht 42'-3 1/2\" · strapped 07/24/2024",
        "files": 1,
        "table": "Innage",
        "roof": "INTERNAL",
@@ -2030,7 +2090,7 @@
      "tank": "766",
      "charts": [
       {
-       "label": "Innage chart · INTERNAL · 32 API · gauge ht 57'-3 1/2\" · strapped 07/05/2017",
+       "label": "Innage chart · INTERNAL · low roof · 32 API · gauge ht 57'-3 1/2\" · strapped 07/05/2017",
        "files": 1,
        "table": "Innage",
        "roof": "INTERNAL",
@@ -2042,7 +2102,7 @@
        "corrections": "±4.33 bbl per degree from 32 API"
       },
       {
-       "label": "Innage chart · INTERNAL · 32 API · gauge ht 57'-3 1/2\" · strapped 07/05/2017",
+       "label": "Innage chart · INTERNAL · low roof · 32 API · gauge ht 57'-3 1/2\" · strapped 07/05/2017",
        "files": 3,
        "table": "Innage",
        "roof": "INTERNAL",
@@ -2054,7 +2114,7 @@
        "corrections": "±4.33 bbl per degree from 32 API"
       },
       {
-       "label": "Innage chart · INTERNAL · 60 API · gauge ht 57'-3 5/8\" · strapped 11/10/2015",
+       "label": "Innage chart · INTERNAL · low roof · 60 API · gauge ht 57'-3 5/8\" · strapped 11/10/2015",
        "files": 2,
        "table": "Innage",
        "roof": "INTERNAL",
@@ -2093,7 +2153,7 @@
        "corrections": "±4.33 bbl per degree from 32 API"
       },
       {
-       "label": "Innage chart · INTERNAL · 45 API · gauge ht 59'-2 3/4\" · strapped 02/27/2013",
+       "label": "Innage chart · INTERNAL · low roof · 45 API · gauge ht 59'-2 3/4\" · strapped 02/27/2013",
        "files": 1,
        "table": "Innage",
        "roof": "INTERNAL",
@@ -2110,7 +2170,7 @@
      "tank": "768",
      "charts": [
       {
-       "label": "Innage chart · INTERNAL · 42 API · gauge ht 57'-4 1/8\" · strapped 10/01/2013",
+       "label": "Innage chart · INTERNAL · low roof · 42 API · gauge ht 57'-4 1/8\" · strapped 10/01/2013",
        "files": 1,
        "table": "Innage",
        "roof": "INTERNAL",
@@ -2122,7 +2182,7 @@
        "corrections": "±4.16 bbl per degree from 42 API"
       },
       {
-       "label": "Innage chart · INTERNAL · 60 API · gauge ht 57'-4 1/8\" · strapped 10/01/2013",
+       "label": "Innage chart · INTERNAL · low roof · 60 API · gauge ht 57'-4 1/8\" · strapped 10/01/2013",
        "files": 2,
        "table": "Innage",
        "roof": "INTERNAL",
@@ -2144,7 +2204,7 @@
      "tank": "769",
      "charts": [
       {
-       "label": "Innage chart · INTERNAL · 60 API · gauge ht 50'-7 7/8\" · strapped 12/17/2012",
+       "label": "Innage chart · INTERNAL · low roof · 60 API · gauge ht 50'-7 7/8\" · strapped 12/17/2012",
        "files": 4,
        "table": "Innage",
        "roof": "INTERNAL",
@@ -2166,7 +2226,7 @@
      "tank": "770",
      "charts": [
       {
-       "label": "Innage chart · INTERNAL · 60 API · gauge ht 50'-9\" · strapped 08/27/2020",
+       "label": "Innage chart · INTERNAL · low roof · 60 API · gauge ht 50'-9\" · strapped 08/27/2020",
        "files": 5,
        "table": "Innage",
        "roof": "INTERNAL",
@@ -2188,7 +2248,7 @@
      "tank": "771",
      "charts": [
       {
-       "label": "Innage chart · INTERNAL · 45 API · gauge ht 59'-1 1/4\" · strapped 09/12/2014",
+       "label": "Innage chart · INTERNAL · low roof · 45 API · gauge ht 59'-1 1/4\" · strapped 09/12/2014",
        "files": 8,
        "table": "Innage",
        "roof": "INTERNAL",
@@ -2199,7 +2259,7 @@
        "by": "Saybolt LP"
       },
       {
-       "label": "Innage chart · INTERNAL · 60 API · gauge ht 59'-1 3/8\" · strapped 11/13/2015",
+       "label": "Innage chart · INTERNAL · low roof · 60 API · gauge ht 59'-1 3/8\" · strapped 11/13/2015",
        "files": 4,
        "table": "Innage",
        "roof": "INTERNAL",
@@ -2221,7 +2281,7 @@
      "tank": "772",
      "charts": [
       {
-       "label": "Innage chart · INTERNAL · 60 API · gauge ht 57'-2\" · strapped 09/01/2020",
+       "label": "Innage chart · INTERNAL · low roof · 60 API · gauge ht 57'-2\" · strapped 09/01/2020",
        "files": 3,
        "table": "Innage",
        "roof": "INTERNAL",
@@ -2243,7 +2303,7 @@
      "tank": "773",
      "charts": [
       {
-       "label": "Innage chart · INTERNAL · 60 API · gauge ht 50'-9 3/4\" · strapped 08/24/2020",
+       "label": "Innage chart · INTERNAL · low roof · 60 API · gauge ht 50'-9 3/4\" · strapped 08/24/2020",
        "files": 2,
        "table": "Innage",
        "roof": "INTERNAL",
@@ -2265,7 +2325,7 @@
      "tank": "774",
      "charts": [
       {
-       "label": "Innage chart · INTERNAL · 60 API · gauge ht 50'-6\" · strapped 2013",
+       "label": "Innage chart · INTERNAL · low roof · 60 API · gauge ht 50'-6\" · strapped 2013",
        "files": 1,
        "table": "Innage",
        "roof": "INTERNAL",
@@ -2275,7 +2335,7 @@
        "id": "c145"
       },
       {
-       "label": "Innage chart · INTERNAL · 60 API · gauge ht 50'-6\" · strapped 06/24/2022",
+       "label": "Innage chart · INTERNAL · low roof · 60 API · gauge ht 50'-6\" · strapped 06/24/2022",
        "files": 2,
        "table": "Innage",
        "roof": "INTERNAL",
@@ -2297,7 +2357,7 @@
      "tank": "777",
      "charts": [
       {
-       "label": "Innage chart · INTERNAL · 60 API · gauge ht 50'-11\" · strapped 2013",
+       "label": "Innage chart · INTERNAL · low roof · 60 API · gauge ht 50'-11\" · strapped 2013",
        "files": 2,
        "table": "Innage",
        "roof": "INTERNAL",
@@ -2307,7 +2367,7 @@
        "id": "c147"
       },
       {
-       "label": "Innage chart · INTERNAL · 60 API · gauge ht 50'-10 3/8\" · strapped 09/19/2022",
+       "label": "Innage chart · INTERNAL · low roof · 60 API · gauge ht 50'-10 3/8\" · strapped 09/19/2022",
        "files": 2,
        "table": "Innage",
        "roof": "INTERNAL",
@@ -2330,7 +2390,7 @@
      "tank": "778",
      "charts": [
       {
-       "label": "Innage chart · INTERNAL · 60 API · gauge ht 50'-9\" · strapped 02/20/2014",
+       "label": "Innage chart · INTERNAL · low roof · 60 API · gauge ht 50'-9\" · strapped 02/20/2014",
        "files": 3,
        "table": "Innage",
        "roof": "INTERNAL",
@@ -2373,7 +2433,7 @@
      "tank": "781",
      "charts": [
       {
-       "label": "Innage chart · INTERNAL · 70 API · gauge ht 43'-3 3/8\" · strapped 04/03/2018",
+       "label": "Innage chart · INTERNAL · low roof · 70 API · gauge ht 43'-3 3/8\" · strapped 04/03/2018",
        "files": 2,
        "table": "Innage",
        "roof": "INTERNAL",
@@ -2465,7 +2525,7 @@
        "corrections": "±0.62 bbl per degree from 60.0 API"
       },
       {
-       "label": "Ullage chart · INTERNAL · gauge ht 64'-1 1/2\" · strapped 2017",
+       "label": "Ullage chart · INTERNAL · low roof · gauge ht 64'-1 1/2\" · strapped 2017",
        "files": 1,
        "table": "Ullage",
        "roof": "INTERNAL",
@@ -2611,7 +2671,7 @@
        "by": "Saybolt LP"
       },
       {
-       "label": "Ullage chart · INTERNAL · gauge ht 48'-11 1/2\" · strapped 2014",
+       "label": "Ullage chart · INTERNAL · low roof · gauge ht 48'-11 1/2\" · strapped 2014",
        "files": 1,
        "table": "Ullage",
        "roof": "INTERNAL",
@@ -3132,7 +3192,7 @@
        "corrections": "±4.64 bbl per degree from 60 API"
       },
       {
-       "label": "Ullage chart · INTERNAL · gauge ht 55'-10 1/4\" · strapped 2015",
+       "label": "Ullage chart · INTERNAL · low roof · gauge ht 55'-10 1/4\" · strapped 2015",
        "files": 2,
        "table": "Ullage",
        "roof": "INTERNAL",
@@ -3189,7 +3249,7 @@
        "corrections": "±6.41 bbl per degree from 60 API"
       },
       {
-       "label": "Ullage chart · INTERNAL · gauge ht 64'-9 1/4\" · strapped 2017",
+       "label": "Ullage chart · INTERNAL · low roof · gauge ht 64'-9 1/4\" · strapped 2017",
        "files": 2,
        "table": "Ullage",
        "roof": "INTERNAL",
@@ -4432,7 +4492,7 @@
      "tank": "10",
      "charts": [
       {
-       "label": "Innage chart · INTERNAL · 60 API · gauge ht 43'-1 5/8\" · strapped 09/30/2008",
+       "label": "Innage chart · INTERNAL · low roof · 60 API · gauge ht 43'-1 5/8\" · strapped 09/30/2008",
        "files": 1,
        "table": "Innage",
        "roof": "INTERNAL",
@@ -4449,7 +4509,7 @@
      "tank": "11",
      "charts": [
       {
-       "label": "Innage chart · INTERNAL · 47.3 API · gauge ht 43'-9 3/4\" · strapped 05/12/2004",
+       "label": "Innage chart · INTERNAL · low roof · 47.3 API · gauge ht 43'-9 3/4\" · strapped 05/12/2004",
        "files": 1,
        "table": "Innage",
        "roof": "INTERNAL",
@@ -4565,10 +4625,10 @@
      "tank": "24",
      "charts": [
       {
-       "label": "Innage chart · HIGH ROOF · 47.6 API · gauge ht 61'-8\" · strapped 09/23/2024",
+       "label": "Innage chart · INTERNAL · high roof · HIGH ROOF · 47.6 API · gauge ht 61'-8\" · strapped 09/23/2024",
        "files": 2,
        "table": "Innage",
-       "roof": "HIGH ROOF",
+       "roof": "INTERNAL",
        "api": "47.6",
        "gaugeHt": "61'-8\"",
        "strapped": "09/23/2024",
@@ -4582,10 +4642,10 @@
      "tank": "1104",
      "charts": [
       {
-       "label": "Innage chart · CONE ROOF · 32 API · gauge ht 35'-6 1/2\" · strapped 04/24/2014",
+       "label": "Innage chart · FIXED · cone roof · CONE ROOF · 32 API · gauge ht 35'-6 1/2\" · strapped 04/24/2014",
        "files": 1,
        "table": "Innage",
-       "roof": "CONE ROOF",
+       "roof": "FIXED",
        "api": "32",
        "gaugeHt": "35'-6 1/2\"",
        "strapped": "04/24/2014",
@@ -4629,10 +4689,10 @@
      "tank": "1110",
      "charts": [
       {
-       "label": "Innage chart · CONE ROOF · 32 API · gauge ht 35'-10 1/8\" · strapped 04/24/2014",
+       "label": "Innage chart · FIXED · cone roof · CONE ROOF · 32 API · gauge ht 35'-10 1/8\" · strapped 04/24/2014",
        "files": 1,
        "table": "Innage",
-       "roof": "CONE ROOF",
+       "roof": "FIXED",
        "api": "32",
        "gaugeHt": "35'-10 1/8\"",
        "strapped": "04/24/2014",
@@ -4640,10 +4700,10 @@
        "by": "Precision Measurements"
       },
       {
-       "label": "Ullage chart · CONE ROOF · 32 API · gauge ht 35'-10 1/8\" · strapped 04/24/2014",
+       "label": "Ullage chart · FIXED · cone roof · CONE ROOF · 32 API · gauge ht 35'-10 1/8\" · strapped 04/24/2014",
        "files": 1,
        "table": "Ullage",
-       "roof": "CONE ROOF",
+       "roof": "FIXED",
        "api": "32",
        "gaugeHt": "35'-10 1/8\"",
        "strapped": "04/24/2014",
@@ -4780,7 +4840,7 @@
      "tank": "1710",
      "charts": [
       {
-       "label": "Ullage chart · INTERNAL · 32 API · gauge ht 48'-3\" · strapped 03/28/2012",
+       "label": "Ullage chart · INTERNAL · low roof · 32 API · gauge ht 48'-3\" · strapped 03/28/2012",
        "files": 1,
        "table": "Ullage",
        "roof": "INTERNAL",
@@ -4875,10 +4935,10 @@
      "tank": "4001",
      "charts": [
       {
-       "label": "Innage chart · CONE ROOF · 32 API · gauge ht 50'-2 1/2\" · strapped 06/21/2013",
+       "label": "Innage chart · FIXED · cone roof · CONE ROOF · 32 API · gauge ht 50'-2 1/2\" · strapped 06/21/2013",
        "files": 1,
        "table": "Innage",
-       "roof": "CONE ROOF",
+       "roof": "FIXED",
        "api": "32",
        "gaugeHt": "50'-2 1/2\"",
        "strapped": "06/21/2013",
@@ -4891,10 +4951,10 @@
      "tank": "4002",
      "charts": [
       {
-       "label": "Innage chart · CONE ROOF · 32 API · gauge ht 50'-0 5/8\" · strapped 07/26/2013",
+       "label": "Innage chart · FIXED · cone roof · CONE ROOF · 32 API · gauge ht 50'-0 5/8\" · strapped 07/26/2013",
        "files": 2,
        "table": "Innage",
-       "roof": "CONE ROOF",
+       "roof": "FIXED",
        "api": "32",
        "gaugeHt": "50'-0 5/8\"",
        "strapped": "07/26/2013",
@@ -4907,10 +4967,10 @@
      "tank": "4003",
      "charts": [
       {
-       "label": "Innage chart · CONE ROOF · 32 API · gauge ht 50'-0\" · strapped 08/01/2013",
+       "label": "Innage chart · FIXED · cone roof · CONE ROOF · 32 API · gauge ht 50'-0\" · strapped 08/01/2013",
        "files": 1,
        "table": "Innage",
-       "roof": "CONE ROOF",
+       "roof": "FIXED",
        "api": "32",
        "gaugeHt": "50'-0\"",
        "strapped": "08/01/2013",
@@ -4923,10 +4983,10 @@
      "tank": "4004",
      "charts": [
       {
-       "label": "Innage chart · CONE ROOF · 32 API · gauge ht 50'-1 3/4\" · strapped 12/19/2013",
+       "label": "Innage chart · FIXED · cone roof · CONE ROOF · 32 API · gauge ht 50'-1 3/4\" · strapped 12/19/2013",
        "files": 2,
        "table": "Innage",
-       "roof": "CONE ROOF",
+       "roof": "FIXED",
        "api": "32",
        "gaugeHt": "50'-1 3/4\"",
        "strapped": "12/19/2013",
@@ -4939,10 +4999,10 @@
      "tank": "4005",
      "charts": [
       {
-       "label": "Innage chart · CONE ROOF · 32 API · gauge ht 50'-2\" · strapped 09/19/2013",
+       "label": "Innage chart · FIXED · cone roof · CONE ROOF · 32 API · gauge ht 50'-2\" · strapped 09/19/2013",
        "files": 1,
        "table": "Innage",
-       "roof": "CONE ROOF",
+       "roof": "FIXED",
        "api": "32",
        "gaugeHt": "50'-2\"",
        "strapped": "09/19/2013",
@@ -4955,10 +5015,10 @@
      "tank": "4007",
      "charts": [
       {
-       "label": "Innage chart · CONE ROOF · 32 API · gauge ht 50'-1 1/2\" · strapped 08/02/2013",
+       "label": "Innage chart · FIXED · cone roof · CONE ROOF · 32 API · gauge ht 50'-1 1/2\" · strapped 08/02/2013",
        "files": 1,
        "table": "Innage",
-       "roof": "CONE ROOF",
+       "roof": "FIXED",
        "api": "32",
        "gaugeHt": "50'-1 1/2\"",
        "strapped": "08/02/2013",
@@ -4971,10 +5031,10 @@
      "tank": "4008",
      "charts": [
       {
-       "label": "Innage chart · CONE ROOF · 32 API · gauge ht 50'-2\" · strapped 10/30/2013",
+       "label": "Innage chart · FIXED · cone roof · CONE ROOF · 32 API · gauge ht 50'-2\" · strapped 10/30/2013",
        "files": 1,
        "table": "Innage",
-       "roof": "CONE ROOF",
+       "roof": "FIXED",
        "api": "32",
        "gaugeHt": "50'-2\"",
        "strapped": "10/30/2013",
@@ -4987,7 +5047,7 @@
      "tank": "4009",
      "charts": [
       {
-       "label": "Innage chart · INTERNAL · 60 API · gauge ht 60'-6 1/2\" · strapped 08/18/2011",
+       "label": "Innage chart · INTERNAL · low roof · 60 API · gauge ht 60'-6 1/2\" · strapped 08/18/2011",
        "files": 2,
        "table": "Innage",
        "roof": "INTERNAL",
@@ -5028,10 +5088,10 @@
      "tank": "4010",
      "charts": [
       {
-       "label": "Innage chart · HIGH ROOF · 30 API · gauge ht 60'-10 1/4\" · strapped 03/18/2013",
+       "label": "Innage chart · INTERNAL · high roof · HIGH ROOF · 30 API · gauge ht 60'-10 1/4\" · strapped 03/18/2013",
        "files": 1,
        "table": "Innage",
-       "roof": "HIGH ROOF",
+       "roof": "INTERNAL",
        "api": "30",
        "gaugeHt": "60'-10 1/4\"",
        "strapped": "03/18/2013",
@@ -5044,7 +5104,7 @@
      "tank": "4011",
      "charts": [
       {
-       "label": "Ullage chart · INTERNAL · 30 API · gauge ht 60'-7 3/8\" · strapped 07/18/2007",
+       "label": "Ullage chart · INTERNAL · low roof · 30 API · gauge ht 60'-7 3/8\" · strapped 07/18/2007",
        "files": 1,
        "table": "Ullage",
        "roof": "INTERNAL",
@@ -5061,10 +5121,10 @@
      "tank": "4012",
      "charts": [
       {
-       "label": "Ullage chart · HIGH ROOF · 28 API · gauge ht 59'-11 3/8\" · strapped 07/25/2014",
+       "label": "Ullage chart · INTERNAL · high roof · HIGH ROOF · 28 API · gauge ht 59'-11 3/8\" · strapped 07/25/2014",
        "files": 1,
        "table": "Ullage",
-       "roof": "HIGH ROOF",
+       "roof": "INTERNAL",
        "api": "28",
        "gaugeHt": "59'-11 3/8\"",
        "strapped": "07/25/2014",
@@ -5078,10 +5138,10 @@
      "tank": "4013",
      "charts": [
       {
-       "label": "Innage chart · HIGH ROOF · 32 API · gauge ht 60'-11 7/8\" · strapped 09/17/2014",
+       "label": "Innage chart · INTERNAL · high roof · HIGH ROOF · 32 API · gauge ht 60'-11 7/8\" · strapped 09/17/2014",
        "files": 1,
        "table": "Innage",
-       "roof": "HIGH ROOF",
+       "roof": "INTERNAL",
        "api": "32",
        "gaugeHt": "60'-11 7/8\"",
        "strapped": "09/17/2014",
@@ -5090,10 +5150,10 @@
        "corrections": "±1.50 bbl per degree from 32 API"
       },
       {
-       "label": "Ullage chart · HIGH ROOF · 32 API · gauge ht 60'-11 7/8\" · strapped 09/17/2014",
+       "label": "Ullage chart · INTERNAL · high roof · HIGH ROOF · 32 API · gauge ht 60'-11 7/8\" · strapped 09/17/2014",
        "files": 1,
        "table": "Ullage",
-       "roof": "HIGH ROOF",
+       "roof": "INTERNAL",
        "api": "32",
        "gaugeHt": "60'-11 7/8\"",
        "strapped": "09/17/2014",
@@ -5107,11 +5167,15 @@
      "tank": "4014",
      "charts": [
       {
-       "label": "Chart · settings not recorded",
+       "label": "Innage chart · INTERNAL · low roof · 28.0 API · gauge ht 60'-7\" · strapped 02/21/2019",
        "files": 1,
-       "table": "Unspecified",
-       "settingsRecorded": false,
-       "id": "c328"
+       "table": "Innage",
+       "roof": "INTERNAL",
+       "api": "28.0",
+       "gaugeHt": "60'-7\"",
+       "strapped": "02/21/2019",
+       "id": "c821",
+       "by": "AmSpec"
       }
      ]
     },
@@ -5119,10 +5183,10 @@
      "tank": "4014 High",
      "charts": [
       {
-       "label": "Innage chart · HIGH ROOF · 60 API · gauge ht 60'-8 1/8\" · strapped 06/13/2011",
+       "label": "Innage chart · INTERNAL · high roof · HIGH ROOF · 60 API · gauge ht 60'-8 1/8\" · strapped 06/13/2011",
        "files": 1,
        "table": "Innage",
-       "roof": "HIGH ROOF",
+       "roof": "INTERNAL",
        "api": "60",
        "gaugeHt": "60'-8 1/8\"",
        "strapped": "06/13/2011",
@@ -5136,7 +5200,7 @@
      "tank": "4014 Low",
      "charts": [
       {
-       "label": "Innage chart · INTERNAL · 60 API · gauge ht 60'-8 1/8\" · strapped 06/13/2011",
+       "label": "Innage chart · INTERNAL · low roof · 60 API · gauge ht 60'-8 1/8\" · strapped 06/13/2011",
        "files": 1,
        "table": "Innage",
        "roof": "INTERNAL",
@@ -5153,10 +5217,10 @@
      "tank": "4015",
      "charts": [
       {
-       "label": "Ullage chart · HIGH ROOF · 33.1 API · gauge ht 59'-10 3/8\" · strapped 05/09/2011",
+       "label": "Ullage chart · INTERNAL · high roof · HIGH ROOF · 33.1 API · gauge ht 59'-10 3/8\" · strapped 05/09/2011",
        "files": 1,
        "table": "Ullage",
-       "roof": "HIGH ROOF",
+       "roof": "INTERNAL",
        "api": "33.1",
        "gaugeHt": "59'-10 3/8\"",
        "strapped": "05/09/2011",
@@ -5170,7 +5234,7 @@
      "tank": "4017",
      "charts": [
       {
-       "label": "Innage chart · INTERNAL · gauge ht 61'-0 1/2\" · strapped 2013",
+       "label": "Innage chart · INTERNAL · low roof · gauge ht 61'-0 1/2\" · strapped 2013",
        "files": 1,
        "table": "Innage",
        "roof": "INTERNAL",
@@ -5179,7 +5243,7 @@
        "id": "c332"
       },
       {
-       "label": "Innage chart · INTERNAL · 60 API · gauge ht 61'-0 1/2\" · strapped 04/04/2019",
+       "label": "Innage chart · INTERNAL · low roof · 60 API · gauge ht 61'-0 1/2\" · strapped 04/04/2019",
        "files": 2,
        "table": "Innage",
        "roof": "INTERNAL",
@@ -5208,10 +5272,10 @@
      "tank": "4018",
      "charts": [
       {
-       "label": "Innage chart · HIGH ROOF · 60 API · gauge ht 50'-7 3/4\" · strapped 05/22/2019",
+       "label": "Innage chart · INTERNAL · high roof · HIGH ROOF · 60 API · gauge ht 50'-7 3/4\" · strapped 05/22/2019",
        "files": 2,
        "table": "Innage",
-       "roof": "HIGH ROOF",
+       "roof": "INTERNAL",
        "api": "60",
        "gaugeHt": "50'-7 3/4\"",
        "strapped": "05/22/2019",
@@ -5225,7 +5289,7 @@
      "tank": "5059",
      "charts": [
       {
-       "label": "Innage chart · INTERNAL · 60 API · gauge ht 35'-10 3/8\" · strapped 07/15/2020",
+       "label": "Innage chart · INTERNAL · low roof · 60 API · gauge ht 35'-10 3/8\" · strapped 07/15/2020",
        "files": 2,
        "table": "Innage",
        "roof": "INTERNAL",
@@ -5248,7 +5312,7 @@
      "tank": "5070",
      "charts": [
       {
-       "label": "Innage chart · INTERNAL · 60 API · gauge ht 36'-1 1/2\" · strapped 01/21/2021",
+       "label": "Innage chart · INTERNAL · low roof · 60 API · gauge ht 36'-1 1/2\" · strapped 01/21/2021",
        "files": 2,
        "table": "Innage",
        "roof": "INTERNAL",
@@ -5271,10 +5335,10 @@
      "tank": "5073",
      "charts": [
       {
-       "label": "Innage chart · HIGH ROOF · 60 API · gauge ht 44'-11 5/8\" · strapped 02/23/2017",
+       "label": "Innage chart · INTERNAL · high roof · HIGH ROOF · 60 API · gauge ht 44'-11 5/8\" · strapped 02/23/2017",
        "files": 2,
        "table": "Innage",
-       "roof": "HIGH ROOF",
+       "roof": "INTERNAL",
        "api": "60",
        "gaugeHt": "44'-11 5/8\"",
        "strapped": "02/23/2017",
@@ -5283,7 +5347,7 @@
        "corrections": "±0.45 bbl per degree from 60 API"
       },
       {
-       "label": "Innage chart · INTERNAL · 60 API · gauge ht 44'-11 5/8\" · strapped 02/23/2017",
+       "label": "Innage chart · INTERNAL · low roof · 60 API · gauge ht 44'-11 5/8\" · strapped 02/23/2017",
        "files": 1,
        "table": "Innage",
        "roof": "INTERNAL",
@@ -5300,7 +5364,7 @@
      "tank": "5085",
      "charts": [
       {
-       "label": "Innage chart · INTERNAL · 60 API · gauge ht 35'-8\" · strapped 05/28/2013",
+       "label": "Innage chart · INTERNAL · low roof · 60 API · gauge ht 35'-8\" · strapped 05/28/2013",
        "files": 2,
        "table": "Innage",
        "roof": "INTERNAL",
@@ -5323,7 +5387,7 @@
      "tank": "5156",
      "charts": [
       {
-       "label": "Innage chart · INTERNAL · 60 API · gauge ht 44'-9 3/8\" · strapped 04/10/2017",
+       "label": "Innage chart · INTERNAL · low roof · 60 API · gauge ht 44'-9 3/8\" · strapped 04/10/2017",
        "files": 1,
        "table": "Innage",
        "roof": "INTERNAL",
@@ -5345,7 +5409,7 @@
      "tank": "5184",
      "charts": [
       {
-       "label": "Innage chart · INTERNAL · 60 API · gauge ht 32'-9 1/4\" · strapped 08/17/2011",
+       "label": "Innage chart · INTERNAL · low roof · 60 API · gauge ht 32'-9 1/4\" · strapped 08/17/2011",
        "files": 1,
        "table": "Innage",
        "roof": "INTERNAL",
@@ -5361,7 +5425,7 @@
      "tank": "5186",
      "charts": [
       {
-       "label": "Innage chart · INTERNAL · 60 API · gauge ht 44'-7 1/2\" · strapped 01/02/2020",
+       "label": "Innage chart · INTERNAL · low roof · 60 API · gauge ht 44'-7 1/2\" · strapped 01/02/2020",
        "files": 1,
        "table": "Innage",
        "roof": "INTERNAL",
@@ -5449,7 +5513,7 @@
      "tank": "5209",
      "charts": [
       {
-       "label": "Innage chart · INTERNAL · 60 API · gauge ht 40'-11 5/8\" · strapped 05/16/2020",
+       "label": "Innage chart · INTERNAL · low roof · 60 API · gauge ht 40'-11 5/8\" · strapped 05/16/2020",
        "files": 1,
        "table": "Innage",
        "roof": "INTERNAL",
@@ -5471,7 +5535,7 @@
      "tank": "5211",
      "charts": [
       {
-       "label": "Innage chart · INTERNAL · 60 API · gauge ht 26'-1 5/8\" · strapped 01/19/2015",
+       "label": "Innage chart · INTERNAL · low roof · 60 API · gauge ht 26'-1 5/8\" · strapped 01/19/2015",
        "files": 1,
        "table": "Innage",
        "roof": "INTERNAL",
@@ -5487,7 +5551,7 @@
      "tank": "5212",
      "charts": [
       {
-       "label": "Innage chart · INTERNAL · 60 API · gauge ht 42'-0 3/8\" · strapped 11/27/2018",
+       "label": "Innage chart · INTERNAL · low roof · 60 API · gauge ht 42'-0 3/8\" · strapped 11/27/2018",
        "files": 1,
        "table": "Innage",
        "roof": "INTERNAL",
@@ -5546,10 +5610,10 @@
      "tank": "5802",
      "charts": [
       {
-       "label": "Innage chart · HIGH ROOF · 60 API · gauge ht 40'-5 1/2\" · strapped 02/02/2022",
+       "label": "Innage chart · INTERNAL · high roof · HIGH ROOF · 60 API · gauge ht 40'-5 1/2\" · strapped 02/02/2022",
        "files": 2,
        "table": "Innage",
-       "roof": "HIGH ROOF",
+       "roof": "INTERNAL",
        "api": "60",
        "gaugeHt": "40'-5 1/2\"",
        "strapped": "02/02/2022",
@@ -5563,7 +5627,7 @@
      "tank": "5803",
      "charts": [
       {
-       "label": "Innage chart · INTERNAL · 60 API · gauge ht 46'-5 5/8\" · strapped 07/07/2023",
+       "label": "Innage chart · INTERNAL · low roof · 60 API · gauge ht 46'-5 5/8\" · strapped 07/07/2023",
        "files": 1,
        "table": "Innage",
        "roof": "INTERNAL",
@@ -5586,7 +5650,7 @@
      "tank": "5804",
      "charts": [
       {
-       "label": "Innage chart · INTERNAL · 60 API · gauge ht 41'-9 3/4\" · strapped 03/15/2021",
+       "label": "Innage chart · INTERNAL · low roof · 60 API · gauge ht 41'-9 3/4\" · strapped 03/15/2021",
        "files": 1,
        "table": "Innage",
        "roof": "INTERNAL",
@@ -5609,7 +5673,7 @@
      "tank": "5808",
      "charts": [
       {
-       "label": "Innage chart · INTERNAL · 60 API · gauge ht 40'-7 5/8\" · strapped 09/18/2018",
+       "label": "Innage chart · INTERNAL · low roof · 60 API · gauge ht 40'-7 5/8\" · strapped 09/18/2018",
        "files": 3,
        "table": "Innage",
        "roof": "INTERNAL",
@@ -5626,10 +5690,10 @@
      "tank": "5809",
      "charts": [
       {
-       "label": "Innage chart · HIGH ROOF · 60 API · gauge ht 43'-4 3/4\" · strapped 02/12/2020",
+       "label": "Innage chart · INTERNAL · high roof · HIGH ROOF · 60 API · gauge ht 43'-4 3/4\" · strapped 02/12/2020",
        "files": 1,
        "table": "Innage",
-       "roof": "HIGH ROOF",
+       "roof": "INTERNAL",
        "api": "60",
        "gaugeHt": "43'-4 3/4\"",
        "strapped": "02/12/2020",
@@ -5655,7 +5719,7 @@
        "corrections": "±0.35 bbl per degree from 60 API"
       },
       {
-       "label": "Innage chart · INTERNAL · 60 API · gauge ht 42'-1 1/2\" · strapped 03/29/2022",
+       "label": "Innage chart · INTERNAL · low roof · 60 API · gauge ht 42'-1 1/2\" · strapped 03/29/2022",
        "files": 2,
        "table": "Innage",
        "roof": "INTERNAL",
@@ -5718,7 +5782,7 @@
      "tank": "6002",
      "charts": [
       {
-       "label": "Innage chart · INTERNAL · 60 API · gauge ht 62'-10 3/4\" · strapped 11/12/2025",
+       "label": "Innage chart · INTERNAL · low roof · 60 API · gauge ht 62'-10 3/4\" · strapped 11/12/2025",
        "files": 2,
        "table": "Innage",
        "roof": "INTERNAL",
@@ -5747,10 +5811,10 @@
      "tank": "6003",
      "charts": [
       {
-       "label": "Innage chart · CONE ROOF · 32 API · gauge ht 55'-9\" · strapped 02/06/2013",
+       "label": "Innage chart · FIXED · cone roof · CONE ROOF · 32 API · gauge ht 55'-9\" · strapped 02/06/2013",
        "files": 1,
        "table": "Innage",
-       "roof": "CONE ROOF",
+       "roof": "FIXED",
        "api": "32",
        "gaugeHt": "55'-9\"",
        "strapped": "02/06/2013",
@@ -5769,10 +5833,10 @@
      "tank": "6005",
      "charts": [
       {
-       "label": "Innage chart · CONE ROOF · 32 API · gauge ht 56'-0 5/8\" · strapped 06/21/2013",
+       "label": "Innage chart · FIXED · cone roof · CONE ROOF · 32 API · gauge ht 56'-0 5/8\" · strapped 06/21/2013",
        "files": 2,
        "table": "Innage",
-       "roof": "CONE ROOF",
+       "roof": "FIXED",
        "api": "32",
        "gaugeHt": "56'-0 5/8\"",
        "strapped": "06/21/2013",
@@ -5780,10 +5844,10 @@
        "by": "Precision Measurements"
       },
       {
-       "label": "Ullage chart · CONE ROOF · 32 API · gauge ht 56'-0 5/8\" · strapped 06/21/2013",
+       "label": "Ullage chart · FIXED · cone roof · CONE ROOF · 32 API · gauge ht 56'-0 5/8\" · strapped 06/21/2013",
        "files": 1,
        "table": "Ullage",
-       "roof": "CONE ROOF",
+       "roof": "FIXED",
        "api": "32",
        "gaugeHt": "56'-0 5/8\"",
        "strapped": "06/21/2013",
@@ -5814,10 +5878,10 @@
      "tank": "6006 High",
      "charts": [
       {
-       "label": "Innage chart · HIGH ROOF · 60 API · gauge ht 58'-11\" · strapped 02/04/2008",
+       "label": "Innage chart · INTERNAL · high roof · HIGH ROOF · 60 API · gauge ht 58'-11\" · strapped 02/04/2008",
        "files": 1,
        "table": "Innage",
-       "roof": "HIGH ROOF",
+       "roof": "INTERNAL",
        "api": "60",
        "gaugeHt": "58'-11\"",
        "strapped": "02/04/2008",
@@ -5831,7 +5895,7 @@
      "tank": "6006 Low",
      "charts": [
       {
-       "label": "Innage chart · INTERNAL · 60 API · gauge ht 58'-11 1/4\" · strapped 11/26/2016",
+       "label": "Innage chart · INTERNAL · low roof · 60 API · gauge ht 58'-11 1/4\" · strapped 11/26/2016",
        "files": 1,
        "table": "Innage",
        "roof": "INTERNAL",
@@ -5848,7 +5912,7 @@
      "tank": "6007",
      "charts": [
       {
-       "label": "Innage chart · INTERNAL · 60 API · gauge ht 58'-5 3/4\" · strapped 01/12/2016",
+       "label": "Innage chart · INTERNAL · low roof · 60 API · gauge ht 58'-5 3/4\" · strapped 01/12/2016",
        "files": 1,
        "table": "Innage",
        "roof": "INTERNAL",
@@ -5865,10 +5929,10 @@
      "tank": "6008",
      "charts": [
       {
-       "label": "Innage chart · HIGH ROOF · 60 API · gauge ht 59'-2 3/4\" · strapped 07/12/2016",
+       "label": "Innage chart · INTERNAL · high roof · HIGH ROOF · 60 API · gauge ht 59'-2 3/4\" · strapped 07/12/2016",
        "files": 2,
        "table": "Innage",
-       "roof": "HIGH ROOF",
+       "roof": "INTERNAL",
        "api": "60",
        "gaugeHt": "59'-2 3/4\"",
        "strapped": "07/12/2016",
@@ -5911,7 +5975,7 @@
      "tank": "6011",
      "charts": [
       {
-       "label": "Innage chart · INTERNAL · 60 API · gauge ht 58'-10\" · strapped 04/02/2018",
+       "label": "Innage chart · INTERNAL · low roof · 60 API · gauge ht 58'-10\" · strapped 04/02/2018",
        "files": 2,
        "table": "Innage",
        "roof": "INTERNAL",
@@ -5938,10 +6002,10 @@
      "tank": "6012",
      "charts": [
       {
-       "label": "Innage chart · CONE ROOF · 32 API · gauge ht 55'-11\" · strapped 02/20/2013",
+       "label": "Innage chart · FIXED · cone roof · CONE ROOF · 32 API · gauge ht 55'-11\" · strapped 02/20/2013",
        "files": 1,
        "table": "Innage",
-       "roof": "CONE ROOF",
+       "roof": "FIXED",
        "api": "32",
        "gaugeHt": "55'-11\"",
        "strapped": "02/20/2013",
@@ -6009,10 +6073,10 @@
      "tank": "7502",
      "charts": [
       {
-       "label": "Ullage chart · CONE ROOF · 17 API · gauge ht 60'-7 1/4\" · strapped 03/19/2014",
+       "label": "Ullage chart · FIXED · cone roof · CONE ROOF · 17 API · gauge ht 60'-7 1/4\" · strapped 03/19/2014",
        "files": 3,
        "table": "Ullage",
-       "roof": "CONE ROOF",
+       "roof": "FIXED",
        "api": "17",
        "gaugeHt": "60'-7 1/4\"",
        "strapped": "03/19/2014",
@@ -6035,10 +6099,10 @@
        "by": "DTS"
       },
       {
-       "label": "Innage chart · CONE ROOF · 32.0 API · gauge ht 40' - 00\" · strapped 07/22/2014",
+       "label": "Innage chart · FIXED · cone roof · CONE ROOF · 32.0 API · gauge ht 40' - 00\" · strapped 07/22/2014",
        "files": 1,
        "table": "Innage",
-       "roof": "CONE ROOF",
+       "roof": "FIXED",
        "api": "32.0",
        "gaugeHt": "40' - 00\"",
        "strapped": "07/22/2014",
@@ -6080,10 +6144,10 @@
      "tank": "7506",
      "charts": [
       {
-       "label": "Innage chart · CONE ROOF · 32 API · gauge ht 40'-2 3/8\" · strapped 07/01/2014",
+       "label": "Innage chart · FIXED · cone roof · CONE ROOF · 32 API · gauge ht 40'-2 3/8\" · strapped 07/01/2014",
        "files": 1,
        "table": "Innage",
-       "roof": "CONE ROOF",
+       "roof": "FIXED",
        "api": "32",
        "gaugeHt": "40'-2 3/8\"",
        "strapped": "07/01/2014",
@@ -6091,10 +6155,10 @@
        "by": "Precision Measurements"
       },
       {
-       "label": "Ullage chart · CONE ROOF · 32 API · gauge ht 40'-2 3/8\" · strapped 07/01/2014",
+       "label": "Ullage chart · FIXED · cone roof · CONE ROOF · 32 API · gauge ht 40'-2 3/8\" · strapped 07/01/2014",
        "files": 1,
        "table": "Ullage",
-       "roof": "CONE ROOF",
+       "roof": "FIXED",
        "api": "32",
        "gaugeHt": "40'-2 3/8\"",
        "strapped": "07/01/2014",
@@ -6122,10 +6186,10 @@
      "tank": "7509",
      "charts": [
       {
-       "label": "Innage chart · CONE ROOF · 32 API · gauge ht 56'-2 1/2\" · strapped 05/28/2014",
+       "label": "Innage chart · FIXED · cone roof · CONE ROOF · 32 API · gauge ht 56'-2 1/2\" · strapped 05/28/2014",
        "files": 1,
        "table": "Innage",
-       "roof": "CONE ROOF",
+       "roof": "FIXED",
        "api": "32",
        "gaugeHt": "56'-2 1/2\"",
        "strapped": "05/28/2014",
@@ -6138,10 +6202,10 @@
      "tank": "7510",
      "charts": [
       {
-       "label": "Innage chart · CONE ROOF · 32 API · gauge ht 56'-1 7/8\" · strapped 07/03/2014",
+       "label": "Innage chart · FIXED · cone roof · CONE ROOF · 32 API · gauge ht 56'-1 7/8\" · strapped 07/03/2014",
        "files": 1,
        "table": "Innage",
-       "roof": "CONE ROOF",
+       "roof": "FIXED",
        "api": "32",
        "gaugeHt": "56'-1 7/8\"",
        "strapped": "07/03/2014",
@@ -6179,10 +6243,10 @@
      "tank": "7512",
      "charts": [
       {
-       "label": "Innage chart · CONE ROOF · 32 API · gauge ht 56'-8\" · strapped 11/11/2014",
+       "label": "Innage chart · FIXED · cone roof · CONE ROOF · 32 API · gauge ht 56'-8\" · strapped 11/11/2014",
        "files": 2,
        "table": "Innage",
-       "roof": "CONE ROOF",
+       "roof": "FIXED",
        "api": "32",
        "gaugeHt": "56'-8\"",
        "strapped": "11/11/2014",
@@ -6212,10 +6276,10 @@
      "tank": "7513",
      "charts": [
       {
-       "label": "Innage chart · CONE ROOF · 32 API · gauge ht 56'-1 1/2\" · strapped 08/25/2014",
+       "label": "Innage chart · FIXED · cone roof · CONE ROOF · 32 API · gauge ht 56'-1 1/2\" · strapped 08/25/2014",
        "files": 1,
        "table": "Innage",
-       "roof": "CONE ROOF",
+       "roof": "FIXED",
        "api": "32",
        "gaugeHt": "56'-1 1/2\"",
        "strapped": "08/25/2014",
@@ -6228,10 +6292,10 @@
      "tank": "7516",
      "charts": [
       {
-       "label": "Innage chart · CONE ROOF · 32 API · gauge ht 56'-0 3/8\" · strapped 06/02/2014",
+       "label": "Innage chart · FIXED · cone roof · CONE ROOF · 32 API · gauge ht 56'-0 3/8\" · strapped 06/02/2014",
        "files": 1,
        "table": "Innage",
-       "roof": "CONE ROOF",
+       "roof": "FIXED",
        "api": "32",
        "gaugeHt": "56'-0 3/8\"",
        "strapped": "06/02/2014",
@@ -6244,10 +6308,10 @@
      "tank": "7517",
      "charts": [
       {
-       "label": "Innage chart · CONE ROOF · 32 API · gauge ht 56'-1 5/8\" · strapped 01/02/2015",
+       "label": "Innage chart · FIXED · cone roof · CONE ROOF · 32 API · gauge ht 56'-1 5/8\" · strapped 01/02/2015",
        "files": 1,
        "table": "Innage",
-       "roof": "CONE ROOF",
+       "roof": "FIXED",
        "api": "32",
        "gaugeHt": "56'-1 5/8\"",
        "strapped": "01/02/2015",
@@ -6290,10 +6354,10 @@
      "tank": "7710",
      "charts": [
       {
-       "label": "Innage chart · CONE ROOF · 32 API · gauge ht 41'-7\" · strapped 12/23/2014",
+       "label": "Innage chart · FIXED · cone roof · CONE ROOF · 32 API · gauge ht 41'-7\" · strapped 12/23/2014",
        "files": 1,
        "table": "Innage",
-       "roof": "CONE ROOF",
+       "roof": "FIXED",
        "api": "32",
        "gaugeHt": "41'-7\"",
        "strapped": "12/23/2014",
@@ -6306,10 +6370,10 @@
      "tank": "8025",
      "charts": [
       {
-       "label": "Innage chart · CONE ROOF · 32 API · gauge ht 47'-0 3/4\" · strapped 06/09/2003",
+       "label": "Innage chart · FIXED · cone roof · CONE ROOF · 32 API · gauge ht 47'-0 3/4\" · strapped 06/09/2003",
        "files": 1,
        "table": "Innage",
-       "roof": "CONE ROOF",
+       "roof": "FIXED",
        "api": "32",
        "gaugeHt": "47'-0 3/4\"",
        "strapped": "06/09/2003",
@@ -6322,10 +6386,10 @@
      "tank": "8029",
      "charts": [
       {
-       "label": "Innage chart · DOME ROOF · 32 API · gauge ht 43'-1 1/2\" · strapped 11/09/2005",
+       "label": "Innage chart · FIXED · dome roof · DOME ROOF · 32 API · gauge ht 43'-1 1/2\" · strapped 11/09/2005",
        "files": 2,
        "table": "Innage",
-       "roof": "DOME ROOF",
+       "roof": "FIXED",
        "api": "32",
        "gaugeHt": "43'-1 1/2\"",
        "strapped": "11/09/2005",
@@ -6489,10 +6553,10 @@
      "tank": "8554",
      "charts": [
       {
-       "label": "Innage chart · CONE ROOF · 32 API · gauge ht 42'-9 5/8\" · strapped 08/24/2012",
+       "label": "Innage chart · FIXED · cone roof · CONE ROOF · 32 API · gauge ht 42'-9 5/8\" · strapped 08/24/2012",
        "files": 2,
        "table": "Innage",
-       "roof": "CONE ROOF",
+       "roof": "FIXED",
        "api": "32",
        "gaugeHt": "42'-9 5/8\"",
        "strapped": "08/24/2012",
@@ -6545,12 +6609,12 @@
        "by": "AmSpec"
       },
       {
-       "label": "Innage chart · CONE ROOF · 32.0 API · gauge ht 42'-09\" · strapped 11/23/2012",
+       "label": "Innage chart · FIXED · cone roof · CONE ROOF · 32.0 API · gauge ht 42'-9\" · strapped 11/23/2012",
        "files": 1,
        "table": "Innage",
-       "roof": "CONE ROOF",
+       "roof": "FIXED",
        "api": "32.0",
-       "gaugeHt": "42'-09\"",
+       "gaugeHt": "42'-9\"",
        "strapped": "11/23/2012",
        "id": "c410b",
        "by": "Precision Measurements"
@@ -6571,12 +6635,12 @@
        "by": "AmSpec"
       },
       {
-       "label": "Innage chart · CONE ROOF · 32.0 API · gauge ht 42'-04 3/4\" · strapped 08/24/2012",
+       "label": "Innage chart · FIXED · cone roof · CONE ROOF · 32.0 API · gauge ht 42'-4 3/4\" · strapped 08/24/2012",
        "files": 1,
        "table": "Innage",
-       "roof": "CONE ROOF",
+       "roof": "FIXED",
        "api": "32.0",
-       "gaugeHt": "42'-04 3/4\"",
+       "gaugeHt": "42'-4 3/4\"",
        "strapped": "08/24/2012",
        "id": "c411b",
        "by": "Mott Tank"
@@ -6587,7 +6651,7 @@
      "tank": "8559",
      "charts": [
       {
-       "label": "Innage chart · INTERNAL · 60 API · gauge ht 60'-7 3/8\" · strapped 01/29/2008",
+       "label": "Innage chart · INTERNAL · low roof · 60 API · gauge ht 60'-7 3/8\" · strapped 01/29/2008",
        "files": 1,
        "table": "Innage",
        "roof": "INTERNAL",
@@ -6604,10 +6668,10 @@
      "tank": "8560",
      "charts": [
       {
-       "label": "Innage chart · HIGH ROOF · 32 API · gauge ht 57'-1 1/8\" · strapped 09/05/2019",
+       "label": "Innage chart · INTERNAL · high roof · HIGH ROOF · 32 API · gauge ht 57'-1 1/8\" · strapped 09/05/2019",
        "files": 1,
        "table": "Innage",
-       "roof": "HIGH ROOF",
+       "roof": "INTERNAL",
        "api": "32",
        "gaugeHt": "57'-1 1/8\"",
        "strapped": "09/05/2019",
@@ -6616,10 +6680,10 @@
        "corrections": "±0.57 bbl per degree from 32 API"
       },
       {
-       "label": "Innage chart · HIGH ROOF · 60 API · gauge ht 57'-1 1/8\" · strapped 09/05/2019",
+       "label": "Innage chart · INTERNAL · high roof · HIGH ROOF · 60 API · gauge ht 57'-1 1/8\" · strapped 09/05/2019",
        "files": 1,
        "table": "Innage",
-       "roof": "HIGH ROOF",
+       "roof": "INTERNAL",
        "api": "60",
        "gaugeHt": "57'-1 1/8\"",
        "strapped": "09/05/2019",
@@ -6628,7 +6692,7 @@
        "corrections": "±0.57 bbl per degree from 60 API"
       },
       {
-       "label": "Innage chart · INTERNAL · 60 API · gauge ht 57'-1 1/8\" · strapped 09/05/2019",
+       "label": "Innage chart · INTERNAL · low roof · 60 API · gauge ht 57'-1 1/8\" · strapped 09/05/2019",
        "files": 3,
        "table": "Innage",
        "roof": "INTERNAL",
@@ -6645,7 +6709,7 @@
      "tank": "8560 API 32 Low",
      "charts": [
       {
-       "label": "Innage chart · INTERNAL · 32 API · gauge ht 57'-1 1/8\" · strapped 09/05/2019",
+       "label": "Innage chart · INTERNAL · low roof · 32 API · gauge ht 57'-1 1/8\" · strapped 09/05/2019",
        "files": 1,
        "table": "Innage",
        "roof": "INTERNAL",
@@ -6662,10 +6726,10 @@
      "tank": "8562",
      "charts": [
       {
-       "label": "Ullage chart · CONE ROOF · 17 API · gauge ht 57'-10 3/8\" · strapped 12/19/2013",
+       "label": "Ullage chart · FIXED · cone roof · CONE ROOF · 17 API · gauge ht 57'-10 3/8\" · strapped 12/19/2013",
        "files": 2,
        "table": "Ullage",
-       "roof": "CONE ROOF",
+       "roof": "FIXED",
        "api": "17",
        "gaugeHt": "57'-10 3/8\"",
        "strapped": "12/19/2013",
@@ -6690,7 +6754,7 @@
      "tank": "8564",
      "charts": [
       {
-       "label": "Innage chart · INTERNAL · 60 API · gauge ht 57'-2 1/2\" · strapped 06/08/2020",
+       "label": "Innage chart · INTERNAL · low roof · 60 API · gauge ht 57'-2 1/2\" · strapped 06/08/2020",
        "files": 2,
        "table": "Innage",
        "roof": "INTERNAL",
@@ -6717,7 +6781,7 @@
      "tank": "8571",
      "charts": [
       {
-       "label": "Innage chart · INTERNAL · 32 API · gauge ht 62'-8 1/2\" · strapped 09/13/2019",
+       "label": "Innage chart · INTERNAL · low roof · 32 API · gauge ht 62'-8 1/2\" · strapped 09/13/2019",
        "files": 1,
        "table": "Innage",
        "roof": "INTERNAL",
@@ -6728,7 +6792,7 @@
        "by": "AmSpec"
       },
       {
-       "label": "Innage chart · INTERNAL · 60 API · gauge ht 62'-8 1/2\" · strapped 09/13/2019",
+       "label": "Innage chart · INTERNAL · low roof · 60 API · gauge ht 62'-8 1/2\" · strapped 09/13/2019",
        "files": 2,
        "table": "Innage",
        "roof": "INTERNAL",
@@ -6765,10 +6829,10 @@
      "tank": "8573",
      "charts": [
       {
-       "label": "Innage chart · CONE ROOF · 32 API · gauge ht 64'-0 3/4\" · strapped 09/11/2012",
+       "label": "Innage chart · FIXED · cone roof · CONE ROOF · 32 API · gauge ht 64'-0 3/4\" · strapped 09/11/2012",
        "files": 2,
        "table": "Innage",
-       "roof": "CONE ROOF",
+       "roof": "FIXED",
        "api": "32",
        "gaugeHt": "64'-0 3/4\"",
        "strapped": "09/11/2012",
@@ -6869,7 +6933,7 @@
      "tank": "9918",
      "charts": [
       {
-       "label": "Innage chart · INTERNAL · 60 API · gauge ht 60'-4 1/2\" · strapped 06/19/2003",
+       "label": "Innage chart · INTERNAL · low roof · 60 API · gauge ht 60'-4 1/2\" · strapped 06/19/2003",
        "files": 6,
        "table": "Innage",
        "roof": "INTERNAL",
@@ -6880,7 +6944,7 @@
        "by": "Saybolt LP"
       },
       {
-       "label": "Innage chart · INTERNAL · 60 API · gauge ht 60'-6 1/2\" · strapped 05/04/2021",
+       "label": "Innage chart · INTERNAL · low roof · 60 API · gauge ht 60'-6 1/2\" · strapped 05/04/2021",
        "files": 1,
        "table": "Innage",
        "roof": "INTERNAL",
@@ -6896,7 +6960,7 @@
      "tank": "9919",
      "charts": [
       {
-       "label": "Innage chart · INTERNAL · 60 API · gauge ht 60'-5 3/8\" · strapped 04/25/2020",
+       "label": "Innage chart · INTERNAL · low roof · 60 API · gauge ht 60'-5 3/8\" · strapped 04/25/2020",
        "files": 2,
        "table": "Innage",
        "roof": "INTERNAL",
@@ -6912,7 +6976,7 @@
      "tank": "9920",
      "charts": [
       {
-       "label": "Innage chart · INTERNAL · 60 API · gauge ht 60'-5 1/4\" · strapped 08/06/2021",
+       "label": "Innage chart · INTERNAL · low roof · 60 API · gauge ht 60'-5 1/4\" · strapped 08/06/2021",
        "files": 2,
        "table": "Innage",
        "roof": "INTERNAL",
@@ -7024,7 +7088,7 @@
      "tank": "11684",
      "charts": [
       {
-       "label": "Ullage chart · INTERNAL · 0.7961 (specific gravity) API · gauge ht 69'-0 1/4\" · strapped 03/10/2017",
+       "label": "Ullage chart · INTERNAL · low roof · 0.7961 (specific gravity) API · gauge ht 69'-0 1/4\" · strapped 03/10/2017",
        "files": 1,
        "table": "Ullage",
        "roof": "INTERNAL",
@@ -7101,10 +7165,10 @@
      "tank": "12601 Inn High",
      "charts": [
       {
-       "label": "Innage chart · HIGH ROOF · 30 API · gauge ht 70'-2\" · strapped 07/17/2007",
+       "label": "Innage chart · INTERNAL · high roof · HIGH ROOF · 30 API · gauge ht 70'-2\" · strapped 07/17/2007",
        "files": 1,
        "table": "Innage",
-       "roof": "HIGH ROOF",
+       "roof": "INTERNAL",
        "api": "30",
        "gaugeHt": "70'-2\"",
        "strapped": "07/17/2007",
@@ -7276,7 +7340,7 @@
      "tank": "10",
      "charts": [
       {
-       "label": "Innage chart · INTERNAL · 60 API · gauge ht 51'-7 1/4\" · strapped 08/27/2012",
+       "label": "Innage chart · INTERNAL · low roof · 60 API · gauge ht 51'-7 1/4\" · strapped 08/27/2012",
        "files": 1,
        "table": "Innage",
        "roof": "INTERNAL",
@@ -7347,7 +7411,7 @@
      "tank": "15",
      "charts": [
       {
-       "label": "Innage chart · INTERNAL · 60 API · gauge ht 51'-3 3/8\" · strapped 10/28/2020",
+       "label": "Innage chart · INTERNAL · low roof · 60 API · gauge ht 51'-3 3/8\" · strapped 10/28/2020",
        "files": 2,
        "table": "Innage",
        "roof": "INTERNAL",
@@ -7364,7 +7428,7 @@
      "tank": "16",
      "charts": [
       {
-       "label": "Innage chart · INTERNAL · 60 API · gauge ht 48'-8 3/8\" · strapped 06/17/2015",
+       "label": "Innage chart · INTERNAL · low roof · 60 API · gauge ht 48'-8 3/8\" · strapped 06/17/2015",
        "files": 2,
        "table": "Innage",
        "roof": "INTERNAL",
@@ -7381,7 +7445,7 @@
      "tank": "17",
      "charts": [
       {
-       "label": "Innage chart · INTERNAL · 59.5 API · gauge ht 44'-1 1/2\" · strapped 02/24/2017",
+       "label": "Innage chart · INTERNAL · low roof · 59.5 API · gauge ht 44'-1 1/2\" · strapped 02/24/2017",
        "files": 2,
        "table": "Innage",
        "roof": "INTERNAL",
@@ -7414,7 +7478,7 @@
      "tank": "19",
      "charts": [
       {
-       "label": "Innage chart · INTERNAL · 60 API · gauge ht 44'-7 1/4\" · strapped 09/15/2014",
+       "label": "Innage chart · INTERNAL · low roof · 60 API · gauge ht 44'-7 1/4\" · strapped 09/15/2014",
        "files": 1,
        "table": "Innage",
        "roof": "INTERNAL",
@@ -7448,7 +7512,7 @@
      "tank": "35-2",
      "charts": [
       {
-       "label": "Innage chart · INTERNAL · 60 API · gauge ht 59'-2 3/8\" · strapped 08/12/2022",
+       "label": "Innage chart · INTERNAL · low roof · 60 API · gauge ht 59'-2 3/8\" · strapped 08/12/2022",
        "files": 4,
        "table": "Innage",
        "roof": "INTERNAL",
@@ -7471,10 +7535,10 @@
      "tank": "35-2 hi",
      "charts": [
       {
-       "label": "Innage chart · HIGH ROOF · 60 API · gauge ht 59'-2 3/8\" · strapped 08/12/2022",
+       "label": "Innage chart · INTERNAL · high roof · HIGH ROOF · 60 API · gauge ht 59'-2 3/8\" · strapped 08/12/2022",
        "files": 1,
        "table": "Innage",
-       "roof": "HIGH ROOF",
+       "roof": "INTERNAL",
        "api": "60",
        "gaugeHt": "59'-2 3/8\"",
        "strapped": "08/12/2022",
@@ -7488,7 +7552,7 @@
      "tank": "35-3",
      "charts": [
       {
-       "label": "Innage chart · INTERNAL · 47.5 API · gauge ht 59'-2 3/4\" · strapped 11/05/2007",
+       "label": "Innage chart · INTERNAL · low roof · 47.5 API · gauge ht 59'-2 3/4\" · strapped 11/05/2007",
        "files": 3,
        "table": "Innage",
        "roof": "INTERNAL",
@@ -7505,7 +7569,7 @@
      "tank": "35-4",
      "charts": [
       {
-       "label": "Innage chart · INTERNAL · 47.5 API · gauge ht 59'-0 1/2\" · strapped 12/06/2007",
+       "label": "Innage chart · INTERNAL · low roof · 47.5 API · gauge ht 59'-0 1/2\" · strapped 12/06/2007",
        "files": 2,
        "table": "Innage",
        "roof": "INTERNAL",
@@ -7522,7 +7586,7 @@
      "tank": "44",
      "charts": [
       {
-       "label": "Innage chart · INTERNAL · 44.5 API · gauge ht 43'-11 7/8\" · strapped 06/27/2018",
+       "label": "Innage chart · INTERNAL · low roof · 44.5 API · gauge ht 43'-11 7/8\" · strapped 06/27/2018",
        "files": 2,
        "table": "Innage",
        "roof": "INTERNAL",
@@ -7539,7 +7603,7 @@
      "tank": "45",
      "charts": [
       {
-       "label": "Innage chart · INTERNAL · 89.6 API · gauge ht 44'-11 3/4\" · strapped 11/29/2023",
+       "label": "Innage chart · INTERNAL · low roof · 89.6 API · gauge ht 44'-11 3/4\" · strapped 11/29/2023",
        "files": 2,
        "table": "Innage",
        "roof": "INTERNAL",
@@ -7562,10 +7626,10 @@
      "tank": "45 hi",
      "charts": [
       {
-       "label": "Innage chart · HIGH ROOF · 89.6 API · gauge ht 44'-11 3/4\" · strapped 11/29/2023",
+       "label": "Innage chart · INTERNAL · high roof · HIGH ROOF · 89.6 API · gauge ht 44'-11 3/4\" · strapped 11/29/2023",
        "files": 1,
        "table": "Innage",
-       "roof": "HIGH ROOF",
+       "roof": "INTERNAL",
        "api": "89.6",
        "gaugeHt": "44'-11 3/4\"",
        "strapped": "11/29/2023",
@@ -7621,7 +7685,7 @@
      "tank": "64",
      "charts": [
       {
-       "label": "Innage chart · INTERNAL · 60 API · gauge ht 49'-9 5/8\" · strapped 09/26/2025",
+       "label": "Innage chart · INTERNAL · low roof · 60 API · gauge ht 49'-9 5/8\" · strapped 09/26/2025",
        "files": 2,
        "table": "Innage",
        "roof": "INTERNAL",
@@ -7644,7 +7708,7 @@
      "tank": "65",
      "charts": [
       {
-       "label": "Innage chart · INTERNAL · 60 API · gauge ht 51'-3\" · strapped 01/26/2022",
+       "label": "Innage chart · INTERNAL · low roof · 60 API · gauge ht 51'-3\" · strapped 01/26/2022",
        "files": 3,
        "table": "Innage",
        "roof": "INTERNAL",
@@ -7667,10 +7731,10 @@
      "tank": "65 hi",
      "charts": [
       {
-       "label": "Innage chart · HIGH ROOF · 60 API · gauge ht 51'-3\" · strapped 01/26/2022",
+       "label": "Innage chart · INTERNAL · high roof · HIGH ROOF · 60 API · gauge ht 51'-3\" · strapped 01/26/2022",
        "files": 1,
        "table": "Innage",
-       "roof": "HIGH ROOF",
+       "roof": "INTERNAL",
        "api": "60",
        "gaugeHt": "51'-3\"",
        "strapped": "01/26/2022",
@@ -7696,7 +7760,7 @@
      "tank": "80-60",
      "charts": [
       {
-       "label": "Innage chart · INTERNAL · 60 API · gauge ht 54'-3\" · strapped 08/27/2019",
+       "label": "Innage chart · INTERNAL · low roof · 60 API · gauge ht 54'-3\" · strapped 08/27/2019",
        "files": 2,
        "table": "Innage",
        "roof": "INTERNAL",
@@ -7719,7 +7783,7 @@
      "tank": "95",
      "charts": [
       {
-       "label": "Innage chart · INTERNAL · 60 API · gauge ht 48'-0 7/8\" · strapped 02/06/2019",
+       "label": "Innage chart · INTERNAL · low roof · 60 API · gauge ht 48'-0 7/8\" · strapped 02/06/2019",
        "files": 2,
        "table": "Innage",
        "roof": "INTERNAL",
@@ -7736,7 +7800,7 @@
      "tank": "96",
      "charts": [
       {
-       "label": "Innage chart · INTERNAL · 60 API · gauge ht 57'-1 3/8\" · strapped 09/23/2010",
+       "label": "Innage chart · INTERNAL · low roof · 60 API · gauge ht 57'-1 3/8\" · strapped 09/23/2010",
        "files": 3,
        "table": "Innage",
        "roof": "INTERNAL",
@@ -7753,7 +7817,7 @@
      "tank": "100",
      "charts": [
       {
-       "label": "Innage chart · INTERNAL · 60 API · gauge ht 50'-5 5/8\" · strapped 06/18/2019",
+       "label": "Innage chart · INTERNAL · low roof · 60 API · gauge ht 50'-5 5/8\" · strapped 06/18/2019",
        "files": 2,
        "table": "Innage",
        "roof": "INTERNAL",
@@ -7770,7 +7834,7 @@
      "tank": "100-1",
      "charts": [
       {
-       "label": "Innage chart · INTERNAL · 60 API · gauge ht 53'-11 3/8\" · strapped 2015",
+       "label": "Innage chart · INTERNAL · low roof · 60 API · gauge ht 53'-11 3/8\" · strapped 2015",
        "files": 1,
        "table": "Innage",
        "roof": "INTERNAL",
@@ -7780,7 +7844,7 @@
        "id": "c490"
       },
       {
-       "label": "Innage chart · INTERNAL · 60 API · gauge ht 53'-11 3/8\" · strapped 06/12/2025",
+       "label": "Innage chart · INTERNAL · low roof · 60 API · gauge ht 53'-11 3/8\" · strapped 06/12/2025",
        "files": 2,
        "table": "Innage",
        "roof": "INTERNAL",
@@ -7797,7 +7861,7 @@
      "tank": "100-2",
      "charts": [
       {
-       "label": "Innage chart · INTERNAL · 60 API · gauge ht 55'-0 1/2\" · strapped 05/17/2021",
+       "label": "Innage chart · INTERNAL · low roof · 60 API · gauge ht 55'-0 1/2\" · strapped 05/17/2021",
        "files": 2,
        "table": "Innage",
        "roof": "INTERNAL",
@@ -7814,7 +7878,7 @@
      "tank": "100-3",
      "charts": [
       {
-       "label": "Innage chart · INTERNAL · gauge ht 53'-11 1/2\" · strapped 11/11/2019",
+       "label": "Innage chart · INTERNAL · low roof · gauge ht 53'-11 1/2\" · strapped 11/11/2019",
        "files": 3,
        "table": "Innage",
        "roof": "INTERNAL",
@@ -7830,7 +7894,7 @@
      "tank": "100-4",
      "charts": [
       {
-       "label": "Innage chart · INTERNAL · gauge ht 54'-7 1/4\" · strapped 10/30/2018",
+       "label": "Innage chart · INTERNAL · low roof · gauge ht 54'-7 1/4\" · strapped 10/30/2018",
        "files": 3,
        "table": "Innage",
        "roof": "INTERNAL",
@@ -7858,7 +7922,7 @@
      "tank": "100-5",
      "charts": [
       {
-       "label": "Innage chart · INTERNAL · 60 API · gauge ht 54'-1 3/4\" · strapped 11/09/2021",
+       "label": "Innage chart · INTERNAL · low roof · 60 API · gauge ht 54'-1 3/4\" · strapped 11/09/2021",
        "files": 5,
        "table": "Innage",
        "roof": "INTERNAL",
@@ -7870,12 +7934,12 @@
        "corrections": "±0.49 bbl per degree from 60 API"
       },
       {
-       "label": "Innage chart · INTERNAL · 60.0 API · gauge ht 54'-07 3/4\" · strapped 06/21/2010",
+       "label": "Innage chart · INTERNAL · 60.0 API · gauge ht 54'-7 3/4\" · strapped 06/21/2010",
        "files": 1,
        "table": "Innage",
        "roof": "INTERNAL",
        "api": "60.0",
-       "gaugeHt": "54'-07 3/4\"",
+       "gaugeHt": "54'-7 3/4\"",
        "strapped": "06/21/2010",
        "id": "c495b",
        "by": "Intertek",
@@ -7887,7 +7951,7 @@
      "tank": "100-6",
      "charts": [
       {
-       "label": "Innage chart · INTERNAL · gauge ht 54'-8 5/8\" · strapped 09/04/2019",
+       "label": "Innage chart · INTERNAL · low roof · gauge ht 54'-8 5/8\" · strapped 09/04/2019",
        "files": 3,
        "table": "Innage",
        "roof": "INTERNAL",
@@ -7915,7 +7979,7 @@
        "corrections": "±0.66 bbl per degree from 60 API"
       },
       {
-       "label": "Innage chart · INTERNAL · 60 API · gauge ht 47'-0\" · strapped 08/15/2024",
+       "label": "Innage chart · INTERNAL · low roof · 60 API · gauge ht 47'-0\" · strapped 08/15/2024",
        "files": 2,
        "table": "Innage",
        "roof": "INTERNAL",
@@ -7932,7 +7996,7 @@
      "tank": "100-8",
      "charts": [
       {
-       "label": "Innage chart · INTERNAL · gauge ht 47'-4 3/4\" · strapped 02/28/2018",
+       "label": "Innage chart · INTERNAL · low roof · gauge ht 47'-4 3/4\" · strapped 02/28/2018",
        "files": 4,
        "table": "Innage",
        "roof": "INTERNAL",
@@ -7960,7 +8024,7 @@
      "tank": "100-9",
      "charts": [
       {
-       "label": "Innage chart · INTERNAL · 60 API · gauge ht 47'-7 5/8\" · strapped 03/05/2021",
+       "label": "Innage chart · INTERNAL · low roof · 60 API · gauge ht 47'-7 5/8\" · strapped 03/05/2021",
        "files": 3,
        "table": "Innage",
        "roof": "INTERNAL",
@@ -7972,12 +8036,12 @@
        "corrections": "±0.31 bbl per degree from 60 API"
       },
       {
-       "label": "Innage chart · INTERNAL · 60.0 API · gauge ht 47'-08 3/4\" · strapped 10/08/2010",
+       "label": "Innage chart · INTERNAL · 60.0 API · gauge ht 47'-8 3/4\" · strapped 10/08/2010",
        "files": 1,
        "table": "Innage",
        "roof": "INTERNAL",
        "api": "60.0",
-       "gaugeHt": "47'-08 3/4\"",
+       "gaugeHt": "47'-8 3/4\"",
        "strapped": "10/08/2010",
        "id": "c500b",
        "by": "Intertek",
@@ -7989,7 +8053,7 @@
      "tank": "100-10",
      "charts": [
       {
-       "label": "Innage chart · INTERNAL · 54.7 API · gauge ht 62'-9 1/2\" · strapped 02/15/2023",
+       "label": "Innage chart · INTERNAL · low roof · 54.7 API · gauge ht 62'-9 1/2\" · strapped 02/15/2023",
        "files": 4,
        "table": "Innage",
        "roof": "INTERNAL",
@@ -8006,7 +8070,7 @@
      "tank": "100-11",
      "charts": [
       {
-       "label": "Innage chart · INTERNAL · 60 API · gauge ht 62'-9 3/4\" · strapped 12/13/2012",
+       "label": "Innage chart · INTERNAL · low roof · 60 API · gauge ht 62'-9 3/4\" · strapped 12/13/2012",
        "files": 8,
        "table": "Innage",
        "roof": "INTERNAL",
@@ -8023,7 +8087,7 @@
      "tank": "100-12",
      "charts": [
       {
-       "label": "Innage chart · INTERNAL · 60 API · gauge ht 62'-10 3/8\" · strapped 08/17/2022",
+       "label": "Innage chart · INTERNAL · low roof · 60 API · gauge ht 62'-10 3/8\" · strapped 08/17/2022",
        "files": 4,
        "table": "Innage",
        "roof": "INTERNAL",
@@ -8040,7 +8104,7 @@
      "tank": "100-13",
      "charts": [
       {
-       "label": "Innage chart · INTERNAL · 60 API · gauge ht 62'-10\" · strapped 03/02/2022",
+       "label": "Innage chart · INTERNAL · low roof · 60 API · gauge ht 62'-10\" · strapped 03/02/2022",
        "files": 4,
        "table": "Innage",
        "roof": "INTERNAL",
@@ -8057,7 +8121,7 @@
      "tank": "100-14",
      "charts": [
       {
-       "label": "Innage chart · INTERNAL · 60 API · gauge ht 62'-9 1/8\" · strapped 05/26/2023",
+       "label": "Innage chart · INTERNAL · low roof · 60 API · gauge ht 62'-9 1/8\" · strapped 05/26/2023",
        "files": 4,
        "table": "Innage",
        "roof": "INTERNAL",
@@ -8117,7 +8181,7 @@
      "tank": "100-17",
      "charts": [
       {
-       "label": "Innage chart · INTERNAL · 60 API · gauge ht 63'-6 3/4\" · strapped 07/26/2019",
+       "label": "Innage chart · INTERNAL · low roof · 60 API · gauge ht 63'-6 3/4\" · strapped 07/26/2019",
        "files": 4,
        "table": "Innage",
        "roof": "INTERNAL",
@@ -8139,7 +8203,7 @@
      "tank": "100-18",
      "charts": [
       {
-       "label": "Innage chart · INTERNAL · 60 API · gauge ht 62'-10 1/2\" · strapped 06/22/2022",
+       "label": "Innage chart · INTERNAL · low roof · 60 API · gauge ht 62'-10 1/2\" · strapped 06/22/2022",
        "files": 4,
        "table": "Innage",
        "roof": "INTERNAL",
@@ -8161,7 +8225,7 @@
      "tank": "100-19",
      "charts": [
       {
-       "label": "Innage chart · INTERNAL · 60 API · gauge ht 62'-10 5/8\" · strapped 05/31/2022",
+       "label": "Innage chart · INTERNAL · low roof · 60 API · gauge ht 62'-10 5/8\" · strapped 05/31/2022",
        "files": 4,
        "table": "Innage",
        "roof": "INTERNAL",
@@ -8184,7 +8248,7 @@
      "tank": "100-20",
      "charts": [
       {
-       "label": "Innage chart · INTERNAL · 60 API · gauge ht 63'-0 1/4\" · strapped 07/22/2022",
+       "label": "Innage chart · INTERNAL · low roof · 60 API · gauge ht 63'-0 1/4\" · strapped 07/22/2022",
        "files": 4,
        "table": "Innage",
        "roof": "INTERNAL",
@@ -8206,7 +8270,7 @@
      "tank": "100-21",
      "charts": [
       {
-       "label": "Innage chart · INTERNAL · 60 API · gauge ht 63'-2 5/8\" · strapped 10/11/2019",
+       "label": "Innage chart · INTERNAL · low roof · 60 API · gauge ht 63'-2 5/8\" · strapped 10/11/2019",
        "files": 6,
        "table": "Innage",
        "roof": "INTERNAL",
@@ -8222,7 +8286,7 @@
      "tank": "100-22",
      "charts": [
       {
-       "label": "Innage chart · INTERNAL · 60 API · gauge ht 63'-2 7/8\" · strapped 05/24/2016",
+       "label": "Innage chart · INTERNAL · low roof · 60 API · gauge ht 63'-2 7/8\" · strapped 05/24/2016",
        "files": 3,
        "table": "Innage",
        "roof": "INTERNAL",
@@ -8239,7 +8303,7 @@
      "tank": "100-23",
      "charts": [
       {
-       "label": "Innage chart · INTERNAL · 60 API · gauge ht 63'-3 1/4\" · strapped 05/24/2016",
+       "label": "Innage chart · INTERNAL · low roof · 60 API · gauge ht 63'-3 1/4\" · strapped 05/24/2016",
        "files": 3,
        "table": "Innage",
        "roof": "INTERNAL",
@@ -8255,7 +8319,7 @@
      "tank": "100-60",
      "charts": [
       {
-       "label": "Innage chart · INTERNAL · 60 API · gauge ht 60'-8 7/8\" · strapped 09/21/2023",
+       "label": "Innage chart · INTERNAL · low roof · 60 API · gauge ht 60'-8 7/8\" · strapped 09/21/2023",
        "files": 4,
        "table": "Innage",
        "roof": "INTERNAL",
@@ -8277,7 +8341,7 @@
      "tank": "100-61",
      "charts": [
       {
-       "label": "Innage chart · INTERNAL · 60 API · gauge ht 52'-8 7/8\" · strapped 08/02/2023",
+       "label": "Innage chart · INTERNAL · low roof · 60 API · gauge ht 52'-8 7/8\" · strapped 08/02/2023",
        "files": 3,
        "table": "Innage",
        "roof": "INTERNAL",
@@ -8314,7 +8378,7 @@
      "tank": "124",
      "charts": [
       {
-       "label": "Innage chart · INTERNAL · 47.5 API · gauge ht 51'-0 5/8\" · strapped 08/11/2017",
+       "label": "Innage chart · INTERNAL · low roof · 47.5 API · gauge ht 51'-0 5/8\" · strapped 08/11/2017",
        "files": 2,
        "table": "Innage",
        "roof": "INTERNAL",
@@ -8352,7 +8416,7 @@
      "tank": "125-1",
      "charts": [
       {
-       "label": "Innage chart · INTERNAL · 60 API · gauge ht 62'-7 3/8\" · strapped 01/09/2020",
+       "label": "Innage chart · INTERNAL · low roof · 60 API · gauge ht 62'-7 3/8\" · strapped 01/09/2020",
        "files": 4,
        "table": "Innage",
        "roof": "INTERNAL",
@@ -8369,7 +8433,7 @@
      "tank": "125-2",
      "charts": [
       {
-       "label": "Innage chart · INTERNAL · 60 API · gauge ht 62'-11\" · strapped 09/01/2021",
+       "label": "Innage chart · INTERNAL · low roof · 60 API · gauge ht 62'-11\" · strapped 09/01/2021",
        "files": 5,
        "table": "Innage",
        "roof": "INTERNAL",
@@ -8392,7 +8456,7 @@
      "tank": "125-3",
      "charts": [
       {
-       "label": "Innage chart · INTERNAL · 60 API · gauge ht 62'-9 1/2\" · strapped 09/15/2021",
+       "label": "Innage chart · INTERNAL · low roof · 60 API · gauge ht 62'-9 1/2\" · strapped 09/15/2021",
        "files": 5,
        "table": "Innage",
        "roof": "INTERNAL",
@@ -8430,7 +8494,7 @@
      "tank": "127",
      "charts": [
       {
-       "label": "Innage chart · INTERNAL · 84.4 API · gauge ht 51'-0 1/4\" · strapped 10/22/2021",
+       "label": "Innage chart · INTERNAL · low roof · 84.4 API · gauge ht 51'-0 1/4\" · strapped 10/22/2021",
        "files": 2,
        "table": "Innage",
        "roof": "INTERNAL",
@@ -8464,7 +8528,7 @@
      "tank": "160-60",
      "charts": [
       {
-       "label": "Innage chart · INTERNAL · 60 API · gauge ht 52'-11 3/4\" · strapped 08/28/2017",
+       "label": "Innage chart · INTERNAL · low roof · 60 API · gauge ht 52'-11 3/4\" · strapped 08/28/2017",
        "files": 3,
        "table": "Innage",
        "roof": "INTERNAL",
@@ -8499,7 +8563,7 @@
      "tank": "165-1",
      "charts": [
       {
-       "label": "Innage chart · INTERNAL · 60 API · gauge ht 62'-10 1/8\" · strapped 03/16/2018",
+       "label": "Innage chart · INTERNAL · low roof · 60 API · gauge ht 62'-10 1/8\" · strapped 03/16/2018",
        "files": 5,
        "table": "Innage",
        "roof": "INTERNAL",
@@ -8534,7 +8598,7 @@
      "tank": "165-2",
      "charts": [
       {
-       "label": "Innage chart · INTERNAL · 60 API · gauge ht 62'-10 1/8\" · strapped 12/03/2021",
+       "label": "Innage chart · INTERNAL · low roof · 60 API · gauge ht 62'-10 1/8\" · strapped 12/03/2021",
        "files": 6,
        "table": "Innage",
        "roof": "INTERNAL",
@@ -8569,7 +8633,7 @@
      "tank": "165-3",
      "charts": [
       {
-       "label": "Innage chart · INTERNAL · 60 API · gauge ht 62'-9 1/2\" · strapped 08/17/2021",
+       "label": "Innage chart · INTERNAL · low roof · 60 API · gauge ht 62'-9 1/2\" · strapped 08/17/2021",
        "files": 5,
        "table": "Innage",
        "roof": "INTERNAL",
@@ -8598,7 +8662,7 @@
      "tank": "165-4",
      "charts": [
       {
-       "label": "Innage chart · INTERNAL · 60 API · gauge ht 62'-10 3/8\" · strapped 09/24/2019",
+       "label": "Innage chart · INTERNAL · low roof · 60 API · gauge ht 62'-10 3/8\" · strapped 09/24/2019",
        "files": 5,
        "table": "Innage",
        "roof": "INTERNAL",
@@ -8635,7 +8699,7 @@
      "tank": "260-1",
      "charts": [
       {
-       "label": "Innage chart · INTERNAL · gauge ht 47'-3 1/2\" · strapped 04/20/2020",
+       "label": "Innage chart · INTERNAL · low roof · gauge ht 47'-3 1/2\" · strapped 04/20/2020",
        "files": 5,
        "table": "Innage",
        "roof": "INTERNAL",
@@ -8657,7 +8721,7 @@
      "tank": "260-2",
      "charts": [
       {
-       "label": "Innage chart · INTERNAL · 60 API · gauge ht 46'-6 1/4\" · strapped 02/21/2023",
+       "label": "Innage chart · INTERNAL · low roof · 60 API · gauge ht 46'-6 1/4\" · strapped 02/21/2023",
        "files": 3,
        "table": "Innage",
        "roof": "INTERNAL",
@@ -8680,7 +8744,7 @@
      "tank": "260-3",
      "charts": [
       {
-       "label": "Innage chart · INTERNAL · 60 API · gauge ht 47'-10\" · strapped 08/24/2021",
+       "label": "Innage chart · INTERNAL · low roof · 60 API · gauge ht 47'-10\" · strapped 08/24/2021",
        "files": 6,
        "table": "Innage",
        "roof": "INTERNAL",
@@ -8702,7 +8766,7 @@
      "tank": "260-4",
      "charts": [
       {
-       "label": "Innage chart · INTERNAL · gauge ht 47'-4 1/4\" · strapped 12/08/2022",
+       "label": "Innage chart · INTERNAL · low roof · gauge ht 47'-4 1/4\" · strapped 12/08/2022",
        "files": 3,
        "table": "Innage",
        "roof": "INTERNAL",
@@ -8723,7 +8787,7 @@
      "tank": "260-5",
      "charts": [
       {
-       "label": "Innage chart · INTERNAL · 35 API · gauge ht 47'-11\" · strapped 04/10/2024",
+       "label": "Innage chart · INTERNAL · low roof · 35 API · gauge ht 47'-11\" · strapped 04/10/2024",
        "files": 2,
        "table": "Innage",
        "roof": "INTERNAL",
@@ -8739,7 +8803,7 @@
      "tank": "260-5 at 60",
      "charts": [
       {
-       "label": "Innage chart · INTERNAL · 60 API · gauge ht 47'-11\" · strapped 04/10/2024",
+       "label": "Innage chart · INTERNAL · low roof · 60 API · gauge ht 47'-11\" · strapped 04/10/2024",
        "files": 1,
        "table": "Innage",
        "roof": "INTERNAL",
@@ -8755,7 +8819,7 @@
      "tank": "260-6",
      "charts": [
       {
-       "label": "Innage chart · INTERNAL · 35 API · gauge ht 63'-11 1/2\" · strapped 09/22/2020",
+       "label": "Innage chart · INTERNAL · low roof · 35 API · gauge ht 63'-11 1/2\" · strapped 09/22/2020",
        "files": 1,
        "table": "Innage",
        "roof": "INTERNAL",
@@ -8780,7 +8844,7 @@
      "tank": "260-7",
      "charts": [
       {
-       "label": "Innage chart · INTERNAL · 60 API · gauge ht 63'-10 1/4\" · strapped 03/11/2021",
+       "label": "Innage chart · INTERNAL · low roof · 60 API · gauge ht 63'-10 1/4\" · strapped 03/11/2021",
        "files": 4,
        "table": "Innage",
        "roof": "INTERNAL",
@@ -8797,7 +8861,7 @@
      "tank": "260-8",
      "charts": [
       {
-       "label": "Innage chart · INTERNAL · gauge ht 58'-5 1/4\" · strapped 03/19/2018",
+       "label": "Innage chart · INTERNAL · low roof · gauge ht 58'-5 1/4\" · strapped 03/19/2018",
        "files": 3,
        "table": "Innage",
        "roof": "INTERNAL",
@@ -8819,7 +8883,7 @@
      "tank": "260-60",
      "charts": [
       {
-       "label": "Innage chart · INTERNAL · 60 API · gauge ht 43'-0 1/2\" · strapped 03/09/2023",
+       "label": "Innage chart · INTERNAL · low roof · 60 API · gauge ht 43'-0 1/2\" · strapped 03/09/2023",
        "files": 2,
        "table": "Innage",
        "roof": "INTERNAL",
@@ -8870,7 +8934,7 @@
      "tank": "5",
      "charts": [
       {
-       "label": "Innage chart · INTERNAL · 35 API · gauge ht 57'-1 1/8\" · strapped 10/10/2016",
+       "label": "Innage chart · INTERNAL · low roof · 35 API · gauge ht 57'-1 1/8\" · strapped 10/10/2016",
        "files": 2,
        "table": "Innage",
        "roof": "INTERNAL",
@@ -8887,7 +8951,7 @@
      "tank": "6",
      "charts": [
       {
-       "label": "Innage chart · INTERNAL · 47 API · gauge ht 40'-4 1/2\" · strapped 12/01/2014",
+       "label": "Innage chart · INTERNAL · low roof · 47 API · gauge ht 40'-4 1/2\" · strapped 12/01/2014",
        "files": 1,
        "table": "Innage",
        "roof": "INTERNAL",
@@ -8904,7 +8968,7 @@
      "tank": "7",
      "charts": [
       {
-       "label": "Innage chart · INTERNAL · 60 API · gauge ht 54'-11 1/2\" · strapped 11/07/2011",
+       "label": "Innage chart · INTERNAL · low roof · 60 API · gauge ht 54'-11 1/2\" · strapped 11/07/2011",
        "files": 5,
        "table": "Innage",
        "roof": "INTERNAL",
@@ -8944,7 +9008,7 @@
      "tank": "10",
      "charts": [
       {
-       "label": "Innage chart · INTERNAL · 60 API · gauge ht 55'-9 7/8\" · strapped 11/07/2016",
+       "label": "Innage chart · INTERNAL · low roof · 60 API · gauge ht 55'-9 7/8\" · strapped 11/07/2016",
        "files": 3,
        "table": "Innage",
        "roof": "INTERNAL",
@@ -8967,7 +9031,7 @@
      "tank": "11",
      "charts": [
       {
-       "label": "Innage chart · INTERNAL · 60 API · gauge ht 56'-3 1/4\" · strapped 12/28/2017",
+       "label": "Innage chart · INTERNAL · low roof · 60 API · gauge ht 56'-3 1/4\" · strapped 12/28/2017",
        "files": 2,
        "table": "Innage",
        "roof": "INTERNAL",
@@ -9006,7 +9070,7 @@
      "tank": "14",
      "charts": [
       {
-       "label": "Innage chart · INTERNAL · 47 API · gauge ht 58'-10 1/4\" · strapped 05/16/2022",
+       "label": "Innage chart · INTERNAL · low roof · 47 API · gauge ht 58'-10 1/4\" · strapped 05/16/2022",
        "files": 3,
        "table": "Innage",
        "roof": "INTERNAL",
@@ -9023,7 +9087,7 @@
      "tank": "15",
      "charts": [
       {
-       "label": "Innage chart · INTERNAL · 60 API · gauge ht 55'-10 5/8\" · strapped 09/28/2016",
+       "label": "Innage chart · INTERNAL · low roof · 60 API · gauge ht 55'-10 5/8\" · strapped 09/28/2016",
        "files": 2,
        "table": "Innage",
        "roof": "INTERNAL",
@@ -9046,10 +9110,10 @@
      "tank": "16",
      "charts": [
       {
-       "label": "Innage chart · HIGH ROOF · 60 API · gauge ht 50'-10 7/8\" · strapped 05/17/2018",
+       "label": "Innage chart · INTERNAL · high roof · HIGH ROOF · 60 API · gauge ht 50'-10 7/8\" · strapped 05/17/2018",
        "files": 1,
        "table": "Innage",
-       "roof": "HIGH ROOF",
+       "roof": "INTERNAL",
        "api": "60",
        "gaugeHt": "50'-10 7/8\"",
        "strapped": "05/17/2018",
@@ -9069,7 +9133,7 @@
      "tank": "17",
      "charts": [
       {
-       "label": "Innage chart · INTERNAL · 60 API · gauge ht 57'-0 5/8\" · strapped 01/17/2017",
+       "label": "Innage chart · INTERNAL · low roof · 60 API · gauge ht 57'-0 5/8\" · strapped 01/17/2017",
        "files": 1,
        "table": "Innage",
        "roof": "INTERNAL",
@@ -9092,7 +9156,7 @@
      "tank": "19",
      "charts": [
       {
-       "label": "Innage chart · INTERNAL · 60 API · gauge ht 56'-11\" · strapped 08/10/2017",
+       "label": "Innage chart · INTERNAL · low roof · 60 API · gauge ht 56'-11\" · strapped 08/10/2017",
        "files": 2,
        "table": "Innage",
        "roof": "INTERNAL",
@@ -9115,7 +9179,7 @@
      "tank": "20",
      "charts": [
       {
-       "label": "Innage chart · INTERNAL · 60 API · gauge ht 67'-0 7/8\" · strapped 06/17/2019",
+       "label": "Innage chart · INTERNAL · low roof · 60 API · gauge ht 67'-0 7/8\" · strapped 06/17/2019",
        "files": 5,
        "table": "Innage",
        "roof": "INTERNAL",
@@ -9132,10 +9196,10 @@
      "tank": "21",
      "charts": [
       {
-       "label": "Innage chart · HIGH ROOF · 60 API · gauge ht 63'-5\" · strapped 11/20/2018",
+       "label": "Innage chart · INTERNAL · high roof · HIGH ROOF · 60 API · gauge ht 63'-5\" · strapped 11/20/2018",
        "files": 1,
        "table": "Innage",
-       "roof": "HIGH ROOF",
+       "roof": "INTERNAL",
        "api": "60",
        "gaugeHt": "63'-5\"",
        "strapped": "11/20/2018",
@@ -9144,7 +9208,7 @@
        "corrections": "±0.04 bbl per degree from 60 API"
       },
       {
-       "label": "Innage chart · INTERNAL · 60 API · gauge ht 63'-5\" · strapped 11/20/2018",
+       "label": "Innage chart · INTERNAL · low roof · 60 API · gauge ht 63'-5\" · strapped 11/20/2018",
        "files": 6,
        "table": "Innage",
        "roof": "INTERNAL",
@@ -9201,7 +9265,7 @@
      "tank": "27",
      "charts": [
       {
-       "label": "Innage chart · INTERNAL · 35 API · Diesel · gauge ht 58'-10 1/2\" · strapped 02/14/2013",
+       "label": "Innage chart · INTERNAL · low roof · 35 API · Diesel · gauge ht 58'-10 1/2\" · strapped 02/14/2013",
        "files": 2,
        "table": "Innage",
        "roof": "INTERNAL",
@@ -9214,7 +9278,7 @@
        "corrections": "±0.69 bbl per degree from 35 API"
       },
       {
-       "label": "Innage chart · INTERNAL · 60 API · gauge ht 58'-10 5/8\" · strapped 02/28/2018",
+       "label": "Innage chart · INTERNAL · low roof · 60 API · gauge ht 58'-10 5/8\" · strapped 02/28/2018",
        "files": 2,
        "table": "Innage",
        "roof": "INTERNAL",
@@ -9317,7 +9381,7 @@
      "tank": "52",
      "charts": [
       {
-       "label": "Innage chart · INTERNAL · 60 API · gauge ht 62'-7\" · strapped 11/16/2016",
+       "label": "Innage chart · INTERNAL · low roof · 60 API · gauge ht 62'-7\" · strapped 11/16/2016",
        "files": 2,
        "table": "Innage",
        "roof": "INTERNAL",
@@ -9357,7 +9421,7 @@
      "tank": "55",
      "charts": [
       {
-       "label": "Innage chart · INTERNAL · 60 API · gauge ht 62'-8 7/8\" · strapped 04/17/2017",
+       "label": "Innage chart · INTERNAL · low roof · 60 API · gauge ht 62'-8 7/8\" · strapped 04/17/2017",
        "files": 2,
        "table": "Innage",
        "roof": "INTERNAL",
@@ -9374,7 +9438,7 @@
      "tank": "56",
      "charts": [
       {
-       "label": "Innage chart · INTERNAL · 60 API · gauge ht 62'-8 7/8\" · strapped 10/04/2016",
+       "label": "Innage chart · INTERNAL · low roof · 60 API · gauge ht 62'-8 7/8\" · strapped 10/04/2016",
        "files": 2,
        "table": "Innage",
        "roof": "INTERNAL",
@@ -9386,10 +9450,10 @@
        "corrections": "±2.51 bbl per degree from 60 API"
       },
       {
-       "label": "Innage chart · HIGH ROOF · 60 API · gauge ht 62'-8 7/8\" · strapped 10/04/2016",
+       "label": "Innage chart · INTERNAL · high roof · HIGH ROOF · 60 API · gauge ht 62'-8 7/8\" · strapped 10/04/2016",
        "files": 1,
        "table": "Innage",
-       "roof": "HIGH ROOF",
+       "roof": "INTERNAL",
        "api": "60",
        "gaugeHt": "62'-8 7/8\"",
        "strapped": "10/04/2016",
@@ -9409,7 +9473,7 @@
      "tank": "57",
      "charts": [
       {
-       "label": "Innage chart · INTERNAL · 35 API · gauge ht 62'-10\" · strapped 02/14/2013",
+       "label": "Innage chart · INTERNAL · low roof · 35 API · gauge ht 62'-10\" · strapped 02/14/2013",
        "files": 4,
        "table": "Innage",
        "roof": "INTERNAL",
@@ -9421,7 +9485,7 @@
        "corrections": "±2.51 bbl per degree from 35 API"
       },
       {
-       "label": "Innage chart · INTERNAL · 60 API · gauge ht 62'-10\" · strapped 10/16/2007",
+       "label": "Innage chart · INTERNAL · low roof · 60 API · gauge ht 62'-10\" · strapped 10/16/2007",
        "files": 2,
        "table": "Innage",
        "roof": "INTERNAL",
@@ -9494,7 +9558,7 @@
      "tank": "60",
      "charts": [
       {
-       "label": "Innage chart · INTERNAL · 60 API · gauge ht 62'-9\" · strapped 10/16/2007",
+       "label": "Innage chart · INTERNAL · low roof · 60 API · gauge ht 62'-9\" · strapped 10/16/2007",
        "files": 2,
        "table": "Innage",
        "roof": "INTERNAL",
@@ -9516,8 +9580,37 @@
    ]
   },
   {
-   "name": "Midland Elizabeth",
+   "name": "NYT Elizabeth",
    "tanks": [
+    {
+     "tank": "36",
+     "charts": [
+      {
+       "label": "Innage chart · gauge ht 34'-7\" · strapped 1959",
+       "files": 1,
+       "table": "Innage",
+       "gaugeHt": "34'-7\"",
+       "strapped": "1959",
+       "id": "c798",
+       "by": "Laboratory Service"
+      }
+     ]
+    },
+    {
+     "tank": "37",
+     "charts": [
+      {
+       "label": "Innage chart · 27.9 API · gauge ht 34'-4 3/8\" · strapped 07/29/2016",
+       "files": 1,
+       "table": "Innage",
+       "api": "27.9",
+       "gaugeHt": "34'-4 3/8\"",
+       "strapped": "07/29/2016",
+       "id": "c799",
+       "by": "Saybolt LP"
+      }
+     ]
+    },
     {
      "tank": "40",
      "charts": [
@@ -9531,12 +9624,37 @@
        "by": "Laboratory Service"
       }
      ]
-    }
-   ]
-  },
-  {
-   "name": "NYT Elizabeth",
-   "tanks": [
+    },
+    {
+     "tank": "1001",
+     "charts": [
+      {
+       "label": "Innage chart · 10 API · gauge ht 57'-3 1/4\" · strapped 04/07/2020",
+       "files": 2,
+       "table": "Innage",
+       "api": "10",
+       "gaugeHt": "57'-3 1/4\"",
+       "strapped": "04/07/2020",
+       "id": "c815",
+       "by": "Saybolt LP"
+      }
+     ]
+    },
+    {
+     "tank": "2002",
+     "charts": [
+      {
+       "label": "Innage chart · 40.0 API · gauge ht 56'-7 3/4\" · strapped 12/27/2012",
+       "files": 1,
+       "table": "Innage",
+       "api": "40.0",
+       "gaugeHt": "56'-7 3/4\"",
+       "strapped": "12/27/2012",
+       "id": "c817",
+       "by": "Inspectorate"
+      }
+     ]
+    },
     {
      "tank": "2004",
      "charts": [
@@ -9574,6 +9692,31 @@
       {
        "date": "2026-08-31",
        "gauge": "0-0-0"
+      }
+     ]
+    },
+    {
+     "tank": "2801",
+     "charts": [
+      {
+       "label": "Innage chart · 20.0 API · gauge ht 66'-9\" · strapped 05/16/2013",
+       "files": 1,
+       "table": "Innage",
+       "api": "20.0",
+       "gaugeHt": "66'-9\"",
+       "strapped": "05/16/2013",
+       "id": "c820",
+       "by": "Inspectorate"
+      },
+      {
+       "label": "Ullage chart · 20.0 API · gauge ht 56'-9\" · strapped 05/16/2013",
+       "files": 1,
+       "table": "Ullage",
+       "api": "20.0",
+       "gaugeHt": "56'-9\"",
+       "strapped": "05/16/2013",
+       "id": "c833",
+       "by": "Inspectorate"
       }
      ]
     }
@@ -9709,7 +9852,7 @@
      "tank": "23",
      "charts": [
       {
-       "label": "Innage chart · INTERNAL · 70.63 API · gauge ht 51'-8 3/8\" · strapped 08/07/2017",
+       "label": "Innage chart · INTERNAL · low roof · 70.63 API · gauge ht 51'-8 3/8\" · strapped 08/07/2017",
        "files": 1,
        "table": "Innage",
        "roof": "INTERNAL",
@@ -9726,7 +9869,7 @@
      "tank": "25",
      "charts": [
       {
-       "label": "Innage chart · INTERNAL · 42 API · gauge ht 53'-2\" · strapped 09/28/2016",
+       "label": "Innage chart · INTERNAL · low roof · 42 API · gauge ht 53'-2\" · strapped 09/28/2016",
        "files": 1,
        "table": "Innage",
        "roof": "INTERNAL",
@@ -9753,11 +9896,11 @@
        "by": "Saybolt Inc."
       },
       {
-       "label": "Innage chart · 43.2 API · gauge ht 51'-03\" · strapped 08/16/18",
+       "label": "Innage chart · 43.2 API · gauge ht 51'-3\" · strapped 08/16/18",
        "files": 1,
        "table": "Innage",
        "api": "43.2",
-       "gaugeHt": "51'-03\"",
+       "gaugeHt": "51'-3\"",
        "strapped": "08/16/18",
        "id": "c591b",
        "by": "AmSpec"
@@ -9768,7 +9911,7 @@
      "tank": "29",
      "charts": [
       {
-       "label": "Innage chart · INTERNAL · 32 API · gauge ht 51'-5 1/4\" · strapped 07/20/2017",
+       "label": "Innage chart · INTERNAL · low roof · 32 API · gauge ht 51'-5 1/4\" · strapped 07/20/2017",
        "files": 4,
        "table": "Innage",
        "roof": "INTERNAL",
@@ -9829,7 +9972,7 @@
      "tank": "37",
      "charts": [
       {
-       "label": "Innage chart · INTERNAL · 60 API · gauge ht 51'-8 1/2\" · strapped 10/28/2019",
+       "label": "Innage chart · INTERNAL · low roof · 60 API · gauge ht 51'-8 1/2\" · strapped 10/28/2019",
        "files": 1,
        "table": "Innage",
        "roof": "INTERNAL",
@@ -9861,7 +10004,7 @@
      "tank": "40",
      "charts": [
       {
-       "label": "Innage chart · INTERNAL · 32 API · gauge ht 55'-0 7/8\" · strapped 09/21/2017",
+       "label": "Innage chart · INTERNAL · low roof · 32 API · gauge ht 55'-0 7/8\" · strapped 09/21/2017",
        "files": 1,
        "table": "Innage",
        "roof": "INTERNAL",
@@ -9925,10 +10068,10 @@
      "tank": "6",
      "charts": [
       {
-       "label": "Ullage chart · CONE ROOF · 12 API · gauge ht 50'-9 1/4\" · strapped 02/19/2009",
+       "label": "Ullage chart · FIXED · cone roof · CONE ROOF · 12 API · gauge ht 50'-9 1/4\" · strapped 02/19/2009",
        "files": 1,
        "table": "Ullage",
-       "roof": "CONE ROOF",
+       "roof": "FIXED",
        "api": "12",
        "gaugeHt": "50'-9 1/4\"",
        "strapped": "02/19/2009",
@@ -10031,7 +10174,7 @@
      "tank": "15",
      "charts": [
       {
-       "label": "Ullage chart · INTERNAL · 35 API · gauge ht 46'-6 7/8\" · strapped 05/07/2013",
+       "label": "Ullage chart · INTERNAL · low roof · 35 API · gauge ht 46'-6 7/8\" · strapped 05/07/2013",
        "files": 1,
        "table": "Ullage",
        "roof": "INTERNAL",
@@ -10390,7 +10533,7 @@
      "tank": "80",
      "charts": [
       {
-       "label": "Innage chart · INTERNAL · gauge ht 40'-7\" · strapped 10/26/2016",
+       "label": "Innage chart · INTERNAL · low roof · gauge ht 40'-7\" · strapped 10/26/2016",
        "files": 16,
        "table": "Innage",
        "roof": "INTERNAL",
@@ -10406,7 +10549,7 @@
      "tank": "81",
      "charts": [
       {
-       "label": "Innage chart · INTERNAL · 58.6 API · gauge ht 40'-11 1/4\" · strapped 06/14/2016",
+       "label": "Innage chart · INTERNAL · low roof · 58.6 API · gauge ht 40'-11 1/4\" · strapped 06/14/2016",
        "files": 24,
        "table": "Innage",
        "roof": "INTERNAL",
@@ -10423,7 +10566,7 @@
      "tank": "82",
      "charts": [
       {
-       "label": "Innage chart · INTERNAL · 60 API · gauge ht 38'-4 1/4\" · strapped 04/22/2016",
+       "label": "Innage chart · INTERNAL · low roof · 60 API · gauge ht 38'-4 1/4\" · strapped 04/22/2016",
        "files": 8,
        "table": "Innage",
        "roof": "INTERNAL",
@@ -10440,7 +10583,7 @@
      "tank": "83",
      "charts": [
       {
-       "label": "Innage chart · INTERNAL · gauge ht 37'-9 1/2\" · strapped 01/31/2017",
+       "label": "Innage chart · INTERNAL · low roof · gauge ht 37'-9 1/2\" · strapped 01/31/2017",
        "files": 8,
        "table": "Innage",
        "roof": "INTERNAL",
@@ -10473,7 +10616,7 @@
      "tank": "85",
      "charts": [
       {
-       "label": "Innage chart · INTERNAL · gauge ht 40'-7 3/4\" · strapped 08/27/2025",
+       "label": "Innage chart · INTERNAL · low roof · gauge ht 40'-7 3/4\" · strapped 08/27/2025",
        "files": 7,
        "table": "Innage",
        "roof": "INTERNAL",
@@ -10540,7 +10683,7 @@
      "tank": "96",
      "charts": [
       {
-       "label": "Innage chart · INTERNAL · 49 API · gauge ht 27'-0 1/8\" · strapped 10/28/2024",
+       "label": "Innage chart · INTERNAL · low roof · 49 API · gauge ht 27'-0 1/8\" · strapped 10/28/2024",
        "files": 10,
        "table": "Innage",
        "roof": "INTERNAL",
@@ -10557,7 +10700,7 @@
      "tank": "115",
      "charts": [
       {
-       "label": "Innage chart · INTERNAL · 60 API · gauge ht 38'-6 3/8\" · strapped 06/22/2018",
+       "label": "Innage chart · INTERNAL · low roof · 60 API · gauge ht 38'-6 3/8\" · strapped 06/22/2018",
        "files": 18,
        "table": "Innage",
        "roof": "INTERNAL",
@@ -10574,7 +10717,7 @@
      "tank": "126",
      "charts": [
       {
-       "label": "Innage chart · INTERNAL · 60 API · gauge ht 40'-2\" · strapped 01/27/2021",
+       "label": "Innage chart · INTERNAL · low roof · 60 API · gauge ht 40'-2\" · strapped 01/27/2021",
        "files": 16,
        "table": "Innage",
        "roof": "INTERNAL",
@@ -10622,7 +10765,7 @@
      "tank": "129",
      "charts": [
       {
-       "label": "Innage chart · INTERNAL · 60 API · gauge ht 43'-0 5/8\" · strapped 10/28/2024",
+       "label": "Innage chart · INTERNAL · low roof · 60 API · gauge ht 43'-0 5/8\" · strapped 10/28/2024",
        "files": 18,
        "table": "Innage",
        "roof": "INTERNAL",
@@ -10654,7 +10797,7 @@
      "tank": "132",
      "charts": [
       {
-       "label": "Innage chart · INTERNAL · 60 API · gauge ht 42'-7 7/8\" · strapped 01/02/2018",
+       "label": "Innage chart · INTERNAL · low roof · 60 API · gauge ht 42'-7 7/8\" · strapped 01/02/2018",
        "files": 13,
        "table": "Innage",
        "roof": "INTERNAL",
@@ -10758,7 +10901,7 @@
      "tank": "205",
      "charts": [
       {
-       "label": "Innage chart · INTERNAL · 47 API · gauge ht 44'-7\" · strapped 02/28/2020",
+       "label": "Innage chart · INTERNAL · low roof · 47 API · gauge ht 44'-7\" · strapped 02/28/2020",
        "files": 18,
        "table": "Innage",
        "roof": "INTERNAL",
@@ -10792,7 +10935,7 @@
      "tank": "207",
      "charts": [
       {
-       "label": "Innage chart · INTERNAL · 28.5 API · gauge ht 41'-11 1/8\" · strapped 05/27/2016",
+       "label": "Innage chart · INTERNAL · low roof · 28.5 API · gauge ht 41'-11 1/8\" · strapped 05/27/2016",
        "files": 45,
        "table": "Innage",
        "roof": "INTERNAL",
@@ -10847,7 +10990,7 @@
      "tank": "210",
      "charts": [
       {
-       "label": "Innage chart · INTERNAL · 35 API · gauge ht 40'-7\" · strapped 05/06/2015",
+       "label": "Innage chart · INTERNAL · low roof · 35 API · gauge ht 40'-7\" · strapped 05/06/2015",
        "files": 11,
        "table": "Innage",
        "roof": "INTERNAL",
@@ -10879,10 +11022,10 @@
      "tank": "212",
      "charts": [
       {
-       "label": "Innage chart · HIGH ROOF · 32 API · gauge ht 39'-9 3/8\" · strapped 07/18/2014",
+       "label": "Innage chart · INTERNAL · high roof · HIGH ROOF · 32 API · gauge ht 39'-9 3/8\" · strapped 07/18/2014",
        "files": 42,
        "table": "Innage",
-       "roof": "HIGH ROOF",
+       "roof": "INTERNAL",
        "api": "32",
        "gaugeHt": "39'-9 3/8\"",
        "strapped": "07/18/2014",
@@ -10910,7 +11053,7 @@
      "tank": "214",
      "charts": [
       {
-       "label": "Innage chart · INTERNAL · 45 API · Fuel Oil · gauge ht 48'-0 1/2\" · strapped 04/17/2014",
+       "label": "Innage chart · INTERNAL · low roof · 45 API · Fuel Oil · gauge ht 48'-0 1/2\" · strapped 04/17/2014",
        "files": 23,
        "table": "Innage",
        "roof": "INTERNAL",
@@ -10927,7 +11070,7 @@
      "tank": "215",
      "charts": [
       {
-       "label": "Innage chart · INTERNAL · 47.5 API · gauge ht 48'-6 1/8\" · strapped 09/08/2015",
+       "label": "Innage chart · INTERNAL · low roof · 47.5 API · gauge ht 48'-6 1/8\" · strapped 09/08/2015",
        "files": 18,
        "table": "Innage",
        "roof": "INTERNAL",
@@ -10944,7 +11087,7 @@
      "tank": "216",
      "charts": [
       {
-       "label": "Innage chart · INTERNAL · 47.5 API · gauge ht 48'-6\" · strapped 08/09/2016",
+       "label": "Innage chart · INTERNAL · low roof · 47.5 API · gauge ht 48'-6\" · strapped 08/09/2016",
        "files": 20,
        "table": "Innage",
        "roof": "INTERNAL",
@@ -10961,7 +11104,7 @@
      "tank": "217",
      "charts": [
       {
-       "label": "Innage chart · INTERNAL · 47.5 API · gauge ht 49'-3 1/8\" · strapped 02/20/2017",
+       "label": "Innage chart · INTERNAL · low roof · 47.5 API · gauge ht 49'-3 1/8\" · strapped 02/20/2017",
        "files": 14,
        "table": "Innage",
        "roof": "INTERNAL",
@@ -10978,7 +11121,7 @@
      "tank": "218",
      "charts": [
       {
-       "label": "Innage chart · INTERNAL · 47 API · gauge ht 49'-2\" · strapped 10/09/2017",
+       "label": "Innage chart · INTERNAL · low roof · 47 API · gauge ht 49'-2\" · strapped 10/09/2017",
        "files": 6,
        "table": "Innage",
        "roof": "INTERNAL",
@@ -11015,7 +11158,7 @@
      "tank": "221",
      "charts": [
       {
-       "label": "Innage chart · INTERNAL · 47 API · gauge ht 48'-10 1/8\" · strapped 09/21/2023",
+       "label": "Innage chart · INTERNAL · low roof · 47 API · gauge ht 48'-10 1/8\" · strapped 09/21/2023",
        "files": 14,
        "table": "Innage",
        "roof": "INTERNAL",
@@ -11032,7 +11175,7 @@
      "tank": "222",
      "charts": [
       {
-       "label": "Innage chart · INTERNAL · gauge ht 48'-8 1/8\" · strapped 02/08/2018",
+       "label": "Innage chart · INTERNAL · low roof · gauge ht 48'-8 1/8\" · strapped 02/08/2018",
        "files": 20,
        "table": "Innage",
        "roof": "INTERNAL",
@@ -11183,7 +11326,7 @@
      "tank": "A-76",
      "charts": [
       {
-       "label": "Innage chart · INTERNAL · 47 API · gauge ht 43'-3\" · strapped 02/28/2024",
+       "label": "Innage chart · INTERNAL · low roof · 47 API · gauge ht 43'-3\" · strapped 02/28/2024",
        "files": 11,
        "table": "Innage",
        "roof": "INTERNAL",
@@ -11247,7 +11390,7 @@
      "tank": "CH-18",
      "charts": [
       {
-       "label": "Innage chart · INTERNAL · 65.5 API · gauge ht 43'-7 1/4\" · strapped 07/27/2016",
+       "label": "Innage chart · INTERNAL · low roof · 65.5 API · gauge ht 43'-7 1/4\" · strapped 07/27/2016",
        "files": 7,
        "table": "Innage",
        "roof": "INTERNAL",
@@ -11318,54 +11461,8 @@
    ]
   },
   {
-   "name": "Charts to sort",
+   "name": "Gateway New Haven",
    "tanks": [
-    {
-     "tank": "1",
-     "charts": [
-      {
-       "label": "Outage chart · gauge ht 16'-2 1/2\" · strapped 06/12/2007",
-       "files": 1,
-       "table": "Outage",
-       "gaugeHt": "16'-2 1/2\"",
-       "strapped": "06/12/2007",
-       "id": "c760",
-       "by": "Inspectorate America"
-      },
-      {
-       "label": "Ullage chart · gauge ht 33'-0 1/8\" · strapped 1947",
-       "files": 1,
-       "table": "Ullage",
-       "gaugeHt": "33'-0 1/8\"",
-       "strapped": "1947",
-       "id": "c761",
-       "by": "E. W."
-      }
-     ]
-    },
-    {
-     "tank": "2",
-     "charts": [
-      {
-       "label": "Outage chart · gauge ht 16'-2\" · strapped 06/12/2007",
-       "files": 1,
-       "table": "Outage",
-       "gaugeHt": "16'-2\"",
-       "strapped": "06/12/2007",
-       "id": "c762",
-       "by": "Inspectorate America"
-      },
-      {
-       "label": "Ullage chart · gauge ht 33'-0 7/8\" · strapped 1950",
-       "files": 1,
-       "table": "Ullage",
-       "gaugeHt": "33'-0 7/8\"",
-       "strapped": "1950",
-       "id": "c763",
-       "by": "E. W."
-      }
-     ]
-    },
     {
      "tank": "3",
      "charts": [
@@ -11378,58 +11475,17 @@
        "strapped": "05/08/2011",
        "id": "c764",
        "by": "Atlantic Product"
-      },
-      {
-       "label": "Ullage chart · gauge ht 32'-11 1/4\" · strapped 1950",
-       "files": 1,
-       "table": "Ullage",
-       "gaugeHt": "32'-11 1/4\"",
-       "strapped": "1950",
-       "id": "c765",
-       "by": "E. W."
       }
      ]
-    },
-    {
-     "tank": "3 Port",
-     "charts": [
-      {
-       "label": "Outage chart · gauge ht 16'-5\" · strapped 06/12/2007",
-       "files": 1,
-       "table": "Outage",
-       "gaugeHt": "16'-5\"",
-       "strapped": "06/12/2007",
-       "id": "c766",
-       "by": "Inspectorate America"
-      }
-     ]
-    },
-    {
-     "tank": "3 Star",
-     "charts": [
-      {
-       "label": "Outage chart · gauge ht 16'-4 3/4\" · strapped 06/12/2007",
-       "files": 1,
-       "table": "Outage",
-       "gaugeHt": "16'-4 3/4\"",
-       "strapped": "06/12/2007",
-       "id": "c767",
-       "by": "Inspectorate America"
-      }
-     ]
-    },
+    }
+   ]
+  },
+  {
+   "name": "Carbo Industries Lawrence",
+   "tanks": [
     {
      "tank": "4",
      "charts": [
-      {
-       "label": "Ullage chart · gauge ht 33'-2 1/4\" · strapped October 195?",
-       "files": 1,
-       "table": "Ullage",
-       "gaugeHt": "33'-2 1/4\"",
-       "strapped": "October 195?",
-       "id": "c768",
-       "by": "E. W."
-      },
       {
        "label": "Innage chart · 32.0 API · gauge ht 56'-5\" · strapped 02/22/2000",
        "files": 1,
@@ -11439,9 +11495,19 @@
        "strapped": "02/22/2000",
        "id": "c769",
        "by": "Saybolt Inc."
-      },
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Metro Terminals Brooklyn",
+   "tanks": [
+    {
+     "tank": "4",
+     "charts": [
       {
-       "label": "Ullage chart · INTERNAL · 47.0 API · gauge ht 30'-0\" · strapped 09/09/2008",
+       "label": "Ullage chart · INTERNAL · low roof · 47.0 API · gauge ht 30'-0\" · strapped 09/09/2008",
        "files": 1,
        "table": "Ullage",
        "roof": "INTERNAL",
@@ -11466,16 +11532,6 @@
        "strapped": "01/16/2008",
        "id": "c771",
        "by": "Saybolt LP"
-      },
-      {
-       "label": "Ullage chart · 32.0 API · gauge ht 64'-10 1/2\" · strapped 05/21/2007",
-       "files": 2,
-       "table": "Ullage",
-       "api": "32.0",
-       "gaugeHt": "64'-10 1/2\"",
-       "strapped": "05/21/2007",
-       "id": "c772",
-       "by": "Saybolt LP"
       }
      ]
     },
@@ -11491,211 +11547,6 @@
        "strapped": "09/13/1999",
        "id": "c773",
        "by": "Saybolt Inc."
-      },
-      {
-       "label": "Ullage chart · 32.0 API · gauge ht 64'-11 1/2\" · strapped 05/21/2007",
-       "files": 2,
-       "table": "Ullage",
-       "api": "32.0",
-       "gaugeHt": "64'-11 1/2\"",
-       "strapped": "05/21/2007",
-       "id": "c774",
-       "by": "Saybolt LP"
-      }
-     ]
-    },
-    {
-     "tank": "7",
-     "charts": [
-      {
-       "label": "Ullage chart · 17.5 API · gauge ht 48'-9\" · strapped 01/27/1964",
-       "files": 3,
-       "table": "Ullage",
-       "api": "17.5",
-       "gaugeHt": "48'-9\"",
-       "strapped": "01/27/1964",
-       "id": "c775",
-       "by": "E. W."
-      },
-      {
-       "label": "Innage chart · 32 API · gauge ht 45'-9 1/2\" · strapped 11/17/2025",
-       "files": 1,
-       "table": "Innage",
-       "api": "32",
-       "gaugeHt": "45'-9 1/2\"",
-       "strapped": "11/17/2025",
-       "id": "c776",
-       "by": "Saybolt LP"
-      }
-     ]
-    },
-    {
-     "tank": "8",
-     "charts": [
-      {
-       "label": "Ullage chart · 27 API · gauge ht 48'-7 1/2\" · strapped 06/26/1989",
-       "files": 3,
-       "table": "Ullage",
-       "api": "27",
-       "gaugeHt": "48'-7 1/2\"",
-       "strapped": "06/26/1989",
-       "id": "c777",
-       "by": "E. W."
-      }
-     ]
-    },
-    {
-     "tank": "9",
-     "charts": [
-      {
-       "label": "Ullage chart · 21 API · gauge ht 48'-7\" · strapped 01/27/1964",
-       "files": 1,
-       "table": "Ullage",
-       "api": "21",
-       "gaugeHt": "48'-7\"",
-       "strapped": "01/27/1964",
-       "id": "c778",
-       "by": "E. W."
-      },
-      {
-       "label": "Innage chart · INTERNAL · 47 API · gauge ht 56'-11 5/8\" · strapped 03/12/2013",
-       "files": 1,
-       "table": "Innage",
-       "roof": "INTERNAL",
-       "api": "47",
-       "gaugeHt": "56'-11 5/8\"",
-       "strapped": "03/12/2013",
-       "id": "c779",
-       "by": "Saybolt LP",
-       "corrections": "±0.09 bbl per degree from 47 API"
-      }
-     ]
-    },
-    {
-     "tank": "10",
-     "charts": [
-      {
-       "label": "Ullage chart · 33.0 API · gauge ht 48'-9 7/8\" · strapped 11/20/90",
-       "files": 1,
-       "table": "Ullage",
-       "api": "33.0",
-       "gaugeHt": "48'-9 7/8\"",
-       "strapped": "11/20/90",
-       "id": "c780",
-       "by": "E.W. Saybolt"
-      },
-      {
-       "label": "Ullage chart · 37.0 API · gauge ht 61'-10 7/8\" · strapped 11/25/80",
-       "files": 1,
-       "table": "Ullage",
-       "api": "37.0",
-       "gaugeHt": "61'-10 7/8\"",
-       "strapped": "11/25/80",
-       "id": "c781",
-       "by": "Intertek"
-      }
-     ]
-    },
-    {
-     "tank": "11",
-     "charts": [
-      {
-       "label": "Ullage chart · 33.0 API · gauge ht 48'-10 1/4\" · strapped 09/10/90",
-       "files": 1,
-       "table": "Ullage",
-       "api": "33.0",
-       "gaugeHt": "48'-10 1/4\"",
-       "strapped": "09/10/90",
-       "id": "c782",
-       "by": "E.W. Saybolt"
-      }
-     ]
-    },
-    {
-     "tank": "14",
-     "charts": [
-      {
-       "label": "Ullage chart · 7.00 API · gauge ht 49'-0 1/2\" · strapped 11/21/01",
-       "files": 3,
-       "table": "Ullage",
-       "api": "7.00",
-       "gaugeHt": "49'-0 1/2\"",
-       "strapped": "11/21/01",
-       "id": "c783",
-       "by": "Saybolt LP",
-       "corrections": "TABLE REVISED TO ACCOMMODATE CORRECTION IN CALCULATIONS 11/02."
-      }
-     ]
-    },
-    {
-     "tank": "15",
-     "charts": [
-      {
-       "label": "Ullage chart · 7.0 API · gauge ht 49'-0 3/4\" · strapped 11/21/01",
-       "files": 3,
-       "table": "Ullage",
-       "api": "7.0",
-       "gaugeHt": "49'-0 3/4\"",
-       "strapped": "11/21/01",
-       "id": "c784",
-       "by": "Saybolt LP"
-      }
-     ]
-    },
-    {
-     "tank": "16",
-     "charts": [
-      {
-       "label": "Ullage chart · 7.0 API · gauge ht 49'-0 1/8\" · strapped 11/21/01",
-       "files": 2,
-       "table": "Ullage",
-       "api": "7.0",
-       "gaugeHt": "49'-0 1/8\"",
-       "strapped": "11/21/01",
-       "id": "c785",
-       "by": "Saybolt LP"
-      }
-     ]
-    },
-    {
-     "tank": "17",
-     "charts": [
-      {
-       "label": "Ullage chart · 31.0 API · gauge ht 65'-1 3/4\" · strapped 05/02/08",
-       "files": 2,
-       "table": "Ullage",
-       "api": "31.0",
-       "gaugeHt": "65'-1 3/4\"",
-       "strapped": "05/02/08",
-       "id": "c786",
-       "by": "Saybolt LP"
-      }
-     ]
-    },
-    {
-     "tank": "21",
-     "charts": [
-      {
-       "label": "Innage chart · gauge ht 48'-1 5/8\"",
-       "files": 2,
-       "table": "Innage",
-       "gaugeHt": "48'-1 5/8\"",
-       "id": "c787",
-       "by": "E.W. Saybolt"
-      }
-     ]
-    },
-    {
-     "tank": "22",
-     "charts": [
-      {
-       "label": "Innage chart · 32.0 API · gauge ht 49' 11 3/4\"",
-       "files": 1,
-       "table": "Innage",
-       "api": "32.0",
-       "gaugeHt": "49' 11 3/4\"",
-       "id": "c788",
-       "by": "Atlantic Petroleum"
       }
      ]
     },
@@ -11718,6 +11569,98 @@
      "tank": "27",
      "charts": [
       {
+       "label": "Ullage chart · INTERNAL · gauge ht 49'-4 3/4\" · strapped 10/24/2006",
+       "files": 1,
+       "table": "Ullage",
+       "roof": "INTERNAL",
+       "gaugeHt": "49'-4 3/4\"",
+       "strapped": "10/24/2006",
+       "id": "c791",
+       "by": "Saybolt LP"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Sprague Lawrence",
+   "tanks": [
+    {
+     "tank": "7",
+     "charts": [
+      {
+       "label": "Innage chart · 32 API · gauge ht 45'-9 1/2\" · strapped 11/17/2025",
+       "files": 1,
+       "table": "Innage",
+       "api": "32",
+       "gaugeHt": "45'-9 1/2\"",
+       "strapped": "11/17/2025",
+       "id": "c776",
+       "by": "Saybolt LP"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ExxonMobil Staten Island",
+   "tanks": [
+    {
+     "tank": "10",
+     "charts": [
+      {
+       "label": "Ullage chart · 37.0 API · gauge ht 61'-10 7/8\" · strapped 11/25/80",
+       "files": 1,
+       "table": "Ullage",
+       "api": "37.0",
+       "gaugeHt": "61'-10 7/8\"",
+       "strapped": "11/25/80",
+       "id": "c781",
+       "by": "Intertek"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Commander Oyster Bay",
+   "tanks": [
+    {
+     "tank": "21",
+     "charts": [
+      {
+       "label": "Innage chart · gauge ht 48'-1 5/8\"",
+       "files": 2,
+       "table": "Innage",
+       "gaugeHt": "48'-1 5/8\"",
+       "id": "c787",
+       "by": "E.W. Saybolt"
+      }
+     ]
+    },
+    {
+     "tank": "22",
+     "charts": [
+      {
+       "label": "Innage chart · 32.0 API · gauge ht 49'-11 3/4\"",
+       "files": 1,
+       "table": "Innage",
+       "api": "32.0",
+       "gaugeHt": "49'-11 3/4\"",
+       "id": "c788",
+       "by": "Atlantic Petroleum"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Mobil Newburgh",
+   "tanks": [
+    {
+     "tank": "27",
+     "charts": [
+      {
        "label": "Innage chart · INTERNAL · 58.0 API · gauge ht 49'-11\" · strapped 10 April 1991",
        "files": 5,
        "table": "Innage",
@@ -11727,16 +11670,6 @@
        "strapped": "10 April 1991",
        "id": "c790",
        "by": "SGS"
-      },
-      {
-       "label": "Ullage chart · INTERNAL · gauge ht 49'-4 3/4\" · strapped 10/24/2006",
-       "files": 1,
-       "table": "Ullage",
-       "roof": "INTERNAL",
-       "gaugeHt": "49'-4 3/4\"",
-       "strapped": "10/24/2006",
-       "id": "c791",
-       "by": "Saybolt LP"
       }
      ]
     },
@@ -11757,18 +11690,6 @@
      ]
     },
     {
-     "tank": "29",
-     "charts": [
-      {
-       "label": "Innage chart · gauge ht None",
-       "files": 2,
-       "table": "Innage",
-       "gaugeHt": null,
-       "id": "c793"
-      }
-     ]
-    },
-    {
      "tank": "30",
      "charts": [
       {
@@ -11783,7 +11704,12 @@
        "by": "SGS"
       }
      ]
-    },
+    }
+   ]
+  },
+  {
+   "name": "Lorco Elizabeth",
+   "tanks": [
     {
      "tank": "32",
      "charts": [
@@ -11823,36 +11749,12 @@
        "corrections": "±13.44 gal per degree from 35.0 API"
       }
      ]
-    },
-    {
-     "tank": "36",
-     "charts": [
-      {
-       "label": "Innage chart · gauge ht 34'-7\" · strapped 1959",
-       "files": 1,
-       "table": "Innage",
-       "gaugeHt": "34'-7\"",
-       "strapped": "1959",
-       "id": "c798",
-       "by": "Laboratory Service"
-      }
-     ]
-    },
-    {
-     "tank": "37",
-     "charts": [
-      {
-       "label": "Innage chart · 27.9 API · gauge ht 34'-4 3/8\" · strapped 07/29/2016",
-       "files": 1,
-       "table": "Innage",
-       "api": "27.9",
-       "gaugeHt": "34'-4 3/8\"",
-       "strapped": "07/29/2016",
-       "id": "c799",
-       "by": "Saybolt LP"
-      }
-     ]
-    },
+    }
+   ]
+  },
+  {
+   "name": "Ravenswood Long Island City",
+   "tanks": [
     {
      "tank": "106",
      "charts": [
@@ -11866,7 +11768,12 @@
        "by": "AmSpec"
       }
      ]
-    },
+    }
+   ]
+  },
+  {
+   "name": "Gulf Linden",
+   "tanks": [
     {
      "tank": "112",
      "charts": [
@@ -11883,7 +11790,12 @@
        "corrections": "±12.0 gal per degree from 60 API"
       }
      ]
-    },
+    }
+   ]
+  },
+  {
+   "name": "Global Albany",
+   "tanks": [
     {
      "tank": "114",
      "charts": [
@@ -11901,6 +11813,27 @@
       }
      ]
     },
+    {
+     "tank": "T-115",
+     "charts": [
+      {
+       "label": "Innage chart · INTERNAL · 45.0 API · gauge ht 52'-9 1/4\" · strapped 07/06/2011",
+       "files": 1,
+       "table": "Innage",
+       "roof": "INTERNAL",
+       "api": "45.0",
+       "gaugeHt": "52'-9 1/4\"",
+       "strapped": "07/06/2011",
+       "id": "c825",
+       "by": "SGS"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Petroleum Fuel Baltimore",
+   "tanks": [
     {
      "tank": "175-15",
      "charts": [
@@ -11930,38 +11863,12 @@
        "by": "Saybolt LP"
       }
      ]
-    },
-    {
-     "tank": "752",
-     "charts": [
-      {
-       "label": "Innage chart · 35 API · gauge ht 54'-8\" · strapped 05/15/2024",
-       "files": 1,
-       "table": "Innage",
-       "api": "35",
-       "gaugeHt": "54'-8\"",
-       "strapped": "05/15/2024",
-       "id": "c806",
-       "by": "Saybolt LP"
-      }
-     ]
-    },
-    {
-     "tank": "768",
-     "charts": [
-      {
-       "label": "Innage chart · INTERNAL · 60.0 API · gauge ht 57'-4 1/8\" · strapped 10/01/2013",
-       "files": 1,
-       "table": "Innage",
-       "roof": "INTERNAL",
-       "api": "60.0",
-       "gaugeHt": "57'-4 1/8\"",
-       "strapped": "10/01/2013",
-       "id": "c807",
-       "by": "Saybolt LP"
-      }
-     ]
-    },
+    }
+   ]
+  },
+  {
+   "name": "NYPA Astoria",
+   "tanks": [
     {
      "tank": "840",
      "charts": [
@@ -11991,7 +11898,12 @@
        "by": "Saybolt LP"
       }
      ]
-    },
+    }
+   ]
+  },
+  {
+   "name": "Plum Island",
+   "tanks": [
     {
      "tank": "900",
      "charts": [
@@ -12004,12 +11916,7 @@
        "strapped": "08/22/1996",
        "id": "c810",
        "by": "Saybolt Inc."
-      }
-     ]
-    },
-    {
-     "tank": "900 Inn",
-     "charts": [
+      },
       {
        "label": "Innage chart · settings not recorded",
        "files": 1,
@@ -12053,156 +11960,6 @@
        "strapped": "10/09/1997",
        "id": "c814",
        "by": "Saybolt Inc."
-      }
-     ]
-    },
-    {
-     "tank": "1001",
-     "charts": [
-      {
-       "label": "Innage chart · 10 API · gauge ht 57'-3 1/4\" · strapped 04/07/2020",
-       "files": 2,
-       "table": "Innage",
-       "api": "10",
-       "gaugeHt": "57'-3 1/4\"",
-       "strapped": "04/07/2020",
-       "id": "c815",
-       "by": "Saybolt LP"
-      }
-     ]
-    },
-    {
-     "tank": "1203",
-     "charts": [
-      {
-       "label": "Ullage chart · INTERNAL · 60 API · gauge ht 52'-9\" · strapped 10/03/2024",
-       "files": 1,
-       "table": "Ullage",
-       "roof": "INTERNAL",
-       "api": "60",
-       "gaugeHt": "52'-9\"",
-       "strapped": "10/03/2024",
-       "id": "c816",
-       "by": "Saybolt LP"
-      }
-     ]
-    },
-    {
-     "tank": "2002",
-     "charts": [
-      {
-       "label": "Innage chart · 40.0 API · gauge ht 56'-7 3/4\" · strapped 12/27/2012",
-       "files": 1,
-       "table": "Innage",
-       "api": "40.0",
-       "gaugeHt": "56'-7 3/4\"",
-       "strapped": "12/27/2012",
-       "id": "c817",
-       "by": "Inspectorate"
-      }
-     ]
-    },
-    {
-     "tank": "2801",
-     "charts": [
-      {
-       "label": "Innage chart · 20.0 API · gauge ht 66'-9\" · strapped 05/16/2013",
-       "files": 1,
-       "table": "Innage",
-       "api": "20.0",
-       "gaugeHt": "66'-9\"",
-       "strapped": "05/16/2013",
-       "id": "c820",
-       "by": "Inspectorate"
-      },
-      {
-       "label": "Ullage chart · 20.0 API · gauge ht 56'-9\" · strapped 05/16/2013",
-       "files": 1,
-       "table": "Ullage",
-       "api": "20.0",
-       "gaugeHt": "56'-9\"",
-       "strapped": "05/16/2013",
-       "id": "c833",
-       "by": "Inspectorate"
-      }
-     ]
-    },
-    {
-     "tank": "4014",
-     "charts": [
-      {
-       "label": "Innage chart · INTERNAL · 28.0 API · gauge ht 60'-07\" · strapped 02/21/2019",
-       "files": 1,
-       "table": "Innage",
-       "roof": "INTERNAL",
-       "api": "28.0",
-       "gaugeHt": "60'-07\"",
-       "strapped": "02/21/2019",
-       "id": "c821",
-       "by": "AmSpec"
-      }
-     ]
-    },
-    {
-     "tank": "7501",
-     "charts": [
-      {
-       "label": "Ullage chart · INTERNAL · 17.0 API · gauge ht 62'-3 5/8\" · strapped 11/27/2024",
-       "files": 1,
-       "table": "Ullage",
-       "roof": "INTERNAL",
-       "api": "17.0",
-       "gaugeHt": "62'-3 5/8\"",
-       "strapped": "11/27/2024",
-       "id": "c822",
-       "by": "Detect Tank"
-      }
-     ]
-    },
-    {
-     "tank": "8069",
-     "charts": [
-      {
-       "label": "Ullage chart · 17.0 API · gauge ht 64'-1 3/4\" · strapped 02/04/2008",
-       "files": 2,
-       "table": "Ullage",
-       "api": "17.0",
-       "gaugeHt": "64'-1 3/4\"",
-       "strapped": "02/04/2008",
-       "id": "c823",
-       "by": "Intertek"
-      }
-     ]
-    },
-    {
-     "tank": "8562",
-     "charts": [
-      {
-       "label": "Ullage chart · CONE ROOF · 17.0 API · gauge ht 57'-10 3/8\" · strapped 12/19/2013",
-       "files": 2,
-       "table": "Ullage",
-       "roof": "CONE ROOF",
-       "api": "17.0",
-       "gaugeHt": "57'-10 3/8\"",
-       "strapped": "12/19/2013",
-       "id": "c824",
-       "by": "Precision Measurements"
-      }
-     ]
-    },
-    {
-     "tank": "T-115",
-     "charts": [
-      {
-       "label": "Innage chart · INTERNAL · 45.0 API · gauge ht 52'-9 1/4\" · strapped 07/06/2011",
-       "files": 1,
-       "table": "Innage",
-       "roof": "INTERNAL",
-       "api": "45.0",
-       "gaugeHt": "52'-9 1/4\"",
-       "strapped": "07/06/2011",
-       "id": "c825",
-       "by": "SGS"
       }
      ]
     }
