@@ -12885,6 +12885,31 @@
  ],
  "bargeInfo": [
   {
+   "name": "62257 FEDOR",
+   "entries": [
+    {
+     "fields": [
+      [
+       "Former name",
+       "New Hampshire"
+      ]
+     ]
+    }
+   ],
+   "compartments": [
+    "1P",
+    "1S",
+    "2P",
+    "2S",
+    "3P",
+    "3S",
+    "4P",
+    "4S",
+    "5P",
+    "5S"
+   ]
+  },
+  {
    "name": "650-4",
    "entries": [
     {
@@ -13829,6 +13854,10 @@
       [
        "Source",
        "Job workbooks mined Nov 2026"
+      ],
+      [
+       "Former name",
+       "RCM 262"
       ]
      ]
     }
@@ -15667,6 +15696,10 @@
       [
        "Source",
        "Job workbooks mined Nov 2026"
+      ],
+      [
+       "Former name",
+       "B 264"
       ]
      ]
     }
@@ -16549,6 +16582,10 @@
       [
        "Max capacity (bbls)",
        "27000"
+      ],
+      [
+       "Former name",
+       "DBL 24"
       ]
      ]
     }
@@ -17037,6 +17074,10 @@
       [
        "Source",
        "Job workbooks mined Nov 2026"
+      ],
+      [
+       "Former name",
+       "B225"
       ]
      ]
     }
