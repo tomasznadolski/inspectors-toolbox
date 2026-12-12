@@ -431,6 +431,8 @@ td.tagcell { font-weight: 700; }
 /* Terminal Maps + Shore Tank Examples */
 .term-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; }
 .tm-star { background: none; border: none; font-size: 22px; line-height: 1; color: #d9a441; cursor: pointer; padding: 2px 4px; }
+.term-star-btn { background: none; border: 1px solid var(--border, #3a4356); border-radius: 8px; font-size: 20px; line-height: 1; color: #d9a441; cursor: pointer; padding: 6px 10px; flex: 0 0 auto; }
+.term-star-btn:disabled { opacity: 0.35; cursor: default; }
 .term-sec { margin-top: 8px; }
 .term-sec-t { font-weight: 600; font-size: 13px; text-transform: uppercase; letter-spacing: .04em; opacity: .75; margin-bottom: 2px; }
 .term-notes { margin: 4px 0 0 18px; padding: 0; }

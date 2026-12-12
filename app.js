@@ -1701,8 +1701,10 @@
   fetch('data/strapping.json').then(function (r) { return r.json(); }).then(function (j) {
     LIB = j;
     LIB.terminals.forEach(function (t) { termByName[t.name] = t; });
-    var termItems = LIB.terminals.map(function (t) { return { value: t.name, label: t.name }; });
+    var termItems = termFavSorted(LIB.terminals.map(function (t) { return t.name; }))
+      .map(function (n) { return { value: n, label: termOptLabel(n) }; });
     fillSelect(document.getElementById('stTerminal'), termItems, 'Pick a terminal…');
+    wireTermStar('stTermStar', 'stTerminal');
     var tot = LIB.totals || {};
     document.getElementById('libStat').textContent = (tot.charts || 0).toLocaleString('en-US');
     document.getElementById('libStatSub').textContent =
@@ -2006,13 +2008,65 @@
   var TERMS = null, termFavs = [];
   try { termFavs = JSON.parse(localStorage.getItem('tbTermFavs') || '[]'); } catch (e) { termFavs = []; }
   function saveTermFavs() { try { localStorage.setItem('tbTermFavs', JSON.stringify(termFavs)); } catch (e) {} }
+  /* Starred terminals (owner's request, Dec 12 2026): one favorites list for
+     the whole app — star a terminal anywhere and it pins to the top of every
+     terminal picker (Strapping, Water History, Terminal Maps), in star order,
+     with the rest alphabetical. Stored per device in localStorage. */
+  function termFavSorted(names) {
+    var favs = termFavs.filter(function (n) { return names.indexOf(n) >= 0; });
+    var rest = names.filter(function (n) { return termFavs.indexOf(n) < 0; })
+      .sort(function (a, b) { return a.toLowerCase() < b.toLowerCase() ? -1 : 1; });
+    return favs.concat(rest);
+  }
+  function termOptLabel(name) { return (termFavs.indexOf(name) >= 0 ? '\u2605 ' : '') + name; }
+  function syncTermStarBtn(btn, sel) {
+    if (!btn || !sel) return;
+    var v = sel.value;
+    btn.textContent = (v && termFavs.indexOf(v) >= 0) ? '\u2605' : '\u2606';
+    btn.disabled = !v;
+  }
+  function toggleTermFav(name) {
+    if (!name) return;
+    var i = termFavs.indexOf(name);
+    if (i >= 0) termFavs.splice(i, 1); else termFavs.push(name);
+    saveTermFavs();
+    refreshTermPickers();
+  }
+  function refreshTermPickers() {
+    var st = document.getElementById('stTerminal');
+    if (st && LIB) {
+      var cur = st.value;
+      fillSelect(st, termFavSorted(LIB.terminals.map(function (t) { return t.name; }))
+        .map(function (n) { return { value: n, label: termOptLabel(n) }; }), 'Pick a terminal\u2026');
+      st.value = cur;
+    }
+    syncTermStarBtn(document.getElementById('stTermStar'), st);
+    var wt = document.getElementById('waterTerm');
+    if (wt && WATER) {
+      var wcur = wt.value;
+      wt.innerHTML = termFavSorted((WATER.terminals || []).map(function (t) { return t.name; }))
+        .map(function (n) { return '<option value="' + esc(n) + '">' + esc(termOptLabel(n)) + '</option>'; }).join('');
+      wt.value = wcur;
+    }
+    syncTermStarBtn(document.getElementById('waterTermStar'), wt);
+    if (TERMS) tmFillPick();
+    if (TERMS && document.getElementById('tmList')) renderTerms();
+  }
+  function wireTermStar(btnId, selId) {
+    var btn = document.getElementById(btnId), sel = document.getElementById(selId);
+    if (!btn || !sel || btn._wired) return;
+    btn._wired = true;
+    btn.addEventListener('click', function () { toggleTermFav(sel.value); });
+    sel.addEventListener('change', function () { syncTermStarBtn(btn, sel); });
+    syncTermStarBtn(btn, sel);
+  }
   function escT(s) { return String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;'); }
 
   function tmFillPick() {
     var s = document.getElementById('tmPick'); if (!s || !TERMS) return;
     var cur = s.value;
-    var names = TERMS.map(function (t) { return t.name; }).sort(function (a, b) { return a.toLowerCase() < b.toLowerCase() ? -1 : 1; });
-    s.innerHTML = '<option value="">All terminals</option>' + names.map(function (n) { return '<option value="' + escT(n) + '">' + escT(n) + '</option>'; }).join('');
+    var names = termFavSorted(TERMS.map(function (t) { return t.name; }));
+    s.innerHTML = '<option value="">All terminals</option>' + names.map(function (n) { return '<option value="' + escT(n) + '">' + escT(termOptLabel(n)) + '</option>'; }).join('');
     s.value = cur;
   }
   function initTermMaps() {
@@ -2047,9 +2101,7 @@
     }).join('') || '<p class="muted">No terminals match.</p>';
     list.querySelectorAll('.tm-star').forEach(function (b) {
       b.addEventListener('click', function () {
-        var name = b.getAttribute('data-term'), i = termFavs.indexOf(name);
-        if (i >= 0) termFavs.splice(i, 1); else termFavs.push(name);
-        saveTermFavs(); renderTerms();
+        toggleTermFav(b.getAttribute('data-term'));
       });
     });
     list.querySelectorAll('.term-map img').forEach(function (im) {
@@ -2063,7 +2115,9 @@
     fetch('data/water.json').then(function (r) { return r.json(); }).then(function (j) {
       WATER = j;
       var ts = document.getElementById('waterTerm');
-      ts.innerHTML = (WATER.terminals || []).map(function (t) { return '<option value="' + esc(t.name) + '">' + esc(t.name) + '</option>'; }).join('');
+      ts.innerHTML = termFavSorted((WATER.terminals || []).map(function (t) { return t.name; }))
+        .map(function (n) { return '<option value="' + esc(n) + '">' + esc(termOptLabel(n)) + '</option>'; }).join('');
+      wireTermStar('waterTermStar', 'waterTerm');
       ts.addEventListener('change', renderWater);
       document.getElementById('waterTank').addEventListener('change', renderWaterResult);
       renderWater();

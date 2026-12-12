@@ -77,7 +77,10 @@
         <p class="muted small">Every choice is a dropdown. The tank list only shows the picked terminal's tanks; the chart list only shows that tank's distinct charts.</p>
         <label class="field">
           <span>Terminal</span>
-          <select id="stTerminal"></select>
+          <div class="input-row">
+            <select id="stTerminal"></select>
+            <button type="button" class="term-star-btn" id="stTermStar" aria-label="Star terminal" title="Star this terminal — starred terminals stay on top of every terminal list">☆</button>
+          </div>
         </label>
         <label class="field">
           <span>Tank</span>
@@ -885,7 +888,10 @@
         <p class="muted small">Free-water readings from inventory workbooks and jobs. A reading of N/F means no water was found — that is a record. No entry means no record on file. Always check for water regardless.</p>
         <label class="field">
           <span>Terminal</span>
-          <select id="waterTerm"></select>
+          <div class="input-row">
+            <select id="waterTerm"></select>
+            <button type="button" class="term-star-btn" id="waterTermStar" aria-label="Star terminal" title="Star this terminal — starred terminals stay on top of every terminal list">☆</button>
+          </div>
         </label>
         <label class="field">
           <span>Tank</span>
