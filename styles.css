@@ -176,6 +176,10 @@ button.card.tool-link:hover{border-color:rgba(224,164,88,.45)}
   margin-top:10px; padding-top:10px; border-top:1px solid var(--border);
 }
 .calc-note{margin-top:10px; font-weight:600; color:var(--port)}
+.crit-flag{margin:0 0 10px; padding:10px 12px; border-radius:8px; font-weight:800; letter-spacing:.04em; text-align:center; color:#fff; background:#c0272d; border:2px solid #7d161b}
+.crit-warn{margin:0 0 10px; padding:10px 12px; border-radius:8px; font-weight:800; letter-spacing:.04em; text-align:center; color:#231300; background:#f59e0b; border:2px solid #9a6206}
+.crit-line-red{margin-top:10px; font-weight:700; color:#c0272d}
+.crit-line-orange{margin-top:10px; font-weight:700; color:#b45309}
 .notice{
   margin-top:14px; border:1px solid var(--port-border); color:var(--port);
   background:rgba(198,91,78,.06);

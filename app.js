@@ -516,8 +516,16 @@
       var zoneHit = null;
       (tbl.critZones || []).forEach(function (z) { if (g >= z[0] && g <= z[1]) zoneHit = z; });
       var inZone = !!zoneHit;
+      // Near-zone warning (owner's spec, Dec 12, 2026): within 6 inches
+      // below or above a printed critical-zone marker (and not inside it)
+      // gets an orange warning; inside the zone is red; otherwise nothing.
+      var nearZone = null;
+      if (!inZone) (tbl.critZones || []).forEach(function (z) {
+        if ((g >= z[0] - 6 && g < z[0]) || (g > z[1] && g <= z[1] + 6)) nearZone = z;
+      });
       var html = '';
       if (inZone) html += '<div class="crit-flag">IN CRITICAL ZONE</div>';
+      else if (nearZone) html += '<div class="crit-warn">WITHIN 6 IN OF CRITICAL ZONE</div>';
       if (r.method === 'fractions') html += fractionsBreakdownHTML('TOV', g, r, unit);
       else html += breakdownHTML('TOV', g, r, unit);
       html += methodHTML(r);
@@ -579,8 +587,11 @@
         }
       }
       if (inZone) {
-        html += '<div>The gauge falls inside this chart\'s critical zone (' + bgFmtGauge(zoneHit[0]) + ' to ' +
-          bgFmtGauge(zoneHit[1]) + ') — treat this TOV with the usual critical-zone caution.</div>';
+        html += '<div class="crit-line-red">The gauge falls inside this chart\'s critical zone (' + bgFmtGauge(zoneHit[0]) + ' to ' +
+          bgFmtGauge(zoneHit[1]) + ') — report it: a dispute is possible.</div>';
+      } else if (nearZone) {
+        html += '<div class="crit-line-orange">The gauge is within 6 inches of this chart\'s critical zone (' + bgFmtGauge(nearZone[0]) + ' to ' +
+          bgFmtGauge(nearZone[1]) + ') — report it: a dispute is possible.</div>';
       }
       res.innerHTML = html;
       res.hidden = false;
