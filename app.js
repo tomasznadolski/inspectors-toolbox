@@ -229,15 +229,14 @@
     if (ch.product) rows.push(['Product', ch.product]);
     if (ch.gaugeHt) rows.push(['Gauge height', ch.gaugeHt]);
     if (ch.strapped || ch.by) rows.push(['Strapped', (ch.strapped || '') + (ch.by ? (ch.strapped ? ' by ' : 'by ') + ch.by : '')]);
-    if (ch.corrections) rows.push(['Corrections', ch.corrections]);
     var tbl = TABLES && TABLES.tables ? TABLES.tables[ch.id] : null;
     if (tbl && tbl.critZones && tbl.critZones.length) {
       rows.push(['Critical zone', tbl.critZones.map(function (z, zi) {
         var lbl = tbl.critZones.length === 2 ? (zi === 0 ? 'Low ' : 'High ') : '';
         return lbl + bgFmtGauge(z[0]) + ' to ' + bgFmtGauge(z[1]);
       }).join(' · ')]);
-      if (tbl.critCorr) rows.push(['Critical zone correction', tbl.critCorr]);
     }
+    if (ch.corrections) rows.push(['Corrections', ch.corrections]);
     if (tbl && tbl.fractions && tbl.fractions.increments && tbl.fractions.increments['0.125'] != null) {
       // Volume of 1/8" of level on this tank — straight from the chart's
       // printed fractions table, never derived from the table's slope.
