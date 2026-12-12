@@ -10,7 +10,7 @@
     strapping: 'Strapping Charts', inforef: 'Barge Info and Reference', vessel: 'Vessel Calculations', vesseldocs: 'Vessel Document Checklist', work: 'Converters',
     bargecalc: 'Reinauer Barge Calculations', vef: 'VEF', guides: 'Guides & Checklists',
     instruments: 'Instruments', equip: 'Equipment Inventory', contacts: 'Contacts', draftmarks: 'Draft Marks',
-    apichapters: 'API Chapters', vocab: 'Vocabulary', more: 'More', termmaps: 'Terminal Maps', tankexamples: 'Shore Tank Examples', timelog: 'Time Log'
+    apichapters: 'API Chapters', vocab: 'Vocabulary', more: 'More', termmaps: 'Terminal Maps', tankexamples: 'Shore Tank Examples', timelog: 'Time Log', water: 'Water History'
   };
   var DOCK = ['strapping', 'inforef', 'bargecalc', 'instruments', 'more'];
   var HOME = 'strapping';
@@ -49,6 +49,7 @@
     if (page === 'contacts') initWork();
     if (page === 'termmaps') initTermMaps();
     if (page === 'tankexamples') initTankExamples();
+    if (page === 'water') initWater();
     if (page === 'timelog') initTimelog();
   }
 
@@ -2043,6 +2044,55 @@
     list.querySelectorAll('.term-map img').forEach(function (im) {
       im.addEventListener('click', function () { openOverlay(im.getAttribute('src')); });
     });
+  }
+
+  var WATER = null;
+  function initWater() {
+    if (WATER) { renderWater(); return; }
+    fetch('data/water.json').then(function (r) { return r.json(); }).then(function (j) {
+      WATER = j;
+      var ts = document.getElementById('waterTerm');
+      ts.innerHTML = (WATER.terminals || []).map(function (t) { return '<option value="' + esc(t.name) + '">' + esc(t.name) + '</option>'; }).join('');
+      ts.addEventListener('change', renderWater);
+      document.getElementById('waterTank').addEventListener('change', renderWaterResult);
+      renderWater();
+    }).catch(function () {});
+  }
+  function renderWater() {
+    if (!WATER) return;
+    var name = document.getElementById('waterTerm').value;
+    var term = (WATER.terminals || []).filter(function (t) { return t.name === name; })[0];
+    var sel = document.getElementById('waterTank');
+    sel.innerHTML = term ? term.tanks.map(function (tk) { return '<option value="' + esc(tk.tank) + '">Tank ' + esc(tk.tank) + '</option>'; }).join('') : '';
+    renderWaterResult();
+  }
+  function fmtWaterDate(iso) {
+    var p = String(iso || '').split('-');
+    if (p.length !== 3) return String(iso || '');
+    var months = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+    return months[parseInt(p[1], 10) - 1] + ' ' + parseInt(p[2], 10) + ', ' + p[0];
+  }
+  function renderWaterResult() {
+    var box = document.getElementById('waterResult');
+    if (!WATER) { box.hidden = true; return; }
+    var tname = document.getElementById('waterTerm').value;
+    var term = (WATER.terminals || []).filter(function (t) { return t.name === tname; })[0];
+    var tkname = document.getElementById('waterTank').value;
+    var tk = term ? term.tanks.filter(function (x) { return x.tank === tkname; })[0] : null;
+    if (!tk) { box.hidden = true; return; }
+    var last = (tk.readings || []).slice(0, 2);
+    var html = '<div class="work-block"><div class="work-head">' + esc(tname) + ' — Tank ' + esc(tk.tank) + '</div>';
+    if (!last.length) {
+      html += '<div class="work-line">No record</div>';
+    } else {
+      last.forEach(function (r) {
+        html += '<div class="work-line"><strong>' + esc(r.gauge) + '</strong> — ' + esc(fmtWaterDate(r.date)) + '</div>';
+      });
+      html += '<div class="work-line muted small">' + tk.readings.length + ' reading' + (tk.readings.length === 1 ? '' : 's') + ' on file — last two shown.</div>';
+    }
+    html += '</div>';
+    box.innerHTML = html;
+    box.hidden = false;
   }
 
   var TEX = null, teIdx = 0, teSwipeAt = 0;

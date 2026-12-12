@@ -37,6 +37,7 @@
         <button class="nav-item" data-nav="guides">Guides &amp; Checklists</button>
         <button class="nav-item" data-nav="guides" data-gmode-link="fieldbook">Field Book</button>
         <button class="nav-item" data-nav="termmaps">Terminal Maps</button>
+        <button class="nav-item" data-nav="water">Water History</button>
         <button class="nav-item" data-nav="tankexamples">Shore Tank Examples</button>
         <button class="nav-item" data-nav="draftmarks">Draft Marks</button>
         <button class="nav-item" data-nav="apichapters">API Chapters</button>
@@ -854,6 +855,7 @@
         <button class="card tool-link" data-nav="guides"><div class="tool-name">Guides &amp; Checklists</div><div class="muted small">Barge, ship and sampler guidelines, checklists, discrepancy steps.</div></button>
         <button class="card tool-link" data-nav="guides" data-gmode-link="fieldbook"><div class="tool-name">Field Book</div><div class="muted small">The field book and the paperwork admin rules — in Guides &amp; Checklists.</div></button>
         <button class="card tool-link" data-nav="termmaps"><div class="tool-name">Terminal Maps</div><div class="muted small">One card per terminal: phone numbers, gate PINs, notes, and the maps at full size.</div></button>
+        <button class="card tool-link" data-nav="water"><div class="tool-name">Water History</div><div class="muted small">Free-water readings by terminal and tank — the last two readings on record.</div></button>
         <button class="card tool-link" data-nav="tankexamples"><div class="tool-name">Shore Tank Examples</div><div class="muted small">A slideshow of shore tanks — types, roofs, internals and instruments.</div></button>
         <button class="card tool-link" data-nav="draftmarks"><div class="tool-name">Draft Marks</div><div class="muted small">Draft mark reading lessons.</div></button>
         <button class="card tool-link" data-nav="apichapters"><div class="tool-name">API Chapters</div><div class="muted small">API MPMS chapter summaries.</div></button>
@@ -874,6 +876,23 @@
         </label>
       </div>
       <div id="tmList"></div>
+    </section>
+
+    <!-- WATER HISTORY -->
+    <section class="page" id="page-water" hidden>
+      <div class="card">
+        <h2>Water History</h2>
+        <p class="muted small">Free-water readings from inventory workbooks and jobs. A reading of N/F means no water was found — that is a record. No entry means no record on file. Always check for water regardless.</p>
+        <label class="field">
+          <span>Terminal</span>
+          <select id="waterTerm"></select>
+        </label>
+        <label class="field">
+          <span>Tank</span>
+          <select id="waterTank"></select>
+        </label>
+        <div id="waterResult" class="result" hidden></div>
+      </div>
     </section>
 
     <!-- SHORE TANK EXAMPLES -->
