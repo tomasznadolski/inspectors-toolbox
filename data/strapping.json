@@ -9653,6 +9653,12 @@
        "id": "c817",
        "by": "Inspectorate"
       }
+     ],
+     "waterHistory": [
+      {
+       "date": "2026-08-31",
+       "gauge": "0-0-0"
+      }
      ]
     },
     {
@@ -9717,6 +9723,12 @@
        "strapped": "05/16/2013",
        "id": "c833",
        "by": "Inspectorate"
+      }
+     ],
+     "waterHistory": [
+      {
+       "date": "2026-08-31",
+       "gauge": "0-0-0"
       }
      ]
     }
@@ -11766,6 +11778,12 @@
        "strapped": "10/08/2019",
        "id": "c801",
        "by": "AmSpec"
+      }
+     ],
+     "waterHistory": [
+      {
+       "date": "2026-08-31",
+       "gauge": "0-0-0"
       }
      ]
     }
