@@ -21,6 +21,60 @@
       "status": "allowed",
       "registered": "2026-12-11",
       "note": "Approved by Tomasz Dec 11, 2026"
+    },
+    {
+      "first": "Gamal",
+      "last": "Abdelsamed",
+      "phones": [
+        "7323406120"
+      ],
+      "status": "awaiting request",
+      "note": "App link emailed Dec 11, 2026"
+    },
+    {
+      "first": "Ahmed",
+      "last": "Hegazi",
+      "phones": [
+        "7328741858"
+      ],
+      "status": "awaiting request",
+      "note": "App link emailed Dec 11, 2026"
+    },
+    {
+      "first": "Mohamed",
+      "last": "Elsawah",
+      "phones": [
+        "9086424810"
+      ],
+      "status": "awaiting request",
+      "note": "App link emailed Dec 11, 2026"
+    },
+    {
+      "first": "Phillip",
+      "last": "Pinto",
+      "phones": [
+        "9082428144"
+      ],
+      "status": "awaiting request",
+      "note": "App link emailed Dec 11, 2026"
+    },
+    {
+      "first": "Nicholas",
+      "last": "Lang",
+      "phones": [
+        "7324255173"
+      ],
+      "status": "awaiting request",
+      "note": "App link emailed Dec 11, 2026"
+    },
+    {
+      "first": "CJ",
+      "last": "Stahlhut",
+      "phones": [
+        "9087977820"
+      ],
+      "status": "awaiting request",
+      "note": "App link emailed Dec 11, 2026"
     }
   ],
   "roster": [
