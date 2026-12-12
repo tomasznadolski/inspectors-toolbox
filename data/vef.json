@@ -1110,13 +1110,6 @@
    "dischargeVef": "1.0013"
   },
   {
-   "name": "RCM 262",
-   "loadUpdated": "2026-09-17",
-   "loadVef": "0.9952",
-   "dischargeUpdated": "2026-09-18",
-   "dischargeVef": "0.9953"
-  },
-  {
    "name": "RCM 270",
    "loadUpdated": "2026-11-03",
    "loadVef": "1.0017",
