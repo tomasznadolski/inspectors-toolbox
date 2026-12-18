@@ -1,5 +1,5 @@
 {
-  "updated": "December 11, 2026",
+  "updated": "December 17, 2026",
   "users": [
     {
       "first": "Tomasz",
@@ -73,8 +73,9 @@
       "phones": [
         "9087977820"
       ],
-      "status": "awaiting request",
-      "note": "App link emailed Dec 11, 2026"
+      "status": "allowed",
+      "note": "Request filed; activated by Tomasz Dec 17, 2026",
+      "registered": "2026-12-17"
     }
   ],
   "roster": [
