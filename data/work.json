@@ -770,7 +770,10 @@
      "note": "Gauges to the nearest 1/4\""
     }
    ],
-   "method": "HERMetic"
+   "method": "HERMetic",
+   "formerNames": [
+    "B-25"
+   ]
   },
   {
    "name": "Bryant Sea",
@@ -6475,8 +6478,8 @@
    ]
   },
   {
-   "name": "FLACO",
-   "family": "FLACO",
+   "name": "TB 602",
+   "family": "TB",
    "sets": [
     {
      "label": "Reference gauge",
@@ -6530,49 +6533,50 @@
      "rows": [
       [
        "1P",
-       "24-6 5/8"
+       "24-6 7/8"
       ],
       [
        "1S",
-       "24-6 1/2"
+       "24-6 3/4"
       ],
       [
        "2P",
-       "24-7 1/8"
+       "24-7 1/4"
       ],
       [
        "2S",
-       "24-6 1/2"
+       "24-6 3/4"
       ],
       [
        "3P",
-       "24-7"
+       "24-6 3/8"
       ],
       [
        "3S",
-       "24-6 5/8"
+       "24-6 7/8"
       ],
       [
        "4P",
-       "24-11 1/4"
+       "24-11 3/8"
       ],
       [
        "4S",
-       "24-11 1/4"
+       "24-11 3/8"
       ],
       [
        "5P",
-       "24-9 1/8"
+       "24-9 3/8"
       ],
       [
        "5S",
-       "24-8 1/2"
+       "24-8 7/8"
       ]
      ]
     }
    ],
-   "method": "",
+   "method": "MMC",
    "formerNames": [
+    "FLACO",
     "B 264"
    ]
   },
@@ -13175,6 +13179,10 @@
       [
        "Max capacity (bbls)",
        "25000"
+      ],
+      [
+       "Former name",
+       "B-25"
       ]
      ]
     }
@@ -13851,6 +13859,30 @@
    "entries": [
     {
      "fields": [
+      [
+       "Gauge method",
+       "MMC"
+      ],
+      [
+       "Sample method",
+       "OPEN HATCH"
+      ],
+      [
+       "Product",
+       "CLEAN"
+      ],
+      [
+       "Empty draft",
+       "3-6 / 4-6"
+      ],
+      [
+       "Notes",
+       "4S cant lower eqiopment past 20ft or it will get stuck"
+      ],
+      [
+       "Max capacity (bbls)",
+       "62000"
+      ],
       [
        "Source",
        "Job workbooks mined Nov 2026"
@@ -15689,13 +15721,17 @@
    ]
   },
   {
-   "name": "FLACO",
+   "name": "TB 602",
    "entries": [
     {
      "fields": [
       [
        "Source",
        "Job workbooks mined Nov 2026"
+      ],
+      [
+       "Former name",
+       "FLACO"
       ],
       [
        "Former name",
@@ -16514,6 +16550,10 @@
       [
        "Former name",
        "UMS 284"
+      ],
+      [
+       "Former name",
+       "B 284"
       ]
      ]
     }
@@ -17125,6 +17165,10 @@
       [
        "Max capacity (bbls)",
        "60000"
+      ],
+      [
+       "Former name",
+       "B 252"
       ]
      ]
     }
@@ -17150,51 +17194,6 @@
       [
        "Empty draft",
        "3-0/ 4-0"
-      ]
-     ]
-    }
-   ],
-   "compartments": [
-    "1P",
-    "1S",
-    "2P",
-    "2S",
-    "3P",
-    "3S",
-    "4P",
-    "4S",
-    "5P",
-    "5S"
-   ]
-  },
-  {
-   "name": "RCM 262",
-   "entries": [
-    {
-     "fields": [
-      [
-       "Gauge method",
-       "MMC"
-      ],
-      [
-       "Sample method",
-       "OPEN HATCH"
-      ],
-      [
-       "Product",
-       "CLEAN"
-      ],
-      [
-       "Empty draft",
-       "3-6 / 4-6"
-      ],
-      [
-       "Notes",
-       "4S cant lower eqiopment past 20ft or it will get stuck"
-      ],
-      [
-       "Max capacity (bbls)",
-       "62000"
       ]
      ]
     }
