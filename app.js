@@ -2392,10 +2392,10 @@
     return 'mailto:tomasznadolski@live.com?subject=' + encodeURIComponent('Toolbox registration - ' + idt.first + ' ' + idt.last) + '&body=' + body;
   }
   async function check() {
-    var reg = document.getElementById('gateReg'), lock = document.getElementById('gateLock');
-    if (!reg || !lock) return;
+    var reg = document.getElementById('gateReg'), lock = document.getElementById('gateLock'), disc = document.getElementById('gateDisc');
+    if (!reg || !lock || !disc) return;
     var idt = identity();
-    if (!idt) { reg.style.display = 'flex'; lock.style.display = 'none'; return; }
+    if (!idt) { reg.style.display = 'flex'; lock.style.display = 'none'; disc.style.display = 'none'; return; }
     reg.style.display = 'none';
     var lic = null;
     try { var r = await fetch('data/licenses.json', { cache: 'no-store' }); if (r.ok) lic = await r.json(); } catch (e) {}
@@ -2421,7 +2421,16 @@
       try { status = localStorage.getItem('itGateStatus'); } catch (e) {}
       if (!status) status = 'pending';
     }
-    if (status === 'allowed') { lock.style.display = 'none'; return; }
+    if (status === 'allowed') {
+      var acked = false;
+      try { acked = localStorage.getItem('itDiscAck') === '1'; } catch (e) {}
+      if (acked) { lock.style.display = 'none'; disc.style.display = 'none'; return; }
+      lock.style.display = 'none';
+      document.getElementById('gateDiscName').textContent = idt.first + ' ' + idt.last + ' · ' + idt.phone;
+      disc.style.display = 'flex';
+      return;
+    }
+    disc.style.display = 'none';
     document.getElementById('gateName').textContent = idt.first + ' ' + idt.last + ' · ' + idt.phone;
     document.getElementById('gateDev').textContent = 'Device code: ' + deviceId() + ' (' + (idt.kind || deviceLabel()) + ')';
     document.getElementById('gateStatus').textContent = status === 'denied' ? 'Access denied' : 'Awaiting activation';
@@ -2439,11 +2448,17 @@
       var idt = { first: document.getElementById('gFirst').value.trim(), last: document.getElementById('gLast').value.trim(), phone: document.getElementById('gPhone').value.trim(), kind: kindEl ? kindEl.value : '' };
       if (!idt.first || !idt.last || !idt.phone) return;
       try { localStorage.setItem('itUser', JSON.stringify(idt)); } catch (err) {}
+      try { localStorage.setItem('itDiscAck', '1'); } catch (err) {}
       window.location.href = mailtoLink(idt);
       setTimeout(check, 600);
     });
     var rc = document.getElementById('gateRecheck');
     if (rc) rc.addEventListener('click', check);
+    var ack = document.getElementById('gateAck');
+    if (ack) ack.addEventListener('click', function () {
+      try { localStorage.setItem('itDiscAck', '1'); } catch (e) {}
+      window.location.reload();
+    });
     check();
   });
 })();

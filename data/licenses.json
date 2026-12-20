@@ -1,5 +1,5 @@
 {
-  "updated": "December 17, 2026",
+  "updated": "December 19, 2026",
   "users": [
     {
       "first": "Tomasz",
@@ -28,8 +28,9 @@
       "phones": [
         "7323406120"
       ],
-      "status": "awaiting request",
-      "note": "App link emailed Dec 11, 2026"
+      "status": "allowed",
+      "note": "Approved by Tomasz Dec 19, 2026",
+      "registered": "2026-12-19"
     },
     {
       "first": "Ahmed",
@@ -37,8 +38,9 @@
       "phones": [
         "7328741858"
       ],
-      "status": "awaiting request",
-      "note": "App link emailed Dec 11, 2026"
+      "status": "allowed",
+      "note": "Approved by Tomasz Dec 19, 2026",
+      "registered": "2026-12-19"
     },
     {
       "first": "Mohamed",
@@ -46,8 +48,9 @@
       "phones": [
         "9086424810"
       ],
-      "status": "awaiting request",
-      "note": "App link emailed Dec 11, 2026"
+      "status": "allowed",
+      "note": "Approved by Tomasz Dec 19, 2026",
+      "registered": "2026-12-19"
     },
     {
       "first": "Phillip",
@@ -55,8 +58,9 @@
       "phones": [
         "9082428144"
       ],
-      "status": "awaiting request",
-      "note": "App link emailed Dec 11, 2026"
+      "status": "allowed",
+      "note": "Approved by Tomasz Dec 19, 2026",
+      "registered": "2026-12-19"
     },
     {
       "first": "Nicholas",
@@ -64,8 +68,9 @@
       "phones": [
         "7324255173"
       ],
-      "status": "awaiting request",
-      "note": "App link emailed Dec 11, 2026"
+      "status": "allowed",
+      "note": "Approved by Tomasz Dec 19, 2026",
+      "registered": "2026-12-19"
     },
     {
       "first": "CJ",

@@ -961,6 +961,18 @@
     <button id="gateRecheck" class="gate-btn alt" type="button">Re-check status</button>
   </div>
 </div>
+<div id="gateDisc" class="gate" style="display:none">
+  <div class="gate-card">
+    <h2>Disclaimer</h2>
+    <p class="gate-sub" id="gateDiscName"></p>
+    <div class="gate-disclaimer">
+      <p class="gate-disc-title">Verify against the hard copy</p>
+      <p class="gate-disc-body">This app is a field aid only. All strapping chart information, reference data, and calculations must be verified against the official hard copies before use. If there is any difference, the hard copy governs.</p>
+    </div>
+    <p>Your access is approved. Press the button to acknowledge the disclaimer — the app then refreshes and opens.</p>
+    <button id="gateAck" class="gate-btn" type="button">I have read and acknowledge this disclaimer</button>
+  </div>
+</div>
 <style>
 .gate{position:fixed;inset:0;z-index:9999;background:#0b1220;align-items:center;justify-content:center;padding:18px}
 .gate-card{background:#131f38;border:1px solid #2a3a5f;border-radius:14px;padding:22px;max-width:380px;width:100%;color:#e8edf7;display:flex;flex-direction:column;gap:10px}
