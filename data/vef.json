@@ -1,7 +1,7 @@
 {
  "source": "AIMS VEF — November 2026 Data, East Coast Barge (December 2026 edition)",
  "edition": "December 2026 edition",
- "updated": "December 4, 2026",
+ "updated": "December 22, 2026",
  "barges": [
   {
    "name": "406",
@@ -257,9 +257,9 @@
   },
   {
    "name": "DEFIANT",
-   "loadUpdated": "2019-01-01",
-   "loadVef": "1.0000",
-   "dischargeUpdated": null,
+   "loadUpdated": "2025-10-05",
+   "loadVef": "1.0018",
+   "dischargeUpdated": "2025-10-09",
    "dischargeVef": "1.0000"
   },
   {
@@ -392,8 +392,8 @@
    "name": "DS 50",
    "loadUpdated": "2026-10-29",
    "loadVef": "0.9895",
-   "dischargeUpdated": "2026-10-05",
-   "dischargeVef": "0.9894"
+   "dischargeUpdated": "2026-11-06",
+   "dischargeVef": "0.9893"
   },
   {
    "name": "DS 51",
@@ -579,10 +579,10 @@
   },
   {
    "name": "DS 502",
-   "loadUpdated": "2026-09-14",
-   "loadVef": "0.9937",
-   "dischargeUpdated": "2026-09-22",
-   "dischargeVef": "0.9918"
+   "loadUpdated": "2026-11-13",
+   "loadVef": "0.9939",
+   "dischargeUpdated": "2026-11-12",
+   "dischargeVef": "0.9917"
   },
   {
    "name": "DS 503",
@@ -747,8 +747,8 @@
   },
   {
    "name": "Georgia",
-   "loadUpdated": "2026-10-01",
-   "loadVef": "1.0030",
+   "loadUpdated": "2026-11-01",
+   "loadVef": "1.0032",
    "dischargeUpdated": "2026-09-11",
    "dischargeVef": "1.0022"
   },
@@ -1110,6 +1110,13 @@
    "dischargeVef": "1.0013"
   },
   {
+   "name": "RCM 262",
+   "loadUpdated": "2026-09-17",
+   "loadVef": "0.9952",
+   "dischargeUpdated": "2026-09-18",
+   "dischargeVef": "0.9953"
+  },
+  {
    "name": "RCM 270",
    "loadUpdated": "2026-11-03",
    "loadVef": "1.0017",
@@ -1202,15 +1209,15 @@
   },
   {
    "name": "RTC 84",
-   "loadUpdated": "2026-10-27",
-   "loadVef": "0.9996",
-   "dischargeUpdated": "2026-10-27",
+   "loadUpdated": "2026-11-23",
+   "loadVef": "0.9997",
+   "dischargeUpdated": "2026-11-21",
    "dischargeVef": "0.9996"
   },
   {
    "name": "RTC 85",
-   "loadUpdated": "2026-10-15",
-   "loadVef": "0.9966",
+   "loadUpdated": "2026-11-11",
+   "loadVef": "0.9967",
    "dischargeUpdated": "2026-10-13",
    "dischargeVef": "0.9973"
   },
