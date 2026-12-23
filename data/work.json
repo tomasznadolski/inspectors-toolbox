@@ -1,7 +1,7 @@
 {
  "meta": {
-  "source": "Petroleum Inspector's Toolbox by TN \u2014 rev4 (Revision 4, 2025-06-16)",
-  "note": "Transcribed from the workbook as-is. Phone numbers are known to be partly outdated \u2014 dispatch roster update pending."
+  "source": "Petroleum Inspector's Toolbox by TN — rev4 (Revision 4, 2025-06-16)",
+  "note": "Transcribed from the workbook as-is. Phone numbers are known to be partly outdated — dispatch roster update pending."
  },
  "rhNote": "THESE REFERENCE HEIGHTS ARE FOR YOUR REFERENCE ONLY AND SHOULD BE VERIFIED WHEN ON THE BARGE",
  "rhNotes": [
@@ -15,14 +15,14 @@
   "***Many Bouchard barges are now running under Rose Cay Marine or \"RCM\"***"
  ],
  "methodNotes": [
-  "MMC \u2013 it is the yellow square unit (gas tight). We also have the black unit where the tape is exposed (restricted). There is also a green MMC unit ship Inspectors might see, often regarded as \u201cJapanese MMC\u201d.",
-  "HERMeric \u2013 it is the blue round unit (gas tight) with the slip on female connection. We also have one unit that measures in Feet which is grey in color and not blue.",
-  "TankTech \u2013 it is the black round unit some ships have. We do not own this unit but please do not mark \u201cHERMetic\u201d in your paperwork. Instead write TankTech. In Workbook you can choose \u201cOther\u201d and make sure to write in the comments \u201cTankTech\u201d.",
-  "You will see abriviation UTI on HERMetic instruments. That is basically how Honeywell advertises that their instruments measure \u201cU\u201d \u2013 Ullage, \u201cT\u201d \u2013 Temperature, \u201cI\u201d \u2013 Interface (water). Please understand that MMC also does those things and call it \u201cTRI mode\u201d, they are both \u201cUllage, Temperature, Interface\u201d instruments but one is called \u201cMMC\u201d and the other \u201cHERMetic\u201d. Please mark as such in your field books and in the workbooks."
+  "MMC – it is the yellow square unit (gas tight). We also have the black unit where the tape is exposed (restricted). There is also a green MMC unit ship Inspectors might see, often regarded as “Japanese MMC”.",
+  "HERMeric – it is the blue round unit (gas tight) with the slip on female connection. We also have one unit that measures in Feet which is grey in color and not blue.",
+  "TankTech – it is the black round unit some ships have. We do not own this unit but please do not mark “HERMetic” in your paperwork. Instead write TankTech. In Workbook you can choose “Other” and make sure to write in the comments “TankTech”.",
+  "You will see abriviation UTI on HERMetic instruments. That is basically how Honeywell advertises that their instruments measure “U” – Ullage, “T” – Temperature, “I” – Interface (water). Please understand that MMC also does those things and call it “TRI mode”, they are both “Ullage, Temperature, Interface” instruments but one is called “MMC” and the other “HERMetic”. Please mark as such in your field books and in the workbooks."
  ],
  "refHeights": [
   {
-   "name": "John Blanche",
+   "name": "JOHN BLANCHE",
    "family": "",
    "sets": [
     {
@@ -69,7 +69,7 @@
        "15-8 5/8"
       ]
      ],
-     "note": "Observed heights mined from job workbooks \u2014 baseline era (Nov 2025\u2013May 2026), jobs Tomasz opened or closed."
+     "note": "Observed heights mined from job workbooks — baseline era (Nov 2025–May 2026), jobs Tomasz opened or closed."
     }
    ],
    "method": "HANDLINE"
@@ -126,7 +126,7 @@
        "13-2 3/8"
       ]
      ],
-     "note": "Observed heights mined from job workbooks \u2014 mixed sources; baseline-era values preferred where available."
+     "note": "Observed heights mined from job workbooks — mixed sources; baseline-era values preferred where available."
     }
    ],
    "method": "HANDLINE"
@@ -248,7 +248,7 @@
        "17-10 1/8"
       ]
      ],
-     "note": "Observed heights mined from job workbooks \u2014 mixed sources; baseline-era values preferred where available."
+     "note": "Observed heights mined from job workbooks — mixed sources; baseline-era values preferred where available."
     }
    ],
    "method": "HERMetic"
@@ -354,7 +354,7 @@
        "16-4 1/2"
       ]
      ],
-     "note": "Observed heights mined from job workbooks \u2014 baseline era (Nov 2025\u2013May 2026), jobs Tomasz opened or closed."
+     "note": "Observed heights mined from job workbooks — baseline era (Nov 2025–May 2026), jobs Tomasz opened or closed."
     }
    ],
    "method": "BERGEN SYS"
@@ -455,7 +455,7 @@
        "27-3 5/8"
       ]
      ],
-     "note": "Observed heights mined from job workbooks \u2014 baseline era (Nov 2025\u2013May 2026), jobs Tomasz opened or closed. Tank 3S is an anomaly tank (bottom pipe near the manifold): job workbooks and the colleague file both read 27-1 there \u2014 a low 3S reading is real, not an error."
+     "note": "Observed heights mined from job workbooks — baseline era (Nov 2025–May 2026), jobs Tomasz opened or closed. Tank 3S is an anomaly tank (bottom pipe near the manifold): job workbooks and the colleague file both read 27-1 there — a low 3S reading is real, not an error."
     }
    ],
    "method": "MMC"
@@ -657,7 +657,7 @@
        "30-3"
       ]
      ],
-     "note": "Observed heights mined from job workbooks \u2014 baseline era (Nov 2025\u2013May 2026), jobs Tomasz opened or closed."
+     "note": "Observed heights mined from job workbooks — baseline era (Nov 2025–May 2026), jobs Tomasz opened or closed."
     }
    ],
    "method": "MMC"
@@ -758,7 +758,7 @@
        "30-2 5/8"
       ]
      ],
-     "note": "Observed heights mined from job workbooks \u2014 baseline era (Nov 2025\u2013May 2026), jobs Tomasz opened or closed."
+     "note": "Observed heights mined from job workbooks — baseline era (Nov 2025–May 2026), jobs Tomasz opened or closed."
     }
    ]
   },
@@ -858,7 +858,7 @@
        "31-1"
       ]
      ],
-     "note": "Observed heights mined from job workbooks \u2014 baseline era (Nov 2025\u2013May 2026), jobs Tomasz opened or closed."
+     "note": "Observed heights mined from job workbooks — baseline era (Nov 2025–May 2026), jobs Tomasz opened or closed."
     }
    ],
    "method": "MMC"
@@ -959,7 +959,7 @@
        "31-8 1/8"
       ]
      ],
-     "note": "Observed heights mined from job workbooks \u2014 baseline era (Nov 2025\u2013May 2026), jobs Tomasz opened or closed."
+     "note": "Observed heights mined from job workbooks — baseline era (Nov 2025–May 2026), jobs Tomasz opened or closed."
     }
    ],
    "method": "MMC"
@@ -1060,7 +1060,7 @@
        "33-3 3/8"
       ]
      ],
-     "note": "Observed heights mined from job workbooks \u2014 baseline era (Nov 2025\u2013May 2026), jobs Tomasz opened or closed."
+     "note": "Observed heights mined from job workbooks — baseline era (Nov 2025–May 2026), jobs Tomasz opened or closed."
     }
    ],
    "method": "MMC"
@@ -1161,7 +1161,7 @@
        "33-4 1/8"
       ]
      ],
-     "note": "Observed heights mined from job workbooks \u2014 later-era readings only, UNVERIFIED."
+     "note": "Observed heights mined from job workbooks — later-era readings only, UNVERIFIED."
     }
    ],
    "method": "MMC"
@@ -1262,7 +1262,7 @@
        "32-2"
       ]
      ],
-     "note": "Observed heights mined from job workbooks \u2014 baseline era (Nov 2025\u2013May 2026), jobs Tomasz opened or closed."
+     "note": "Observed heights mined from job workbooks — baseline era (Nov 2025–May 2026), jobs Tomasz opened or closed."
     }
    ],
    "method": "MMC"
@@ -1363,7 +1363,7 @@
        "33-7 1/4"
       ]
      ],
-     "note": "Observed heights mined from job workbooks \u2014 baseline era (Nov 2025\u2013May 2026), jobs Tomasz opened or closed."
+     "note": "Observed heights mined from job workbooks — baseline era (Nov 2025–May 2026), jobs Tomasz opened or closed."
     }
    ]
   },
@@ -1617,7 +1617,7 @@
        "32-2 3/4"
       ]
      ],
-     "note": "Observed heights mined from job workbooks \u2014 baseline era (Nov 2025\u2013May 2026), jobs Tomasz opened or closed."
+     "note": "Observed heights mined from job workbooks — baseline era (Nov 2025–May 2026), jobs Tomasz opened or closed."
     }
    ],
    "method": "MMC"
@@ -1728,7 +1728,7 @@
    "family": "RTC",
    "sets": [
     {
-     "label": "Reference heights \u2014 lower gauging point",
+     "label": "Reference heights — lower gauging point",
      "observed": false,
      "observedRows": null,
      "rows": [
@@ -1775,7 +1775,7 @@
      ]
     },
     {
-     "label": "Reference heights \u2014 standpipe point",
+     "label": "Reference heights — standpipe point",
      "observed": false,
      "observedRows": [
       [
@@ -2016,7 +2016,7 @@
        "33-7"
       ]
      ],
-     "note": "Observed heights mined from job workbooks \u2014 mixed sources; baseline-era values preferred where available."
+     "note": "Observed heights mined from job workbooks — mixed sources; baseline-era values preferred where available."
     }
    ],
    "method": "MMC"
@@ -2117,7 +2117,7 @@
        "33-7 5/8"
       ]
      ],
-     "note": "Observed heights mined from job workbooks \u2014 later-era readings only, UNVERIFIED."
+     "note": "Observed heights mined from job workbooks — later-era readings only, UNVERIFIED."
     }
    ],
    "method": "MMC"
@@ -2218,7 +2218,7 @@
        "33-7 1/4"
       ]
      ],
-     "note": "Observed heights mined from job workbooks \u2014 later-era readings only, UNVERIFIED."
+     "note": "Observed heights mined from job workbooks — later-era readings only, UNVERIFIED."
     }
    ],
    "method": "MMC"
@@ -2319,7 +2319,7 @@
        "41-0 1/4"
       ]
      ],
-     "note": "Observed heights mined from job workbooks \u2014 later-era readings only, UNVERIFIED."
+     "note": "Observed heights mined from job workbooks — later-era readings only, UNVERIFIED."
     }
    ],
    "method": "MMC"
@@ -2416,7 +2416,7 @@
        "38-9 1/2"
       ]
      ],
-     "note": "Observed heights mined from job workbooks \u2014 mixed sources; baseline-era values preferred where available."
+     "note": "Observed heights mined from job workbooks — mixed sources; baseline-era values preferred where available."
     }
    ],
    "method": "MMC"
@@ -2670,7 +2670,7 @@
        "19-1 3/4"
       ]
      ],
-     "note": "Observed heights mined from job workbooks \u2014 later-era readings only, UNVERIFIED."
+     "note": "Observed heights mined from job workbooks — later-era readings only, UNVERIFIED."
     }
    ],
    "method": "HANDLINE"
@@ -2739,7 +2739,7 @@
        "19-7 1/2"
       ]
      ],
-     "note": "Observed heights mined from job workbooks \u2014 later-era readings only, UNVERIFIED."
+     "note": "Observed heights mined from job workbooks — later-era readings only, UNVERIFIED."
     }
    ],
    "method": "HANDLINE"
@@ -2885,7 +2885,7 @@
        "16-4 1/4"
       ]
      ],
-     "note": "Observed heights mined from job workbooks \u2014 baseline era (Nov 2025\u2013May 2026), jobs Tomasz opened or closed."
+     "note": "Observed heights mined from job workbooks — baseline era (Nov 2025–May 2026), jobs Tomasz opened or closed."
     }
    ],
    "method": "HANDLINE"
@@ -3024,7 +3024,7 @@
        "16-4 1/2"
       ]
      ],
-     "note": "Observed heights mined from job workbooks \u2014 mixed sources; baseline-era values preferred where available."
+     "note": "Observed heights mined from job workbooks — mixed sources; baseline-era values preferred where available."
     }
    ],
    "method": "MMC"
@@ -3163,7 +3163,7 @@
        "19-8 1/8"
       ]
      ],
-     "note": "Observed heights mined from job workbooks \u2014 later-era readings only, UNVERIFIED."
+     "note": "Observed heights mined from job workbooks — later-era readings only, UNVERIFIED."
     }
    ],
    "method": "HANDLINE"
@@ -3365,7 +3365,7 @@
        "23-7 5/8"
       ]
      ],
-     "note": "Observed heights mined from job workbooks \u2014 later-era readings only, UNVERIFIED."
+     "note": "Observed heights mined from job workbooks — later-era readings only, UNVERIFIED."
     }
    ],
    "method": "MMC"
@@ -3466,7 +3466,7 @@
        "23-5 3/16"
       ]
      ],
-     "note": "Observed heights mined from job workbooks \u2014 later-era readings only, UNVERIFIED."
+     "note": "Observed heights mined from job workbooks — later-era readings only, UNVERIFIED."
     }
    ],
    "method": "MMC"
@@ -3655,7 +3655,7 @@
        "23-7 7/8"
       ]
      ],
-     "note": "Observed heights mined from job workbooks \u2014 baseline era (Nov 2025\u2013May 2026), jobs Tomasz opened or closed."
+     "note": "Observed heights mined from job workbooks — baseline era (Nov 2025–May 2026), jobs Tomasz opened or closed."
     }
    ],
    "method": "MMC"
@@ -3810,7 +3810,7 @@
        "23-8 1/8"
       ]
      ],
-     "note": "Observed heights mined from job workbooks \u2014 baseline era (Nov 2025\u2013May 2026), jobs Tomasz opened or closed."
+     "note": "Observed heights mined from job workbooks — baseline era (Nov 2025–May 2026), jobs Tomasz opened or closed."
     }
    ],
    "method": "MMC"
@@ -3870,7 +3870,7 @@
    "method": "HANDLINE"
   },
   {
-   "name": "DS - 59",
+   "name": "DS 59",
    "family": "DS",
    "sets": [
     {
@@ -4172,7 +4172,7 @@
        "16-3 3/4"
       ]
      ],
-     "note": "Observed heights mined from job workbooks \u2014 mixed sources; baseline-era values preferred where available."
+     "note": "Observed heights mined from job workbooks — mixed sources; baseline-era values preferred where available."
     }
    ],
    "method": "HANDLINE"
@@ -4369,7 +4369,7 @@
        "17-2"
       ]
      ],
-     "note": "Observed heights mined from job workbooks \u2014 later-era readings only, UNVERIFIED."
+     "note": "Observed heights mined from job workbooks — later-era readings only, UNVERIFIED."
     }
    ],
    "method": "HANDLINE"
@@ -4458,7 +4458,7 @@
        "16-5 1/2"
       ]
      ],
-     "note": "Observed heights mined from job workbooks \u2014 mixed sources; baseline-era values preferred where available."
+     "note": "Observed heights mined from job workbooks — mixed sources; baseline-era values preferred where available."
     }
    ]
   },
@@ -4788,7 +4788,7 @@
        "17-0 3/4"
       ]
      ],
-     "note": "Observed heights mined from job workbooks \u2014 later-era readings only, UNVERIFIED."
+     "note": "Observed heights mined from job workbooks — later-era readings only, UNVERIFIED."
     }
    ],
    "method": "HANDLINE"
@@ -4905,7 +4905,7 @@
        "19-1 1/4"
       ]
      ],
-     "note": "Observed heights mined from job workbooks \u2014 baseline era (Nov 2025\u2013May 2026), jobs Tomasz opened or closed."
+     "note": "Observed heights mined from job workbooks — baseline era (Nov 2025–May 2026), jobs Tomasz opened or closed."
     }
    ]
   },
@@ -5059,7 +5059,7 @@
        "23-7"
       ]
      ],
-     "note": "Observed heights mined from job workbooks \u2014 baseline era (Nov 2025\u2013May 2026), jobs Tomasz opened or closed."
+     "note": "Observed heights mined from job workbooks — baseline era (Nov 2025–May 2026), jobs Tomasz opened or closed."
     }
    ],
    "method": "MMC"
@@ -5214,7 +5214,7 @@
        "23-7 1/8"
       ]
      ],
-     "note": "Observed heights mined from job workbooks \u2014 baseline era (Nov 2025\u2013May 2026), jobs Tomasz opened or closed."
+     "note": "Observed heights mined from job workbooks — baseline era (Nov 2025–May 2026), jobs Tomasz opened or closed."
     }
    ],
    "method": "MMC"
@@ -5315,7 +5315,7 @@
        "22-8"
       ]
      ],
-     "note": "Observed heights mined from job workbooks \u2014 baseline era (Nov 2025\u2013May 2026), jobs Tomasz opened or closed."
+     "note": "Observed heights mined from job workbooks — baseline era (Nov 2025–May 2026), jobs Tomasz opened or closed."
     }
    ],
    "method": "HANDLINE"
@@ -5416,7 +5416,7 @@
        "23-6 7/8"
       ]
      ],
-     "note": "Observed heights mined from job workbooks \u2014 later-era readings only, UNVERIFIED."
+     "note": "Observed heights mined from job workbooks — later-era readings only, UNVERIFIED."
     }
    ],
    "method": "MMC"
@@ -5624,13 +5624,13 @@
        "25-4 7/8"
       ]
      ],
-     "note": "Observed heights mined from job workbooks \u2014 mixed sources; baseline-era values preferred where available."
+     "note": "Observed heights mined from job workbooks — mixed sources; baseline-era values preferred where available."
     }
    ],
    "method": "MMC"
   },
   {
-   "name": "Philadelphia",
+   "name": "PHILADELPHIA",
    "family": "",
    "sets": [
     {
@@ -5684,7 +5684,7 @@
    "method": "HANDLINE"
   },
   {
-   "name": "Georgia",
+   "name": "GEORGIA",
    "family": "",
    "sets": [
     {
@@ -5785,7 +5785,7 @@
    "method": "HANDLINE"
   },
   {
-   "name": "Houston",
+   "name": "HOUSTON",
    "family": "",
    "sets": [
     {
@@ -5876,66 +5876,13 @@
        "33-5 1/2"
       ]
      ],
-     "note": "Observed heights mined from job workbooks \u2014 later-era readings only, UNVERIFIED."
+     "note": "Observed heights mined from job workbooks — later-era readings only, UNVERIFIED."
     }
    ],
    "method": "MMC"
   },
   {
-   "name": "New Hampshire",
-   "family": "",
-   "sets": [
-    {
-     "label": "Reference heights",
-     "observed": false,
-     "observedRows": null,
-     "rows": [
-      [
-       "1P",
-       "32-5"
-      ],
-      [
-       "1S",
-       "32-5"
-      ],
-      [
-       "2P",
-       "32-5 1/4"
-      ],
-      [
-       "2S",
-       "32-6 1/4"
-      ],
-      [
-       "3P",
-       "32-5"
-      ],
-      [
-       "3S",
-       "32-5 1/4"
-      ],
-      [
-       "4P",
-       "32-8 1/2"
-      ],
-      [
-       "4S",
-       "32-8 1/4"
-      ],
-      [
-       "5P",
-       "32-5 1/4"
-      ],
-      [
-       "5S",
-       "32-5"
-      ]
-     ]
-    }
-   ]
-  },
-  {
-   "name": "Boston 25",
+   "name": "BOSTON 25",
    "family": "",
    "sets": [
     {
@@ -5989,7 +5936,7 @@
    "method": "HERMetic"
   },
   {
-   "name": "New York 30",
+   "name": "NEW YORK 30",
    "family": "",
    "sets": [
     {
@@ -6084,13 +6031,13 @@
        "17-10"
       ]
      ],
-     "note": "Observed heights mined from job workbooks \u2014 baseline era (Nov 2025\u2013May 2026), jobs Tomasz opened or closed."
+     "note": "Observed heights mined from job workbooks — baseline era (Nov 2025–May 2026), jobs Tomasz opened or closed."
     }
    ],
    "method": "MMC"
   },
   {
-   "name": "New England 29",
+   "name": "NEW ENGLAND 29",
    "family": "",
    "sets": [
     {
@@ -6145,13 +6092,13 @@
        "17-11 1/4"
       ]
      ],
-     "note": "Observed heights mined from job workbooks \u2014 later-era readings only, UNVERIFIED."
+     "note": "Observed heights mined from job workbooks — later-era readings only, UNVERIFIED."
     }
    ],
    "method": "HERMetic"
   },
   {
-   "name": "Long Island",
+   "name": "LONG ISLAND",
    "family": "",
    "sets": [
     {
@@ -6205,7 +6152,7 @@
    "method": "HANDLINE"
   },
   {
-   "name": "Port Chester",
+   "name": "PORT CHESTER",
    "family": "",
    "sets": [
     {
@@ -6242,7 +6189,7 @@
    ]
   },
   {
-   "name": "Patriot",
+   "name": "PATRIOT",
    "family": "",
    "sets": [
     {
@@ -6305,59 +6252,13 @@
        "8-6 3/8"
       ]
      ],
-     "note": "Observed heights mined from job workbooks \u2014 baseline era (Nov 2025\u2013May 2026), jobs Tomasz opened or closed."
+     "note": "Observed heights mined from job workbooks — baseline era (Nov 2025–May 2026), jobs Tomasz opened or closed."
     }
    ],
    "method": "HANDLINE"
   },
   {
-   "name": "Edwin Poling",
-   "family": "",
-   "sets": [
-    {
-     "label": "Reference heights",
-     "observed": false,
-     "observedRows": null,
-     "rows": [
-      [
-       "1P",
-       "17-6 1/2"
-      ],
-      [
-       "1S",
-       "17-7"
-      ],
-      [
-       "2P",
-       "17-6 1/4"
-      ],
-      [
-       "2S",
-       "17-6 3/4"
-      ],
-      [
-       "3P",
-       "17-6 1/2"
-      ],
-      [
-       "3S",
-       "17-7"
-      ],
-      [
-       "4P",
-       "17-6 3/4"
-      ],
-      [
-       "4S",
-       "17-7 1/4"
-      ]
-     ]
-    }
-   ],
-   "method": "MMC"
-  },
-  {
-   "name": "Noelle Cutler",
+   "name": "NOELLE CUTLER",
    "family": "",
    "sets": [
     {
@@ -6403,7 +6304,7 @@
    "method": "MMC"
   },
   {
-   "name": "Eva Leigh Cutler",
+   "name": "EVA LEIGH CUTLER",
    "family": "",
    "sets": [
     {
@@ -6554,10 +6455,13 @@
       ]
      ]
     }
+   ],
+   "formerNames": [
+    "New Hampshire"
    ]
   },
   {
-   "name": "Kirby 155-01",
+   "name": "KIRBY 155-01",
    "family": "",
    "sets": [
     {
@@ -6663,7 +6567,7 @@
    ]
   },
   {
-   "name": "Penn 92",
+   "name": "PENN 92",
    "family": "",
    "sets": [
     {
@@ -6717,7 +6621,7 @@
    "method": "HANDLINE"
   },
   {
-   "name": "Penn 410",
+   "name": "PENN 410",
    "family": "",
    "sets": [
     {
@@ -6770,7 +6674,7 @@
    ]
   },
   {
-   "name": "A 87",
+   "name": "A-87",
    "family": "",
    "sets": [
     {
@@ -6865,7 +6769,7 @@
        "30-11 1/8"
       ]
      ],
-     "note": "Observed heights mined from job workbooks \u2014 later-era readings only, UNVERIFIED."
+     "note": "Observed heights mined from job workbooks — later-era readings only, UNVERIFIED."
     }
    ],
    "method": "MMC"
@@ -6925,97 +6829,7 @@
    "method": "HANDLINE"
   },
   {
-   "name": "Noah RH",
-   "family": "",
-   "sets": [
-    {
-     "label": "Reference heights",
-     "observed": false,
-     "observedRows": null,
-     "rows": [
-      [
-       "1P",
-       "10-7 1/4"
-      ],
-      [
-       "1S",
-       "10-6 7/8"
-      ],
-      [
-       "2P",
-       "11-4 1/8"
-      ],
-      [
-       "2S",
-       "10-11 3/4"
-      ],
-      [
-       "3P",
-       "11-0."
-      ],
-      [
-       "3S",
-       "11-0 1/4"
-      ],
-      [
-       "4P",
-       "11-1 1/4"
-      ],
-      [
-       "4S",
-       "11-1 ."
-      ]
-     ]
-    }
-   ]
-  },
-  {
-   "name": "Noah OH",
-   "family": "",
-   "sets": [
-    {
-     "label": "Reference heights",
-     "observed": false,
-     "observedRows": null,
-     "rows": [
-      [
-       "1P",
-       "10-3 7/8"
-      ],
-      [
-       "1S",
-       "10-4 1/2"
-      ],
-      [
-       "2P",
-       "10-11 1/4"
-      ],
-      [
-       "2S",
-       "10-10 1/8"
-      ],
-      [
-       "3P",
-       "10-9 7/8"
-      ],
-      [
-       "3S",
-       "10-10 1/8"
-      ],
-      [
-       "4P",
-       "10-10 1/2"
-      ],
-      [
-       "4S",
-       "10-9 1/8"
-      ]
-     ]
-    }
-   ]
-  },
-  {
-   "name": "Barge #3",
+   "name": "BARGE #3",
    "family": "",
    "sets": [
     {
@@ -7078,7 +6892,7 @@
        "17-11 1/4"
       ]
      ],
-     "note": "Observed heights mined from job workbooks \u2014 mixed sources; baseline-era values preferred where available."
+     "note": "Observed heights mined from job workbooks — mixed sources; baseline-era values preferred where available."
     }
    ],
    "method": "HANDLINE"
@@ -7464,7 +7278,7 @@
        "17-11 1/8"
       ]
      ],
-     "note": "Observed heights mined from job workbooks \u2014 later-era readings only, UNVERIFIED."
+     "note": "Observed heights mined from job workbooks — later-era readings only, UNVERIFIED."
     }
    ],
    "method": "MMC"
@@ -7602,7 +7416,7 @@
        "32-4 1/4"
       ]
      ],
-     "note": "Observed heights mined from job workbooks \u2014 baseline era (Nov 2025\u2013May 2026), jobs Tomasz opened or closed."
+     "note": "Observed heights mined from job workbooks — baseline era (Nov 2025–May 2026), jobs Tomasz opened or closed."
     }
    ],
    "method": "MMC"
@@ -7703,7 +7517,7 @@
        "32-4 1/4"
       ]
      ],
-     "note": "Observed heights mined from job workbooks \u2014 later-era readings only, UNVERIFIED."
+     "note": "Observed heights mined from job workbooks — later-era readings only, UNVERIFIED."
     }
    ],
    "method": "MMC"
@@ -7966,7 +7780,7 @@
        "32-3 7/8"
       ]
      ],
-     "note": "Observed heights mined from job workbooks \u2014 later-era readings only, UNVERIFIED."
+     "note": "Observed heights mined from job workbooks — later-era readings only, UNVERIFIED."
     }
    ],
    "method": "HERMetic"
@@ -8237,7 +8051,7 @@
    ]
   },
   {
-   "name": "B220",
+   "name": "B 220",
    "family": "B",
    "sets": [
     {
@@ -8315,7 +8129,7 @@
    "method": "MMC"
   },
   {
-   "name": "B225",
+   "name": "B 225",
    "family": "B",
    "sets": [
     {
@@ -8439,59 +8253,6 @@
       [
        "5S",
        "21-2 5/8"
-      ]
-     ]
-    }
-   ]
-  },
-  {
-   "name": "B 264",
-   "family": "B",
-   "sets": [
-    {
-     "label": "Reference heights",
-     "observed": false,
-     "observedRows": null,
-     "rows": [
-      [
-       "1P",
-       "24-6 1/4"
-      ],
-      [
-       "1S",
-       "24-6 1/2"
-      ],
-      [
-       "2P",
-       "24-7"
-      ],
-      [
-       "2S",
-       "24-6"
-      ],
-      [
-       "3P",
-       "24-7"
-      ],
-      [
-       "3S",
-       "24-6 1/4"
-      ],
-      [
-       "4P",
-       "24-11 1/4"
-      ],
-      [
-       "4S",
-       "24-11 1/4"
-      ],
-      [
-       "5P",
-       "24-9"
-      ],
-      [
-       "5S",
-       "24-8 1/2"
       ]
      ]
     }
@@ -8638,7 +8399,7 @@
        "23-7 1/8"
       ]
      ],
-     "note": "Observed heights mined from job workbooks \u2014 baseline era (Nov 2025\u2013May 2026), jobs Tomasz opened or closed."
+     "note": "Observed heights mined from job workbooks — baseline era (Nov 2025–May 2026), jobs Tomasz opened or closed."
     }
    ],
    "method": "MMC"
@@ -8698,7 +8459,7 @@
    "method": "MMC"
   },
   {
-   "name": "Bryant Sea",
+   "name": "BRYANT SEA",
    "family": "SEA",
    "sets": [
     {
@@ -8759,7 +8520,7 @@
    ]
   },
   {
-   "name": "Chabria Sea",
+   "name": "CHABRIA SEA",
    "family": "SEA",
    "sets": [
     {
@@ -8813,7 +8574,7 @@
    "method": "HANDLINE"
   },
   {
-   "name": "Chrestensen Sea",
+   "name": "CHRESTENSEN SEA",
    "family": "SEA",
    "sets": [
     {
@@ -8871,7 +8632,7 @@
    "method": "HANDLINE"
   },
   {
-   "name": "Gruber Sea",
+   "name": "GRUBER SEA",
    "family": "SEA",
    "sets": [
     {
@@ -8932,7 +8693,7 @@
    ]
   },
   {
-   "name": "Richardson Sea",
+   "name": "RICHARDSON SEA",
    "family": "SEA",
    "sets": [
     {
@@ -8990,7 +8751,7 @@
    "method": "HANDLINE"
   },
   {
-   "name": "Stoddard Sea",
+   "name": "STODDARD SEA",
    "family": "SEA",
    "sets": [
     {
@@ -9085,7 +8846,7 @@
        "16-4 1/4"
       ]
      ],
-     "note": "Observed heights mined from job workbooks \u2014 baseline era (Nov 2025\u2013May 2026), jobs Tomasz opened or closed."
+     "note": "Observed heights mined from job workbooks — baseline era (Nov 2025–May 2026), jobs Tomasz opened or closed."
     }
    ],
    "method": "HANDLINE"
@@ -9264,7 +9025,7 @@
        "14-0 1/4"
       ]
      ],
-     "note": "Observed heights mined from job workbooks \u2014 later-era readings only, UNVERIFIED."
+     "note": "Observed heights mined from job workbooks — later-era readings only, UNVERIFIED."
     }
    ],
    "method": "HERMetic",
@@ -9405,7 +9166,7 @@
    "method": "HERMetic"
   },
   {
-   "name": "Chemical Transporter",
+   "name": "CHEMICAL TRANSPORTER",
    "family": "SEA",
    "sets": [
     {
@@ -9500,12 +9261,12 @@
        "40-3 5/8"
       ]
      ],
-     "note": "Observed heights mined from job workbooks \u2014 baseline era (Nov 2025\u2013May 2026), jobs Tomasz opened or closed."
+     "note": "Observed heights mined from job workbooks — baseline era (Nov 2025–May 2026), jobs Tomasz opened or closed."
     }
    ]
   },
   {
-   "name": "Petrochem Trader",
+   "name": "PETROCHEM TRADER",
    "family": "SEA",
    "sets": [
     {
@@ -9552,13 +9313,13 @@
        "39-5 7/8"
       ]
      ],
-     "note": "Observed heights mined from job workbooks \u2014 later-era readings only, UNVERIFIED."
+     "note": "Observed heights mined from job workbooks — later-era readings only, UNVERIFIED."
     }
    ],
    "method": "HERMetic"
   },
   {
-   "name": "Petrochem Producer",
+   "name": "PETROCHEM PRODUCER",
    "family": "SEA",
    "sets": [
     {
@@ -9612,7 +9373,7 @@
    "method": "HERMetic"
   },
   {
-   "name": "Dr. Robert J. Beall",
+   "name": "DR. ROBERT J. BEALL",
    "family": "SEA",
    "sets": [
     {
@@ -9674,7 +9435,7 @@
    "method": "HERMetic"
   },
   {
-   "name": "Crowley 650-1",
+   "name": "CROWLEY 650-1",
    "family": "SEA",
    "sets": [
     {
@@ -9807,13 +9568,13 @@
        "13-11 3/4"
       ]
      ],
-     "note": "Observed heights mined from job workbooks \u2014 later-era readings only, UNVERIFIED."
+     "note": "Observed heights mined from job workbooks — later-era readings only, UNVERIFIED."
     }
    ],
    "method": "HERMetic"
   },
   {
-   "name": "FIGHT MULTIPLE MYELOMA",
+   "name": "ATB 852",
    "family": "SEA",
    "sets": [
     {
@@ -9924,16 +9685,16 @@
        "28-5 1/8"
       ]
      ],
-     "note": "Observed heights mined from job workbooks \u2014 baseline era (Nov 2025\u2013May 2026), jobs Tomasz opened or closed."
+     "note": "Observed heights mined from job workbooks — baseline era (Nov 2025–May 2026), jobs Tomasz opened or closed."
     }
    ],
    "method": "MMC",
    "formerNames": [
-    "ATB 852"
+    "FIGHT MULTIPLE MYELOMA"
    ]
   },
   {
-   "name": "GM- 6506",
+   "name": "GM 6506",
    "family": "GM",
    "sets": [
     {
@@ -9995,7 +9756,7 @@
    "method": "HERMetic"
   },
   {
-   "name": "GM-6508",
+   "name": "GM 6508",
    "family": "GM",
    "sets": [
     {
@@ -10106,13 +9867,13 @@
        "28-5"
       ]
      ],
-     "note": "Observed heights mined from job workbooks \u2014 mixed sources; baseline-era values preferred where available."
+     "note": "Observed heights mined from job workbooks — mixed sources; baseline-era values preferred where available."
     }
    ],
    "method": "HERMetic"
   },
   {
-   "name": "GM- 8001",
+   "name": "GM 8001",
    "family": "GM",
    "sets": [
     {
@@ -10223,7 +9984,7 @@
        "26-9 3/4"
       ]
      ],
-     "note": "Observed heights mined from job workbooks \u2014 later-era readings only, UNVERIFIED."
+     "note": "Observed heights mined from job workbooks — later-era readings only, UNVERIFIED."
     }
    ]
   },
@@ -10377,7 +10138,7 @@
        "37-4 7/8"
       ]
      ],
-     "note": "Observed heights mined from job workbooks \u2014 later-era readings only, UNVERIFIED."
+     "note": "Observed heights mined from job workbooks — later-era readings only, UNVERIFIED."
     }
    ],
    "method": "HERMetic"
@@ -10506,7 +10267,7 @@
        "16-8"
       ]
      ],
-     "note": "Observed heights mined from job workbooks \u2014 later-era readings only, UNVERIFIED."
+     "note": "Observed heights mined from job workbooks — later-era readings only, UNVERIFIED."
     }
    ],
    "method": "",
@@ -10657,13 +10418,13 @@
        "33-5 3/4"
       ]
      ],
-     "note": "Observed heights mined from job workbooks \u2014 later-era readings only, UNVERIFIED."
+     "note": "Observed heights mined from job workbooks — later-era readings only, UNVERIFIED."
     }
    ],
    "method": ""
   },
   {
-   "name": "DOUBLE SKIN 662",
+   "name": "DS 662",
    "family": "DOUBLE",
    "sets": [
     {
@@ -10757,13 +10518,13 @@
        "24-8 1/2"
       ]
      ],
-     "note": "Observed heights mined from job workbooks \u2014 later-era readings only, UNVERIFIED."
+     "note": "Observed heights mined from job workbooks — later-era readings only, UNVERIFIED."
     }
    ],
    "method": ""
   },
   {
-   "name": "DOUBLE SKIN 552",
+   "name": "DS 552",
    "family": "DOUBLE",
    "sets": [
     {
@@ -10873,13 +10634,13 @@
        "27-10 3/4"
       ]
      ],
-     "note": "Observed heights mined from job workbooks \u2014 later-era readings only, UNVERIFIED."
+     "note": "Observed heights mined from job workbooks — later-era readings only, UNVERIFIED."
     }
    ],
    "method": ""
   },
   {
-   "name": "DOUBLE SKIN 550",
+   "name": "DS 550",
    "family": "DOUBLE",
    "sets": [
     {
@@ -10989,7 +10750,7 @@
        "27-11 1/8"
       ]
      ],
-     "note": "Observed heights mined from job workbooks \u2014 mixed sources; baseline-era values preferred where available."
+     "note": "Observed heights mined from job workbooks — mixed sources; baseline-era values preferred where available."
     }
    ],
    "method": "",
@@ -11093,7 +10854,7 @@
        "25-2 3/8"
       ]
      ],
-     "note": "Observed heights mined from job workbooks \u2014 later-era readings only, UNVERIFIED."
+     "note": "Observed heights mined from job workbooks — later-era readings only, UNVERIFIED."
     }
    ],
    "method": ""
@@ -11193,7 +10954,7 @@
        "29-8"
       ]
      ],
-     "note": "Observed heights mined from job workbooks \u2014 later-era readings only, UNVERIFIED."
+     "note": "Observed heights mined from job workbooks — later-era readings only, UNVERIFIED."
     }
    ],
    "method": ""
@@ -11289,7 +11050,7 @@
        "39-9 3/8"
       ]
      ],
-     "note": "Observed heights mined from job workbooks \u2014 later-era readings only, UNVERIFIED."
+     "note": "Observed heights mined from job workbooks — later-era readings only, UNVERIFIED."
     }
    ],
    "method": ""
@@ -11373,7 +11134,7 @@
        "17-6 7/8"
       ]
      ],
-     "note": "Observed heights mined from job workbooks \u2014 baseline era (Nov 2025\u2013May 2026), jobs Tomasz opened or closed."
+     "note": "Observed heights mined from job workbooks — baseline era (Nov 2025–May 2026), jobs Tomasz opened or closed."
     }
    ],
    "method": ""
@@ -11425,16 +11186,14 @@
        "12-4 7/8"
       ]
      ],
-     "note": "Observed heights mined from job workbooks \u2014 baseline era (Nov 2025\u2013May 2026), jobs Tomasz opened or closed."
+     "note": "Observed heights mined from job workbooks — baseline era (Nov 2025–May 2026), jobs Tomasz opened or closed."
     }
    ],
    "method": "",
-   "formerNames": [
-    "John Joseph"
-   ]
+   "formerNames": []
   },
   {
-   "name": "Double Skin 37",
+   "name": "DS 37",
    "family": "DOUBLE",
    "sets": [
     {
@@ -11528,7 +11287,7 @@
        "23-7"
       ]
      ],
-     "note": "Observed heights mined from job workbooks \u2014 baseline era (Nov 2025\u2013May 2026), jobs Tomasz opened or closed."
+     "note": "Observed heights mined from job workbooks — baseline era (Nov 2025–May 2026), jobs Tomasz opened or closed."
     }
    ],
    "method": ""
@@ -11604,7 +11363,7 @@
        "16-4 5/8"
       ]
      ],
-     "note": "Observed heights mined from job workbooks \u2014 baseline era (Nov 2025\u2013May 2026), jobs Tomasz opened or closed."
+     "note": "Observed heights mined from job workbooks — baseline era (Nov 2025–May 2026), jobs Tomasz opened or closed."
     }
    ],
    "method": ""
@@ -11720,7 +11479,7 @@
        "25-8 3/8"
       ]
      ],
-     "note": "Observed heights mined from job workbooks \u2014 mixed sources; baseline-era values preferred where available."
+     "note": "Observed heights mined from job workbooks — mixed sources; baseline-era values preferred where available."
     }
    ],
    "method": ""
@@ -11788,13 +11547,13 @@
        "38-4 7/8"
       ]
      ],
-     "note": "Observed heights mined from job workbooks \u2014 mixed sources; baseline-era values preferred where available."
+     "note": "Observed heights mined from job workbooks — mixed sources; baseline-era values preferred where available."
     }
    ],
    "method": ""
   },
   {
-   "name": "PENN NO 80",
+   "name": "PENN 80",
    "family": "PENN",
    "sets": [
     {
@@ -11876,13 +11635,13 @@
        "29-6 1/4"
       ]
      ],
-     "note": "Observed heights mined from job workbooks \u2014 baseline era (Nov 2025\u2013May 2026), jobs Tomasz opened or closed."
+     "note": "Observed heights mined from job workbooks — baseline era (Nov 2025–May 2026), jobs Tomasz opened or closed."
     }
    ],
    "method": ""
   },
   {
-   "name": "Connecticut",
+   "name": "CONNECTICUT",
    "family": "CONNECTICUT",
    "sets": [
     {
@@ -11992,7 +11751,7 @@
        "18-11 3/4"
       ]
      ],
-     "note": "Observed heights mined from job workbooks \u2014 baseline era (Nov 2025\u2013May 2026), jobs Tomasz opened or closed."
+     "note": "Observed heights mined from job workbooks — baseline era (Nov 2025–May 2026), jobs Tomasz opened or closed."
     }
    ],
    "method": ""
@@ -12028,7 +11787,7 @@
        "40-7 1/2"
       ]
      ],
-     "note": "Observed heights mined from job workbooks \u2014 mixed sources; baseline-era values preferred where available."
+     "note": "Observed heights mined from job workbooks — mixed sources; baseline-era values preferred where available."
     }
    ],
    "method": ""
@@ -12072,7 +11831,7 @@
        "39-6"
       ]
      ],
-     "note": "Observed heights mined from job workbooks \u2014 mixed sources; baseline-era values preferred where available."
+     "note": "Observed heights mined from job workbooks — mixed sources; baseline-era values preferred where available."
     }
    ],
    "method": ""
@@ -12124,13 +11883,13 @@
        "40-1 1/4"
       ]
      ],
-     "note": "Observed heights mined from job workbooks \u2014 baseline era (Nov 2025\u2013May 2026), jobs Tomasz opened or closed."
+     "note": "Observed heights mined from job workbooks — baseline era (Nov 2025–May 2026), jobs Tomasz opened or closed."
     }
    ],
    "method": ""
   },
   {
-   "name": "DOUBLE SKIN 502",
+   "name": "DS 502",
    "family": "DOUBLE",
    "sets": [
     {
@@ -12224,13 +11983,13 @@
        "23-8 1/2"
       ]
      ],
-     "note": "Observed heights mined from job workbooks \u2014 baseline era (Nov 2025\u2013May 2026), jobs Tomasz opened or closed."
+     "note": "Observed heights mined from job workbooks — baseline era (Nov 2025–May 2026), jobs Tomasz opened or closed."
     }
    ],
    "method": ""
   },
   {
-   "name": "DOUBLE SKIN 58",
+   "name": "DS 58",
    "family": "DOUBLE",
    "sets": [
     {
@@ -12324,7 +12083,7 @@
        "23-8"
       ]
      ],
-     "note": "Observed heights mined from job workbooks \u2014 baseline era (Nov 2025\u2013May 2026), jobs Tomasz opened or closed."
+     "note": "Observed heights mined from job workbooks — baseline era (Nov 2025–May 2026), jobs Tomasz opened or closed."
     }
    ],
    "method": ""
@@ -12440,7 +12199,7 @@
        "27-10 3/4"
       ]
      ],
-     "note": "Observed heights mined from job workbooks \u2014 baseline era (Nov 2025\u2013May 2026), jobs Tomasz opened or closed."
+     "note": "Observed heights mined from job workbooks — baseline era (Nov 2025–May 2026), jobs Tomasz opened or closed."
     }
    ],
    "method": "",
@@ -12449,7 +12208,7 @@
    ]
   },
   {
-   "name": "FLACO",
+   "name": "TB 602",
    "family": "FLACO",
    "sets": [
     {
@@ -12543,10 +12302,98 @@
        "24-8 1/2"
       ]
      ],
-     "note": "Observed heights mined from job workbooks \u2014 later-era readings only, UNVERIFIED."
+     "note": "Observed heights mined from job workbooks — later-era readings only, UNVERIFIED."
     }
    ],
-   "method": ""
+   "method": "",
+   "formerNames": [
+    "FLACO",
+    "B 264"
+   ]
+  },
+  {
+   "name": "NOAH",
+   "family": "",
+   "sets": [
+    {
+     "label": "Reference heights",
+     "observed": false,
+     "observedRows": null,
+     "rows": [
+      [
+       "1P",
+       "10-7 1/4"
+      ],
+      [
+       "1S",
+       "10-6 7/8"
+      ],
+      [
+       "2P",
+       "11-4 1/8"
+      ],
+      [
+       "2S",
+       "10-11 3/4"
+      ],
+      [
+       "3P",
+       "11-0."
+      ],
+      [
+       "3S",
+       "11-0 1/4"
+      ],
+      [
+       "4P",
+       "11-1 1/4"
+      ],
+      [
+       "4S",
+       "11-1 ."
+      ]
+     ]
+    },
+    {
+     "label": "Observed heights",
+     "observed": true,
+     "observedRows": null,
+     "rows": [
+      [
+       "1P",
+       "10-3 7/8"
+      ],
+      [
+       "1S",
+       "10-4 1/2"
+      ],
+      [
+       "2P",
+       "10-11 1/4"
+      ],
+      [
+       "2S",
+       "10-10 1/8"
+      ],
+      [
+       "3P",
+       "10-9 7/8"
+      ],
+      [
+       "3S",
+       "10-10 1/8"
+      ],
+      [
+       "4P",
+       "10-10 1/2"
+      ],
+      [
+       "4S",
+       "10-9 1/8"
+      ]
+     ]
+    }
+   ]
   }
  ],
  "bargeInfo": [
@@ -12718,7 +12565,7 @@
    ]
   },
   {
-   "name": "Barge #3",
+   "name": "BARGE #3",
    "entries": [
     {
      "fields": [
@@ -12916,7 +12763,7 @@
    ]
   },
   {
-   "name": "Crowley 650-1",
+   "name": "CROWLEY 650-1",
    "entries": [
     {
      "fields": [
@@ -13316,7 +13163,7 @@
    ]
   },
   {
-   "name": "DR.ROBERT J. BEALL",
+   "name": "DR. ROBERT J. BEALL",
    "entries": [
     {
      "fields": [
@@ -15037,7 +14884,7 @@
    ]
   },
   {
-   "name": "FIGHT MULTIPLE MYELOMA",
+   "name": "ATB 852",
    "entries": [
     {
      "fields": [
@@ -15059,7 +14906,7 @@
       ],
       [
        "Former name",
-       "ATB 852"
+       "FIGHT MULTIPLE MYELOMA"
       ]
      ]
     }
@@ -15822,7 +15669,7 @@
    ]
   },
   {
-   "name": "Naoh",
+   "name": "NAOH",
    "entries": [
     {
      "fields": [
@@ -17594,7 +17441,7 @@
    ]
   },
   {
-   "name": "DOUBLE SKIN 662",
+   "name": "DS 662",
    "entries": [
     {
      "fields": [
@@ -17619,7 +17466,7 @@
    ]
   },
   {
-   "name": "DOUBLE SKIN 552",
+   "name": "DS 552",
    "entries": [
     {
      "fields": [
@@ -17646,7 +17493,7 @@
    ]
   },
   {
-   "name": "DOUBLE SKIN 550",
+   "name": "DS 550",
    "entries": [
     {
      "fields": [
@@ -17826,7 +17673,7 @@
    ]
   },
   {
-   "name": "PENN NO 80",
+   "name": "PENN 80",
    "entries": [
     {
      "fields": [
@@ -17851,7 +17698,7 @@
    ]
   },
   {
-   "name": "Connecticut",
+   "name": "CONNECTICUT",
    "entries": [
     {
      "fields": [
@@ -17938,13 +17785,21 @@
    ]
   },
   {
-   "name": "FLACO",
+   "name": "TB 602",
    "entries": [
     {
      "fields": [
       [
        "Source",
        "Job workbooks mined Nov 2026"
+      ],
+      [
+       "Former name",
+       "FLACO"
+      ],
+      [
+       "Former name",
+       "B 264"
       ]
      ]
     }
@@ -17963,7 +17818,7 @@
    ]
   },
   {
-   "name": "GM- 8001",
+   "name": "GM 8001",
    "entries": [
     {
      "fields": [
@@ -18065,7 +17920,7 @@
    ]
   },
   {
-   "name": "Chemical Transporter",
+   "name": "CHEMICAL TRANSPORTER",
    "entries": [
     {
      "fields": [
@@ -18143,7 +17998,7 @@
   "note": "Inspector & Ops Phone List, revision 10-5-2026. Terminals, Barge Companies and Agents groups are from their own sheets.",
   "groups": [
    {
-    "title": "AmSpec \u2014 Main Contacts",
+    "title": "AmSpec — Main Contacts",
     "entries": [
      {
       "name": "AmSpec LLC",
@@ -18262,7 +18117,7 @@
       ]
      },
      {
-      "name": "Borgo\u00f1o, Edgar",
+      "name": "Borgoño, Edgar",
       "lines": [
        "Cell: 908-413-0427",
        "IS phone: 908-842-9073"
@@ -19064,7 +18919,7 @@
       "lines": [
        "201-437-1017",
        "Alt: 848-200-8143 (Scheduler)",
-       "Address: 420 Hook Rd\u00a0Bayonne,\u00a0NJ\u00a007002"
+       "Address: 420 Hook Rd Bayonne, NJ 07002"
       ]
      },
      {
@@ -19245,7 +19100,7 @@
       "lines": [
        "908-352-0994 / 908-956-4364",
        "Alt: 908-352-0542",
-       "Address: 450 South Front Street,\u00a0Elizabeth NJ\u00a007202"
+       "Address: 450 South Front Street, Elizabeth NJ 07202"
       ]
      },
      {
@@ -19364,7 +19219,7 @@
       "lines": [
        "201-339-4712",
        "Alt: 201-823-5407 (Fax)",
-       "Address: 250 E. 22nd St.\u00a0Bayonne, NJ 07002"
+       "Address: 250 E. 22nd St. Bayonne, NJ 07002"
       ]
      },
      {
@@ -19795,101 +19650,101 @@
      {
       "name": "American Petroluem",
       "lines": [
-       "631-331-7451 \u2014 \"John Blanche\"",
+       "631-331-7451 — \"John Blanche\"",
        "Source: Barges sheet"
       ]
      },
      {
       "name": "Boston Marine Transport",
       "lines": [
-       "617-567-6869 \u2014 \"Bunker Portland\"",
+       "617-567-6869 — \"Bunker Portland\"",
        "Source: Barges sheet"
       ]
      },
      {
       "name": "Bouchard",
       "lines": [
-       "631-390-4900 \u2014 \"B-\" Barges",
+       "631-390-4900 — \"B-\" Barges",
        "Source: Barges sheet"
       ]
      },
      {
       "name": "Gellatly",
       "lines": [
-       "732-295-5900 \u2014 \"GCS-\" Barges",
+       "732-295-5900 — \"GCS-\" Barges",
        "Source: Barges sheet"
       ]
      },
      {
       "name": "Greater New York",
       "lines": [
-       "631-760-2020 \u2014 \"Fire Island\", \"Port Chester\"",
+       "631-760-2020 — \"Fire Island\", \"Port Chester\"",
        "Source: Barges sheet"
       ]
      },
      {
       "name": "Harley Marine",
       "lines": [
-       "718-875-7000 \u2014 \"Chabria Sea\", \"Chrestensen Sea\", \"Richardson Sea\", \"Stoddard Sea\"",
+       "718-875-7000 — \"Chabria Sea\", \"Chrestensen Sea\", \"Richardson Sea\", \"Stoddard Sea\"",
        "Source: Barges sheet"
       ]
      },
      {
       "name": "Genesis",
       "lines": [
-       "718-625-0743 \u2014 \"Energy-\" Barges \u2014 E barges / 832-280-3060",
+       "718-625-0743 — \"Energy-\" Barges — E barges / 832-280-3060",
        "Source: Barges sheet"
       ]
      },
      {
       "name": "Kirby Offshore",
       "lines": [
-       "718-720-7207 \u2014 \"DBL-\" Barges \u2014 penn / Chesapeake / pacific / delaware / Colombia",
-       "713-435-1330 \u2014 kirby dispatch",
+       "718-720-7207 — \"DBL-\" Barges — penn / Chesapeake / pacific / delaware / Colombia",
+       "713-435-1330 — kirby dispatch",
        "Source: Barges sheet"
       ]
      },
      {
       "name": "Miller's Launch",
       "lines": [
-       "718-727-7303 \u2014 Launch Boats out to Stapleton / Ambrose",
+       "718-727-7303 — Launch Boats out to Stapleton / Ambrose",
        "Source: Barges sheet"
       ]
      },
      {
       "name": "Moran Tugs",
       "lines": [
-       "203-442-2825 \u2014 Charleston \u2014 Georgia",
+       "203-442-2825 — Charleston — Georgia",
        "Source: Barges sheet"
       ]
      },
      {
       "name": "Poling & Cutler",
       "lines": [
-       "732-780-7882 \u2014 Patricia Poling",
-       "732-792-8400 (Rick) \u2014 \"Edwin Poling\"",
+       "732-780-7882 — Patricia Poling",
+       "732-792-8400 (Rick) — \"Edwin Poling\"",
        "Source: Barges sheet"
       ]
      },
      {
       "name": "Reinauer",
       "lines": [
-       "800-782-8847 x401 \u2014 \"RTC-\" Barges",
+       "800-782-8847 x401 — \"RTC-\" Barges",
        "Source: Barges sheet"
       ]
      },
      {
       "name": "Seaboats",
       "lines": [
-       "508-677-2700 \u2014 \"The Freedom\", \"The Liberty\", \"The Patriot\"",
+       "508-677-2700 — \"The Freedom\", \"The Liberty\", \"The Patriot\"",
        "Source: Barges sheet"
       ]
      },
      {
       "name": "Vane Bros.",
       "lines": [
-       "410-631-5096 (Main) \u2014 \"DS-\" Barges",
-       "410-735-8240 (Dispatch) \u2014 Some Penn / GCS Barges for Bunker Moves",
+       "410-631-5096 (Main) — \"DS-\" Barges",
+       "410-735-8240 (Dispatch) — Some Penn / GCS Barges for Bunker Moves",
        "Source: Barges sheet"
       ]
      }
@@ -19909,8 +19764,8 @@
       "lines": [
        "ops.newyork@biehlco.com",
        "732-404-9813 (24 hrs)",
-       "Jeff Williams \u2014 jeff.williams@biehlco.com \u00b7 Mobile: 908-202-0874",
-       "Joe Maranzani \u2014 Mobile: 732-379-9894"
+       "Jeff Williams — jeff.williams@biehlco.com · Mobile: 908-202-0874",
+       "Joe Maranzani — Mobile: 732-379-9894"
       ]
      },
      {
@@ -19918,16 +19773,16 @@
       "lines": [
        "newyork@gac.com",
        "732-855-1611",
-       "Chris Baez \u2014 chris.baez@gac.com \u00b7 Mobile: 646-327-0485",
-       "Dean Case \u2014 dean.case@gac.com \u00b7 Mobile: 646-623-4874",
-       "Lisa Doherty \u2014 lisa.doherty@gac.com \u00b7 Mobile: 917-440-3074"
+       "Chris Baez — chris.baez@gac.com · Mobile: 646-327-0485",
+       "Dean Case — dean.case@gac.com · Mobile: 646-623-4874",
+       "Lisa Doherty — lisa.doherty@gac.com · Mobile: 917-440-3074"
       ]
      },
      {
       "name": "Gulf Harbor",
       "lines": [
        "newyork@gulfharbor.com",
-       "Ruben Arroyo \u2014 Mobile: 732-570-9981 (24 hrs)"
+       "Ruben Arroyo — Mobile: 732-570-9981 (24 hrs)"
       ]
      },
      {
@@ -19935,11 +19790,11 @@
       "lines": [
        "ISS.Secaucus@ISS-Shipping.com",
        "732-636-7778",
-       "Thomas Greenan \u2014 Port Manager \u00b7 Main: 732-602-2988 \u00b7 Mobile: 201-993-4062",
-       "Fatos Pilkati \u2014 Operations \u00b7 Main: 732-602-2986 \u00b7 Mobile: 201-993-4807",
-       "Javier Sanclemente \u2014 Operations \u00b7 Javier.Sanclemente@ISS-Shipping.com \u00b7 Main: 732-602-2981 \u00b7 Mobile: 201-993-4576",
-       "John Kol \u2014 Operations \u00b7 Main: 732-602-2983 \u00b7 Mobile: 201-993-4764",
-       "Ryan Stiles \u2014 Operations \u00b7 Main: 732-602-2984 \u00b7 Mobile: 201-993-4635"
+       "Thomas Greenan — Port Manager · Main: 732-602-2988 · Mobile: 201-993-4062",
+       "Fatos Pilkati — Operations · Main: 732-602-2986 · Mobile: 201-993-4807",
+       "Javier Sanclemente — Operations · Javier.Sanclemente@ISS-Shipping.com · Main: 732-602-2981 · Mobile: 201-993-4576",
+       "John Kol — Operations · Main: 732-602-2983 · Mobile: 201-993-4764",
+       "Ryan Stiles — Operations · Main: 732-602-2984 · Mobile: 201-993-4635"
       ]
      },
      {
@@ -19947,9 +19802,9 @@
       "lines": [
        "operations@k3maritime.com",
        "732-400-7900",
-       "John Kyle \u2014 Vice President \u00b7 Mobile: 732-713-1886",
-       "John Innella \u2014 Director Atlantic \u00b7 Mobile: 732-503-2293",
-       "William O'Boyle \u2014 Mobile: 732-609-1134"
+       "John Kyle — Vice President · Mobile: 732-713-1886",
+       "John Innella — Director Atlantic · Mobile: 732-503-2293",
+       "William O'Boyle — Mobile: 732-609-1134"
       ]
      },
      {
@@ -19957,16 +19812,16 @@
       "lines": [
        "nynj@moranshipping.com",
        "732-602-1551",
-       "Robert R. Ryke \u2014 Vice President \u00b7 rryke@moranshipping.com \u00b7 Mobile: 732-496-4120",
-       "Jeffrey J. Milstein \u2014 Director of Operations \u00b7 jmilstein@moranshipping.com \u00b7 Mobile: 732-496-4121",
-       "Andrew Black \u2014 Senior Manager \u00b7 ablack@moranshipping.com \u00b7 Mobile: 732-644-1529",
-       "Alfonso Araos \u2014 Operations Manager \u00b7 Mobile: 732-585-7138",
-       "David Wollet \u2014 Vessel Manager \u00b7 Mobile: 732-877-6695",
-       "Raul Hernando \u2014 Agent \u00b7 Mobile: 732-558-1181",
-       "Jobill Rama \u2014 Agent \u00b7 Mobile: 732-558-7184",
-       "Mark Almario \u2014 Agent \u00b7 Mobile: 732-801-1344",
-       "David Shrum \u2014 Agent \u00b7 Mobile: 732-720-4868",
-       "Michael DiGiorgio \u2014 Agent \u00b7 Mobile: 732-754-3736"
+       "Robert R. Ryke — Vice President · rryke@moranshipping.com · Mobile: 732-496-4120",
+       "Jeffrey J. Milstein — Director of Operations · jmilstein@moranshipping.com · Mobile: 732-496-4121",
+       "Andrew Black — Senior Manager · ablack@moranshipping.com · Mobile: 732-644-1529",
+       "Alfonso Araos — Operations Manager · Mobile: 732-585-7138",
+       "David Wollet — Vessel Manager · Mobile: 732-877-6695",
+       "Raul Hernando — Agent · Mobile: 732-558-1181",
+       "Jobill Rama — Agent · Mobile: 732-558-7184",
+       "Mark Almario — Agent · Mobile: 732-801-1344",
+       "David Shrum — Agent · Mobile: 732-720-4868",
+       "Michael DiGiorgio — Agent · Mobile: 732-754-3736"
       ]
      },
      {
@@ -19974,19 +19829,19 @@
       "lines": [
        "nynjops@nli.nortonlilly.com",
        "908-353-8400",
-       "Desmond Michael \u2014 Port Manager \u00b7 dmichael@nortonlilly.com \u00b7 Mobile: 973-417-6439",
-       "Kline Sack \u2014 Manager East Coast \u00b7 ksack@nortonlilly.com \u00b7 Mobile: 201-595-9729",
-       "Ben Sotto \u2014 Marine Agent \u00b7 bsotto@nortonlilly.com \u00b7 Mobile: 973-390-9726",
-       "Christopher Gannon \u2014 Marine Agent \u00b7 cgannon@nortonlilly.com \u00b7 Mobile: 917-403-5084",
-       "Kenny Wong \u2014 kwong@nortonlilly.com \u00b7 Mobile: 973-417-6434",
-       "Jason Enriquez \u2014 jenriquez@nortonlilly.com \u00b7 Mobile: 917-213-2703",
-       "Jessica Goodheart \u2014 Marine Agent \u00b7 jgoodheart@nortonlilly.com \u00b7 Mobile: 908-472-9350",
-       "Joseph Nochella \u2014 jnochella@nortonlilly.com \u00b7 Mobile: 917-559-5902",
-       "Raj Sheonarain \u2014 Marine Agent \u00b7 rsheonarain@nortonlilly.com \u00b7 Mobile: 908-344-0063",
-       "Randy Herbert \u2014 Marine Agent \u00b7 rherbert@nortonlilly.com \u00b7 Mobile: 973-417-6440",
-       "Marlon B. Dickerson \u2014 Marine Agent",
-       "Mathew Dietsch \u2014 Marine Agent \u00b7 Mobile: 908-472-4456",
-       "Rui Campos \u2014 Marine Agent \u00b7 rcampos@nortonlilly.com \u00b7 Mobile: 973-417-6441"
+       "Desmond Michael — Port Manager · dmichael@nortonlilly.com · Mobile: 973-417-6439",
+       "Kline Sack — Manager East Coast · ksack@nortonlilly.com · Mobile: 201-595-9729",
+       "Ben Sotto — Marine Agent · bsotto@nortonlilly.com · Mobile: 973-390-9726",
+       "Christopher Gannon — Marine Agent · cgannon@nortonlilly.com · Mobile: 917-403-5084",
+       "Kenny Wong — kwong@nortonlilly.com · Mobile: 973-417-6434",
+       "Jason Enriquez — jenriquez@nortonlilly.com · Mobile: 917-213-2703",
+       "Jessica Goodheart — Marine Agent · jgoodheart@nortonlilly.com · Mobile: 908-472-9350",
+       "Joseph Nochella — jnochella@nortonlilly.com · Mobile: 917-559-5902",
+       "Raj Sheonarain — Marine Agent · rsheonarain@nortonlilly.com · Mobile: 908-344-0063",
+       "Randy Herbert — Marine Agent · rherbert@nortonlilly.com · Mobile: 973-417-6440",
+       "Marlon B. Dickerson — Marine Agent",
+       "Mathew Dietsch — Marine Agent · Mobile: 908-472-4456",
+       "Rui Campos — Marine Agent · rcampos@nortonlilly.com · Mobile: 973-417-6441"
       ]
      },
      {
@@ -20000,8 +19855,8 @@
       "lines": [
        "marine@tfmarine.com",
        "908-351-1939",
-       "Walter Penney \u2014 Mobile: 201-538-7522",
-       "908-351-2762 \u2014 alternate number TF marine"
+       "Walter Penney — Mobile: 201-538-7522",
+       "908-351-2762 — alternate number TF marine"
       ]
      },
      {
@@ -20018,7 +19873,7 @@
        "wss-nyc-shipsagency@wilhelmsen.com",
        "718-815-1310",
        "718-815-1312",
-       "John McHugh \u2014 john.mchugh@wilhelmsen.com \u00b7 Mobile: 732-369-3870"
+       "John McHugh — john.mchugh@wilhelmsen.com · Mobile: 732-369-3870"
       ]
      },
      {
@@ -20040,7 +19895,7 @@
  "caustic": {
   "concentration": 0.4986,
   "densityLbPerGal": 12.75,
-  "factorsNote": "Factors from the Caustic Soda sheet: solution concentration 0.4986 NaOH by weight; solution density 12.75 lbs/gallon. Gallons of solution = (DST \u00d7 2000) / 0.4986 / 12.75; barrels = gallons / 42."
+  "factorsNote": "Factors from the Caustic Soda sheet: solution concentration 0.4986 NaOH by weight; solution density 12.75 lbs/gallon. Gallons of solution = (DST × 2000) / 0.4986 / 12.75; barrels = gallons / 42."
  },
  "sheetNotes": [
   {
@@ -20049,11 +19904,11 @@
   },
   {
    "title": "GM-6506",
-   "text": "Barge UTI is broken \u2014 must bring AmSpec equipment."
+   "text": "Barge UTI is broken — must bring AmSpec equipment."
   },
   {
    "title": "Large DBL barges",
-   "text": "Sample by closed system even if the chief gives permission to open the hatches \u2014 from an open hatch the cage will not go all the way down due to the ladder."
+   "text": "Sample by closed system even if the chief gives permission to open the hatches — from an open hatch the cage will not go all the way down due to the ladder."
   },
   {
    "title": "RTC 103",
@@ -20063,22 +19918,21 @@
    "title": "Dispatch & launch",
    "text": "",
    "items": [
-    "DS Dispatch \u2014 410 735 8240",
-    "RTC Dispatch \u2014 1 718 816 8167",
-    "DBL Dispatch \u2014 713 435 1330",
-    "Miller Launch \u2014 1 718 727 7303"
+    "DS Dispatch — 410 735 8240",
+    "RTC Dispatch — 1 718 816 8167",
+    "DBL Dispatch — 713 435 1330",
+    "Miller Launch — 1 718 727 7303"
    ]
   },
   {
    "title": "Rose Cay Marine / RCM renames",
    "text": "Many Bouchard barges are now running under Rose Cay Marine (\"RCM\"). Renames applied in this toolbox, grouped by the current name:",
    "items": [
-    "Double Skin 550 \u2014 was RCM 250, B 250",
-    "RCM 252 \u2014 was B 252",
-    "Marc N \u2014 was B 284, UMS 284",
-    "HMS 2606 \u2014 was TB 222",
-    "Fight Multiple Myeloma \u2014 was ATB 852",
-    "James Joseph \u2014 was John Joseph"
+    "DS 550 — was RCM 250, B 250",
+    "RCM 252 — was B 252",
+    "Marc N — was B 284, UMS 284",
+    "HMS 2606 — was TB 222",
+    "ATB 852 — was Fight Multiple Myeloma"
    ]
   }
  ]
