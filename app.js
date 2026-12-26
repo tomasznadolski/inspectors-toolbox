@@ -578,7 +578,7 @@
           // 57.36 bbl — owner's correction, Dec 25, 2026).
           var bz = null;
           (tbl.critZones || []).forEach(function (z) { if (Math.abs(z[1] - lastP[0]) < 1e-9 && Math.abs((z[1] - z[0]) - 6) < 1e-9) bz = z; });
-          if (bz) {
+          if (tbl.bottomTable || bz) {
             wGauge = lastP[0] - w;
             wr = Interp.interpolate(tbl.points, wGauge);
             wNote = 'Water cut ' + esc(fmtGauge(w)) + ' taken as a depth — read from this chart\'s printed bottom table; the interface reads ' +
