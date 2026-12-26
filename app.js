@@ -565,16 +565,35 @@
           // Ullage chart, water entered as the interface ullage itself.
           wr = Interp.interpolate(tbl.points, w);
         } else {
-          // Ullage chart, water entered as a depth: run the chart's bottom
-          // rate out to zero volume to find the datum, then read the volume
-          // at the interface ullage (datum minus the water depth).
+          // Ullage chart, water entered as a depth.
           var nP = sPts.length, lastP = sPts[nP - 1], prevP = sPts[nP - 2];
-          var rate = (prevP[1] - lastP[1]) / (lastP[0] - prevP[0]);
-          if (rate > 0) {
-            wGauge = lastP[0] + lastP[1] / rate - w;
+          // Charts whose printed innage bottom table is transcribed (the
+          // 6-inch bottom zone ending at the table's last row, e.g. the
+          // Buckeye Port Reading Saybolt charts): the bottom table IS the
+          // authority — its volume does not run to zero at the datum (Tank
+          // 7944: 18.60 bbl at 0 in), so read the volume straight at the
+          // interface ullage (last row minus the water depth). Running the
+          // bottom rate to zero instead overshoots the datum and understates
+          // the water (7944 at a 5/8-in cut: 38.75 bbl instead of the printed
+          // 57.36 bbl — owner's correction, Dec 25, 2026).
+          var bz = null;
+          (tbl.critZones || []).forEach(function (z) { if (Math.abs(z[1] - lastP[0]) < 1e-9 && Math.abs((z[1] - z[0]) - 6) < 1e-9) bz = z; });
+          if (bz) {
+            wGauge = lastP[0] - w;
             wr = Interp.interpolate(tbl.points, wGauge);
-            wNote = 'Water cut ' + esc(fmtGauge(w)) + ' taken as a depth — on this ullage chart the interface reads ' +
+            wNote = 'Water cut ' + esc(fmtGauge(w)) + ' taken as a depth — read from this chart\'s printed bottom table; the interface reads ' +
               esc(fmtGauge(wGauge)) + '.';
+          } else {
+            // No bottom table on file: run the chart's bottom rate out to
+            // zero volume to find the datum, then read the volume at the
+            // interface ullage (datum minus the water depth).
+            var rate = (prevP[1] - lastP[1]) / (lastP[0] - prevP[0]);
+            if (rate > 0) {
+              wGauge = lastP[0] + lastP[1] / rate - w;
+              wr = Interp.interpolate(tbl.points, wGauge);
+              wNote = 'Water cut ' + esc(fmtGauge(w)) + ' taken as a depth — on this ullage chart the interface reads ' +
+                esc(fmtGauge(wGauge)) + '.';
+            }
           }
         }
         if (wr) {
