@@ -541,6 +541,7 @@
               <option value="dst">100% Dry Short Tons of NaOH</option>
               <option value="gal">Gallons of Solution</option>
               <option value="bbl">Barrels of Solution</option>
+              <option value="m3">Cubic meters of Solution</option>
             </select>
           </label>
           <button class="primary-btn" id="cvCGo" type="button">Convert</button>
@@ -607,6 +608,7 @@
               <option value="mt">Metric Tons</option>
               <option value="bbl">Barrels</option>
               <option value="gal">Gallons</option>
+              <option value="m3">Cubic meters</option>
             </select>
           </label>
           <button class="primary-btn" id="nxBkGo" type="button">Convert</button>
@@ -615,7 +617,7 @@
 
         <div class="card" data-conv="tonnage" hidden>
           <h3>Tonnage</h3>
-          <p class="muted small">Barrels @ 60°F + API → weights. Same method as the bunker tool (Tables 8/11 style factors); the full Tonnage Conversions VS workbook stays the reference for official figures.</p>
+          <p class="muted small">Volume @ 60°F + API → weights. Same method as the bunker tool (Tables 8/11 style factors); the full Tonnage Conversions VS workbook stays the reference for official figures.</p>
           <label class="field">
             <span>API gravity @ 60°F</span>
             <div class="input-row">
@@ -624,11 +626,19 @@
             </div>
           </label>
           <label class="field">
-            <span>Barrels @ 60°F</span>
+            <span>Volume @ 60°F</span>
             <div class="input-row">
               <input id="nxTnBbl" type="text" inputmode="decimal" autocomplete="off">
               <button class="voice-btn" data-voice="nxTnBbl" type="button">Voice</button>
             </div>
+          </label>
+          <label class="field">
+            <span>Unit</span>
+            <select id="nxTnUnit">
+              <option value="bbl">Barrels</option>
+              <option value="gal">Gallons</option>
+              <option value="m3">Cubic meters</option>
+            </select>
           </label>
           <button class="primary-btn" id="nxTnGo" type="button">Convert</button>
           <div id="nxTnResult" class="result" hidden></div>
