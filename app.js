@@ -1519,7 +1519,7 @@
     ],
     mtair: [
       { value: 'mt', label: 'Metric tons (air)' }, { value: 'bbl', label: 'Barrels' },
-      { value: 'gal', label: 'US gallons' }
+      { value: 'gal', label: 'US gallons' }, { value: 'm3', label: 'Cubic meters' }
     ]
   };
   var W_SHORT = { mt: 'MT', bbl: 'bbl', gal: 'gal', m3: 'm³' };
@@ -1553,9 +1553,11 @@
       var sg = 141.5 / (api + 131.5);
       var cf = (1 - 1.225 / (sg * 999.016)) / (1 - 1.225 / 8000);
       var toGal = { mt: function (x) { return ((x / cf) * 1000) / (sg * 0.999016) * 0.264172; },
-        bbl: function (x) { return x * 42; }, gal: function (x) { return x; } };
+        bbl: function (x) { return x * 42; }, gal: function (x) { return x; },
+        m3: function (x) { return x * 264.172; } };
       var fromGal = { mt: function (x) { return ((x / 0.264172 * sg * 0.999016) / 1000) * cf; },
-        bbl: function (x) { return x / 42; }, gal: function (x) { return x; } };
+        bbl: function (x) { return x / 42; }, gal: function (x) { return x; },
+        m3: function (x) { return x / 264.172; } };
       out = fromGal[to](toGal[from](v));
       line = 'API ' + fmtNum(api, 2) + ' → SG ' + fmtNum(sg, 5) + ', buoyancy CF ' + fmtNum(cf, 6) +
         ' (MT (Air) sheet). ' + fmtNum(v) + ' ' + W_SHORT[from] + ' = ' + fmtNum(out) + ' ' + W_SHORT[to];
@@ -1571,7 +1573,7 @@
     var cz = (WORK && WORK.caustic) || { concentration: 0.4986, densityLbPerGal: 12.75 };
     var from = document.getElementById('cvCFrom').value;
     var gal = from === 'dst' ? (v * 2000) / cz.concentration / cz.densityLbPerGal
-      : from === 'bbl' ? v * 42 : v;
+      : from === 'bbl' ? v * 42 : from === 'm3' ? v * 264.172 : v;
     var dst = (gal * cz.densityLbPerGal * cz.concentration) / 2000;
     var bbl = gal / 42;
     var html = '<div class="work-block">' +
@@ -1580,7 +1582,8 @@
       ' lbs/gallon (Caustic Soda sheet)</div></div>' +
       '<div class="tov">' + fmtNum(dst, 2) + ' DST</div>' +
       '<div class="tov">' + fmtNum(gal, 2) + ' gallons of solution</div>' +
-      '<div class="tov">' + fmtNum(bbl, 2) + ' barrels of solution</div>';
+      '<div class="tov">' + fmtNum(bbl, 2) + ' barrels of solution</div>' +
+      '<div class="tov">' + fmtNum(gal / 264.172, 2) + ' cubic meters of solution</div>';
     showResult('cvCResult', html);
   });
 
@@ -1774,9 +1777,9 @@
       var api = nxNum('nxBkApi'), val = nxNum('nxBkVal'), unit = document.getElementById('nxBkUnit').value;
       var box = document.getElementById('nxBkResult');
       if (api === null || val === null) { box.hidden = true; return; }
-      var gal = (unit === 'gal') ? val : (unit === 'bbl') ? val * 42 : nxMtToGal(val, api);
+      var gal = (unit === 'gal') ? val : (unit === 'bbl') ? val * 42 : (unit === 'm3') ? val * 264.172 : nxMtToGal(val, api);
       var mt = nxGalToMt(gal, api);
-      box.innerHTML = 'Gallons: <strong>' + nxFmt(gal, 1) + '</strong><br>Barrels: <strong>' + nxFmt(gal / 42, 3) + '</strong><br>Metric Tons (in air): <strong>' + nxFmt(mt, 3) + '</strong>';
+      box.innerHTML = 'Gallons: <strong>' + nxFmt(gal, 1) + '</strong><br>Barrels: <strong>' + nxFmt(gal / 42, 3) + '</strong><br>Metric Tons (in air): <strong>' + nxFmt(mt, 3) + '</strong><br>Cubic meters: <strong>' + nxFmt(gal / 264.172, 3) + '</strong>';
       box.hidden = false;
     });
   }
@@ -1784,9 +1787,11 @@
     var go = document.getElementById('nxTnGo');
     if (!go) return;
     go.addEventListener('click', function () {
-      var api = nxNum('nxTnApi'), bbl = nxNum('nxTnBbl');
+      var api = nxNum('nxTnApi'), tnVal = nxNum('nxTnBbl');
+      var tnUnit = document.getElementById('nxTnUnit').value;
+      var bbl = (tnUnit === 'gal') ? tnVal / 42 : (tnUnit === 'm3') ? tnVal / 0.158987294928 : tnVal;
       var box = document.getElementById('nxTnResult');
-      if (api === null || bbl === null) { box.hidden = true; return; }
+      if (api === null || tnVal === null) { box.hidden = true; return; }
       var gal = bbl * 42;
       var mtAir = nxGalToMt(gal, api);
       var mtVac = mtAir / nxBuoyCF(api);
