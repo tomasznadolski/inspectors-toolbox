@@ -18,7 +18,7 @@
  */
 'use strict';
 
-var VERSION = 'it-v87';
+var VERSION = 'it-v88';
 var CACHE = VERSION;
 
 var PRECACHE = [
